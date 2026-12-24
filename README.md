@@ -1,6 +1,6 @@
 # 中国高考英语历年试卷
 
-[历年索引 · 1950–2026](history/年份索引.md)　·　[全国及地方用卷](history/README.md)　·　[听力缺项](reports/README.md)　·　[整理规范](docs/整理规范.md)　·　[参与校对](CONTRIBUTING.md)
+[按年查收集进度](collection/README.md)　·　[历年索引 · 1950–2026](history/年份索引.md)　·　[全国及地方用卷](history/README.md)　·　[听力缺项](reports/README.md)　·　[整理规范](docs/整理规范.md)　·　[参与校对](CONTRIBUTING.md)
 
 按**年份、场次和卷别**整理高考英语。可以直接读题，也可以从 JSON 取出整篇文章、题组、分角色台词、选项、答案和解析。多省共用一卷时，题文只存一份。
 
@@ -17,6 +17,12 @@
 每套 150 分，保留第 1–65 题和两节写作的原号。展开各组下方可查答案、原文依据和解析。写作采用教学示例。听力原文按说话顺序保留一份，播放遍数按年份另记。仓库不收录声音文件。
 
 [逐卷核验](reports/逐卷核验.csv) · [题组目录](reports/题组目录.csv) · [听力逐组核对](reports/听力逐组核对.csv) · [整卷数据索引](catalog.json)
+
+## 历年卷别收集进度
+
+[438 个笔试查找目标](collection/分年分卷对照.csv)中，296 个已有卷面或题文可供核对，含上方 3 套已整理卷。另有 [142 个待补或待核目标](collection/笔试待收与待核.csv)。资料收集和逐题整理分别统计。
+
+[年度进度](collection/年度进度.csv) · [试卷来源](collection/来源明细.csv) · [听力原文待核](collection/听力原文待核.csv) · [统计说明](collection/README.md)
 
 ## 从哪里开始查
 
