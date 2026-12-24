@@ -20,9 +20,9 @@
 
 ## 历年卷别收集进度
 
-[438 个查找目标](collection/逐卷核对总表.csv)中，340 个已有笔试材料，含上方 3 套校订稿。[98 个待补或待定](collection/缺卷索引.md)。2017–2026 年共 103 个目标，98 个有笔试材料。
+[438 个查找目标](collection/逐卷核对总表.csv)中，373 个已有笔试材料，含上方 3 套校订稿。[65 个待补或待定](collection/缺卷索引.md)。2017–2026 年共 103 个目标，98 个有笔试材料。
 
-[补缺书刊单](collection/补缺书刊单.md) · [查听力缺项](collection/已见笔试的听力缺项.csv) · [天利听力对照](collection/天利听力对照.csv) · [可信来源](collection/可信来源.md) · [本轮收集报告](collection/README.md)
+[书刊定位](collection/书刊定位.csv) · [多平台线索](collection/多平台线索.csv) · [补缺书刊单](collection/补缺书刊单.md) · [查听力缺项](collection/已见笔试的听力缺项.csv) · [天利听力对照](collection/天利听力对照.csv) · [可信来源](collection/可信来源.md) · [本轮收集报告](collection/README.md)
 
 ## 从哪里开始查
 
