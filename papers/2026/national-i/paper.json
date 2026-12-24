@@ -1,0 +1,194 @@
+{
+  "id": "G26-en",
+  "year": 2026,
+  "name": "2026 年高考英语 · 全国Ⅰ卷",
+  "volume": "全国Ⅰ卷",
+  "session": "6月",
+  "subject": "英语",
+  "durationMinutes": 120,
+  "points": 150,
+  "groups": 19,
+  "numberedQuestions": 65,
+  "writingTasks": 2,
+  "items": 67,
+  "edition": 2,
+  "listening": {
+    "groups": 10,
+    "items": 20,
+    "firstSectionRepetitions": 2,
+    "secondSectionRepetitions": 2,
+    "transcript": "listening.md",
+    "transcriptStatus": "逐行对照既有校订稿",
+    "recordingCheckedPreviously": true,
+    "includeAudio": false,
+    "reference": {
+      "publisher": "维克多英语",
+      "date": "2026-06-11",
+      "title": "听力分析 | 2026高考英语【全国一卷】听力详细分析"
+    },
+    "notes": [
+      "本年第一节每段读两遍，前两年为一遍。",
+      "保留 listeners called to say。called 与 to 连读，参照书面稿保留过去式。"
+    ]
+  },
+  "references": [
+    "天利38套《五年高考真题汇编详解·英语》，西藏人民出版社，书内编号 N1，试题册文件页 3–6，答案详解册听力原文文件页 10–11。",
+    "教育部教育考试院《高考试题分析》英语分册 2027 年版"
+  ],
+  "review": "教学示例与参考答案分列。词义及句法按各条标识复核。",
+  "questions": "questions.json",
+  "sections": [
+    {
+      "key": "G26-en-L01",
+      "order": 1,
+      "no": 1,
+      "section": "听力",
+      "items": 1,
+      "points": 1.5
+    },
+    {
+      "key": "G26-en-L02",
+      "order": 2,
+      "no": 2,
+      "section": "听力",
+      "items": 1,
+      "points": 1.5
+    },
+    {
+      "key": "G26-en-L03",
+      "order": 3,
+      "no": 3,
+      "section": "听力",
+      "items": 1,
+      "points": 1.5
+    },
+    {
+      "key": "G26-en-L04",
+      "order": 4,
+      "no": 4,
+      "section": "听力",
+      "items": 1,
+      "points": 1.5
+    },
+    {
+      "key": "G26-en-L05",
+      "order": 5,
+      "no": 5,
+      "section": "听力",
+      "items": 1,
+      "points": 1.5
+    },
+    {
+      "key": "G26-en-L06",
+      "order": 6,
+      "no": "6–7",
+      "section": "听力",
+      "items": 2,
+      "points": 3.0
+    },
+    {
+      "key": "G26-en-L08",
+      "order": 7,
+      "no": "8–10",
+      "section": "听力",
+      "items": 3,
+      "points": 4.5
+    },
+    {
+      "key": "G26-en-L11",
+      "order": 8,
+      "no": "11–13",
+      "section": "听力",
+      "items": 3,
+      "points": 4.5
+    },
+    {
+      "key": "G26-en-L14",
+      "order": 9,
+      "no": "14–16",
+      "section": "听力",
+      "items": 3,
+      "points": 4.5
+    },
+    {
+      "key": "G26-en-L17",
+      "order": 10,
+      "no": "17–20",
+      "section": "听力",
+      "items": 4,
+      "points": 6.0
+    },
+    {
+      "key": "G26-en-Q21",
+      "order": 11,
+      "no": "21–23",
+      "section": "阅读 A",
+      "items": 3,
+      "points": 7.5
+    },
+    {
+      "key": "G26-en-Q24",
+      "order": 12,
+      "no": "24–27",
+      "section": "阅读 B",
+      "items": 4,
+      "points": 10.0
+    },
+    {
+      "key": "G26-en-Q28",
+      "order": 13,
+      "no": "28–31",
+      "section": "阅读 C",
+      "items": 4,
+      "points": 10.0
+    },
+    {
+      "key": "G26-en-Q32",
+      "order": 14,
+      "no": "32–35",
+      "section": "阅读 D",
+      "items": 4,
+      "points": 10.0
+    },
+    {
+      "key": "G26-en-Q36",
+      "order": 15,
+      "no": "36–40",
+      "section": "七选五",
+      "items": 5,
+      "points": 12.5
+    },
+    {
+      "key": "G26-en-Q41",
+      "order": 16,
+      "no": "41–55",
+      "section": "完形填空",
+      "items": 15,
+      "points": 15
+    },
+    {
+      "key": "G26-en-Q56",
+      "order": 17,
+      "no": "56–65",
+      "section": "语法填空",
+      "items": 10,
+      "points": 15.0
+    },
+    {
+      "key": "G26-en-Q66",
+      "order": 18,
+      "no": "第四部分第一节",
+      "section": "应用文",
+      "items": 1,
+      "points": 15
+    },
+    {
+      "key": "G26-en-Q67",
+      "order": 19,
+      "no": "第四部分第二节",
+      "section": "读后续写",
+      "items": 1,
+      "points": 25
+    }
+  ]
+}
