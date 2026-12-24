@@ -20,9 +20,9 @@
 
 ## 历年卷别收集进度
 
-[438 个笔试查找目标](collection/分年分卷对照.csv)中，296 个已有卷面或题文可供核对，含上方 3 套已整理卷。另有 [142 个待补或待核目标](collection/笔试待收与待核.csv)。资料收集和逐题整理分别统计。
+[438 个笔试查找目标](collection/逐卷核对总表.csv)中，331 个已有卷面或题文可供核对，含上方 3 套已整理卷。[107 个仍待补找或核实](collection/缺卷索引.md)。已找到笔试的目标中，另有 [114 个需要补查听力题面、原文或录音线索](collection/已见笔试的听力缺项.csv)。
 
-[年度进度](collection/年度进度.csv) · [试卷来源](collection/来源明细.csv) · [听力原文待核](collection/听力原文待核.csv) · [统计说明](collection/README.md)
+[年度进度](collection/年度进度.csv) · [全部出处](collection/来源明细.csv) · [可信来源](collection/可信来源.md) · [听力核对](collection/听力核对总表.csv) · [统计口径](collection/README.md)
 
 ## 从哪里开始查
 
