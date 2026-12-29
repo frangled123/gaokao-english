@@ -423,11 +423,11 @@ UPCOMING EVENTS
 
 Time · Meeting Location
 
-Sunday, Jan. 15 10:00 am–1:00 pm · Battery Alexander Trailhead
+Sunday, Jan. 15 10:00 am-1:00 pm · Battery Alexander Trailhead
 
-Sunday, Jan. 22 10:00 am–2:30 pm · Stinson Beach Parking Lot
+Sunday, Jan. 22 10:00 am-2:30 pm · Stinson Beach Parking Lot
 
-Sunday, Jan. 29 9:30 am–2:30 pm · Coyote Ridge Trailhead
+Sunday, Jan. 29 9:30 am-2:30 pm · Coyote Ridge Trailhead
 
 **21.** What is the aim of the Habitat Restoration Team?<br>
 A. To discover mineral resources.<br>
