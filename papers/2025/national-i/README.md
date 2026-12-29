@@ -409,7 +409,7 @@ Moving goods and people around the world is responsible for a large part of glob
 
 ![2018 年各类运输方式的排放占比](figures/carbon.svg)
 
-<details><summary>图中数据文字版</summary>
+<details><summary>排放数据文字版</summary>
 
 ROAD VEHICLES: ROAD(PASSENGER) 45.1%
 
@@ -425,6 +425,8 @@ The fuels for transport need to be not just green, cheap and powerful, but also 
 
 ![未来运输燃料](figures/future.svg)
 
+<details><summary>未来燃料文字版</summary>
+
 FUTURE FUELS
 
 PLANES—Synthetic hydrocarbons The hardest sector to decarbonize is aviation. One long-term option for sustainable fuel for planes is to make hydrocarbons from recycled air.
@@ -436,6 +438,8 @@ TRAINS—Electricity Some trains are already electrified through rails or wires;
 TRUCKS—Hydrogen fuel cells Hydrogen fuel cells are a lighter choice than batteries for trucks, but making green hydrogen is expensive.
 
 SHIPS—Liquid ammonia Liquid ammonia is easy to keep and transport, but it is hard to ignite(点燃) and requires an engine redesign.
+
+</details>
 
 This energy transition (变革) is global, and the amount of renewable energy the world will need is "a little bit mind-blowing", says mechanical engineer Keith Wipke at the National Renewable Energy Laboratory. It's estimated that the global demand for electricity could more than double by 2050. Fortunately, analyses suggest that renewables are up to the task. "We need to speed up the development of green energy, and it will all get used," says Wipke.
 
@@ -461,11 +465,11 @@ D. Making electricity more affordable.
 
 **21. C**　ROAD VEHICLES 上方横括线连接客运和货运两部分，45.1% 加 29.4% 得 74.5%。不要再计入航空排放。
 
-依据　“ROAD(PASSENGER) 45.1%” · “ROAD(GOODS) 29.4%”
+图示依据　原卷排放图。ROAD(PASSENGER) 45.1%、ROAD(GOODS) 29.4%
 
-**22. C**　火车部分已有电气化基础，其他也可较简单地改造。飞机、卡车和船舶各有技术或成本上的困难。
+**22. C**　图中 TRAINS 一栏写着 “others can be made electric in pretty simple ways”，说明已有电气化基础的火车转用绿色能源较容易。飞机、卡车和船舶仍面临技术或成本限制。
 
-依据　“others can be made electric in pretty simple ways”
+图示依据　原卷未来燃料示意图。others can be made electric in pretty simple ways
 
 **23. B**　speed up 强调加快绿色能源开发，对应加大可再生能源方面的投入。
 

@@ -2003,17 +2003,15 @@
   {
     "key": "G25-en-Q21",
     "kind": "解答题",
-    "stem": "阅读下列短文，从每题所给的 A、B、C、D 四个选项中选出最佳选项。\n{{media:carbon}} {{media:future}}",
+    "stem": "阅读下列短文，从每题所给的 A、B、C、D 四个选项中选出最佳选项。\n{{table}}",
     "grade": "高三",
     "level": 2,
     "parts": [
       {
         "en": {
           "level": 2,
-          "evidence": [
-            "ROAD(PASSENGER) 45.1%",
-            "ROAD(GOODS) 29.4%"
-          ]
+          "whole": true,
+          "credit": "原卷排放图。ROAD(PASSENGER) 45.1%、ROAD(GOODS) 29.4%"
         },
         "key": "Q21",
         "kind": "单选题",
@@ -2042,9 +2040,8 @@
       {
         "en": {
           "level": 2,
-          "evidence": [
-            "others can be made electric in pretty simple ways"
-          ]
+          "whole": true,
+          "credit": "原卷未来燃料示意图。others can be made electric in pretty simple ways"
         },
         "key": "Q22",
         "kind": "单选题",
@@ -2066,7 +2063,7 @@
         "solutions": [
           {
             "name": "解析",
-            "text": "火车部分已有电气化基础，其他也可较简单地改造。飞机、卡车和船舶各有技术或成本上的困难。"
+            "text": "图中 TRAINS 一栏写着 “others can be made electric in pretty simple ways”，说明已有电气化基础的火车转用绿色能源较容易。飞机、卡车和船舶仍面临技术或成本限制。"
           }
         ]
       },
@@ -2124,7 +2121,7 @@
       "time": 5,
       "focus": "试题、参考答案与解析对照整理。句法和词义标注为初稿，待复核。",
       "genre": "说明文",
-      "guide": "排放图和燃料示意图放在相应段落间。正文保留图中文字转录用于查证，排卷只展示图一次。",
+      "guide": "原卷两幅图在题卡中按原有先后并排或上下展示。第一幅呈现六种交通方式的排放占比，第二幅说明五类交通工具的燃料选择。二氧化碳在纯文本中写作 CO2。",
       "terms": [
         {
           "lemma": "emissions",
@@ -2148,7 +2145,7 @@
         "Keith"
       ],
       "edition": 2,
-      "passage": "The greening of planes, trains and automobiles\n\nMoving goods and people around the world is responsible for a large part of global CO₂ emissions (排放). As the world races to decarbonize everything, it faces particular problems with transportation—which accounts for about a quarter of our energy-related greenhouse gas emissions. Here's the breakdown of the emissions in 2018 for different modes of transport.\n\nROAD VEHICLES: ROAD(PASSENGER) 45.1%\n\nROAD(GOODS) 29.4%\n\nAIRPLANES 11.6%. RAIL 1%.\n\nSHIPPING 10.6%. OTHER 2.2%.\n\nThe fuels for transport need to be not just green, cheap and powerful, but also lightweight and safe enough to be carried around. Each mode of transport has its specific fuel needs. Much is still to be settled, but here are some of the solutions to get us going green.\n\nFUTURE FUELS\n\nPLANES—Synthetic hydrocarbons The hardest sector to decarbonize is aviation. One long-term option for sustainable fuel for planes is to make hydrocarbons from recycled air.\n\nCARS—Batteries Batteries are energy-efficient and electric cars can plug into existing systems and services. New solid-state batteries will take a car farther on a single charge.\n\nTRAINS—Electricity Some trains are already electrified through rails or wires; others can be made electric in pretty simple ways.\n\nTRUCKS—Hydrogen fuel cells Hydrogen fuel cells are a lighter choice than batteries for trucks, but making green hydrogen is expensive.\n\nSHIPS—Liquid ammonia Liquid ammonia is easy to keep and transport, but it is hard to ignite(点燃) and requires an engine redesign.\n\nThis energy transition (变革) is global, and the amount of renewable energy the world will need is \"a little bit mind-blowing\", says mechanical engineer Keith Wipke at the National Renewable Energy Laboratory. It's estimated that the global demand for electricity could more than double by 2050. Fortunately, analyses suggest that renewables are up to the task. \"We need to speed up the development of green energy, and it will all get used,\" says Wipke.",
+      "passage": "The greening of planes, trains and automobiles\n\nMoving goods and people around the world is responsible for a large part of global CO2 emissions (排放). As the world races to decarbonize everything, it faces particular problems with transportation—which accounts for about a quarter of our energy-related greenhouse gas emissions. Here's the breakdown of the emissions in 2018 for different modes of transport.\n\nThe fuels for transport need to be not just green, cheap and powerful, but also lightweight and safe enough to be carried around. Each mode of transport has its specific fuel needs. Much is still to be settled, but here are some of the solutions to get us going green.\n\nThis energy transition (变革) is global, and the amount of renewable energy the world will need is \"a little bit mind-blowing\", says mechanical engineer Keith Wipke at the National Renewable Energy Laboratory. It's estimated that the global demand for electricity could more than double by 2050. Fortunately, analyses suggest that renewables are up to the task. \"We need to speed up the development of green energy, and it will all get used,\" says Wipke.",
       "analysis": [
         {
           "main": "主干定位　核心成分 greening",
@@ -2158,9 +2155,9 @@
         },
         {
           "main": "主干定位　主语 goods　核心成分 is　表语或补足语 responsible",
-          "text": "Moving goods and people around the world is responsible for a large part of global CO₂ emissions (排放).",
+          "text": "Moving goods and people around the world is responsible for a large part of global CO2 emissions (排放).",
           "state": "待复核",
-          "tokens": "Moving 动词，前置定语（goods）。goods 名词，主语。and 并列连词，并列连接。people 名词，并列成分。around 介词，介词结构。the 限定词，限定（world）。world 名词，介词宾语。is 助动词或系动词，核心成分。responsible 形容词，表语或补足语。for 介词，介词结构。a 限定词，限定（part）。large 形容词，前置定语（part）。part 名词，介词宾语。of 介词，介词结构。global 形容词，前置定语（emissions）。CO₂ 专名，名词修饰（emissions）。emissions 名词，介词宾语。排放 感叹词，同位语。"
+          "tokens": "Moving 动词，前置定语（goods）。goods 名词，主语。and 并列连词，并列连接。people 名词，并列成分。around 介词，介词结构。the 限定词，限定（world）。world 名词，介词宾语。is 助动词或系动词，核心成分。responsible 形容词，表语或补足语。for 介词，介词结构。a 限定词，限定（part）。large 形容词，前置定语（part）。part 名词，介词宾语。of 介词，介词结构。global 形容词，前置定语（emissions）。CO2 专名，名词修饰（emissions）。emissions 名词，介词宾语。排放 感叹词，同位语。"
         },
         {
           "main": "主干定位　主语 it　核心成分 faces　直接宾语 problems",
@@ -2174,42 +2171,6 @@
           "text": "Here's the breakdown of the emissions in 2018 for different modes of transport.",
           "state": "待复核",
           "tokens": "Here 副词，副词修饰（'s）。's 助动词或系动词，核心成分。the 限定词，限定（breakdown）。breakdown 名词，主语。of 介词，介词结构。the 限定词，限定（emissions）。emissions 名词，介词宾语。in 介词，介词结构。2018 数词，介词宾语。for 介词，介词结构。different 形容词，前置定语（modes）。modes 名词，介词宾语。of 介词，介词结构。transport 名词，介词宾语。"
-        },
-        {
-          "text": "ROAD VEHICLES: ROAD(PASSENGER) 45.1%",
-          "piece": true,
-          "state": "待复核",
-          "tokens": "ROAD 专名，名词修饰（VEHICLES）。VEHICLES 专名，核心成分。ROAD(PASSENGER 专名，同位语。45.1 数词，数量修饰（%）。"
-        },
-        {
-          "text": "ROAD(GOODS) 29.4%",
-          "piece": true,
-          "state": "待复核",
-          "tokens": "ROAD(GOODS 专名，核心成分。29.4 数词，数量修饰（%）。"
-        },
-        {
-          "text": "AIRPLANES 11.6%.",
-          "piece": true,
-          "state": "待复核",
-          "tokens": "AIRPLANES 专名，核心成分。11.6 数词，数量修饰（%）。"
-        },
-        {
-          "text": "RAIL 1%.",
-          "piece": true,
-          "state": "待复核",
-          "tokens": "RAIL 名词，核心成分。1 数词，数量修饰（%）。"
-        },
-        {
-          "text": "SHIPPING 10.6%.",
-          "piece": true,
-          "state": "待复核",
-          "tokens": "SHIPPING 名词，核心成分。10.6 数词，数量修饰（%）。"
-        },
-        {
-          "text": "OTHER 2.2%.",
-          "piece": true,
-          "state": "待复核",
-          "tokens": "OTHER 形容词，前置定语（%）。2.2 数词，数量修饰（%）。"
         },
         {
           "main": "主干定位　主语 fuels　核心成分 need　非限定补足语 be",
@@ -2229,58 +2190,6 @@
           "state": "待复核",
           "tokens": "Much 形容词，主语。is 助动词或系动词，核心成分。still 副词，副词修饰（is）。to 小品词，助动（settled）。be 助动词或系动词，被动助动词（settled）。settled 动词，非限定补足语。but 并列连词，并列连接。here 副词，副词修饰（are）。are 助动词或系动词，并列成分。some 代词，主语。of 介词，介词结构。the 限定词，限定（solutions）。solutions 名词，介词宾语。to 小品词，助动（get）。get 动词，状语从句。us 代词，主语。going 动词，从句补足语。green 形容词，表语或补足语。",
           "clauses": "状语从句　to get us going green\n从句补足语　us going green"
-        },
-        {
-          "text": "FUTURE FUELS",
-          "piece": true,
-          "state": "待复核",
-          "tokens": "FUTURE 形容词，前置定语（FUELS）。FUELS 名词，核心成分。"
-        },
-        {
-          "main": "主干定位　主语 sector　核心成分 is　表语 aviation",
-          "text": "PLANES—Synthetic hydrocarbons The hardest sector to decarbonize is aviation.",
-          "state": "待复核",
-          "tokens": "PLANES 形容词。Synthetic 形容词，前置定语（hydrocarbons）。hydrocarbons 名词，同位语。The 限定词，限定（sector）。hardest 形容词，前置定语（sector）。sector 名词，主语。to 小品词，助动（decarbonize）。decarbonize 动词，关系从句。is 助动词或系动词，核心成分。aviation 名词，表语。",
-          "clauses": "关系从句　to decarbonize"
-        },
-        {
-          "main": "主干定位　主语 option　核心成分 is　非限定补足语 make",
-          "text": "One long-term option for sustainable fuel for planes is to make hydrocarbons from recycled air.",
-          "state": "待复核",
-          "tokens": "One 数词，数量修饰（option）。long 形容词，前置定语（term）。term 名词，名词修饰（option）。option 名词，主语。for 介词，介词结构。sustainable 形容词，前置定语（fuel）。fuel 名词，介词宾语。for 介词，介词结构。planes 名词，介词宾语。is 助动词或系动词，核心成分。to 小品词，助动（make）。make 动词，非限定补足语。hydrocarbons 名词，直接宾语。from 介词，介词结构。recycled 形容词，前置定语（air）。air 名词，介词宾语。"
-        },
-        {
-          "main": "主干定位　主语 Batteries　核心成分 are　从句补足语 plug",
-          "text": "CARS—Batteries Batteries are energy-efficient and electric cars can plug into existing systems and services.",
-          "state": "待复核",
-          "tokens": "CARS 名词。Batteries 专名，名词修饰（Batteries）。Batteries 专名，主语。are 助动词或系动词，核心成分。energy 名词，名词性状语。efficient 形容词，前置定语（cars）。and 并列连词，并列连接。electric 形容词，并列成分。cars 名词，主语。can 助动词或系动词，助动（plug）。plug 动词，从句补足语。into 介词，介词结构。existing 动词，前置定语（systems）。systems 名词，介词宾语。and 并列连词，并列连接。services 名词，并列成分。",
-          "clauses": "从句补足语　energy-efficient and electric cars can plug into existing systems and services."
-        },
-        {
-          "main": "主干定位　主语 batteries　助动 will　核心成分 take　直接宾语 car",
-          "text": "New solid-state batteries will take a car farther on a single charge.",
-          "state": "待复核",
-          "tokens": "New 形容词，前置定语（batteries）。solid 形容词，前置定语（state）。state 名词，名词修饰（batteries）。batteries 名词，主语。will 助动词或系动词，助动（take）。take 动词，核心成分。a 限定词，限定（car）。car 名词，直接宾语。farther 副词，副词修饰（on）。on 介词，介词结构。a 限定词，限定（charge）。single 形容词，前置定语（charge）。charge 名词，介词宾语。"
-        },
-        {
-          "main": "主干定位　从句补足语 electrified　被动句主语 others　助动 can　被动助动词 be　核心成分 made　宾语补足语 electric",
-          "text": "TRAINS—Electricity Some trains are already electrified through rails or wires; others can be made electric in pretty simple ways.",
-          "state": "待复核",
-          "tokens": "TRAINS 名词。Electricity 专名。Some 限定词，限定（trains）。trains 名词，被动句主语。are 助动词或系动词，被动助动词（electrified）。already 副词，副词修饰（electrified）。electrified 动词，从句补足语。through 介词，介词结构。rails 名词，介词宾语。or 并列连词，并列连接。wires 名词，并列成分。others 名词，被动句主语。can 助动词或系动词，助动（made）。be 助动词或系动词，被动助动词（made）。made 动词，核心成分。electric 形容词，宾语补足语。in 介词，介词结构。pretty 形容词，副词修饰（simple）。simple 形容词，前置定语（ways）。ways 名词，介词宾语。",
-          "clauses": "从句补足语　TRAINS—Electricity Some trains are already electrified through rails or wires"
-        },
-        {
-          "main": "主干定位　主语 TRUCKS　主语 cells　核心成分 are　表语 choice",
-          "text": "TRUCKS—Hydrogen fuel cells Hydrogen fuel cells are a lighter choice than batteries for trucks, but making green hydrogen is expensive.",
-          "state": "待复核",
-          "tokens": "TRUCKS 名词，主语。Hydrogen 名词，名词修饰（cells）。fuel 名词，名词修饰（cells）。cells 名词，名词修饰（cells）。Hydrogen 专名，名词修饰（cells）。fuel 名词，名词修饰（cells）。cells 名词，主语。are 助动词或系动词，核心成分。a 限定词，限定（choice）。lighter 形容词，前置定语（choice）。choice 名词，表语。than 介词，介词结构。batteries 名词，介词宾语。for 介词，介词结构。trucks 名词，介词宾语。but 并列连词，并列连接。making 动词，并列成分。green 形容词，前置定语（hydrogen）。hydrogen 名词，主语。is 助动词或系动词，从句补足语。expensive 形容词，表语或补足语。",
-          "clauses": "从句补足语　green hydrogen is expensive"
-        },
-        {
-          "main": "主干定位　主语 ammonia　核心成分 is　表语或补足语 easy",
-          "text": "SHIPS—Liquid ammonia Liquid ammonia is easy to keep and transport, but it is hard to ignite(点燃) and requires an engine redesign.",
-          "state": "待复核",
-          "tokens": "SHIPS 名词。Liquid 形容词，前置定语（ammonia）。ammonia 名词，名词修饰（ammonia）。Liquid 专名，名词修饰（ammonia）。ammonia 名词，主语。is 助动词或系动词，核心成分。easy 形容词，表语或补足语。to 小品词，助动（keep）。keep 动词，非限定补足语。and 并列连词，并列连接。transport 动词，并列成分。but 并列连词，并列连接。it 代词，主语。is 助动词或系动词，并列成分。hard 形容词，表语或补足语。to 介词，介词结构。ignite(点燃 专名，介词宾语。and 并列连词，并列连接。requires 动词，并列成分。an 限定词，限定（redesign）。engine 名词，名词修饰（redesign）。redesign 名词，直接宾语。"
         },
         {
           "main": "主干定位　从句补足语 is　核心成分 says　主语 Wipke",
@@ -2314,8 +2223,8 @@
       "yearType": "全国Ⅰ卷",
       "structure": "总分",
       "materialId": "G25-en-Q21",
-      "analysisSource": "The greening of planes, trains and automobiles\n\nMoving goods and people around the world is responsible for a large part of global CO₂ emissions (排放). As the world races to decarbonize everything, it faces particular problems with transportation—which accounts for about a quarter of our energy-related greenhouse gas emissions. Here's the breakdown of the emissions in 2018 for different modes of transport.\n\nROAD VEHICLES: ROAD(PASSENGER) 45.1%\n\nROAD(GOODS) 29.4%\n\nAIRPLANES 11.6%. RAIL 1%.\n\nSHIPPING 10.6%. OTHER 2.2%.\n\nThe fuels for transport need to be not just green, cheap and powerful, but also lightweight and safe enough to be carried around. Each mode of transport has its specific fuel needs. Much is still to be settled, but here are some of the solutions to get us going green.\n\nFUTURE FUELS\n\nPLANES—Synthetic hydrocarbons The hardest sector to decarbonize is aviation. One long-term option for sustainable fuel for planes is to make hydrocarbons from recycled air.\n\nCARS—Batteries Batteries are energy-efficient and electric cars can plug into existing systems and services. New solid-state batteries will take a car farther on a single charge.\n\nTRAINS—Electricity Some trains are already electrified through rails or wires; others can be made electric in pretty simple ways.\n\nTRUCKS—Hydrogen fuel cells Hydrogen fuel cells are a lighter choice than batteries for trucks, but making green hydrogen is expensive.\n\nSHIPS—Liquid ammonia Liquid ammonia is easy to keep and transport, but it is hard to ignite(点燃) and requires an engine redesign.\n\nThis energy transition (变革) is global, and the amount of renewable energy the world will need is \"a little bit mind-blowing\", says mechanical engineer Keith Wipke at the National Renewable Energy Laboratory. It's estimated that the global demand for electricity could more than double by 2050. Fortunately, analyses suggest that renewables are up to the task. \"We need to speed up the development of green energy, and it will all get used,\" says Wipke.",
-      "materialVersion": 1
+      "analysisSource": "The greening of planes, trains and automobiles\n\nMoving goods and people around the world is responsible for a large part of global CO2 emissions (排放). As the world races to decarbonize everything, it faces particular problems with transportation—which accounts for about a quarter of our energy-related greenhouse gas emissions. Here's the breakdown of the emissions in 2018 for different modes of transport.\n\nThe fuels for transport need to be not just green, cheap and powerful, but also lightweight and safe enough to be carried around. Each mode of transport has its specific fuel needs. Much is still to be settled, but here are some of the solutions to get us going green.\n\nThis energy transition (变革) is global, and the amount of renewable energy the world will need is \"a little bit mind-blowing\", says mechanical engineer Keith Wipke at the National Renewable Energy Laboratory. It's estimated that the global demand for electricity could more than double by 2050. Fortunately, analyses suggest that renewables are up to the task. \"We need to speed up the development of green energy, and it will all get used,\" says Wipke.",
+      "materialVersion": 2
     },
     "sources": [
       {
@@ -2333,7 +2242,15 @@
         "expectedCount": 19
       }
     ],
-    "subject": "英语"
+    "subject": "英语",
+    "table": [
+      [
+        "{{media:carbon}}"
+      ],
+      [
+        "{{media:future}}"
+      ]
+    ]
   },
   {
     "key": "G25-en-Q24",

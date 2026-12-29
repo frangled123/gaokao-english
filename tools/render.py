@@ -52,10 +52,14 @@ def display(meta, qs):
                         para=para.replace("[["+p["key"]+"]]"," ＿"+str(int(p["key"][1:]))+"＿"+tip+" ")
                 if q["key"]=="G25-en-Q21":
                     b=para.split("\n\n")
-                    assert b[2].startswith("ROAD VEHICLES") and b[7]=="FUTURE FUELS"
-                    out.extend([safe(b[0]),"",safe(b[1]),"","![2018 年各类运输方式的排放占比](figures/carbon.svg)","",
-                                "<details><summary>图中数据文字版</summary>","",story("\n\n".join(b[2:6])),"","</details>","",
-                                safe(b[6]),"","![未来运输燃料](figures/future.svg)","",story("\n\n".join(b[7:])),""])
+                    notes=read(ROOT/"papers/2025/national-i/chart-text.json")
+                    assert len(b)==4 and q["table"]==[["{{media:carbon}}"],["{{media:future}}"]]
+                    out.extend([safe(b[0]),"",safe(b[1]).replace("CO2 emissions","CO₂ emissions"),"",
+                                "![2018 年各类运输方式的排放占比](figures/carbon.svg)","",
+                                "<details><summary>排放数据文字版</summary>","",story("\n\n".join(notes["carbon"])),"","</details>","",
+                                safe(b[2]),"","![未来运输燃料](figures/future.svg)","",
+                                "<details><summary>未来燃料文字版</summary>","",story("\n\n".join(notes["future"])),"","</details>","",safe(b[3]),""])
+                    tail=""
                 else:
                     out.extend([story(para).rstrip(),""])
                 if tail:out.extend([lines(tail),""])
@@ -77,6 +81,8 @@ def display(meta, qs):
             else:
                 out.extend([story(p["answer"]),"","**写作要点**　"+lines(p["en"]["points"]),""])
             proof=p["en"].get("evidence",[])
+            if p["en"].get("whole") and p["en"].get("credit") and q["key"]=="G25-en-Q21":
+                out+=["图示依据　"+safe(p["en"]["credit"]),""]
             if proof:
                 out+=["依据　"+" · ".join("“"+safe(i)+"”"for i in proof),""]
         out+=["</details>",""]
