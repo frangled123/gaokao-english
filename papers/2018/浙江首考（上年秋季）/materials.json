@@ -1,0 +1,1100 @@
+{
+  "year": 2018,
+  "paper": "浙江首考（上年秋季）",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "《金考卷》10 真，第 28 套",
+  "items": 67,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I can't find my pen anywhere. It was on the desk with my book a moment ago."
+        },
+        {
+          "speaker": "B",
+          "text": "Look! Here it is. You left it by the phone."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What is the man looking for?",
+          "choices": [
+            "His pen.",
+            "His book.",
+            "His phone."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Can I go out with friends, Dad?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, Carol, but you can't go out in those clothes. It's freezing today."
+        },
+        {
+          "speaker": "B",
+          "text": "Okay, Dad. I'll wear something warmer."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What does Carol's father ask her to do?",
+          "choices": [
+            "Talk with her friends.",
+            "Go out with him.",
+            "Put on warm clothes."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How big is your research group, Alice?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, there were six of us to begin with. Then two people left."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "How many members are there in Alice's group now?",
+          "choices": [
+            "Two.",
+            "Four.",
+            "Six."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you often ask your kid to help in the kitchen?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, Sarah enjoys pouring, mixing, and serving her creations to family members."
+        },
+        {
+          "speaker": "A",
+          "text": "Good! According to an article I've just read, that encourages healthy eating in kids."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What are the speakers talking about?",
+          "choices": [
+            "Ways of cooking.",
+            "Healthy food for kids.",
+            "Kids helping in the kitchen."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Front Desk. Can I help you?"
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, may I ask for a wake-up call, please?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes sir, what time do you want?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What is the woman?",
+          "choices": [
+            "She's a shop assistant.",
+            "She's a receptionist.",
+            "She's a secretary."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Lily, don't you think the scholarship from New York University is something great? Why did you decline this offer?"
+        },
+        {
+          "speaker": "B",
+          "text": "I do realize the value of the scholarship. But, if I could explain, my mother doesn't want me to go overseas."
+        },
+        {
+          "speaker": "A",
+          "text": "Why?"
+        },
+        {
+          "speaker": "B",
+          "text": "You know, I'm the only child in the family. My mother will be living alone most of the time for three years in my absence. She cannot even think of it."
+        },
+        {
+          "speaker": "A",
+          "text": "Nobody to take care of her?"
+        },
+        {
+          "speaker": "B",
+          "text": "My father travels a lot to many countries and he is doing business in Dubai now. I have to do a lot for my mom at home."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, I see. You are very considerate."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Why does the man sound surprised?",
+          "choices": [
+            "Lily rejected a job offer.",
+            "Lily was absent from school.",
+            "Lily turned down a scholarship."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What has Lily decided to do?",
+          "choices": [
+            "Travel to Dubai.",
+            "Stay with her mom.",
+            "Start a business."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–10",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Anna just emailed to say that the managers' meeting is put off till next Monday. Will you have everything ready by then, Sabrina? Hey, Sabrina, what's wrong?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm so worried. I haven't heard from my sister for two weeks."
+        },
+        {
+          "speaker": "A",
+          "text": "How often do you call each other?"
+        },
+        {
+          "speaker": "B",
+          "text": "Normally at least once a week, but she's now a volunteer teacher in a mountain village in Africa. I can only write her."
+        },
+        {
+          "speaker": "A",
+          "text": "The mail can be really slow sometimes. I'm sure you'll hear from her soon."
+        },
+        {
+          "speaker": "B",
+          "text": "I hope so."
+        },
+        {
+          "speaker": "A",
+          "text": "You know the saying, “No news is good news.” If something were wrong, someone would have called you."
+        },
+        {
+          "speaker": "B",
+          "text": "Maybe you're right. Thanks, Jason."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What is the probable relationship between the speakers?",
+          "choices": [
+            "Colleagues.",
+            "Relatives.",
+            "Classmates."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What is Sabrina's sister doing?",
+          "choices": [
+            "Touring in Africa.",
+            "Teaching in a village.",
+            "Working in a company."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "How can Sabrina reach her sister now?",
+          "choices": [
+            "By phone.",
+            "By email.",
+            "By letter."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "11–13",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I'm not sure about this soup, Karl. It has no taste."
+        },
+        {
+          "speaker": "A",
+          "text": "No! I don't think so, Maria. It tastes fine to me. We've been to this place before, and I don't feel the soup tastes any different."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I still think it needs something. Salt?"
+        },
+        {
+          "speaker": "A",
+          "text": "No, certainly not. What about pepper? If anything, I think it could use a little more of that."
+        },
+        {
+          "speaker": "B",
+          "text": "Now you're talking. That's exactly what it needs. And how about some more onions too?"
+        },
+        {
+          "speaker": "A",
+          "text": "I don't know about that. You seem to be starting to like food with strong tastes recently."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, really?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What does Maria think of the soup?",
+          "choices": [
+            "Tasteless.",
+            "Just fine.",
+            "Thick."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What does Karl say can be added to the soup?",
+          "choices": [
+            "Salt.",
+            "Onions.",
+            "Pepper."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "Where are the speakers?",
+          "choices": [
+            "At home.",
+            "At a restaurant.",
+            "At a friend's house."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "14–16",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Good morning, I'm one of the students who rented your flat. It's 55 Park Road."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, yes. Everything all right?"
+        },
+        {
+          "speaker": "A",
+          "text": "Not exactly. I'm afraid there are a couple of problems."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh! I'm sorry to hear that. What kind of problems?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, we haven't had any hot water for a couple of days now. I wonder if you could send someone to have a look at it."
+        },
+        {
+          "speaker": "B",
+          "text": "Of course. I'll get someone to come around at the weekend."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, could he come around a bit sooner? I don't think we can manage until the weekend."
+        },
+        {
+          "speaker": "B",
+          "text": "I see. Okay. I'll send someone over this afternoon then."
+        },
+        {
+          "speaker": "A",
+          "text": "There's also the matter of the fridge. We all assumed there would be one in the flat when we moved in, because that's what we read from the advertisement in the newspaper."
+        },
+        {
+          "speaker": "B",
+          "text": "Ah, yes. Sorry about that. I got rid of the old fridge, but I didn't get around to ordering a new one yet. I'm really sorry. I'll order one today and get it delivered to you tomorrow."
+        },
+        {
+          "speaker": "A",
+          "text": "We bought one on the Internet actually. But could you pay us back?"
+        },
+        {
+          "speaker": "B",
+          "text": "Of course. Just tell me how much you paid for it."
+        },
+        {
+          "speaker": "A",
+          "text": "It's 260 pounds. Thank you."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "When will someone come to check the hot water?",
+          "choices": [
+            "This afternoon.",
+            "Tomorrow.",
+            "At the weekend."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "How did the students know about the flat?",
+          "choices": [
+            "From a friend.",
+            "From a newspaper.",
+            "From a house agency."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What will the woman do to settle the problem about the fridge?",
+          "choices": [
+            "Pay the students for the new one.",
+            "Get someone to fix the old one.",
+            "Order one on the Internet."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "17–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Hello everyone! I'm very happy to be invited to this program today. I'd like to share with you my impression of Paris. Actually, there's something interesting to see in every corner of Paris: the old buildings, neighborhoods, and the historical monuments. The weather's been great too, cool and dry. Some aspects of life here are different from those in the United States. The most obvious thing is that there is much more activity in the streets than in a typical US city. People gather together in open markets, cafes, parks, and squares. Then, of course, there's the food. Food seems to be more important here. It's beautifully shown in windows and markets. Everything is fresher and better tasting than at home. I've gained five pounds since I arrived. There are a few things that bother me though. I'm still having a hard time with the language. People speak very fast and it's hard to get them to repeat things. People, in general, are less warm here and it's hard to make friends. I guess that can be true in any big city in a new country, but the French do seem to be less friendly than the people back home."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "Who is the speaker?",
+          "choices": [
+            "An invited guest.",
+            "A news reporter.",
+            "A radio host."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "In what way has the speaker changed?",
+          "choices": [
+            "He speaks faster.",
+            "He becomes heavier.",
+            "He cooks more often."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "What is difficult for the speaker to get used to?",
+          "choices": [
+            "The food.",
+            "The weather.",
+            "The language."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "What does the speaker think of the French people?",
+          "choices": [
+            "A bit cold.",
+            "Generous.",
+            "Easy-going."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21–24",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+      "score": 10.0,
+      "passage": "When I was in fourth grade, I worked part-time as a paperboy. Mrs. Stanley was one of my customers. She’d watch me coming down her street, and by the time I’d biked up to her doorstep, there’d be a cold drink waiting. I’d sit and drink while she talked.\n\nMrs. Stanley talked mostly about her dead husband, \"Mr. Stanley and I went shopping this morning.\" she'd say. The first time she said that, soda (汽水) went up my nose.\n\nI told my father how Mrs. Stanley talked as if Mr. Stanley were still alive. Dad said she was probably lonely, and that I ought to sit and listen and nod my head and smile, and maybe she’d work it out of her system. So that’s what I did, and it turned out Dad was right. After a while she seemed content to leave her husband over at the cemetery (墓地).\n\nI finally quit delivering newspapers and didn’t see Mrs. Stanley for several years. Then we crossed paths at a church fund-raiser (募捐活动). She was spooning mashed potatoes and looking happy. Four years before, she’d had to offer her paperboy a drink to have someone to talk with. Now she had friends. Her husband was gone, but life went on.\n\nI live in the city now, and my paperboy is a lady named Edna with three kids. She asks me how I’m doing. When I don’t say “find,” she sticks around to hear my problems. She’s lived in the city most of her life, but she knows about community. Community isn’t so much a place as it is a state of mind. You find it whenever people ask how you’re doing because they care, and not because they’re getting paid to do so. Sometimes it’s good to just smile, nod your head and listen.",
+      "parts": [
+        {
+          "key": "Q21",
+          "number": "21",
+          "stem": "Why did soda go up the author’s nose one time?",
+          "score": 2.5,
+          "choices": [
+            "He was talking fast",
+            "He was shocked",
+            "He was in a hurry",
+            "He was absent-minded"
+          ]
+        },
+        {
+          "key": "Q22",
+          "number": "22",
+          "stem": "Why did the author sit and listen to Mrs. Stanley according to paragraph 3?",
+          "score": 2.5,
+          "choices": [
+            "He enjoyed the drink",
+            "He wanted to be helpful",
+            "He took the chance to rest",
+            "He tried to please his dad"
+          ]
+        },
+        {
+          "key": "Q23",
+          "number": "23",
+          "stem": "Which of the following can replace the underlined phrase “work it out of her system”?",
+          "score": 2.5,
+          "choices": [
+            "recover from her sadness",
+            "move out of the neighborhood",
+            "turn to her old friends",
+            "speak out about her past"
+          ]
+        },
+        {
+          "key": "Q24",
+          "number": "24",
+          "stem": "What does the author think people in a community should do?",
+          "score": 2.5,
+          "choices": [
+            "Open up to others",
+            "Depend on each other",
+            "Pay for others’ help",
+            "Care about one another"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "no": "25–27",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+      "score": 7.5,
+      "passage": "It’s surprising how much simple movements of the body can affect the way we think. Using expansive gestures with open arms makes us feel more powerful, crossing your arms makes you more determined and lying down can bring more insights (领悟).\n\nSo if moving the body can have these effects, what about the clothes we wear? We’re all well aware of how dressing up in different ways can make us feel more attractive, sporty or professional, depending on the clothes we wear, but can the clothes actually change cognitive (认知的) performance or is it just a feeling?\n\nAdam and Galinsky tested the effect of simply wearing a white lab coat on people’s powers of attention. The idea is that white coats are associated with scientists, who are in turn though to have close attention to detail.\n\nWhat they found was that people wearing white coats performed better than those who weren’t. Indeed, they made only half as many errors as those wearing their own clothes on the Stroop Test( one way of measuring attention). The researchers call the effect “enclothed cognition,” suggesting that all manner of different clothes probably affect our cognition in many different ways.\n\nThis opens the way for all sorts of clothes-based experiments. Is the writer who wears a fedora more creative? Is the psychologist wearing little round glasses and smoking a cigar more insightful? Does a chef’s hat make the resultant food taste better?\n\nFrom now on I will only be editing articles for PsyBlog while wearing a white coat to help keep the typing error count low. Hopefully you will be doing your part by reading PsyBlog in a cap and gown.(学位服).",
+      "parts": [
+        {
+          "key": "Q25",
+          "number": "25",
+          "stem": "What is the main idea of the text?",
+          "score": 2.5,
+          "choices": [
+            "Body movements change the way people think",
+            "How people dress has an influence on their feelings",
+            "What people wear can affect their cognitive performance",
+            "People doing different jobs should wear different clothes"
+          ]
+        },
+        {
+          "key": "Q26",
+          "number": "26",
+          "stem": "Adam and Galinsky’s experiment tested the effect of clothes on their wearers’ ___________.",
+          "score": 2.5,
+          "choices": [
+            "insights",
+            "movements",
+            "attention",
+            "appearance"
+          ]
+        },
+        {
+          "key": "Q27",
+          "number": "27",
+          "stem": "How does the author sound in the last paragraph?",
+          "score": 2.5,
+          "choices": [
+            "Academic.",
+            "Humorous.",
+            "Formal.",
+            "Hopeful."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "no": "28–30",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+      "score": 7.5,
+      "passage": "There are energy savings to be made from all recyclable materials, sometimes huge savings. Recycling plastics and aluminum, for instance, uses only 5% to 10% as much energy as producing new plastic or smelting (提炼) aluminum.\n\nLong before most of us even noticed what we now call “the environment,” Buckminster Fuller said, “Pollution is nothing but the resources (资源) we are not harvesting. We allow them to be left around because we’ve been ignorant of their value.” To take one example, let’s compare the throwaway economy (经济) with a recycling economy as we feed a cat for life.\n\nSay your cat weight 5kg and eats one can of food each day. Each empty can of its food weighs 40g. In a throwaway economy, you would throw away 5,475 cans over the car’s 15-year lifetime. That’s 219kg of steel-more tan a fifth of a ton and more than 40 times the cat’s weight.\n\nIn a recycling economy, we would make one set of 100 cans to start with, then replace them over and over again with recycled cans. Since almost 3% of the metal is lost during reprocessing, we’d have to make an extra 10 cans each year. But in all, only 150 cans will be used up over the cat’s lifetime-and we’ll still have 100 left over for the next cat.\n\nInstead of using up 219kg of steel, we’ve use only 6kg. And because the process of recycling steel is less polluting than making new steel, we’ve also achieved the following significant savings; in energy use—47% to 74%; in air pollution—85%; in water pollution—35%; in water use—40%.",
+      "parts": [
+        {
+          "key": "Q28",
+          "number": "28",
+          "stem": "What does Buckminster Fuller say about pollution?",
+          "score": 2.5,
+          "choices": [
+            "It is becoming more serious",
+            "It destroys the environment",
+            "It benefits the economy",
+            "It is the resources yet to be used"
+          ]
+        },
+        {
+          "key": "Q29",
+          "number": "29",
+          "stem": "How many cans will be used up in a cat’s 15-year lifetime in a recycling economy?",
+          "score": 2.5,
+          "choices": [
+            "50.",
+            "100.",
+            "150",
+            "250"
+          ]
+        },
+        {
+          "key": "Q30",
+          "number": "30",
+          "stem": "What is the author’s purpose in writing the text?",
+          "score": 2.5,
+          "choices": [
+            "To promote the idea of recycling",
+            "To introduce an environmentalist",
+            "To discuss the causes of pollution",
+            "To defend the throwaway economy."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "no": "31–35",
+      "section": "阅读第二节",
+      "task": "七选五",
+      "stem": "阅读下面短文，从短文后的选项中选出可以填入空白处的最佳选项。选项中有两项为多余选项。\nA. Are you confused?\nB. Practice makes perfect.\nC. What’s your motivation?\nD. Memory is sometimes a tricky thing.\nE. Marking helps you remember what you read.\nF. But other books require a bit more work on your part\nG. You can do the same thing when you are reading the text!",
+      "score": 10,
+      "passage": "How to Remember What You Read\n\nReading is important. But the next step is making sure that you remember what you’ve read! [[Q31]] You may have just read the text, but the ideas, concepts and images (形象) may fly right out of your head. Here are a few tricks for remembering what you read.\n\n• [[Q32]]\n\nIf the plot, characters, or word usage is confusing for you, likely won’t be able to remember what you read. It’s a bit like reading a foreign language. If you don’t understand what you’re reading, how would you remember it? But there are a few things you can do… Use a dictionary: look up the difficult words.\n\n• Are you connected?\n\nDoes a character remind you of friend? Don’t the setting make you want to visit the place? Does the look inspire you, and make you want to read more? With some books, you may feel a connection right away. [[Q33]] How willing are you to make the connections happen?\n\n• Read it; hear it; be it!\n\nRead the lines. Then, speak them out loud. And, put some character into the words. When he was writing his novels, Charles Dickens would act out the parts of the characters, He’d make faces in the mirror, and change his voice for each character. [[Q34]]\n\n• How often do you read?\n\nIf you read frequently, you’ll likely have and easier time with remembering what you’re reading(and what you’ve read). [[Q35]] As you make reading a regular part of your life, you’ll make more connections, stay more focused and understand the text better. You’ll learn to enjoy literature—as you remember what you read!",
+      "parts": [
+        {
+          "key": "Q31",
+          "number": "31",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q32",
+          "number": "32",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q33",
+          "number": "33",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q34",
+          "number": "34",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q35",
+          "number": "35",
+          "stem": "空位",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "no": "36–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从每题所给的 A、B、C、D 四个选项中选出可以填入空白处的最佳选项。",
+      "score": 30.0,
+      "passage": "A young English teacher saved the lives of 30 students when he took [[Q36]] of a bus after its driver suffered a serious heart attack. Guy Harvold, 24, had [[Q37]] the students and three course leaders from Gatwick airport, and they were travelling to Bournemouth to [[Q38]] their host families. They were going to [[Q39]] a course at the ABC Language School in Bournemouth where Harvold works as a [[Q40]].\n\nHarvold, who has not [[Q41]] his driving test, said, “I realized the bus was out of control when I was [[Q42]] the students.” The bus ran into trees at the side of the road and he [[Q43]] the driver was slumped (倒伏) over the wheel. The driver didn’t [[Q44]]. He was unconscious. The bus [[Q45]] a lamp post and it broke the glass on the front door before Harvold [[Q46]] to bring the bus to a stop. Police [[Q47]] the young teacher’s quick thinking. If he hadn’t [[Q48]] quickly, there could have been a terrible [[Q49]].\n\nThe bus driver never regained consciousness and died at Easy Surrey Hospital. He had worked regulary with the [[Q50]] and was very well regarded by the teachers and students. Harvold said, \"I was [[Q51]] that no one else was hurt, but I hoped that the driver would [[Q52]].\n\nThe head of the language school told the local newspaper that the school is going to send Harvold on a weekend [[Q53]] to Dublin with a friend, thanking him for his [[Q54]]. A local driving school has also offered him six [[Q55]] driving lessons.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "control",
+            "care",
+            "advantage",
+            "note"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "taken in",
+            "picked up",
+            "tracked down",
+            "helped out"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "greet",
+            "thank",
+            "invite",
+            "meet"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "present",
+            "introduce",
+            "take",
+            "organize"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "driver",
+            "doctor",
+            "librarian",
+            "teacher"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "given",
+            "marked",
+            "passed",
+            "conducted"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "speaking to",
+            "waiting for",
+            "returning to",
+            "looking for"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "learned",
+            "noticed",
+            "mentioned",
+            "doubted"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "sleep",
+            "cry",
+            "move",
+            "recover"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "ran over",
+            "went by",
+            "carried",
+            "hit"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "remembered",
+            "continued",
+            "prepared",
+            "managed"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "witnessed",
+            "recorded",
+            "praised",
+            "understood"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "appeared",
+            "reacted",
+            "escaped",
+            "interrupted"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "delay",
+            "accident",
+            "mistake",
+            "experience"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "airport",
+            "hospital",
+            "school",
+            "police"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "happy",
+            "fortunate",
+            "touched",
+            "sorry"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "survive",
+            "retire",
+            "relax",
+            "succeed"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "project",
+            "trip",
+            "dinner",
+            "duty"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "bravery",
+            "skill",
+            "quality",
+            "knowledge"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "necessary",
+            "easy",
+            "different",
+            "free"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "no": "56–65",
+      "section": "语法填空",
+      "task": "语法填空",
+      "stem": "阅读下面短文，在空白处填入 1 个适当的单词或括号内单词的正确形式。",
+      "score": 15.0,
+      "passage": "Easy Ways to Build Vocabulary\n\nIt’s not all that hard to build an advanced and large vocabulary. Like many things in life, it’s [[Q56]] ongoing process, and the best part of the process is that there’s enough room for improvement, [[Q57]] means you’ll just keep getting better and better. Of course you have to work at it. You wouldn’t think that a few [[Q58]] of exercise in your teens would be enough [[Q59]] the rest of your life, and that’s also true for building your vocabulary—you have to keep at it daily, and pretty soon you will find that you have an excellent vocabulary.\n\nOne of the [[Q60]] ways to build vocabulary is to read good books. You need to [[Q61]] read at least one good book a week, preferably a classic. This isn’t as hard as it [[Q62]], and it is far better than any other method because you improve your vocabulary while [[Q63]] an interesting piece of literature. Another nice thing is that you learn both new words and [[Q64]] use unconsciously, meaning that you will tend to use the words [[Q65]] this way in conversations almost automatically.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "month",
+          "score": 1.5
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "effect",
+          "score": 1.5
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "real",
+          "score": 1.5
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "sound",
+          "score": 1.5
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "read",
+          "score": 1.5
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "they",
+          "score": 1.5
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "learn",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "no": "第四部分第一节",
+      "section": "应用文写作",
+      "task": "书面表达",
+      "stem": "假定你是李华，得知外教 Mr. Hall 寒假不回国，想邀请他到你家过春节。请给他写一封信，内容包括：\n1. 时间；\n2. 一同过节的家人；\n3. 活动。\n注意：\n1. 词数 80 左右；\n2. 可以适当增加细节，以使行文连贯。",
+      "score": 15,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 15
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "no": "第四部分第二节",
+      "section": "读后续写",
+      "task": "读后续写",
+      "stem": "阅读下面短文，根据所给情节进行续写，使之构成一个完整的故事。\n注意：\n1. 所续写短文的词数应为 150 左右；\n2. 至少使用 5 个短文中标有下划线的关键词语（下文用〔 〕示出）；\n3. 续写部分分为两段，每段的开头语已为你写好；\n4. 续写完成后，请用下划线标出你所使用的关键词语。\n\nParagraph 1:\nThe next day we remembered the brand-new tent we had brought with us. ______\nParagraph 2:\nWe drove through several states and saw lots of great sights along the way. ______",
+      "score": 25,
+      "passage": "A Vacation with My Mother\n\nI had an interesting childhood. It was filled with surprises and amusements, all because of my mother—loving, sweet, yet 〔absent-minded〕 and 〔forgetful〕. One strange family 〔trip〕 we took when I was eleven tells a lot about her.\n\nMy two sets of grandparents lived in Colorado and North Dakota, and my parents decided to spend a few weeks driving to those states and seeing all the sights along the way. As the first day of our trip approached, 〔David〕, my eight-year-old brother, and I unwillingly said good-bye to all of our friends. Who knew if we’d ever see them again? Finally, the moment of our departure arrived, and we loaded suitcases, books, games, 〔camping〕 equipment, and a 〔tent〕 into the car and bravely drove off. We bravely drove off again two hours later after we’d returned home to get the purse and traveler’s checks 〔Mom〕 had forgotten.\n\nDavid and I were always a little nervous when using gas station bathrooms if Mom was driving while 〔Dad〕 slept: “You stand outside the door and play lookout (放哨) while I go, and I’ll stand outside the door and play lookout while you go.” I had terrible pictures in my mind: “Honey, where are the kids?” “What?! Oh, Gosh…I thought they were being awfully quiet.” We were never actually left behind in a strange city, but we weren’t about to take any chances.\n\nOn the fourth or fifth night, we had 〔trouble〕 finding a hotel with a vacancy. After driving in vain for some time, Mom suddenly got a great idea: Why didn’t we find a house with a likely-looking backyard and ask if we could set up tent there? David and I became nervous. To our great relief, Dad turned down the idea. Mom never could understand our objections (反对). If a strange family showed up on her front doorstep, Mom would have been delighted. She thinks everyone in the world is as 〔nice〕 as she is. We finally found a vacancy in the next town.",
+      "parts": [
+        {
+          "key": "Continue",
+          "number": "1",
+          "stem": "根据所给的开头语完成续写。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

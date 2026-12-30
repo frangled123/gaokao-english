@@ -1,0 +1,1151 @@
+{
+  "year": 2020,
+  "paper": "全国Ⅲ卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "高考英语真题数据库、教育在线分省卷",
+  "items": 72,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Excuse me. How can I get to the nearest supermarket?"
+        },
+        {
+          "speaker": "B",
+          "text": "It's on Pennings Road. Go past the post office and it's on your left."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "Where does the conversation probably take place?",
+          "choices": [
+            "In a supermarket.",
+            "In the post office.",
+            "In the street."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I don't know how you did it, Carl, but the TV works beautifully now. You should get a medal for your work."
+        },
+        {
+          "speaker": "A",
+          "text": "It wasn't hard at all. It was much easier than preparing for the test."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What did Carl do?",
+          "choices": [
+            "He designed a medal.",
+            "He fixed a TV set.",
+            "He took a test."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Good morning, Madam. What can I do for you?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, the sleeves of this jacket are too long. Can you make them shorter?"
+        },
+        {
+          "speaker": "A",
+          "text": "Let me take a look. OK, I can do it for twenty dollars."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What does the man do?",
+          "choices": [
+            "He's a tailor.",
+            "He's a waiter.",
+            "He's a shop assistant."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Excuse me. Could you tell me what time Flight AF35 gets in?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, it's due in at 18:20, but the announcement said just now that it has a 30-minute delay because of the bad weather."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "When will the flight arrive?",
+          "choices": [
+            "At 18:20.",
+            "At 18:35.",
+            "At 18:50."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Miss Miller, could you tell me how I can improve this article? I got a B plus."
+        },
+        {
+          "speaker": "B",
+          "text": "It's quite good actually. The language use is good and the main points are covered. There's just too much repetition. You could have said everything within two pages."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "How can the man improve his article?",
+          "choices": [
+            "By deleting unnecessary words.",
+            "By adding a couple of points.",
+            "By correcting grammar mistakes."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "So, Bill. What do you usually do on the weekend?"
+        },
+        {
+          "speaker": "A",
+          "text": "I often go to the movies with friends on Friday night. How about you, Sarah?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I love seeing musical plays on Broadway with my friends. Have you been to many?"
+        },
+        {
+          "speaker": "A",
+          "text": "Not really. I saw one when I moved to New York and another when my parents came to visit, but none ever since."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "What does Bill often do on Friday night?",
+          "choices": [
+            "Visit his parents.",
+            "Go to the movies.",
+            "Walk along Broadway."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "Who watches musical plays most often?",
+          "choices": [
+            "Bill.",
+            "Sarah.",
+            "Bill's parents."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hello, Helen Smith speaking. Can I help you?"
+        },
+        {
+          "speaker": "A",
+          "text": "Hello, this is David. Could I speak to Mike, please?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm afraid he's not available at the moment. Would you leave a message?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes. I'm calling to cancel a meeting we scheduled for this afternoon."
+        },
+        {
+          "speaker": "B",
+          "text": "OK, let me take this down. Could I have your name again?"
+        },
+        {
+          "speaker": "A",
+          "text": "Certainly, it's David Stone."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "Why does David want to speak to Mike?",
+          "choices": [
+            "To invite him to a party.",
+            "To discuss a schedule.",
+            "To call off a meeting."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What do we know about the speakers?",
+          "choices": [
+            "They are colleagues.",
+            "They are close friends.",
+            "They've never met before."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–12",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Can I help you, sir?"
+        },
+        {
+          "speaker": "A",
+          "text": "I'd like to buy a camera."
+        },
+        {
+          "speaker": "B",
+          "text": "Right. We have ordinary cameras, movie cameras and video cameras. They are all digital."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I am thinking of a video camera."
+        },
+        {
+          "speaker": "B",
+          "text": "Let's see. How much do you want to spend, sir?"
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, I'm not really sure. What is the price?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, that depends on the model and anything else you want to have with it."
+        },
+        {
+          "speaker": "A",
+          "text": "I see."
+        },
+        {
+          "speaker": "B",
+          "text": "How about this one? It has one of the new memory sticks and a protective case for filming underwater so you can take it when you go diving."
+        },
+        {
+          "speaker": "A",
+          "text": "Does it have auto-focus?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, it doesn't."
+        },
+        {
+          "speaker": "A",
+          "text": "That's OK. The underwater filming is important for me actually. How much is this?"
+        },
+        {
+          "speaker": "B",
+          "text": "It costs 650 euros."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, that's a bit expensive for me. Have you got anything similar but less expensive?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, here's the sale of the week. It's excellent for the price, only 470 euros, and it includes..."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What kind of camera does the man want?",
+          "choices": [
+            "A TV camera.",
+            "A video camera.",
+            "A movie camera."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "Which function is the man most interested in?",
+          "choices": [
+            "Underwater filming.",
+            "A large memory.",
+            "Auto-focus."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "How much would the man pay for the second camera?",
+          "choices": [
+            "950 euros.",
+            "650 euros.",
+            "470 euros."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13–16",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "A big dog celebrates a big birthday this year. Clifford the \"Big Red Dog\" first appeared 50 years ago, along with Emily Elizabeth, the little girl who loves him. Today we have Norman Bridwell to talk with NPR's reporter on his dog's 50th birthday. So Norman, tell us how it all started?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, it was 1962, and I was a struggling, not very successful artist in New York. My wife suggested that I try my hand at painting for children's books. So I did 10 paintings and took them to publishers. I was turned down everywhere, except at one publisher, where a young woman told me I wasn't very good, so if I wanted to paint for a book, I'd need to write one on my own."
+        },
+        {
+          "speaker": "B",
+          "text": "So you did?"
+        },
+        {
+          "speaker": "A",
+          "text": "Um, the woman pointed to a painting I'd done, of a little girl with a big red dog, and she said, \"Maybe that's a story.\" And I went home, and over that weekend I wrote the story Clifford the Big Red Dog and was shocked when it was accepted for publication, because I'd never written anything before."
+        },
+        {
+          "speaker": "B",
+          "text": "I see. How wonderful!"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, it was. My wife was also in shock when she did realize it wasn't a dream. But it was just luck."
+        },
+        {
+          "speaker": "B",
+          "text": "But that luck turned into 90 Clifford books that have sold 126 million copies in 13 languages."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "Who is Clifford?",
+          "choices": [
+            "A little girl.",
+            "The man's pet.",
+            "A fictional character."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "Who suggested that Norman paint for children's books?",
+          "choices": [
+            "His wife.",
+            "Elizabeth.",
+            "A publisher."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What is Norman's story based on?",
+          "choices": [
+            "A book.",
+            "A painting.",
+            "A young woman."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What is it that shocked Norman?",
+          "choices": [
+            "His unexpected success.",
+            "His efforts made in vain.",
+            "His editor's disagreement."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "17–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Hello, everyone. Today, I'm going to talk about small talk — that is, short conversations people often have with strangers they meet. Such exchanges occur at bus stops, on buses, while waiting in line — almost anywhere that strangers gather close together. As a matter of fact, these short conversations are a good way for people to say hello and express friendliness. Such conversations usually cover a wide range of topics. The topics may include weather, customer service, movies, TV shows, local sports, or latest news. But you should always keep it in your mind that private questions about salaries, family life, religious beliefs and politics should be avoided during these conversations. Besides, it's better to ask open-ended questions. If you ask visitors, \"Do you like our city?\", they may say simply, \"Yes.\" On the other hand, if you ask, \"What do you think of our city?\", they will have more freedom in answering. This type of questions also shows that you are interested in them. If you appear interested in what people are saying, they feel more comfortable talking with you."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "Who would like to make small talk according to the speaker?",
+          "choices": [
+            "Relatives.",
+            "Strangers.",
+            "Visitors."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "Why do people have small talk?",
+          "choices": [
+            "To express opinions.",
+            "To avoid arguments.",
+            "To show friendliness."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "Which of the following is a frequent topic in small talk?",
+          "choices": [
+            "Politics.",
+            "Movies.",
+            "Salaries."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "What does the speaker recommend at the end of his lecture?",
+          "choices": [
+            "Asking open-ended questions.",
+            "Feeling free to change topics.",
+            "Making small talk interesting."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21–23",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+      "score": 6,
+      "passage": "Journey Back in Time with Scholars\n\nClassical Provence(13days)\n\nJourney through the beautiful countryside of Provence, France, with Prof. Ori Z. Soltes. We will visit some of the best-preserved Roman monuments in the world. Our tour also includes a chance to walk in the footsteps of Van Gogh and Gauguin. Fields of flowers, tile-roofed (瓦屋顶) villages and tasty meals enrich this wonderful experience.\n\nSouthern Spain(15days)\n\nSpain has lovely white towns and the scent (芳香) of oranges, but it is also a treasury of ancient remains including the cities left by the Greeks, Romans and Arabs. As we travel south from Madrid with Prof. Ronald Messier to historic Toledo, Roman Merida and into Andalucia, we explore historical monuments and architecture.\n\nChina’s Sacred Landscapes (21 days)\n\nDiscover the China of “past ages,” its walled cities, temples and mountain scenery with Prof. Robert Thorp. Highlights (精彩之处) include China’s most sacred peaks at Mount Tai and Hangzhou’s rolling hills, waterways and peaceful temples. We will wander in traditional small towns and end our tour with an exceptional museum in Shanghai.\n\nTunisia (17 days)\n\nJoin Prof. Pedar Foss on our in-depth Tunisian tour. Tour highlights include the Roman city of Dougga, the underground Numidian capital at Bulla Regia, Roman Sbeitla and the remote areas around Tataouine and Matmata, unique for underground cities. Our journey takes us to picturesque Berber villages and lovely beaches.",
+      "parts": [
+        {
+          "key": "Q21",
+          "number": "21",
+          "stem": "What can visitors see in both Classical Provence and Southern Spain?",
+          "score": 2,
+          "choices": [
+            "Historical monuments.",
+            "Fields of flowers.",
+            "Van Gogh’s paintings.",
+            "Greek buildings."
+          ]
+        },
+        {
+          "key": "Q22",
+          "number": "22",
+          "stem": "Which country is Prof. Thorp most knowledgeable about?",
+          "score": 2,
+          "choices": [
+            "France.",
+            "Spain.",
+            "China.",
+            "Tunisia."
+          ]
+        },
+        {
+          "key": "Q23",
+          "number": "23",
+          "stem": "Which of the following highlight the Tunisian tour?",
+          "score": 2,
+          "choices": [
+            "White towns.",
+            "Underground cities.",
+            "Tile-roofed villages.",
+            "Rolling hills."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "no": "24–27",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C、D 四个选项中选出最佳选项。第 3 段画线词为 keeping tabs on。",
+      "score": 8,
+      "passage": "When “Rise of the Planet of the Apes” was first shown to the public last month, a group of excited animal activists gathered on Hollywood Boulevard. But they weren’t there to throw red paint on fur-coat-wearing film stars. Instead, one activist, dressed in a full-body monkey suit, had arrived with a sign praising the filmmakers: “Thanks for not using real apes (猿)!”\n\nThe creative team behind “Apes” used motion-capture (动作捕捉) technology to create digitalized animals, spending tens of millions of dollars on technology that records an actor’s performance and later processes it with computer graphics to create a final image (图像). In this case, one of a realistic-looking ape.\n\nYet “Apes” is more exception than the rule. In fact, Hollywood has been hot on live animals lately. One nonprofit organization, which monitors the treatment of animals in filmed entertainment, is keeping tabs on more than 2,000 productions this year. Already, a number of films, including “Water for Elephants,” “The Hangover Part Ⅱ” and “Zookeeper,” have drawn the anger of activists who say the creatures acting in them haven’t been treated properly.\n\nIn some cases, it’s not so much the treatment of the animals on set in the studio that has activists worried; it’s the off-set training and living conditions that are raising concerns. And there are questions about the films made outside the States, which sometimes are not monitored as closely as productions filmed in the States.",
+      "parts": [
+        {
+          "key": "Q24",
+          "number": "24",
+          "stem": "Why did the animal activists gather on Hollywood Boulevard?",
+          "score": 2,
+          "choices": [
+            "To see famous film stars.",
+            "To oppose wearing fur coats.",
+            "To raise money for animal protection.",
+            "To express thanks to some filmmakers."
+          ]
+        },
+        {
+          "key": "Q25",
+          "number": "25",
+          "stem": "What does paragraph 2 mainly talk about?",
+          "score": 2,
+          "choices": [
+            "The cost of making “Apes.”",
+            "The creation of digitalized apes.",
+            "The publicity about “Apes.”",
+            "The performance of real apes."
+          ]
+        },
+        {
+          "key": "Q26",
+          "number": "26",
+          "stem": "What does the underlined phrase “keeping tabs on” in paragraph 3 probably mean?",
+          "score": 2,
+          "choices": [
+            "Listing completely.",
+            "Directing professionally.",
+            "Promoting successfully.",
+            "Watching carefully."
+          ]
+        },
+        {
+          "key": "Q27",
+          "number": "27",
+          "stem": "What can we infer from the last paragraph about animal actors?",
+          "score": 2,
+          "choices": [
+            "They may be badly treated.",
+            "They should take further training.",
+            "They could be traded illegally.",
+            "They would lose popularity."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "no": "28–31",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+      "score": 8,
+      "passage": "With the young unable to afford to leave home and the old at risk of isolation (孤独), more families are choosing to live together.\n\nThe doorway to peace and quiet, for Nick Bright at least, leads straight to his mother-in-law, she lives on the ground floor, while he lives upstairs with his wife and their two daughters.\n\nFour years ago they all moved into a three-storey Victorian house in Bristol - one of a growing number of multigenerational families in the UK living together under the same roof. They share a front door and a washing machine, but Rita Whitehead has her own kitchen, bathroom, bedroom and living room on the ground floor.\n\n“We floated the idea to my mum of sharing at a house,” says Kathryn Whitehead. Rita cuts in: “We spoke more with Nick because I think it’s a big thing for Nick to live with his mother-in-law.”\n\nAnd what does Nick think? “From my standpoint, it all seems to work very well. Would I recommend it? Yes, I think I would.”\n\nIt’s hard to tell exactly how many people agree with him, but research indicates that the numbers have been rising for some time. Official reports suggest that the number of households with three generations living together had risen from 325,000 in 2001 to 419,000 in 2013.\n\nOther varieties of multigenerational family are more common. Some people live with their elderly parents; many more adult children are returning to the family home, if they ever left. It is said that about 20% of 25-34-year-olds live with their parents, compared with 16% in 1991.The total number of all multigenerational households in Britain is thought to be about 1.8 million.\n\nStories like that are more common in parts of the world where multigenerational living is more firmly rooted. In India, particularly outside cities, young women are expected to move in with their husband’s family when they get married.",
+      "parts": [
+        {
+          "key": "Q28",
+          "number": "28",
+          "stem": "Who mainly uses the ground floor in the Victorian house in Bristol?",
+          "score": 2,
+          "choices": [
+            "Nick.",
+            "Rita.",
+            "Kathryn.",
+            "The daughters."
+          ]
+        },
+        {
+          "key": "Q29",
+          "number": "29",
+          "stem": "What is Nick’s attitude towards sharing the house with his mother-in -law?",
+          "score": 2,
+          "choices": [
+            "Positive.",
+            "Carefree.",
+            "Tolerant.",
+            "Unwilling."
+          ]
+        },
+        {
+          "key": "Q30",
+          "number": "30",
+          "stem": "What is the author’s statement about multigenerational family based on?",
+          "score": 2,
+          "choices": [
+            "Family traditions.",
+            "Financial reports.",
+            "Published statistics.",
+            "Public opinions."
+          ]
+        },
+        {
+          "key": "Q31",
+          "number": "31",
+          "stem": "What is the text mainly about?",
+          "score": 2,
+          "choices": [
+            "Lifestyles in different countries.",
+            "Conflicts between generations.",
+            "A housing problem in Britain.",
+            "A rising trend of living in the UK."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "no": "32–35",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+      "score": 8,
+      "passage": "We are the products of evolution, and not just evolution that occurred billions of years ago. As scientists look deeper into our genes (基因), they are finding examples of human evolution in just the past few thousand years. People in Ethiopian highlands have adapted to living at high altitudes. Cattle -raising people in East Africa and northern Europe have gained a mutation (突变) that helps them digest milk as adults.\n\nOn Thursday in an article published in Cell, a team of researchers reported a new kind of adaptation - not to air or to food, but to the ocean. A group of sea-dwelling people in Southeast Asia have evolved into better divers. The Bajau, as these people are known, number in the hundreds of thousands in Indonesia, Malaysia and the Philippines. They have traditionally lived on houseboats; in recent times, they’ve also built houses on stilts (支柱) in coastal waters. “They are simply a stranger to the land,” said Redney C. Jubilado, a University of Hawaii researcher who studies the Bajau.\n\nDr. Jubilado first met the Bajau while growing up on Samal Island in the Philippines. They made a living as divers, spearfishing or harvesting shellfish. “We were so amazed that they could stay underwater much longer than us local islanders,” Dr. Jubilado said. “I could see them actually walking under the sea.”\n\nIn 2015, Melissa Ilardo, then a graduate student in genetics at the University of Copenhagen, heard about the Bajau. She wondered if centuries of diving could have led to the evolution of physical characteristics that made the task easier for them. “It seemed like the perfect chance for natural selection to act on a population,” said Dr. Ilardo. She also said there were likely a number of other genes that help the Bajau dive.",
+      "parts": [
+        {
+          "key": "Q32",
+          "number": "32",
+          "stem": "What does the author want to tell us by the examples in paragraph 1?",
+          "score": 2,
+          "choices": [
+            "Environmental adaptation of cattle raisers.",
+            "New knowledge of human evolution.",
+            "Recent findings of human origin.",
+            "Significance of food selection."
+          ]
+        },
+        {
+          "key": "Q33",
+          "number": "33",
+          "stem": "Where do the Bajau build their houses?",
+          "score": 2,
+          "choices": [
+            "In valleys.",
+            "Near rivers.",
+            "On the beach.",
+            "Off the coast."
+          ]
+        },
+        {
+          "key": "Q34",
+          "number": "34",
+          "stem": "Why was the young Jubilado astonished at the Bajau?",
+          "score": 2,
+          "choices": [
+            "They could walk on stilts all day.",
+            "They had a superb way of fishing.",
+            "They could stay long underwater.",
+            "They lived on both land and water."
+          ]
+        },
+        {
+          "key": "Q35",
+          "number": "35",
+          "stem": "What can be a suitable title for the text?",
+          "score": 2,
+          "choices": [
+            "Bodies Remodeled for a Life at Sea",
+            "Highlanders’ Survival Skills",
+            "Basic Methods of Genetic Research",
+            "The World’s Best Divers"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "no": "36–40",
+      "section": "阅读第二节",
+      "task": "七选五",
+      "stem": "阅读下面短文，从短文后的选项中选出可以填入空白处的最佳选项。选项中有两项为多余选项。\nA. This isn’t usual though.\nB. It is traditional to bring a gift to a housewarming party.\nC. You can also bring food or drinks to share with the other guests.\nD. If you’re lucky enough to receive gifts, keep them in a safe place.\nE. It also gives people a chance to see what the new home looks like.\nF. The best housewarming parties encourage old friends to get together.\nG. This was so that the person could keep their home warm for the winter.",
+      "score": 10,
+      "passage": "A housewarming party is a special party to be held when someone buys or moves into a new apartment or house. The person who bought the house or moved is the one who throws the party. The party is a chance for friends and family to congratulate the person on the new home. [[Q36]] And it is a good time to fill the new space with love and hopeful presents.\n\n[[Q37]] Some people register a list of things they want or need for their new home at a local store. Some common things people will put on a gift registry include kitchen tools like knives and things like curtains. Even if there isn’t a registry, a good housewarming gift is something to decorate the new house with, like a piece of art or a plant.\n\n[[Q38]] This is often appreciated since at a housewarming there isn’t a lot of food served. There are usually no planned activities like games at a housewarming party. The host or hostess of the party will, however, probably give all the guests a tour of their new home. Sometimes, because a housewarming party happens shortly after a person moves into their new home, people may be asked to help unpack boxes. [[Q39]]\n\nHousewarming parties get their name from the fact that a long time ago people would actually bring firewood to a new home as a gift. [[Q40]] Now most homes have central heating and don’t use fires to keep warm.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "no": "41–60",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从每题所给的 A、B、C、D 四个选项中选出可以填入空白处的最佳选项。",
+      "score": 30.0,
+      "passage": "As a businesswoman, I care deeply about my customers. But like anyone for whom you feel affection, [[Q41]] can also drive you mad. They’ll come rushing in, [[Q42]] their handbag’s been stolen. They’ll [[Q43]] that they left it in the changing room, create havoc (混乱) and then [[Q44]] it had been in their car all the time. They’ll have out half the [[Q45]] in the shop, and want the only style you don’t have left in a [[Q46]] colour. I do know how upset the shop staff can get, but I try to persuade them to keep [[Q47]].\n\nI remember the first really [[Q48]] customer we had at Covent Garden. She was [[Q49]] absolutely everything, nothing was right and I was rather [[Q50]] that she became a “regular”. After a while, she [[Q51]] for the way she behaved at the beginning. She had split up with her husband the week before, was living in a flat [[Q52]], and since she’d found it too much to cope with (应对), she’d taken it out on [[Q53]] people.\n\nThat taught me a valuable [[Q54]] and I pass it on to the people who [[Q55]] in the market. Don’t take it [[Q56]]. If a customer is rude or difficult, just think “Maybe she’s had a row with her husband. Maybe her child’s not [[Q57]].” Always water it down and don’t let your ego (自我) get [[Q58]]. If you do, you won’t be able to [[Q59]] it and the whole thing develops into an unpleasant scene and that [[Q60]] everyone’s day.",
+      "parts": [
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "shopkeepers",
+            "customers",
+            "salespersons",
+            "receptionists"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "saying",
+            "pretending",
+            "guessing",
+            "replying"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "agree",
+            "promise",
+            "imagine",
+            "swear"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "forget",
+            "decide",
+            "discover",
+            "assume"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "foods",
+            "catalogues",
+            "belongings",
+            "goods"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "particular",
+            "different",
+            "matching",
+            "natural"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "fighting",
+            "smiling",
+            "waiting",
+            "changing"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "generous",
+            "polite",
+            "careless",
+            "difficult"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "curious about",
+            "displeased with",
+            "patient with",
+            "uncertain about"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "relaxed",
+            "delighted",
+            "surprised",
+            "embarrassed"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "searched",
+            "argued",
+            "prayed",
+            "apologized"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "by chance",
+            "by herself",
+            "on purpose",
+            "on duty"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "rude",
+            "such",
+            "other",
+            "lonely"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "lesson",
+            "trick",
+            "skill",
+            "trade"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "work",
+            "shop",
+            "meet",
+            "quarrel"
+          ]
+        },
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "kindly",
+            "secretly",
+            "personally",
+            "casually"
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "ready",
+            "away",
+            "up",
+            "well"
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "out of sight",
+            "in the way",
+            "behind the scene",
+            "above the law"
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "stress",
+            "expect",
+            "handle",
+            "blame"
+          ]
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "ruins",
+            "makes",
+            "starts",
+            "saves"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "no": "61–70",
+      "section": "语法填空",
+      "task": "语法填空",
+      "stem": "阅读下面短文，在空白处填入 1 个适当的单词或括号内单词的正确形式。",
+      "score": 15.0,
+      "passage": "In ancient China lived an artist [[Q61]] paintings were almost lifelike. The artist’s reputation had made him proud. One day the emperor wanted to get his portrait (画像) done so he called all great artists to come and present their [[Q62]] work, so that he could choose the best. The artist was sure he would [[Q63]], but when he presented his masterpiece to the emperor’s chief minister, the old man laughed. The wise old man told him to travel to the Li River—perhaps he could learn a little from the greatest artist in the world.\n\nFilled with [[Q64]], the artist packed his bags and left. [[Q65]] he asked the villagers on the banks of the river where he could find the legendary (传奇的) artist, they smiled and [[Q66]] down the river. The next morning he hired a boat and set out [[Q67]] the well-known painter. As the small boat moved [[Q68]] along the river, he was left speechless by the mountains being silently reflected in the water. He passed milky white waterfalls and mountains in many shades of blue. And when he saw the mists rising from the river and the soft clouds [[Q69]] the mountain tops, he was reduced to tears. The artist was finally humbled (谦卑) by the greatest artist [[Q70]] earth, Mother Nature.",
+      "parts": [
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "fine",
+          "score": 1.5
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "choose",
+          "score": 1.5
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "curious",
+          "score": 1.5
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "point",
+          "score": 1.5
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "find",
+          "score": 1.5
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "gentle",
+          "score": 1.5
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "surround",
+          "score": 1.5
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "无提示词",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "no": "第四部分第一节",
+      "section": "短文改错",
+      "task": "综合运用",
+      "stem": "假定英语课上老师要求同桌之间交换修改作文，请你修改你同桌写的以下作文。文中共有10处语言错误，每句中最多有两处。每处错误仅涉及一个单词的增加、删除或修改。\n增加：在缺词处加一个漏字符号（^），并在其下面写出该加的词。\n删除：把多余的词用斜线（＼）划掉。\n修改：在错的词下划一横线，并在该词下面写出修改后的词。\n注意：\n1. 每处错误及其修改均仅限一词。\n2. 只允许修改10处，多者（从第11处起）不计分。",
+      "score": 10,
+      "passage": "My mom is really concerning with the health of everyone in our families. In order to make surely all of us are in good health, and she makes specific plans for us. For example, every morning, my dad has to have the bowl of egg soup while I had to eat an apple. My dad don’t like the soup and I don’t enjoy apples. I tell my mom that if we’re forced eat things, we may become ill.\n\nBut he insists on us eating healthy food. Understanding her good intentions, I eat all the food what is provided by Mom with appreciation.",
+      "parts": [
+        {
+          "key": "Edit",
+          "number": "1",
+          "stem": "在原文中完成十处订正。",
+          "score": 10
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "no": "第四部分第二节",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "假定你是李华，你和同学根据英语课文改编了一个短剧。给外教 Miss Evans 写封邮件，请她帮忙指导。邮件内容包括：\n1. 剧情简介；\n2. 指导内容；\n3. 商定时间地点。\n注意：\n1. 词数 100 左右；\n2. 结束语已为你写好。\n\n______\nWe are looking forward to your reply.\nYours,\nLi Hua",
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

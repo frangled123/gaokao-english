@@ -1,0 +1,1297 @@
+{
+  "year": 2011,
+  "paper": "湖南卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "中国教育在线刊湖南卷附答印页，新浪教育同版分题图补尾页",
+  "items": 85,
+  "listeningStatus": "可读 7 组听力原文",
+  "listeningGroups": 7,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1–2",
+      "section": "听力 · Section A · Conversation 1",
+      "task": "听力",
+      "stem": "Listen carefully and then choose the best answer for each question.",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Mum, I can't find my car keys. I put them here in the drawer last night."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, yes. I had to go and see Aunt Jane this morning. So I took the car. I think I put the keys in my purse."
+        },
+        {
+          "speaker": "A",
+          "text": "They are not in there, mum. Did you leave them in the car?"
+        },
+        {
+          "speaker": "B",
+          "text": "Of course not, dear. Oh, here they are, in my pocket."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "Who used the car this morning?",
+          "choices": [
+            "The son.",
+            "The aunt.",
+            "The mother."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "Where are the keys found?",
+          "choices": [
+            "In the purse.",
+            "In the pocket.",
+            "In the drawer."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "3–4",
+      "section": "听力 · Section A · Conversation 2",
+      "task": "听力",
+      "stem": "Listen carefully and then choose the best answer for each question.",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Oops! I'm late getting home, but I don't have enough money for a taxi."
+        },
+        {
+          "speaker": "B",
+          "text": "Why don't you just take the bus?"
+        },
+        {
+          "speaker": "A",
+          "text": "At this time? The traffic is terrible. I need to be home in less than thirty minutes. My piano teacher will be there soon."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I suppose the train is the only thing left for you. It's fast and not too expensive, either."
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, you're right. I'd best be off. Bye!"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "Which of the following is true about the man?",
+          "choices": [
+            "He borrowed some money.",
+            "He is caught in the traffic.",
+            "He will meet his teacher."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "How is the man going home?",
+          "choices": [
+            "By train.",
+            "By bus.",
+            "By taxi."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "5–6",
+      "section": "听力 · Section A · Conversation 3",
+      "task": "听力",
+      "stem": "Listen carefully and then choose the best answer for each question.",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Good evening, Mary. Why didn't you go to the party this afternoon? It was so fun."
+        },
+        {
+          "speaker": "B",
+          "text": "It's because I was ill."
+        },
+        {
+          "speaker": "A",
+          "text": "No, but you looked just fine this morning. Tell me why you didn't go."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I just didn't have the time. Ok?"
+        },
+        {
+          "speaker": "A",
+          "text": "But you were sleeping the whole afternoon? Come on. Tell me exactly why you didn't go there."
+        },
+        {
+          "speaker": "B",
+          "text": "Ok, you want to know why? I'm telling you why. I wasn't invited. That's why."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "When was the party held?",
+          "choices": [
+            "In the morning.",
+            "In the afternoon.",
+            "In the evening."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Why didn't the woman go to the party?",
+          "choices": [
+            "She didn't feel well.",
+            "She didn't have the time.",
+            "She didn't get an invitation."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "7–9",
+      "section": "听力 · Section A · Conversation 4",
+      "task": "听力",
+      "stem": "Listen carefully and then choose the best answer for each question.",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hi, I'd like to buy a mobile phone, please."
+        },
+        {
+          "speaker": "B",
+          "text": "What functions do you want, sir?"
+        },
+        {
+          "speaker": "A",
+          "text": "Just basic functions, please."
+        },
+        {
+          "speaker": "B",
+          "text": "Ok, then I would recommend the PE310."
+        },
+        {
+          "speaker": "A",
+          "text": "Err... What if I also want to store some music?"
+        },
+        {
+          "speaker": "B",
+          "text": "How about the RT230? It's also a wonderful music player. If you want to listen to music and take photos, then the FG160 may be a good choice."
+        },
+        {
+          "speaker": "A",
+          "text": "How much is that?"
+        },
+        {
+          "speaker": "B",
+          "text": "300 dollars. But if you pay in cash, you can get a ten percent discount."
+        },
+        {
+          "speaker": "A",
+          "text": "You mean 270 dollars? But that's still very expensive."
+        },
+        {
+          "speaker": "B",
+          "text": "Then how about the first one? It costs just 100 dollars."
+        },
+        {
+          "speaker": "A",
+          "text": "OK, I'll take the first one then."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What does the man want to buy?",
+          "choices": [
+            "A camera.",
+            "A mobile phone.",
+            "A music player."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "Which of the following does the man choose?",
+          "choices": [
+            "The PE310.",
+            "The RT230.",
+            "The FG160"
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "How much does the man pay?",
+          "choices": [
+            "＄300.",
+            "＄270.",
+            "＄100"
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "10–12",
+      "section": "听力 · Section A · Conversation 5",
+      "task": "听力",
+      "stem": "Listen carefully and then choose the best answer for each question.",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hello, Philip. How are you?"
+        },
+        {
+          "speaker": "A",
+          "text": "Fine, thank you, Emily. I'm so glad that you phoned. How is your dress designing going in London?"
+        },
+        {
+          "speaker": "B",
+          "text": "Pretty good. And how was your basketball game in Paris?"
+        },
+        {
+          "speaker": "A",
+          "text": "It's great. We won it and I was named the best player of the game."
+        },
+        {
+          "speaker": "B",
+          "text": "Congratulations. You're always the best."
+        },
+        {
+          "speaker": "A",
+          "text": "Thanks. Oh, did I tell you about my trip to London?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. When are you coming?"
+        },
+        {
+          "speaker": "A",
+          "text": "I will be arriving at Heathrow Airport at around 4 o'clock tomorrow afternoon."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, dear. I can't meet you at the airport then because I have an appointment with my son's headmaster at that time. But never mind. I can ask my brother Bob to pick you up."
+        },
+        {
+          "speaker": "A",
+          "text": "That's good. Thanks a lot."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What is the woman?",
+          "choices": [
+            "A dress designer.",
+            "A basketball player.",
+            "A headmaster."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What do we know about the man's travel plan?",
+          "choices": [
+            "He's going by air.",
+            "He's leaving for Paris.",
+            "He's arriving this afternoon."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "Who is going to pick up the man?",
+          "choices": [
+            "The woman's son.",
+            "The woman's brother.",
+            "The woman herself."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "13–15",
+      "section": "听力 · Section A · Conversation 6",
+      "task": "听力",
+      "stem": "Listen carefully and then choose the best answer for each question.",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "How is your study going?"
+        },
+        {
+          "speaker": "A",
+          "text": "It seems that university is much harder than high school."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I agree. I'm really pleased that I finished my studies and started my job in a supermarket. Ok, now. What do you want to see tonight?"
+        },
+        {
+          "speaker": "A",
+          "text": "I don't know. I quite like comedy and drama, but adventure is always my favorite."
+        },
+        {
+          "speaker": "B",
+          "text": "Well. There is a new adventure movie on at the Circle Cinema tonight. Would that do?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yeah. Why not?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, would you mind if we first stopped off at the café on Long Street?"
+        },
+        {
+          "speaker": "A",
+          "text": "No worries."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What's the man doing now?",
+          "choices": [
+            "Looking for a job.",
+            "Studying in a university.",
+            "Teaching at a high school."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What kind of movie does the man like best?",
+          "choices": [
+            "Adventure.",
+            "Comedy.",
+            "Drama."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "Where are the speakers going first?",
+          "choices": [
+            "The supermarket.",
+            "The cinema.",
+            "The café."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "16–20",
+      "section": "听力 · Section B",
+      "task": "听力",
+      "stem": "Listen carefully and then fill in the numbered blanks with the information you have heard. Fill in each blank with NO MORE THAN THREE WORDS.\n{{table}}",
+      "table": [
+        [
+          {
+            "text": "Essay Competition Instructions",
+            "colspan": 2
+          }
+        ],
+        [
+          {
+            "text": "Topic: My Ideal City",
+            "colspan": 2
+          }
+        ],
+        [
+          "Questions",
+          "Examples or Requirements"
+        ],
+        [
+          "Location",
+          "Near the sea, (a) ______, or on an island"
+        ],
+        [
+          "(b) ______",
+          "Depending on your own choice"
+        ],
+        [
+          "Features",
+          "Mountains to make it (c) ______, or the fastest trains in the world"
+        ],
+        [
+          "(d) ______",
+          "No less than 3 points"
+        ],
+        [
+          {
+            "text": "Prize: A free trip to Europe for a stay of (e) ______",
+            "colspan": 2
+          }
+        ]
+      ],
+      "score": 7.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Now, class! I'd like to give you some instructions for joining this year's essay competition. So, have your pens ready. The topic for this year's competition is “My Ideal City” and the following four questions must be answered. The first question is: Where would you build the city? Would you like it near the sea, by a river, or on an island? The second question is: How large would you like the city to be? It can be large, medium, or small, depending on your own choice. The third question: What would make your city special? Will it have many mountains to make it pretty? Or will it have the fastest trains in the world? Finally, you'll need to explain why this city is your ideal city. You can give as many reasons as you like. But you're required to make at least three major points. The prize for this year's competition is a free trip to Europe for a two-week stay. So start writing and good luck."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "(a) Location",
+          "score": 1.5
+        },
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "(b) Depending on your own choice",
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "(c) Mountains",
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "(d) No less than 3 points",
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "(e) Prize",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "21",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The ability ________ an idea is as important as the idea itself.",
+      "score": 1,
+      "choices": [
+        "expressing",
+        "expressed",
+        "to express",
+        "to be expressed"
+      ]
+    },
+    {
+      "order": 9,
+      "no": "22",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Joan, what ________ in your hand?\n— Look! It’s a birthday gift for my grandma.",
+      "score": 1,
+      "choices": [
+        "had you held",
+        "are you holding",
+        "do you hold",
+        "will you hold"
+      ]
+    },
+    {
+      "order": 10,
+      "no": "23",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The players ________ from the whole country are expected to bring us honor in this summer game.",
+      "score": 1,
+      "choices": [
+        "selecting",
+        "to select",
+        "selected",
+        "having selected"
+      ]
+    },
+    {
+      "order": 11,
+      "no": "24",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "I knew that ________ would ever discourage him; he would never give up wanting to be a director.",
+      "score": 1,
+      "choices": [
+        "something",
+        "anything",
+        "everything",
+        "nothing"
+      ]
+    },
+    {
+      "order": 12,
+      "no": "25",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Julie was good at German, French and Russian, all of ________ she spoke fluently.",
+      "score": 1,
+      "choices": [
+        "who",
+        "whom",
+        "which",
+        "that"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "26",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "One-third of the country ________ covered with trees and the majority of the citizens ________ black people.",
+      "score": 1,
+      "choices": [
+        "is; are",
+        "is; is",
+        "are; are",
+        "are; is"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "27",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "In 1492, Columbus ________ on one of the Bahama Islands, but he mistook it for an island off India.",
+      "score": 1,
+      "choices": [
+        "lands",
+        "landed",
+        "has landed",
+        "had landed"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "28",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— No one ________ be compared with Yao Ming in playing basketball.\n— Oh, you are really his big fan.",
+      "score": 1,
+      "choices": [
+        "can",
+        "need",
+        "must",
+        "might"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "29",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Do you wake up every morning ________ energetic and ready to start a new day?",
+      "score": 1,
+      "choices": [
+        "feel",
+        "to feel",
+        "feeling",
+        "felt"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "30",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "It is the most instructive lecture that I ________ since I came to this school.",
+      "score": 1,
+      "choices": [
+        "attended",
+        "had attended",
+        "am attending",
+        "have attended"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "31",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Before a problem can be solved, it must be obvious ________ the problem itself is.",
+      "score": 1,
+      "choices": [
+        "what",
+        "that",
+        "which",
+        "why"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "32",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Only after they had discussed the matter for several hours ________ a decision.",
+      "score": 1,
+      "choices": [
+        "they reached",
+        "did they reach",
+        "they reach",
+        "do they reach"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "33",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Jack wasn’t saying anything, but the teacher smiled at him ________ he had done something very clever.",
+      "score": 1,
+      "choices": [
+        "as if",
+        "in case",
+        "while",
+        "though"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "34",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "In the near future, more advances in the robot technology ________ by scientists.",
+      "score": 1,
+      "choices": [
+        "are making",
+        "are made",
+        "will make",
+        "will be made"
+      ]
+    },
+    {
+      "order": 22,
+      "no": "35",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "It’s not what we do once in a while ________ shapes our lives, but what we do consistently.",
+      "score": 1,
+      "choices": [
+        "which",
+        "that",
+        "how",
+        "when"
+      ]
+    },
+    {
+      "order": 23,
+      "no": "36–47",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "Directions: For each blank in the following passage there are four words or phrases marked A, B, C and D. Fill in each blank with the word or phrase that best fits the context.",
+      "score": 18.0,
+      "passage": "People in communities have slowly been pushed apart through the years, mostly because people simply aren’t taking the time to say a simple “hello”. After considering this phenomenon, I decided I was going to [[Q36]] the way I was doing things.\nMy [[Q37]] came one morning when I was in the community library. I passed by a girl who [[Q38]] her books out of her locker. Thinking like most that someone else would help her pick them up, I continued my way. However, when I had to [[Q39]] because I stupidly forgot my book, I noticed she had just finished packing them up by herself. No one\nhad stopped to [[Q40]] her.\n“OK,” I thought to myself, “this is where I should have changed.” My best opportunity came a few days later when I saw a man [[Q41]] by himself waiting for the library to open, so I sat down next to him and began a [[Q42]]. It was difficult to get started, and even when I had to say goodbye, almost every [[Q43]] from my new friend\nhad a tone (语气) of doubt in it. And who could blame him? People aren’t used to making an [[Q44]] chat with a stranger. But a change, no matter how [[Q45]] it is needed, doesn’t just happen. It takes people like us to make it possible. I [[Q46]] you to take a small step out of your comfort zone and try to make someone’s day a little brighter. Together, we can really make society come [[Q47]] as a whole.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "change",
+            "explain",
+            "learn",
+            "show"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "trouble",
+            "doubt",
+            "wish",
+            "opportunity"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "took",
+            "dropped",
+            "got",
+            "pulled"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "come out",
+            "stand by",
+            "go back",
+            "turn up"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "please",
+            "greet",
+            "help",
+            "praise"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "sitting",
+            "walking",
+            "riding",
+            "running"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "discussion",
+            "lesson",
+            "report",
+            "conversation"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "joke",
+            "response",
+            "cry",
+            "story"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "unchangeable",
+            "unprepared",
+            "unforgettable",
+            "unfinished"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "desperately",
+            "frequently",
+            "simply",
+            "widely"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "allow",
+            "warn",
+            "order",
+            "advise"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "later",
+            "straighter",
+            "closer",
+            "slower"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "no": "48–55",
+      "section": "短文填空",
+      "task": "语法填空",
+      "stem": "Directions: Complete the following passage by filling in each blank with one word that best fits the context.",
+      "score": 12.0,
+      "passage": "Does going to college really pay off? Certainly!\nI remember taking [[Q48]] English class in college on the short story. Our first assignment was to read [[Q49]] short stories and then discuss which one was better. After reading both, I wasn’t sure. Over the [[Q50]] several months, my professor taught me [[Q51]] one story was so much better than the other. [[Q52]] was rich in metaphor (隐喻) and character development, while the other was humorous [[Q53]] too shallow. I couldn’t see this at first. Yet, in a few months, my brain got reeducated and [[Q54]] could see the difference between good and bad writing and could appreciate literature at a whole new level.\nGoing to college helps build a strong mind, which leads [[Q55]] greater success in one’s life.",
+      "parts": [
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "无提示词",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 25,
+      "no": "56–60",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "Directions: Read the following passage. Each passage is followed by several questions or unfinished statements. For each of them there are four choices marked A, B, C and D. Choose the one that fits best according to the information given in the passage.",
+      "score": 10,
+      "passage": "When first entered, Vanak Restaurant does not look like much of a restaurant, but once the pleasant smells of kabob (烤肉串) hit the senses, you are incapable of calling it anything less.\nOwned by a local couple, this Persian restaurant has an inviting, homelike atmosphere that many restaurants lack.\nThe space is small with only a few dining tables and nearly no decoration, but the environment is truly charming.\nLying in a hardly noticeable street corner, the restaurant still attracts all customers, especially those experienced in the delights of Middle Eastern cooking.\nA common sight is that of old Persian men sitting in the corner talking loudly about world topics, watching news events on TV, drinking a black tea known as Persian chai, and reading local Persian newspapers all the while trying to finish off their plates piled with food.\nThe variety of food at the restaurant is limited, but the amount of each dish is fairly large. Most of the meals can serve two people and are under $10, so not only is it affordable but practical as well.\nThe food especially appeals to health-conscious eaters because each dish is very healthy, made with limited fat and oil and served straight off the grill (烤肉架).\nThe main dish that the restaurant is popular for is its kabobs, which are different styles of grilled meat.\nOne delicious and extremely healthy dish is the Joojeh Kabob, which is made of grilled chicken pieces served with either rice or bread. Another great kabob is the Chelo Kabob, a kabob consisting of grilled beef.\nAlthough the restaurant is small, the atmosphere and the food is delicious. It is a place that should not be overlooked.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "When first entering the restaurant, one can find that it ________.",
+          "score": 2,
+          "choices": [
+            "is splendidly decorated",
+            "has pleasant smells of kabobs",
+            "is crowded with dining tables",
+            "looks like a common restaurant"
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "What activity is also mentioned apart from dining in the restaurant?",
+          "score": 2,
+          "choices": [
+            "Watching news events on TV.",
+            "Drinking a kind of black coffee.",
+            "Reading local English newspapers.",
+            "Discussing world topics in low voices."
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "The food of the restaurant ________.",
+          "score": 2,
+          "choices": [
+            "is served in small amounts",
+            "is rather expensive",
+            "is rich in variety",
+            "is very healthy"
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "What is the dish Joojeh Kabob mainly made of?",
+          "score": 2,
+          "choices": [
+            "Rice.",
+            "Chicken.",
+            "Bread.",
+            "Beef."
+          ]
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "It can be inferred from the passage that the restaurant ________.",
+          "score": 2,
+          "choices": [
+            "occupies a large space",
+            "owns a favorable location",
+            "is popular for its special food",
+            "has a quiet environment inside"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "no": "61–65",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "Directions: Read the following passage. Each passage is followed by several questions or unfinished statements. For each of them there are four choices marked A, B, C and D. Choose the one that fits best according to the information given in the passage.",
+      "score": 10,
+      "passage": "My father was Chief Engineer of a merchant ship, which was sunk in World War II. The book Night of the U-boats told the story.\nMemories\nIn September, 1940, my mother, sister and I went to Swansea, where my father’s ship was getting ready to sail. We brought him a family photograph to be kept with him at all times and keep him safe.\nThen I remember my mother lying face down, sobbing. She had heard from a friend that the ship had been sunk by a torpedo (鱼雷).\nI can remember the arrival of the telegram (电报), which in those days always brought bad news. My grandmother opened it. It read, “Safe. Love Ted.”\nMy most vivid memory is being woken and brought down to sit on my father’s knee, his arm in a bandage.\nHe was judged unfit to return to sea and took a shore job in Glasgow for the rest of the war. For as long as I can remember, he had a weak heart. Mother said it was caused by the torpedoes. He said it was because of the cigarettes. Whichever, he died suddenly in his early 50s.\nTen years later I read Night of the U-boats and was able to complete the story.\nTorpedo\nOne torpedo struck the ship. Father was in the engine room, where the third engineer was killed. He shut down the engines to slow the ship making it easier for it to be abandoned.\nBy the time he got on deck (甲板) he was alone. Every lifeboat was gone except one which had stuck fast. When he tried to cut it free, it swung against the ship, injuring his hand and arm. He had no choice but to jump—still with the photograph in his pocket.\nThree days later, he and other survivors were safe in Glasgow. All 23 with him signed the back of the photograph.\nA Toast\nIn my room is the book and the photograph. Often, glass in hand, I have wondered how I would have dealt with an explosion, a sinking ship, a jump into a vast ocean and a wait for rescue? Lest (以免) we forget, I have some more whisky and toast the heroes of the war.",
+      "parts": [
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "We can infer that the mother and children went to Swansea ________.",
+          "score": 2,
+          "choices": [
+            "to meet a friend",
+            "to see the father off",
+            "to take a family photo",
+            "to enjoy the sailing of the ship"
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "What did the author learn about the father from the telegram?",
+          "score": 2,
+          "choices": [
+            "He was still alive.",
+            "His knee was broken.",
+            "His ship had been sunk.",
+            "He had arrived in Glasgow."
+          ]
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "The underlined word “it” in “He said it was” in Paragraph 6 refers to the father’s ________.",
+          "score": 2,
+          "choices": [
+            "weak heart",
+            "taking a shore job",
+            "failure to return to sea",
+            "injury caused by a torpedo"
+          ]
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "What can we know about the author’s father after his ship was attacked?",
+          "score": 2,
+          "choices": [
+            "He lost his arm.",
+            "He repaired the engines.",
+            "He managed to take a lifeboat.",
+            "He was the last to leave the ship."
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "What is the passage mainly about?",
+          "score": 2,
+          "choices": [
+            "A group of forgotten heroes.",
+            "A book describing a terrifying battle.",
+            "A ship engineer’s wartime experience.",
+            "A merchant’s memories of a sea rescue."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "66–70",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "Directions: Read the following passage. Each passage is followed by several questions or unfinished statements. For each of them there are four choices marked A, B, C and D. Choose the one that fits best according to the information given in the passage.",
+      "score": 10,
+      "passage": "A recent study of ancient and modern elephants has come up with the unexpected conclusion that the African elephant is divided into two distinct (不同的) species.\nThe discovery was made by researchers at York and Harvard Universities when they were examining the genetic relationship between the ancient woolly mammoth and mastodon to modern elephants—the Asian elephant, African forest elephant, and African savanna elephant.\nOnce they obtained DNA sequences (序列) from two fossils (化石), mammoths and mastodons, the team compared them with DNA from modern elephants. They found to their amazement that modern forest and savanna elephants are as distinct from each other as Asian elephants and mammoths.\nThe scientists used detailed genetic analysis to prove that the African savanna elephant and the African forest elephant have been distinct species for several million years. The divergence of the two species took place around the time of the divergence of Asian elephants and woolly mammoths. This result amazed all the scientists.\nThere has long been debate in the scientific community that the two might be separate species, but this is the most convincing scientific evidence so far that they are indeed different species.\nPreviously, many naturalists believed that African savanna elephants and African forest elephants were two populations of the same species, despite the elephants’ significant size differences. The savanna elephant has an average shoulder height of 3.5 metres while the forest elephant has an average shoulder height of 2.5 metres. The savanna elephant weighs between six and seven tons, roughly double the weight of the forest elephant. But the fact that they look so different does not necessarily mean they are different species. However the proof lay in the analysis of the DNA.\nAlfred Roca, assistant professor in the Department of Animal Sciences at the University of Illinois, said, “We now have to treat the forest and savanna elephants as two different units for conservation purposes. Since 1950, all African elephants have been conserved as one species. Now that we know the forest and savanna elephants are two very distinctive animals, the forest elephant should become a bigger priority (优先) for conservation purposes.”",
+      "parts": [
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "One of the fossils studied by the researchers is that of ________.",
+          "score": 2,
+          "choices": [
+            "the Asian elephant",
+            "the forest elephant",
+            "the savanna elephant",
+            "the mastodon elephant"
+          ]
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "The underlined word “divergence” in Paragraph 4 means “________”.",
+          "score": 2,
+          "choices": [
+            "evolution",
+            "exhibition",
+            "separation",
+            "examination"
+          ]
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "The researchers’ conclusion was based on a study of the African elephant’s ________.",
+          "score": 2,
+          "choices": [
+            "DNA",
+            "height",
+            "weight",
+            "population"
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "What are Alfred Roca’s words mainly about?",
+          "score": 2,
+          "choices": [
+            "The conservation of African elephants.",
+            "The purpose of studying African elephants.",
+            "The way to divide African elephants into two units.",
+            "The reason for the distinction of African elephants."
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "Which of the following can be the best title for the passage?",
+          "score": 2,
+          "choices": [
+            "Naturalists’ Beliefs about Elephants",
+            "Amazing Experiments about Elephants",
+            "An Unexpected Finding about Elephants",
+            "A Long Scientific Debate about Elephants"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "71–80",
+      "section": "任务型阅读",
+      "task": "阅读理解",
+      "stem": "Directions: Read the following passage. Fill in the numbered blanks by using the information from the passage. Write NO MORE THAN THREE WORDS for each answer.\n注意：每空不超过 3 个单词。图中 (a) 至 (j) 依次与各小问对应。\n{{table}}",
+      "table": [
+        [
+          "{{media:001}}"
+        ]
+      ],
+      "score": 10,
+      "passage": "A person searches various websites for different reasons, such as school, work, or entertainment. For teenagers, many informative resources on the Internet can be used. As a matter of fact, there are educational, music and art websites that are truly helpful to teenagers, because they can help make one’s life easier.\nEducational websites are helpful to a teenager in doing school work and searching for a college. Some can help studying for tests, explaining a lesson, and doing homework. Some can help find the right schools based on one’s interests. And still others have pages devoted to the social life at each of the colleges or the specific activities that occur at a certain school.\nSome free music sites enable a teenager to diversify their musical tastes. On these sites, all types of music are available such as pop, rock, jazz and country. One can type in a song, category or artist and his or her entire catalog appears. Then, the listener can make multiple playlists without creating an account (账户) with the site.\nThere are various art websites that can help students to appreciate and create art pieces. On these sites, a student can view numerous photos and art pieces from different mediums or create an account with the website to upload their art pieces for people to see. In addition, one can enjoy various art projects that people have created on display for the rest of the world.\nTruly informative resources are offered on the Internet. The best suggestion one can receive is to try to look for new websites that can help in the educational, music, or art area, so one can become well-rounded and informed.",
+      "parts": [
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "图中 (a)",
+          "score": 1
+        },
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "图中 (b)",
+          "score": 1
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "图中 (c)",
+          "score": 1
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "图中 (d)",
+          "score": 1
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "图中 (e)",
+          "score": 1
+        },
+        {
+          "key": "Q76",
+          "number": "76",
+          "stem": "图中 (f)",
+          "score": 1
+        },
+        {
+          "key": "Q77",
+          "number": "77",
+          "stem": "图中 (g)",
+          "score": 1
+        },
+        {
+          "key": "Q78",
+          "number": "78",
+          "stem": "图中 (h)",
+          "score": 1
+        },
+        {
+          "key": "Q79",
+          "number": "79",
+          "stem": "图中 (i)",
+          "score": 1
+        },
+        {
+          "key": "Q80",
+          "number": "80",
+          "stem": "图中 (j)",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "81–84",
+      "section": "阅读表达",
+      "task": "阅读理解",
+      "stem": "Directions: Read the following passage. Answer the questions according to the information given in the passage.",
+      "score": 10,
+      "passage": "My First Long Run\nTwo weeks ago, I had a quarrel with my husband. After he had driven off in anger, I realized that I wasn’t going to feel any better just sitting there. Feeling abandoned and guilty, I put on my gym shoes to get some fresh air.\nOur driveway has a slope (斜坡) that is easier just to jog down if you are lazy, taking advantage of gravity. Instead of stopping at the end of the slope, I decided to see if I could just jog to the end of the street. I had tried a few months ago and failed miserably. Since that first attempt I had been jogging regularly and was significantly fitter, but still very lazy. However this time around I managed to reach the stop sign with ease and I figured I would go a little further.\nAfter about one kilometer, however, I noticed that my upper body was tense. To make the movement easier I had to relax my body, and tried to take deep breaths of fresh air.\nI kept giving myself the excuse to stop. No one would be disappointed. No one would even know. But I didn’t stop. I wanted to keep going harder, better, faster, stronger. To my great surprise, I ran 4.9 km in 31 minutes. When I got back, I had tears in my eyes. I did something I thought I could never do.\nIt was the first long run of my life. Since then, I have improved my stride (步幅) and time. After every run I feel fitter, happier and motivated to keep progressing. I love the runner’s high. I normally jog because I want to look good. I want to run because it makes me feel good.",
+      "parts": [
+        {
+          "key": "Q81",
+          "number": "81",
+          "stem": "Why did the author feel guilty? (No more than 9 words)",
+          "score": 2
+        },
+        {
+          "key": "Q82",
+          "number": "82",
+          "stem": "What did the author fail to do miserably a few months ago? (No more than 11 words)",
+          "score": 2
+        },
+        {
+          "key": "Q83",
+          "number": "83",
+          "stem": "What excuses did the author keep giving herself to stop? (No more than 9 words)",
+          "score": 3
+        },
+        {
+          "key": "Q84",
+          "number": "84",
+          "stem": "How is running different from jogging to the author? (No more than 14 words)",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "Part IV Section C",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "Directions: Write an English composition according to the instructions given below in Chinese.\n假设你参加所在年级的英文写作比赛，请按如下要求完成一篇短文：\n1. 简要描述下图内容，并点明主题；\n2. 联系实际，表达该图带给你的启示。\n{{table}}\n注意：1. 词数不少于 120 个；2. 不能使用真实姓名和学校名称。",
+      "table": [
+        [
+          "{{media:002}}"
+        ]
+      ],
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "001": {
+      "web": "figures/001.svg",
+      "print": "figures/001.pdf"
+    },
+    "002": {
+      "web": "figures/002.svg",
+      "print": "figures/002.pdf"
+    }
+  },
+  "figureHashes": {
+    "figures/001.svg": "c2d90547edafcb3084db2a79114de5dd578834349cb7bb4ba39eed499c4ed3f9",
+    "figures/001.pdf": "32d8add0461687038ada57e098d49502000c5e6dc8eaac744e17010e76b7dda8",
+    "figures/002.svg": "40bcc515af8dad6680b0f9393a0c006e01ef03eb71f990545dfa9441a277caf2",
+    "figures/002.pdf": "632ab9c0dc8fcbded640b0ab634715bc5bfdcb8e37a434c1405118461b307d98"
+  }
+}

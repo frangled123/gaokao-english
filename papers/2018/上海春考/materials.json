@@ -1,0 +1,1186 @@
+{
+  "year": 2018,
+  "paper": "上海春考",
+  "category": "主目录",
+  "status": "部分题组",
+  "missing": "阅读 B（60–62）、听力 · Section B · 第12段（14–16）",
+  "evidence": "公开项目题文",
+  "items": 70,
+  "listeningStatus": "可读 12 组听力原文，以本页已列材料为准",
+  "listeningGroups": 12,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · Section A · 第1段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Kate, happy new year! Are you doing anything special?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, Bob, thanks! I'm very busy and very tired. My brothers and sisters joined us and we had a big dinner together."
+        },
+        {
+          "speaker": "N",
+          "text": "What made Kate busy and tired?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Her working all day long.",
+            "The family reunion.",
+            "The annoying housework.",
+            "The intense schedule."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · Section A · 第2段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Caroline, could you take the kids to the movie Spider Man?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah... but don't you think the movie is too violent for them?"
+        },
+        {
+          "speaker": "N",
+          "text": "What does the woman mean?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "Listen and choose.",
+          "choices": [
+            "The kids were frightened by the movie.",
+            "The kids enjoyed the movie.",
+            "The movie is not suitable for kids to see.",
+            "The movie is quite boring."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · Section A · 第3段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Take a seat here. There are some interesting magazines on the tea table."
+        },
+        {
+          "speaker": "B",
+          "text": "Thank you. I guess I can only understand the pictures because they are all Chinese magazines."
+        },
+        {
+          "speaker": "N",
+          "text": "What can we know about the woman?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "Listen and choose.",
+          "choices": [
+            "She is drinking tea at a table.",
+            "She is interested in reading magazines.",
+            "She likes the pictures in the magazines.",
+            "She doesn't know any Chinese."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · Section A · 第4段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I need toothpaste and shampoo. Do you think we can find a drug store here?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm sure we can. But those items are often cheaper in a supermarket. Let's go down to the other end of the mall."
+        },
+        {
+          "speaker": "N",
+          "text": "Where will the speakers most probably go?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Supermarket.",
+            "Drug store.",
+            "Barber shop.",
+            "Shopping center."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · Section A · 第5段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Why don't you come over? I was thinking about doing some cooking."
+        },
+        {
+          "speaker": "A",
+          "text": "I suppose I could. It'll probably be healthier than my frozen food options."
+        },
+        {
+          "speaker": "N",
+          "text": "What does the man imply?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "Listen and choose.",
+          "choices": [
+            "He likes cooking food himself.",
+            "He thinks frozen food is healthier.",
+            "He accepts the woman's invitation.",
+            "He prefers to buy frozen food."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6",
+      "section": "听力 · Section A · 第6段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is there any way I can take 6 courses?"
+        },
+        {
+          "speaker": "B",
+          "text": "It depends. If you are a full-time student, you can. If you are a visiting scholar, a part-time student, or an exchange student, you can take up to 5 courses."
+        },
+        {
+          "speaker": "N",
+          "text": "Who can take as many as 6 courses?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Listen and choose.",
+          "choices": [
+            "A full-time student.",
+            "An exchange student.",
+            "A visiting scholar.",
+            "A part-time student."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "7",
+      "section": "听力 · Section A · 第7段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Many of your colleagues describe you as soft-spoken, are you?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well. I'm not bossy. They seem to regard me as reliable."
+        },
+        {
+          "speaker": "N",
+          "text": "How is the woman in her colleagues' eyes?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "Listen and choose.",
+          "choices": [
+            "She is bossy.",
+            "She is shy.",
+            "She is arrogant (傲慢的).",
+            "She is trustworthy."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "8",
+      "section": "听力 · Section A · 第8段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "John first worked as a businessman, and then a teacher. Ten years later, he quit his job and started to write novels."
+        },
+        {
+          "speaker": "A",
+          "text": "And he has been doing nothing else ever since."
+        },
+        {
+          "speaker": "N",
+          "text": "What is John now?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "Listen and choose.",
+          "choices": [
+            "He's a teacher.",
+            "He's a writer.",
+            "He's a businessman.",
+            "He's a journalist."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "9",
+      "section": "听力 · Section A · 第9段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "If we hurry, we can take the express train rather than the local train and save an hour."
+        },
+        {
+          "speaker": "A",
+          "text": "Great! The express train takes only two hours to get to Shanghai."
+        },
+        {
+          "speaker": "N",
+          "text": "How long does it take the local train to get to Shanghai?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "Listen and choose.",
+          "choices": [
+            "1 hour.",
+            "2 hours.",
+            "3 hours.",
+            "4 hours."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "10",
+      "section": "听力 · Section A · 第10段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I heard you did some hiking last weekend."
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, I really wore myself out, so I stopped halfway."
+        },
+        {
+          "speaker": "N",
+          "text": "Why did the man give up the hiking trip halfway?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "Listen and choose.",
+          "choices": [
+            "The bad weather stopped him.",
+            "His shoes were worn out.",
+            "He didn't like the hiking trip.",
+            "He's too tired to continue."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "11–13",
+      "section": "听力 · Section B · 第11段",
+      "task": "听力",
+      "stem": "Listen to the passage twice and the questions once. Choose the best answer to each question you hear.",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Researchers from Ohio State University exposed their lab mice to artificial light at night. And they found that it took only a few weeks for the mice to develop signs of depression, such as being less active, having less interest in their favorite foods and more anxiety when placed in water. The brains of the mice also showed similar changes to what occurs in depressed people. Artificial light at night like televisions, computer screens and night lights has been linked to other negative health effects. Nighttime lighting can disturb the body's clock and increase the risk of overweight and certain diseases. The good news is that the signs of depression in the mice went away after they went back to a regular sleep schedule. That is eight full hours of darkness at night. This means that by unplugging the electronics and closing the window curtains in your bedroom, you may be able to undo some of the harmful effects of your smartphone letting out light all night."
+        },
+        {
+          "speaker": "N",
+          "text": "What happened to the mice after they were exposed to artificial light at night for weeks?"
+        },
+        {
+          "speaker": "N",
+          "text": "Which of the following will most probably disturb your body's clock?"
+        },
+        {
+          "speaker": "N",
+          "text": "What are you recommended to do at night according to the research?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "Listen and choose.",
+          "choices": [
+            "They became more active in water.",
+            "Symptoms of depression disappeared.",
+            "Their digestion developed.",
+            "They suffered from depression."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Neon lights.",
+            "Kindle screens.",
+            "Overweight.",
+            "Closed window curtains."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Turn off all the electronic devices.",
+            "Read a book and drink some water.",
+            "Take some sleep pills.",
+            "Go on a diet and lose some weight."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "no": "17–20",
+      "section": "听力 · Section B · 第13段",
+      "task": "听力",
+      "stem": "Listen to the conversation twice and the questions once. Choose the best answer to each question you hear.",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Charter Cable, can I help you?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, hi, we have an emergency. Our TV went out in the middle of our favorite show American Idol."
+        },
+        {
+          "speaker": "A",
+          "text": "I am sorry to hear that ma'am. Can I have your name and account number please?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, it's Gwen Stepania, and my account number is eight five double four five two."
+        },
+        {
+          "speaker": "A",
+          "text": "Can you please give me the last four digits of your social security number?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, it's 0253."
+        },
+        {
+          "speaker": "A",
+          "text": "Okay, our system is showing that there are strong thunderstorms in your area. Did you hear any noise when the TV went out?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, we heard a loud noise."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, your TV could have been struck by lightning. Is the TV still on?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, it's on but the screen is just all blank."
+        },
+        {
+          "speaker": "A",
+          "text": "Okay, please turn the TV off until one of our technicians can come out and take a look at it."
+        },
+        {
+          "speaker": "B",
+          "text": "Can someone come right now to fix it?"
+        },
+        {
+          "speaker": "A",
+          "text": "I don't think so ma'am. Let me check our computer systems. The next available appointment is going to be next Tuesday morning."
+        },
+        {
+          "speaker": "B",
+          "text": "But today is Saturday!"
+        },
+        {
+          "speaker": "A",
+          "text": "I am sorry, that's the earliest available time."
+        },
+        {
+          "speaker": "B",
+          "text": "All right, I can be here Tuesday morning. What time?"
+        },
+        {
+          "speaker": "A",
+          "text": "A technician will be there sometime between eight a.m. and eleven a.m."
+        },
+        {
+          "speaker": "B",
+          "text": "Okay, I'll be home during that time."
+        },
+        {
+          "speaker": "A",
+          "text": "Is there anything else I can do for you today?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, thank you."
+        },
+        {
+          "speaker": "A",
+          "text": "Goodbye."
+        },
+        {
+          "speaker": "N",
+          "text": "What are the two speakers mainly talking about?"
+        },
+        {
+          "speaker": "N",
+          "text": "According to the man, what caused the woman's emergency?"
+        },
+        {
+          "speaker": "N",
+          "text": "What does the man suggest the woman do before the technician comes?"
+        },
+        {
+          "speaker": "N",
+          "text": "When is the technician most likely to arrive?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "Listen and choose.",
+          "choices": [
+            "A thunderstorm accident.",
+            "A cable emergency.",
+            "An appointment on Saturday.",
+            "A computer system breakdown."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Lightning.",
+            "Power failure.",
+            "Cable cut.",
+            "System failure."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Plug the TV off.",
+            "Keep the cable connected.",
+            "Stay at home.",
+            "Call the cable center for sure."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "Listen and choose.",
+          "choices": [
+            "On Saturday morning.",
+            "On Saturday afternoon.",
+            "On Tuesday morning.",
+            "On Tuesday afternoon."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "no": "21–30",
+      "section": "语法填空",
+      "task": "语法填空",
+      "stem": "Directions: After reading the passage below, fill in the blanks to make the passage coherent and grammatically correct. For the blanks with a given word, fill in each blank with the proper form of the given word. For the other blanks, use the number of words indicated for each blank. If no number is given, use one word.",
+      "score": 10,
+      "passage": "My Kid-Free Life\nI had expected to have more free time after my sons, Evan and Alex, each left for college and I do. The kitchen calendar looks spare. Rarely [[Q21]] I need to prepare family dinner every day. There is a lot [[Q22]] laundry.\nWhen the boys were infants, I wondered how I [[Q23]] all the hours before they were born. [[Q24]] I have those hours back, I can focus on my own needs.\nI had also expected to worry about them when they were away. And I do. Did they get their flu shots (流感疫苗注射)?Will they remember the talks about “good choices”? On the other hand, the worry is mixed with relief. I have seen [[Q25]] vigorously they grow without me.\nDo I miss them? Yes. Both more and less than I'd guessed. Do I feel united for having lost my primary role in life? No, because over the year, I took great pride [[Q26]] the fact that my identity was not dependent on theirs. But, surprisingly, yes. [[Q27]] a different kind of mother defines me now.\nThe missing comes at unexpected moments: seeing the school bus drive by, starting to put too many plates on the table... When they have doubts about friendships or job prospects, I can only say, “I'm sure you will figure it out.”\nAnd yet, the spaces [[Q28]] by loss are more than filled by what I've found. I now have the chance [[Q29]] them as the whole world does but also like no one else ever will. As adults I happened to help create.\nThe rooms [[Q30]] the boys used to live look vacant. I feel sadness but also joy. I knew they would leave, but they will find their way back.\nMy home is empty. But overflowing.",
+      "parts": [
+        {
+          "key": "Q21",
+          "number": "21",
+          "score": 1,
+          "stem": "无提示词"
+        },
+        {
+          "key": "Q22",
+          "number": "22",
+          "score": 1,
+          "stem": "little"
+        },
+        {
+          "key": "Q23",
+          "number": "23",
+          "score": 1,
+          "stem": "spend"
+        },
+        {
+          "key": "Q24",
+          "number": "24",
+          "score": 1,
+          "stem": "无提示词，填2个词"
+        },
+        {
+          "key": "Q25",
+          "number": "25",
+          "score": 1,
+          "stem": "无提示词"
+        },
+        {
+          "key": "Q26",
+          "number": "26",
+          "score": 1,
+          "stem": "无提示词"
+        },
+        {
+          "key": "Q27",
+          "number": "27",
+          "score": 1,
+          "stem": "be"
+        },
+        {
+          "key": "Q28",
+          "number": "28",
+          "score": 1,
+          "stem": "empty"
+        },
+        {
+          "key": "Q29",
+          "number": "29",
+          "score": 1,
+          "stem": "see"
+        },
+        {
+          "key": "Q30",
+          "number": "30",
+          "score": 1,
+          "stem": "无提示词"
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "no": "31–40",
+      "section": "选词填空",
+      "task": "匹配",
+      "stem": "Directions: Fill in each blank with a proper word chosen from the box. Each word can be used only once. Note that there is one word more than you need.\nA. address    B. fascination    C. governed    D. imposing\nE. offensive    F. originally    G. overlooking    H. rebellion\nI. reminder    J. randomly    K. swept",
+      "score": 10,
+      "passage": "Palaces are known for their beauty and splendor, but they offer little protection against attacks. It is easy to defend a fortress (堡垒), but fortresses are not designed with the comfort of king or queen in mind. When it comes to structures that are both (a) ________ and well-fortified, the classic European castle is the pinnacle (小尖顶) of design. Across the ages castles changed, developed, and eventually fell out of use, but they still command the (b) ________ of our culture.\nCastles were (c) ________ built in England by Norman invaders in 1066. As William the Conqueror (d) ________ through England, he fortified key positions to secure the land he had taken. The castles he built allowed the Norman lords to retreat to safety when threatened by English (e) ________. Castles also served as bases of operation for offensive attacks. Troops were summoned to, organized around, and deployed from castles. In this way castles served both (f) ________ and defensive roles in military operations.\nNot limited to military purposes, castles also served as offices from which the lord would administer control over his fiefdom (领地). That is to say, the lord of the land would hold court in his castle. Those that were socially beneath the lord would come to report the affairs of the lands that they (g) ________ and paid tribute to the lord. They would (h) ________ disputes, handle business, feast, and enjoy festivities. In this way castles served as important social centers in medieval England. Castles also served as symbols of power. Built on prominent sites (i) ________ the surrounding areas, castles constantly loomed in the background of many peasants' lives and served as a daily (j) ________ of the lord's strength.",
+      "parts": [
+        {
+          "key": "Q31",
+          "number": "31",
+          "score": 1,
+          "stem": "(a) 空"
+        },
+        {
+          "key": "Q32",
+          "number": "32",
+          "score": 1,
+          "stem": "(b) 空"
+        },
+        {
+          "key": "Q33",
+          "number": "33",
+          "score": 1,
+          "stem": "(c) 空"
+        },
+        {
+          "key": "Q34",
+          "number": "34",
+          "score": 1,
+          "stem": "(d) 空"
+        },
+        {
+          "key": "Q35",
+          "number": "35",
+          "score": 1,
+          "stem": "(e) 空"
+        },
+        {
+          "key": "Q36",
+          "number": "36",
+          "score": 1,
+          "stem": "(f) 空"
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "score": 1,
+          "stem": "(g) 空"
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "score": 1,
+          "stem": "(h) 空"
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "score": 1,
+          "stem": "(i) 空"
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "score": 1,
+          "stem": "(j) 空"
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "no": "41–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "Directions: For each blank in the following passage there are four words or phrases marked A, B, C and D. Fill in each blank with the word or phrase that best fits the context.",
+      "score": 15,
+      "passage": "Humans hate markedly to give workers more than they deserve; and indeed many will settle for less to compensate work equitably. But is this impulse [[Q41]]? Perhaps not, says psychological scientist Marie Schafer in Germany. According to Schafer, nobody has ever looked at how young children from different [[Q42]] think about merit when sharing rewards. There is reason to suspect that meritocracy may be more of a Western concept and value, so she and several colleagues decided to put this to the test, studying the [[Q43]] of children, four to 11 years old, in three different cultures.\nThe idea was to test how much the children valued merit. So each child was given a number of sweets equal to the total number of fish in the catch, and was told to distribute the sweets any way he or she wanted—without adults in the room to influence them. If they valued merit, children should [[Q44]] the sweets according to shares of the catch. That is, if they had landed the same number of fish, they would choose to reward each one [[Q45]], but if one fared much better at fishing, rewards would also be disproportionate. In the case where they were simply given the fish, rewards should be unrelated to catch size—since no effort was involved.\n[[Q46]] matters. That's the main finding among many from the study, as described in a forthcoming issue of the journal Psychological Science. The German children distributed the spoils of the day precisely in proportion to [[Q47]], even when this meant a very unbalanced distribution of rewards. By contrast, children from the two rural African forager (狩猎) societies barely took merit into consideration at all. These findings suggest that the basic notion of merit and distributive justice is far from universal in our species, and that [[Q48]] is culturally defined.\nBut why? The scientists offer some [[Q49]] on this. It could be that in large-scale societies like Germany, a meritocracy is [[Q50]] for regulating transactions between people who don't know each other and may not interact again. The focus is on equitable interactions, because things won't be “evened out” in the future. In small scale societies, [[Q51]],most exchanges take place between people who are [[Q52]] with one another. It may be more important in such societies to build long-term relationships based on equity—rather than to insist on equity in a single transaction. In egalitarian forager societies, such as the Haillom, [[Q53]] is an important leveling mechanism, [[Q54]] asymmetries in wealth and increasing harmony. Children may internalize these social values early on, and apply them even when the fishing trip is [[Q55]].",
+      "parts": [
+        {
+          "key": "Q41",
+          "number": "41",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "unblocked",
+            "universal",
+            "unconscious",
+            "unique"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "cultures",
+            "cases",
+            "companies",
+            "aspects"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "mood",
+            "behavior",
+            "emotion",
+            "habit"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "collect",
+            "load",
+            "stress",
+            "distribute"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "really",
+            "deliberately",
+            "equally",
+            "happily"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "Scene",
+            "Object",
+            "Culture",
+            "Trend"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "productivity",
+            "benefit",
+            "interest",
+            "survey"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "tiredness",
+            "business",
+            "thickness",
+            "fairness"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "feelings",
+            "thoughts",
+            "lives",
+            "emotions"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "useful",
+            "major",
+            "small",
+            "important"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "in a word",
+            "in addition",
+            "by contrast",
+            "what's more"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "familiar",
+            "delighted",
+            "satisfied",
+            "same"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "cooperating",
+            "smiling",
+            "equaling",
+            "sharing"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "forcing",
+            "judging",
+            "balancing",
+            "experiencing"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "creative",
+            "imaginary",
+            "innovative",
+            "logic"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "no": "56–59",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "Directions: Read the following passage. Each question or unfinished statement has four choices marked A, B, C and D. Choose the one that fits best according to the information given in the passage you have just read.",
+      "score": 8,
+      "passage": "We Have a Painter to Thank for Yellowstone\nBefore artist Thomas Moran set foot in the park, it was seen as an unhappy place. After, it was marketed as a wonderland.\nBefore Thomas Moran arrived, Yellowstone in the popular imagination was a harsh, wild place pocked with hellish geysers. After the painter's work was finished, Yellowstone was established as a national park and marketed as a wonderland.\nIn 1871 Moran and photographer William Henry Jackson had joined the first U.S. government survey of the region. For two weeks Moran filled a sketchbook with the landscape's most stunning sights. The survey results, Jackson's photos, and Moran's watercolors—the first color renderings of the area—were presented to Congress that fall. “The photographs were proof that what the artist was showing really existed,” says Eleanor Harvey, senior curator at the Smithsonian American Art Museum.\nIn March 1872 lawmakers officially made Yellowstone a national park, the world's first. By April, Moran had transformed some of his sketches into a 7-by-12-foot painting. The gold-splattered valley and billowing Lower Falls of “The Grand Canyon of the Yellowstone” attracted the public. “It is too grand and wonderful for words,” declared the Ladies' Repository that August, “and none can ever judge of its wonders from any engraving or photograph in mere black and white.”\nThough Moran later painted Lake Superior, the Grand Canyon, and the Rockies, his reputation was so intertwined with Yellowstone that he took to signing his paintings “TYM,” for Thomas “Yellowstone” Moran.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "score": 2,
+          "stem": "What can we know about Yellowstone according to the passage?",
+          "choices": [
+            "It was a popular park with geysers before Thomas Moran finished transformation.",
+            "It was an imagination of a harsh and wild place.",
+            "It became a national park with the efforts of Moran and Jackson.",
+            "It is an attractive grand valley."
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "score": 2,
+          "stem": "What does the \"pocked\" mean in the first sentence (paragraph 2)?",
+          "choices": [
+            "Packed.",
+            "Dotted.",
+            "Blocked.",
+            "Stuck."
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "score": 2,
+          "stem": "What are the characteristics of Thomas Moran's paintings about Yellowstone Park?",
+          "choices": [
+            "Paying attention to color rendering of paintings.",
+            "His magnificent and wonderful paintings.",
+            "His reputation closely linked to Yellowstone Park.",
+            "His paintings with nothing special."
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "score": 2,
+          "stem": "What does the passage mainly talk about?",
+          "choices": [
+            "The Significance of Thomas Moran's paintings to Yellowstone Park.",
+            "How Yellowstone Park is established as a National Park.",
+            "The Great Painter—Thomas Moran.",
+            "The process of Yellowstone Park being labelled as a fairyland."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "no": "63–66",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "Directions: Read the following passage. Each question or unfinished statement has four choices marked A, B, C and D. Choose the one that fits best according to the information given in the passage you have just read.",
+      "score": 8,
+      "passage": "“Is data the new oil?” asked proponents of big data back in 2012 in Forbes magazine. By 2016, and the rise of big data's turbo-powered cousin deep learning, we had become more certain: “Data is the new oil,” stated Fortune.\nAmazon's Neil Lawrence has a slightly different analogy: Data, he says, is coal. Not coal today, though, but coal in the early days of the 18th century, when Thomas Newcomen invented the steam engine. A Devonian ironmonger, Newcomen built his device to pump water out of the south west's prolific tin mines.\nThe problem, as Lawrence told the Re-Work conference on Deep Learning in London, was that the pump was rather more useful to those who had a lot of coal than those who didn't: it was good, but not good enough to buy coal in to run it. That was so true that the first of Newcomen's steam engines wasn't built in a tin mine, but in coal works near Dudley.\nSo why is data coal? The problem is similar: there are a lot of Newcomens in the world of deep learning. Startups like London's Magic Pony and SwiftKey are coming up with revolutionary new ways to train machines to do impressive feats of cognition, from reconstructing facial data from grainy images to learning the writing style of an individual user to better predict which word they are going to type in a sentence.\nAnd yet, like Newcomen, their innovations are so much more useful to the people who actually have copious(丰富的) amounts of raw material to work from. And so Magic Pony is acquired by Twitter, SwiftKey is acquired by Microsoft and Lawrence himself gets hired by Amazon from the University of Sheffield, where he was based until three weeks ago.\nBut there is a coda to the story: 69 years later, James Watt made a nice tweak to the Newcomen steam engine, adding a condenser to the design. That change, Lawrence said, “made the steam engine much more efficient, and that's what trigger the industrial revolution.”\nWhether data is oil or coal, then, there's another way the analogy holds up. A lot of work is going into trying to make sure we can do more, with less. It's not as impressive as teaching a computer to play Go or Pac-Man better than any human alive, but “data efficiency” is a crucial step if deep learning is going to move away from simply gobbling up oodles of data and spitting out the best correlations possible.\n“If you look at all the areas where deep learning is successful, they're all areas where there's lots of data,” points out Lawrence. That's great if you want to categorize images of cats, but less helpful if you want to use deep learning to diagnose rare illnesses. “It's generally considered unethical to force people to become sick in order to acquire data.”",
+      "parts": [
+        {
+          "key": "Q63",
+          "number": "63",
+          "score": 2,
+          "stem": "According to the passage, why data is seen as the new coal?",
+          "choices": [
+            "It can drive the steam engine to pump water.",
+            "It can help people make more coals.",
+            "It can help the areas of deep learning.",
+            "It can help cure diagnose rare illnesses."
+          ]
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "score": 2,
+          "stem": "According to Lawrence, why big data is less helpful to diagnose rare illnesses?",
+          "choices": [
+            "Because there is no such demand.",
+            "Because it can only use to categorize images of cats.",
+            "Because it's unethical to acquire data by forcing people to become sick.",
+            "Because it needs too much data."
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "score": 2,
+          "stem": "Which areas are most likely to be successful in in-depth learning?",
+          "choices": [
+            "Some small start-ups.",
+            "Areas with large amounts of data.",
+            "Coal and Petroleum Development Field.",
+            "Areas for tackling rare diseases."
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "score": 2,
+          "stem": "According to the content of the article, which is NOT TRUE about the big data?",
+          "choices": [
+            "We still have a lot of work to study the big data.",
+            "It requires countless data to be collected.",
+            "The purpose of studying big data is to save parents' costs.",
+            "“Data efficiency” is a critical step to explore more data."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 20,
+      "no": "67–70",
+      "section": "六选四",
+      "task": "匹配",
+      "stem": "Directions: Read the following passage. Fill in each blank with a proper sentence given in the box. Each sentence can be used only once. Note that there are two more sentences than you need.\nA. We weigh benefits of medications versus the complexity of adding one more drug to her crowded pill box.\nB. If you answered no, you're not alone.\nC. When your opinions are shared, you will find more potential about you.\nD. Your values and needs may also vary from one appointment to the next.\nE. The true difference relies on what you understand instead of what you see.\nF. A year from now after graduation, we'll revisit the conversation, as his goals and needs may be different.",
+      "score": 8,
+      "passage": "The Most Important Thing You're Not Discussing with Your Doctor\nShared decision making requires you to be an active participant. Politicians and policymakers are discussing what parts of the Affordable Care Act to change and what to keep. While most of us have little control over those discussions, there is one health care topic that we can control; what we talk about with our doctor.\nThe Institute of Medicine (IOM) released the landmark publication Crossing the Quality Chasm 15 years ago. The report proposed six aims for improvement in the U.S. health system, identifying that health care should be patient-centered, safe, effective, timely, efficient and equitable.\nThe idea that health care should be patient-centered sounds obvious, but what does that mean? The IOM defines it as care that is “respectful of and responsive to individual patient preferences, needs, and values” and that ensures “patient values guide all clinical decisions.”\nFor this to truly happen, doctors' appointments need to cover more topics than how one is feeling and what can be done. Does your doctor know your values? (a) ________ Fewer than half of people report that their physician or other health care provider ask about their goals and concerns for their health and health care. Your doctor can discuss medical tests and treatments without knowing your life goals, but sharing your values and needs with your doctor makes discussions and decisions more personalized and may lead to better health.\nHow does patient-centered care happen?\nIn order for your health care to center around you, your doctor needs to know your values, preferences and needs. Everyone is different. (b) ________\nAs a neurologist, when I'm working with a 76-year-old widow whose main goal is to remain independent in her home, we frame her care in that context. (c) ________ We discuss how a walker helps her be more independent rather than less, as she can move around her home more safely.\nWhen a stressed college student comes to my office for a bothersome tremor, his preference is to avoid medications that he might forget to take or that might harm his school performance. This guides our discussion of the pros and cons of different options, including using medications but also doing nothing, an option that almost half of patients feel strongly should always be discussed. (d) ________\nIn sharing their values and goals with me, these individuals enabled a health care approach that respected their needs and also responded to their life circumstances.",
+      "parts": [
+        {
+          "key": "Q67",
+          "number": "67",
+          "score": 2,
+          "stem": "(a) 空"
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "score": 2,
+          "stem": "(b) 空"
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "score": 2,
+          "stem": "(c) 空"
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "score": 2,
+          "stem": "(d) 空"
+        }
+      ]
+    },
+    {
+      "order": 21,
+      "no": "71",
+      "section": "概要写作",
+      "task": "概要写作",
+      "stem": "Directions: Read the following passage. Summarize the main idea and the main point(s) of the passage in no more than 60 words. Use your own words as far as possible.",
+      "score": 10,
+      "passage": "To Laugh Is Human\nMost of us don't know why we laugh at some jokes and not at others. Scientists know that we are able to laugh at birth. Babies begin to laugh at three to four months of age, well before they produce their first words. What scientists are interested in is why we laugh.\nScientists believe humans laugh with others primarily because it makes us feel connected with one another, which in turn gives us a sense of trust and comfort. To scientists, laughter is an unconscious reaction; consequently, when we laugh, others can be certain that it is an honest reaction, and honesty is key when building and maintaining friendships.\nSince laughter is seen as a social signal that we send to others, it can also help explain why it is so infectious. Studies have proven that when people see or hear something funny, they are 20 times more likely to laugh when they are with others than they are alone. Wanting to be accepted by others is part of human nature. And mirroring other people's laughter is a way to signal to others that you feel the way they do, which makes us feel more connected with one another.\nHumans have not always laughed just so they can feel closer to others, however. Scientists point out that this social function of laughter was born out of an even more fundamental human need. Laughter, they believe, came about because it contributed to our very survival as a species. Scientists assume that sharing laughter ensured our ancestors a higher survival rate because it led to greater cooperation between individuals. Humans learned quickly that greater cooperation led to survival, and the brain in turn realized that laughing with others increased our chances of finding people to cooperate, hunt, eat, live, and eventually, survive with.",
+      "parts": [
+        {
+          "key": "Q71",
+          "number": "71",
+          "score": 10,
+          "stem": "按要求完成概要。"
+        }
+      ]
+    },
+    {
+      "order": 22,
+      "no": "72",
+      "section": "翻译",
+      "task": "翻译",
+      "stem": "Directions: Translate the following sentence into English, using the word(s) given in brackets.",
+      "score": 3,
+      "passage": "少喝含糖的饮料，否则你会容易发胖。（or）",
+      "parts": [
+        {
+          "key": "Q72",
+          "number": "72",
+          "score": 3,
+          "stem": "按所给提示完成翻译。"
+        }
+      ]
+    },
+    {
+      "order": 23,
+      "no": "73",
+      "section": "翻译",
+      "task": "翻译",
+      "stem": "Directions: Translate the following sentence into English, using the word(s) given in brackets.",
+      "score": 3,
+      "passage": "在法庭上，他坚持自己没犯抢劫罪。（guilty）",
+      "parts": [
+        {
+          "key": "Q73",
+          "number": "73",
+          "score": 3,
+          "stem": "按所给提示完成翻译。"
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "no": "74",
+      "section": "翻译",
+      "task": "翻译",
+      "stem": "Directions: Translate the following sentence into English, using the word(s) given in brackets.",
+      "score": 4,
+      "passage": "你是不是同意，在心情愉快的时候，总会有创意出现？（occur）",
+      "parts": [
+        {
+          "key": "Q74",
+          "number": "74",
+          "score": 4,
+          "stem": "按所给提示完成翻译。"
+        }
+      ]
+    },
+    {
+      "order": 25,
+      "no": "75",
+      "section": "翻译",
+      "task": "翻译",
+      "stem": "Directions: Translate the following sentence into English, using the word(s) given in brackets.",
+      "score": 5,
+      "passage": "当谈到办公室冲突的时候，专家建议应更多地反思自己，更多地换位思考，并及时与同事沟通。（when it comes to）",
+      "parts": [
+        {
+          "key": "Q75",
+          "number": "75",
+          "score": 5,
+          "stem": "按所给提示完成翻译。"
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "no": "76",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "Directions: Write an English composition in 120-150 words according to the instructions given below in Chinese.\n假设你是明启中学的学生王磊，你校计划引进一个机器人担任餐厅服务员或者图书馆管理员，并在英语贴吧征求学生意见，你很感兴趣，决定回帖响应，你所写的内容应包括：\n1.你认为机器人适合担任的一个岗位，二选一；\n2.通过比较，阐述你选择的理由，可以从工作效率、服务范围等方面进行表述。",
+      "score": 25,
+      "parts": [
+        {
+          "key": "Q76",
+          "number": "76",
+          "score": 25,
+          "stem": "按要求完成写作。"
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

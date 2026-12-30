@@ -1,0 +1,1080 @@
+{
+  "year": 2017,
+  "paper": "浙江6月",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "《金考卷》10 真，第 29 套",
+  "items": 67,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Have you seen the movie Hangover? We went to see it last night."
+        },
+        {
+          "speaker": "A",
+          "text": "How was it?"
+        },
+        {
+          "speaker": "B",
+          "text": "Jason thought it was extremely amusing, but I was a bit disappointed."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What does the woman think of the movie?",
+          "choices": [
+            "It's amusing.",
+            "It's exciting.",
+            "It's disappointing."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Susan, I heard you are going to France. How long will you be staying there?"
+        },
+        {
+          "speaker": "B",
+          "text": "A whole year. My aunt lives there. I'm going to do a one-month course at a language school and spend the rest of the time traveling."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "How will Susan spend most of her time in France?",
+          "choices": [
+            "Traveling around.",
+            "Studying at a school.",
+            "Looking after her aunt."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Let's see what drinks you've got for the party tonight."
+        },
+        {
+          "speaker": "B",
+          "text": "Everything, beer, wine, soft drinks like Coke, Seven-Up — you name it, I've got it. Have you ordered the cake?"
+        },
+        {
+          "speaker": "A",
+          "text": "Of course."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What are the speakers talking about?",
+          "choices": [
+            "Going out.",
+            "Ordering drinks.",
+            "Preparing for a party."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I don't have a library card. Do I need one?"
+        },
+        {
+          "speaker": "B",
+          "text": "You have to have one — only to take books out. You're OK if you just sit in one of the rooms reading."
+        },
+        {
+          "speaker": "A",
+          "text": "Well then, I'll just read here. Thank you."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "Where are the speakers?",
+          "choices": [
+            "In a classroom.",
+            "In a library.",
+            "In a bookstore."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I wish I knew the times of the trains to London, but our phone's out of order."
+        },
+        {
+          "speaker": "A",
+          "text": "Don't worry, Grandma. I'll find out for you on the Internet."
+        },
+        {
+          "speaker": "B",
+          "text": "Thank you."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What is the man going to do?",
+          "choices": [
+            "Go on the Internet.",
+            "Make a phone call.",
+            "Take a train trip."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Excuse me, I wonder if you could tell me how to find a place to have my shoes mended. I'm new in town."
+        },
+        {
+          "speaker": "A",
+          "text": "Ah, there is a good shop not far from here. Go straight ahead and walk about three blocks. I can't remember the name of the shop, but you'll find it. It's near the police station. By the way, you know about the Town Guide? It's a thin book and has all kinds of useful information. You'll find one in any bookstore."
+        },
+        {
+          "speaker": "B",
+          "text": "Thanks a lot, you've been so helpful. Let's see, did you say the repair shop was three blocks away from here?"
+        },
+        {
+          "speaker": "A",
+          "text": "Exactly."
+        },
+        {
+          "speaker": "B",
+          "text": "Thanks again."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "What is the woman looking for?",
+          "choices": [
+            "An information office.",
+            "A police station.",
+            "A shoe repair shop."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What is the Town Guide according to the man?",
+          "choices": [
+            "A brochure.",
+            "A newspaper.",
+            "A map."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I've been here many times. There are quite a lot of delicious dishes to choose from. What are you thinking of ordering?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I haven't decided yet. What are you going to order?"
+        },
+        {
+          "speaker": "A",
+          "text": "I think I'll have the roast chicken. They really make it well here."
+        },
+        {
+          "speaker": "B",
+          "text": "I had roast chicken yesterday when I ate out with Shelly."
+        },
+        {
+          "speaker": "A",
+          "text": "Their beef steak is good, too. You can have it served with beans and mushrooms."
+        },
+        {
+          "speaker": "B",
+          "text": "But I'm not that hungry. Is the fried fish or the seafood salad good?"
+        },
+        {
+          "speaker": "A",
+          "text": "Never had them before. Maybe if you get the steak, we could share."
+        },
+        {
+          "speaker": "B",
+          "text": "That sounds like a good idea."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What does the man say about the restaurant?",
+          "choices": [
+            "It's the biggest one around.",
+            "It offers many tasty dishes.",
+            "It's famous for its seafood."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What will the woman probably order?",
+          "choices": [
+            "Fried fish.",
+            "Roast chicken.",
+            "Beef steak."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–12",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hello, Mr. White, do you think it's possible for us to talk sometime today?"
+        },
+        {
+          "speaker": "A",
+          "text": "I'd love to, Miss Wilson, but I've got a pretty tight schedule today. I've got to finish reading the yearly financial report by ten. Then I have to drive to the airport to pick up an advertiser at eleven. After that, I'll have a meeting with him over lunch."
+        },
+        {
+          "speaker": "B",
+          "text": "Can I see you after lunch?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, let me see. After lunch, I have to attend a senior staff meeting, which may last about two hours. Can you come at three? We can talk for an hour before I meet my sales team at four."
+        },
+        {
+          "speaker": "B",
+          "text": "I'm afraid an hour is too short. What about tomorrow morning?"
+        },
+        {
+          "speaker": "A",
+          "text": "Nine to eleven, then. I'll wait for you at the office."
+        },
+        {
+          "speaker": "B",
+          "text": "OK. See you then."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "Where will Mr. White be at 11 o'clock?",
+          "choices": [
+            "At the office.",
+            "At the airport.",
+            "At the restaurant."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What will Mr. White probably do at one in the afternoon?",
+          "choices": [
+            "Receive a guest.",
+            "Have a meeting.",
+            "Read a report."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "When will Miss Wilson see Mr. White?",
+          "choices": [
+            "At lunch time.",
+            "Late in the afternoon.",
+            "The next morning."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13–16",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hey, Bill, I hear they're going to send you to Germany for the new project."
+        },
+        {
+          "speaker": "A",
+          "text": "Boy, news travels fast around here. I only got the orders a couple of hours ago — Rachel doesn't even know!"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh no? So what are you waiting for? When do you plan to tell her?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, she's at work at the moment — she doesn't finish until 5. I'll have to wait until tonight now, I suppose."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I was posted there before — back in 2008. It's OK. A bit like England really — at least the weather's similar and the people aren't much different. The only thing I didn't like is the food, especially the sausages. What do you intend to do about the family? Are you going to take them with you?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I'd like to, but I don't know much about the situation at the moment — you know, about schools and all that, but I hope to move the family out there in a couple of months' time. I don't think I want to spend a year and a half out there on my own — I mean, without Rachel and the kids. I mean, I don't see that much of them now as it is."
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, well that's the way it is normally in our company, I suppose."
+        },
+        {
+          "speaker": "A",
+          "text": "Yeah, well, we'll see. Let me pay for the coffee."
+        },
+        {
+          "speaker": "B",
+          "text": "No, no, I'll pay."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "Why is Bill going to Germany?",
+          "choices": [
+            "To work on a project.",
+            "To study German.",
+            "To start a new company."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What did the woman dislike about Germany?",
+          "choices": [
+            "The weather.",
+            "The food.",
+            "The schools."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What does Bill hope to do about his family?",
+          "choices": [
+            "Bring them to Germany.",
+            "Leave them in England.",
+            "Visit them in a few months."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What is the probable relationship between the speakers?",
+          "choices": [
+            "Fellow-travelers.",
+            "Colleagues.",
+            "Classmates."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "17–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Hello, everyone. Welcome to our program. I'm Jenny Jackson. The weather here in Juárez has become unbearable. With no rains for over a year, the city is suffering from unusually hot weather. Some light showers have been forecast since last month, but all of them have been effective in surrounding areas. Summer has not even started yet but temperatures have reached 40 degrees Centigrade in the past three days, and people have been warned not to go out of their homes, not if you walk on foot, at least, between 11 in the morning and 7 in the evening. Little kids and the elderly are the ones who have suffered the most from this extreme heat wave. They must drink water all the time. To help our audience have a better understanding of this extreme weather, we have invited Professor Torres from University of Mexico to our studio this evening."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "When did it rain last time in Juárez?",
+          "choices": [
+            "Three days ago.",
+            "A month ago.",
+            "A year ago."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "What season is it now in Juárez?",
+          "choices": [
+            "Spring.",
+            "Summer.",
+            "Autumn."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "What are the elderly advised to do?",
+          "choices": [
+            "Take a walk in the afternoon.",
+            "Keep their homes cool.",
+            "Drink plenty of water."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "What is the speaker doing?",
+          "choices": [
+            "Hosting a radio program.",
+            "Conducting a seminar.",
+            "Forecasting the weather."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21–24",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 10.0,
+      "passage": "Benjamin West, the father of American painting, showed his talent for art when he was only six years of age. But he did not know about brushes before a visitor told him he needed one. In those days, a brush was made from camel’s hair. There were no camels nearby. Benjamin decided that cat hair would work instead. He cut some fur from the family cat to make a brush.\nThe brush did not last long. Soon Benjamin needed more fur. Before long, the cat began to look ragged (蓬乱). His father said that the cat must be sick. Benjamin was forced to admit what he had been doing.\nThe cat’s lot was about to improve. That year, one of Benjamin’s cousins, Mr. Pennington, came to visit. He was impressed with Benjamin’s drawings. When he went home, he sent Benjamin a box of paint and some brushes. He also sent six engravings (版画) by an artist. These were the first pictures and first real paint and brushes Benjamin had ever seen.\nIn 1747, when Benjamin was nine years old, Mr. Pennington returned for another visit. He was amazed at what Benjamin had done with his gift. He asked Benjamin’s parents if he might take the boy back to Philadelphia for a visit.\nIn the city, Mr. Pennington gave Benjamin materials for creating oil paintings. The boy began a landscape (风景) painting. William Williams, a well-known painter, came to see him work. Williams was impressed with Benjamin and gave him two classic books on painting to take home. The books were long and dull. Benjamin could read only a little, having been a poor student. But he later said, “Those two books were my companions by day, and under my pillow at night.” While it is likely that he understood very little of the books, they were his introduction to classical paintings. The nine-year-old boy decided then that he would be an artist.",
+      "parts": [
+        {
+          "key": "Q21",
+          "number": "21",
+          "stem": "What is the text mainly about?",
+          "score": 2.5,
+          "choices": [
+            "Benjamin’s visit to Philadelphia.",
+            "Williams’ influence on Benjamin.",
+            "The beginning of Benjamin’s life as an artist.",
+            "The friendship between Benjamin and Pennington."
+          ]
+        },
+        {
+          "key": "Q22",
+          "number": "22",
+          "stem": "What does the underlined sentence “The cat’s lot was about to improve.” in paragraph 3 suggest?",
+          "score": 2.5,
+          "choices": [
+            "The cat would be closely watched.",
+            "The cat would get some medical care.",
+            "Benjamin would leave his home shortly.",
+            "Benjamin would have real brushes soon."
+          ]
+        },
+        {
+          "key": "Q23",
+          "number": "23",
+          "stem": "What did Pennington do to help Benjamin develop his talent?",
+          "score": 2.5,
+          "choices": [
+            "He took him to see painting exhibitions.",
+            "He provided him with painting materials.",
+            "He sent him to a school in Philadelphia.",
+            "He taught him how to make engravings."
+          ]
+        },
+        {
+          "key": "Q24",
+          "number": "24",
+          "stem": "Williams’ two books helped Benjamin to ________.",
+          "score": 2.5,
+          "choices": [
+            "master the use of paints",
+            "appreciate landscape paintings",
+            "get to know other painters",
+            "make up his mind to be a painter"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "no": "25–27",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 7.5,
+      "passage": "Getting less sleep has become a bad habit for most American kids. According to a new survey (调查) by the National Sleep Foundation, 51% of kids aged 10 to 18 go to bed at 10 pm or later on school nights, even though they have to get up early. Last year the Foundation reported that nearly 60% of 7- to 12-year-olds said they felt tired during the day, and 15% said they had fallen asleep at school.\nHow much sleep you need depends a lot on your age. Babies need a lot of rest; most of them sleep about 18 hours a day! Adults need about eight hours. For most school-age children, ten hours is ideal (理想的). But the new National Sleep Foundation survey found that 35% of 10- to 12-year-olds get only seven or eight hours. And guess what almost half of the surveyed kids said they do before bedtime? Watch TV.\n“More children are going to bed with TVs on, and there are more opportunities (机会) to stay awake, with more homework, the Internet and the phone,” says Dr. Mary Carskadon, a sleep researcher at Brown University Medical School. She says these activities at bedtime can get kids all excited and make it hard for them to calm down and sleep. Other experts say part of the problem is chemical. Changing levels of body chemicals called hormones not only make teenagers’ bodies develop adult characteristics, but also make it hard for teenagers to fall asleep before 11 pm.\nBecause sleepiness is such a problem for teenagers, some school districts have decided to start high school classes later than they used to. Three years ago, schools in Edina, Minnesota, changed the start time from 7:25 am to 8:30 am. Students, parents and teachers are pleased with the results.",
+      "parts": [
+        {
+          "key": "Q25",
+          "number": "25",
+          "stem": "What is the new National Sleep Foundation survey on?",
+          "score": 2.5,
+          "choices": [
+            "American kids’ sleeping habits.",
+            "Teenagers’ sleep-related diseases.",
+            "Activities to prevent sleeplessness.",
+            "Learning problems and lack of sleep."
+          ]
+        },
+        {
+          "key": "Q26",
+          "number": "26",
+          "stem": "How many hours of sleep do 11-year-olds need every day?",
+          "score": 2.5,
+          "choices": [
+            "7 hours.",
+            "8 hours.",
+            "10 hours.",
+            "18 hours."
+          ]
+        },
+        {
+          "key": "Q27",
+          "number": "27",
+          "stem": "Why do teenagers go to sleep late according to Carskadon?",
+          "score": 2.5,
+          "choices": [
+            "They are affected by certain body chemicals.",
+            "They tend to do things that excite them.",
+            "They follow their parents’ examples.",
+            "They don’t need to go to school early."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "no": "28–30",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 7.5,
+      "passage": "FLORENCE, Italy—Svetlana Cojochru feels hurt. The Moldovan has lived here seven years as a caregiver to Italian kids and the elderly, but in order to stay she’s had to prove her language skills by taking a test which requires her to write a postcard to an imaginary friend and answer a fictional job ad.\nItaly is the latest Western European country trying to control a growing immigrant (移民) population by demanding language skills in exchange for work permits, or in some cases, citizenship.\nSome immigrant advocates worry that as hard financial times make it more difficult for natives to keep jobs, such measures will become more a vehicle for intolerance than integration (融合). Others say it’s only natural that newcomers learn the language of their host nation, seeing it as a condition to ensure they can contribute to society.\nOther European countries laid down a similar requirement for immigrants, and some terms are even tougher. The governments argue that this will help foreigners better join the society and promote understanding across cultures.\nItaly, which has a much weaker tradition of immigration, has witnessed a sharp increase in immigration in recent years. In 1990, immigrants numbered some 1.14 million out of Italy’s then 56.7 million people, or about 2 percent. At the start of this year, foreigners living in Italy amounted to 4.56 million of a total population of 60.6 million, or 7.5 percent, with immigrants’ children accounting for an even larger percentage of births in Italy.\nCojochru, the Moldovan caregiver, hoped obtaining permanent residence (居住权) would help her bring her two children to Italy; they live with her sister in Moldova, where salaries are among the lowest in Europe. She was skeptical that the language requirement would encourage integration.\nItalians always “see me as a foreigner,” an outsider, even though she’s stayed in the country for years and can speak the local language fluently, she said.",
+      "parts": [
+        {
+          "key": "Q28",
+          "number": "28",
+          "stem": "Why does Cojochru have to take a language test?",
+          "score": 2.5,
+          "choices": [
+            "To continue to stay in Italy.",
+            "To teach her children Italian.",
+            "To find a better job in Italy.",
+            "To better mix with the Italians."
+          ]
+        },
+        {
+          "key": "Q29",
+          "number": "29",
+          "stem": "Some people worry that the new language requirement may ________.",
+          "score": 2.5,
+          "choices": [
+            "reduce Italy’s population quickly",
+            "cause conflicts among people",
+            "lead to financial difficulties",
+            "put pressure on schools"
+          ]
+        },
+        {
+          "key": "Q30",
+          "number": "30",
+          "stem": "What do we know about Cojochru?",
+          "score": 2.5,
+          "choices": [
+            "She lives with her sister now in Italy.",
+            "She enjoys learning the Italian language.",
+            "She speaks Italian well enough for her job.",
+            "She wishes to go back to her home country."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "no": "31–35",
+      "section": "七选五",
+      "task": "七选五",
+      "stem": "根据短文内容，从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。\nA. Limit your time.\nB. As you approach people, be polite.\nC. If you don’t own a camera, you can buy one.\nD. For new reporters, this can seem like a challenging task.\nE. To get good and useful results, ask them the same question.\nF. That number of interviews should give you all the answers you need.\nG. With a question like this, you will get more than a “Yes” or “No” reply.",
+      "score": 10,
+      "passage": "How to Do Man-on-the-Street Interviews\nThe man-on-the-street interview is an interview in which a reporter hits the streets with a cameraman to interview people on the spot. [[Q31]] But with these tips, your first man-on-the-street interview experience can be easy.\n- When your boss or professor sends you out to do man-on-the-street interviews for a story, think about the topic and develop a list of about ten general questions relating to it. For example, if your topic is about environmental problems in America, you might ask, “Why do you think environmental protection is important in America?” [[Q32]]\n- Hit the streets with confidence. [[Q33]] Say, “Excuse me, I work for XYZ News, and I was wondering if you could share your opinion about this topic.” This is a quick way to get people to warm up to you.\n- Move on to the next person if someone tells you she is not interested in talking on camera. Don’t get discouraged.\n- [[Q34]] Each interview that you get on the street shouldn’t be longer than ten minutes. As soon as you get the answer you need, move on to the next person. Make sure that as you go from interview to interview, you are getting a variety of answers. If everyone is giving you the same answer, you won’t be able to use it. A safe number of interviews to conduct is about six to ten. [[Q35]]\n- If your news station or school requires interviewees to sign release forms to appear on the air, don’t leave work without them.",
+      "parts": [
+        {
+          "key": "Q31",
+          "number": "31",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q32",
+          "number": "32",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q33",
+          "number": "33",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q34",
+          "number": "34",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q35",
+          "number": "35",
+          "stem": "空位",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "no": "36–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 30.0,
+      "passage": "Alia Baker is a librarian in Iraq. Her library used to be a [[Q36]] place for all who loved books and liked to share knowledge. They [[Q37]] various matters all over the world. When the war was near, Alia was [[Q38]] that the fires of war would destroy the books, which are more [[Q39]] to her than mountains of gold. The books are in every language—new books, ancient books, [[Q40]] a book on the history of Iraq that is seven hundred years old.\nShe had asked the government for [[Q41]] to move the books to a [[Q42]] place, but they refused. So Alia took matters into her own hands. [[Q43]], she brought books home every night, [[Q44]] her car late after work. Her friends came to [[Q45]] her when the war broke out. Anis who owned a restaurant [[Q46]] to hide some books. All through the [[Q47]], Alia, Anis, his brothers and neighbours took the books from the library, [[Q48]] them over the seven-foot wall and [[Q49]] them in the restaurant. The books stayed hidden as the war [[Q50]]. Then nine days later, a fire burned the [[Q51]] to the ground.\nOne day, the bombing stopped and the [[Q52]] left. But the war was not over yet. Alia knew that if the books were to be safe, they must be [[Q53]] again while the city was [[Q54]]. So she hired a truck to bring all the books to the houses of friends in the suburbs (郊区). Now Alia waited for the war to end and [[Q55]] peace and a new library.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "meeting",
+            "working",
+            "personal",
+            "secret"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "raised",
+            "handled",
+            "reported",
+            "discussed"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "worried",
+            "angry",
+            "doubtful",
+            "curious"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "practical",
+            "precious",
+            "reliable",
+            "expensive"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "then",
+            "still",
+            "even",
+            "rather"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "permission",
+            "confirmation",
+            "explanation",
+            "information"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "large",
+            "public",
+            "distant",
+            "safe"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "Fortunately",
+            "Surprisingly",
+            "Seriously",
+            "Secretly"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "starting",
+            "parking",
+            "filling",
+            "testing"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "stop",
+            "help",
+            "warn",
+            "rescue"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "intended",
+            "pretended",
+            "happened",
+            "agreed"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "war",
+            "night",
+            "building",
+            "way"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "put",
+            "opened",
+            "passed",
+            "threw"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "hid",
+            "exchanged",
+            "burnt",
+            "distributed"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "approached",
+            "erupted",
+            "continued",
+            "ended"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "restaurant",
+            "library",
+            "city",
+            "wall"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "neighbours",
+            "soldiers",
+            "friends",
+            "customers"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "sold",
+            "read",
+            "saved",
+            "moved"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "occupied",
+            "bombed",
+            "quiet",
+            "busy"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "dreamed of",
+            "believed in",
+            "cared about",
+            "looked for"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "no": "56–65",
+      "section": "语法填空",
+      "task": "语法填空",
+      "stem": "阅读下面短文，在空白处填入 1 个适当的单词或括号内单词的正确形式。",
+      "score": 15.0,
+      "passage": "Last October, while tending her garden in Mora, Sweden, Lena Pahlsson pulled out a handful of small [[Q56]] and was about to throw them away. But something made her look closer, and she noticed a [[Q57]] object. Yes, there beneath the leafy top of one tiny carrot was her long-lost wedding ring.\nPahlsson screamed [[Q58]] loudly that her daughter came running from the house. “She thought I had hurt [[Q59]],” says Pahlsson.\nSixteen years [[Q60]], Pahlsson had removed the diamond ring [[Q61]] a meal. When she wanted to put the ring back on later, it was gone. She suspected that one of her three daughters—then ten, eight, and six—had picked it up, but the girls said they hadn’t. Pahlsson and her husband [[Q62]] the kitchen, checking every corner, but turned up nothing. “I gave up hope of finding my ring again,” she says. She never replaced it.\nPahlsson and her husband now think the ring probably got [[Q63]] into a pile of kitchen rubbish and was spread over the garden, [[Q64]] it remained until the carrot’s leafy top accidentally sprouted (生长) through it. For Pahlsson, its return was [[Q65]] wonder.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "carrot",
+          "score": 1.5
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "shine",
+          "score": 1.5
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "I",
+          "score": 1.5
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "early",
+          "score": 1.5
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "cook",
+          "score": 1.5
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "search",
+          "score": 1.5
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "sweep",
+          "score": 1.5
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "无提示词",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "no": "第四部分第一节",
+      "section": "应用文写作",
+      "task": "书面表达",
+      "stem": "假定你是李华，计划组织一次郊游，请给你的英国朋友 Chris 写封邮件邀请他参加。内容包括：\n1. 参加者；\n2. 时间、地点；\n3. 活动：登山、野餐等。\n注意：\n1. 词数 80 左右；\n2. 可以适当增加细节，以使行文连贯。",
+      "score": 15,
+      "parts": [
+        {
+          "key": "Write1",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 15
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "no": "第四部分第二节",
+      "section": "读后续写",
+      "task": "读后续写",
+      "stem": "阅读下面短文，根据所给情节进行续写，使之构成一个完整的故事。\n注意：\n1. 所续写短文的词数应为 150 左右；\n2. 应使用 5 个以上短文中标有下划线的关键词语；\n3. 续写部分分为两段，每段的开头语已为你写好；\n4. 续写完成后，请用下划线标出你所使用的关键词语。\n原文画线词语：Mac, friends, bicycle, pedaled, home, wolf, jumped, cars, climb, Paul\nParagraph 1:\nThe car abruptly stopped in front of him. ________\nParagraph 2:\nA few minutes later, the other two cyclists arrived. ________",
+      "score": 25,
+      "passage": "On a bright, warm July afternoon, Mac Hollan, a primary school teacher, was cycling from his home to Alaska with his friends. One of his friends had stopped to make a bicycle repair, but they had encouraged Mac to carry on, and they would catch up with him soon. As Mac pedaled (骑行) along alone, he thought fondly of his wife and two young daughters at home. He hoped to show them this beautiful place someday.\nThen Mac heard quick and loud breathing behind him. “Man, that’s a big dog!” he thought. But when he looked to the side, he saw instantly that it wasn’t a dog at all, but a wolf, quickly catching up with him.\nMac’s heart jumped. He found out his can of bear spray. With one hand on the bars, he fired the spray at the wolf. A bright red cloud enveloped the animal, and to Mac’s relief, it fell back, shaking its head. But a minute later, it was by his side again. Then it attacked the back of Mac’s bike, tearing open his tent bag. He fired at the wolf a second time, and again, it fell back only to quickly restart the chase (追赶).\nMac was pedaling hard now. He waved and yelled at passing cars but was careful not to slow down. He saw a steep uphill climb before him. He knew that once he hit the hill, he’d be easily caught up and the wolf’s teeth would be tearing into his flesh.\nAt this moment, Paul and Becky were driving their car on their way to Alaska. They didn’t think much of it when they saw two cyclists repairing their bike on the side of the road. A bit later, they spotted what they, too, assumed was a dog running alongside a man on a bike. As they got closer, they realized that the dog was a wolf. Mac heard a large vehicle behind him. He pulled in front of it as the wolf was catching up fast, just a dozen yards away now.",
+      "parts": [
+        {
+          "key": "Write2",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

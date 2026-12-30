@@ -1,0 +1,412 @@
+{
+  "year": 2014,
+  "paper": "天津 2014 B",
+  "category": "分场",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "按场次与适用地区对照，见分场及卷型另核表",
+  "items": 15,
+  "listeningStatus": "可读 8 组听力原文",
+  "listeningGroups": 8,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Has Jimmy returned from Berlin yet?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, he came back to London just a few days ago, but he is leaving for Rome next week."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "Where is Jimmy now?",
+          "choices": [
+            "In Rome.",
+            "In Berlin.",
+            "In London."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Would you like to go to the movies with Linda and me on Sunday?"
+        },
+        {
+          "speaker": "B",
+          "text": "I wish I could, but I'm having dinner at my brother's."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What will the woman do on Sunday?",
+          "choices": [
+            "Go to the movies.",
+            "Eat at her brother's.",
+            "Have dinner with Linda."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Come into this room and wait for a while."
+        },
+        {
+          "speaker": "A",
+          "text": "The doctor told me to wait inside and then the nurse told me to wait outside. Now I'm wrong again."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "How does the man feel?",
+          "choices": [
+            "Confused.",
+            "Relaxed.",
+            "Happy."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "How did you like the concert? I found it really moving."
+        },
+        {
+          "speaker": "A",
+          "text": "I love classical music but that conductor did not seem very experienced."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What does the man mean?",
+          "choices": [
+            "He was moved by the concert.",
+            "He didn't like classical music.",
+            "He didn't enjoy the conducting."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "These summer days are getting to be more than I can take. It was even too hot to go to the swimming pool yesterday."
+        },
+        {
+          "speaker": "A",
+          "text": "Hold on, the weather report says there will be some change by the end of the week."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What can we learn from the dialogue?",
+          "choices": [
+            "The weather will cool down soon.",
+            "The pool will be open all week.",
+            "The woman should go swimming."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–8",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Dad, pocket money day, can I have my pocket money?"
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, I forgot about that."
+        },
+        {
+          "speaker": "B",
+          "text": "You always forget."
+        },
+        {
+          "speaker": "A",
+          "text": "I guess I do. How much do I owe you?"
+        },
+        {
+          "speaker": "B",
+          "text": "Just 30 dollars."
+        },
+        {
+          "speaker": "A",
+          "text": "30 dollars? Why do I owe you that much? Just seems like I paid you the other day."
+        },
+        {
+          "speaker": "B",
+          "text": "No, you forget every Saturday and it has been weeks."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I'm not sure if I have that much."
+        },
+        {
+          "speaker": "B",
+          "text": "Go to the bank, you have lots of money there."
+        },
+        {
+          "speaker": "A",
+          "text": "Lots of money, er? So what are you going to do with your pocket money?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, last time, I put some in savings and gave some to the poor people. This time I'm going to buy some books."
+        },
+        {
+          "speaker": "A",
+          "text": "That sounds great, honey. You will have the money."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Why hasn't the father given his daughter pocket money?",
+          "choices": [
+            "He didn't remember to do it.",
+            "The bank is closed.",
+            "It isn't pocket money day yet."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "When does the father usually give his daughter money?",
+          "choices": [
+            "On Fridays.",
+            "On Saturdays.",
+            "On Sundays."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What is the daughter going to do with the money?",
+          "choices": [
+            "Save it.",
+            "Buy books.",
+            "Give it to the poor."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "9–11",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hello, I want to return these four books."
+        },
+        {
+          "speaker": "B",
+          "text": "But two of them were due on Monday. You're late by three days. I'm afraid you'll have to pay the fine."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, yes, I know that. But I was sick and have not been able to come to college these four days. You excuse the delay under special circumstances, don't you?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, we do. But you should talk to the librarian. I'm working here part time."
+        },
+        {
+          "speaker": "A",
+          "text": "OK, I will do it later. Now, can I borrow these two books?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, would you please sign the card?"
+        },
+        {
+          "speaker": "A",
+          "text": "Sure, but I have to point out one page is missing in this book. It's page 231."
+        },
+        {
+          "speaker": "B",
+          "text": "My! Somebody has torn it away. I have to mark page 230 to indicate that page 231 has been torn out."
+        },
+        {
+          "speaker": "A",
+          "text": "Is this necessary?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, otherwise, this may be blamed on you or the next borrower after you."
+        },
+        {
+          "speaker": "A",
+          "text": "Thanks very much."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "How long are the two books late?",
+          "choices": [
+            "Two days.",
+            "Three days.",
+            "Four days."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What is the man's excuse for the delay?",
+          "choices": [
+            "He was ill.",
+            "He has a special card.",
+            "He's got the permission."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What does the mark on the page indicate?",
+          "choices": [
+            "A fine is paid.",
+            "The book is lent.",
+            "A page is missing."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "12–15",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Good morning, everyone! Welcome to the English center of our university. I'd like to introduce the services we offer. We have a variety of language courses. In the first semester, we run an eight-week conversation class for students of non-English-speaking background. We wish to improve their spoken English. The course is on Tuesdays between 12:30 and 1:30. Please register with the secretary before this Friday. For those interested in developing their writing skills, we have a six-week course which runs for 2 hours between 4 and 6 on Wednesday afternoons beginning in week one. It focuses on the skills needed for the writing tasks in the departments of economics and social sciences. You must be a student in either of these departments to sign up for it. Toward the end of this semester, you might like to sign up for our examination skills class. The course runs for 5 weeks, 2 hours a week. It is not necessary to register before the course starts. Just turn up for the first class."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "For which course should students register with the secretary?",
+          "choices": [
+            "The writing course.",
+            "The conversation course.",
+            "The examination skills course."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "Who can take the writing course?",
+          "choices": [
+            "Students in the conversation course.",
+            "Non-English speaking students.",
+            "Students of social sciences."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "How long is the examination skills course?",
+          "choices": [
+            "5 weeks.",
+            "6 weeks.",
+            "8 weeks."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What is the speech mainly about?",
+          "choices": [
+            "Introduction to economics.",
+            "Changes in some courses.",
+            "Services of the English Center."
+          ],
+          "score": 1.5
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

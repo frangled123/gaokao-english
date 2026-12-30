@@ -1,0 +1,1113 @@
+{
+  "year": 2011,
+  "paper": "陕西卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "高考英语真题数据库、斐然英语地方合编稿",
+  "items": 77,
+  "listeningStatus": "不要求随卷听力",
+  "listeningGroups": 0,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "语音知识",
+      "task": "语音",
+      "stem": "从 A、B、C、D 四个选项中，找出画线部分与所给单词的画线部分读音相同的选项。方括号内为原题画线部分。",
+      "score": 1,
+      "passage": "[a]gain",
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "请选择。",
+          "score": 1,
+          "choices": [
+            "cabb[a]ge",
+            "n[a]rrow",
+            "f[a]mous",
+            "tr[a]dition"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "语音知识",
+      "task": "语音",
+      "stem": "从 A、B、C、D 四个选项中，找出画线部分与所给单词的画线部分读音相同的选项。方括号内为原题画线部分。",
+      "score": 1,
+      "passage": "cu[s]tom",
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "请选择。",
+          "score": 1,
+          "choices": [
+            "mea[s]ure",
+            "upstair[s]",
+            "re[s]pect",
+            "[s]ugar"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "语音知识",
+      "task": "语音",
+      "stem": "从 A、B、C、D 四个选项中，找出画线部分与所给单词的画线部分读音相同的选项。方括号内为原题画线部分。",
+      "score": 1,
+      "passage": "tw[i]ce",
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "请选择。",
+          "score": 1,
+          "choices": [
+            "mach[i]ne",
+            "inv[i]te",
+            "terr[i]ble",
+            "b[i]tter"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "语音知识",
+      "task": "语音",
+      "stem": "从 A、B、C、D 四个选项中，找出画线部分与所给单词的画线部分读音相同的选项。方括号内为原题画线部分。",
+      "score": 1,
+      "passage": "d[ou]bt",
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "请选择。",
+          "score": 1,
+          "choices": [
+            "am[ou]nt",
+            "tr[ou]ble",
+            "sh[ou]lder",
+            "gr[ou]p"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "语音知识",
+      "task": "语音",
+      "stem": "从 A、B、C、D 四个选项中，找出画线部分与所给单词的画线部分读音相同的选项。方括号内为原题画线部分。",
+      "score": 1,
+      "passage": "nor[th]",
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "请选择。",
+          "score": 1,
+          "choices": [
+            "[th]under",
+            "wor[th]y",
+            "nei[th]er",
+            "clo[th]es"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–10",
+      "section": "补全对话",
+      "task": "七选五",
+      "stem": "根据对话内容，从对话后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。\nA. Never mind.\nB. Don’t mention it.\nC. Any other suggestions?\nD. Will you come next time?\nE. It depends on the weather.\nF. Anything I can do for you ？\nG. What are you up to this weekend?",
+      "score": 5,
+      "passage": "Tom: Hi, Cathy. [[Q06]]\nCathy: I have to finish my project on the history of the Internet. What about you?\nTom: [[Q07]] If it’s fine, we’ll go camping. Would you like to join us?\nCathy: I’d like to, but the deadline for my project is next Monday.\nTom: What a pity! [[Q08]]\nCathy: Yes, please. Can you suggest any good reference books?\nTom: You may want to read Origins of the Internet and The Digital Future.\nCathy: I’m reading the two books. [[Q09]]\nTom: Go to the Science Museum website, and you’ll find lots of up-to-date information.\nCathy: Good idea. Thanks for your help.\nTom: [[Q10]]",
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "空位",
+          "score": 1
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "空位",
+          "score": 1
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "空位",
+          "score": 1
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "空位",
+          "score": 1
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "空位",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "11",
+      "section": "语法和词汇知识",
+      "task": "综合运用",
+      "stem": "I walked up to the top of the hill with my friends, ________ we enjoyed a splendid view of the lake.",
+      "score": 1,
+      "choices": [
+        "which",
+        "where",
+        "who",
+        "that"
+      ]
+    },
+    {
+      "order": 8,
+      "no": "12",
+      "section": "语法和词汇知识",
+      "task": "综合运用",
+      "stem": "His first novel ________ good reviews since it came out last month.",
+      "score": 1,
+      "choices": [
+        "receives",
+        "is receiving",
+        "will receive",
+        "has received"
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13",
+      "section": "语法和词汇知识",
+      "task": "综合运用",
+      "stem": "As is known to all, ________ People’s Republic of China is ________ biggest developing country in the world.",
+      "score": 1,
+      "choices": [
+        "the;不填",
+        "不填; the",
+        "the; the",
+        "不填;不填"
+      ]
+    },
+    {
+      "order": 10,
+      "no": "14",
+      "section": "语法和词汇知识",
+      "task": "综合运用",
+      "stem": "Claire had her luggage ________ an hour before her plane left.",
+      "score": 1,
+      "choices": [
+        "check",
+        "checking",
+        "to check",
+        "checked"
+      ]
+    },
+    {
+      "order": 11,
+      "no": "15",
+      "section": "语法和词汇知识",
+      "task": "综合运用",
+      "stem": "I’d like to start my own business — that’s ________ I’d do if I had the money.",
+      "score": 1,
+      "choices": [
+        "why",
+        "when",
+        "which",
+        "what"
+      ]
+    },
+    {
+      "order": 12,
+      "no": "16",
+      "section": "语法和词汇知识",
+      "task": "综合运用",
+      "stem": "— Would you get me a bar of chocolate from the kitchen, dear?\n— ________ one?",
+      "score": 1,
+      "choices": [
+        "Other",
+        "Every",
+        "Another",
+        "More"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "17",
+      "section": "语法和词汇知识",
+      "task": "综合运用",
+      "stem": "The new stadium being built for the next Asian Games will be ________ the present one.",
+      "score": 1,
+      "choices": [
+        "as three times big as",
+        "three times as big as",
+        "as big as three times",
+        "as big three times as"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "18",
+      "section": "语法和词汇知识",
+      "task": "综合运用",
+      "stem": "— Jack, you seem in high spirits.\n— ________ We won the match 4-0.",
+      "score": 1,
+      "choices": [
+        "Guess what?",
+        "So what?",
+        "No wonder.",
+        "No doubt."
+      ]
+    },
+    {
+      "order": 15,
+      "no": "19",
+      "section": "语法和词汇知识",
+      "task": "综合运用",
+      "stem": "________ all of them are strong candidates, only one will be chosen for the post.",
+      "score": 1,
+      "choices": [
+        "Since",
+        "While",
+        "If",
+        "As"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "20",
+      "section": "语法和词汇知识",
+      "task": "综合运用",
+      "stem": "More highways have been built in China, ________ it much easier for people to travel from one place to another.",
+      "score": 1,
+      "choices": [
+        "making",
+        "made",
+        "to make",
+        "having made"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "21",
+      "section": "语法和词汇知识",
+      "task": "综合运用",
+      "stem": "— We can give you a ride into town.\n— ________ Thank you.",
+      "score": 1,
+      "choices": [
+        "Yes, why not?",
+        "Oh, it would be my pleasure.",
+        "Yes, please.",
+        "Oh, that would be great."
+      ]
+    },
+    {
+      "order": 18,
+      "no": "22",
+      "section": "语法和词汇知识",
+      "task": "综合运用",
+      "stem": "I ________ through that bitter period without your generous help.",
+      "score": 1,
+      "choices": [
+        "couldn’t have gone",
+        "didn’t go",
+        "wouldn’t go",
+        "hadn’t gone"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "23",
+      "section": "语法和词汇知识",
+      "task": "综合运用",
+      "stem": "It is not how much we do but how much love we put into what we do ________ benefits our work most.",
+      "score": 1,
+      "choices": [
+        "who",
+        "which",
+        "that",
+        "what"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "24",
+      "section": "语法和词汇知识",
+      "task": "综合运用",
+      "stem": "— Will you read me a story, Mummy?\n— OK. You ________ have one if you go to bed as soon as possible.",
+      "score": 1,
+      "choices": [
+        "might",
+        "must",
+        "could",
+        "shall"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "25",
+      "section": "语法和词汇知识",
+      "task": "综合运用",
+      "stem": "Some insects ________ the colour of their surroundings to protect themselves.",
+      "score": 1,
+      "choices": [
+        "take in",
+        "take off",
+        "take on",
+        "take out"
+      ]
+    },
+    {
+      "order": 22,
+      "no": "26–45",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 30.0,
+      "passage": "In a land far away, once upon a time there was great poverty (贫困), and only the rich could manage without great [[Q26]]. Three of those rich men and their servants were [[Q27]] together on a road when they came to a very [[Q28]] village.\nThe first could not stand seeing the poverty, [[Q29]] he took all the gold and jewels from his waggons (四轮载重马车) and shared [[Q30]] out among the villagers. He wished them all the best of luck, and he left.\nThe second rich man, seeing the [[Q31]] situation, stopped for a short time and gave [[Q32]] all his food and drink, since he [[Q33]] see that money would be of little [[Q34]] to them. He made sure that they each [[Q35]] their fair share and would have enough food to [[Q36]] for some time. Then, he left.\nThe third rich man, on seeing such poverty, [[Q37]] and went straight through the [[Q38]] without stopping. The two other rich men saw this from a distance and commented with each other [[Q39]] the third rich man lacked sympathy. It was [[Q40]] that they themselves had been there to offer help.\nHowever, three days later, they [[Q41]] the third rich man, who was coming in the opposite direction. He was [[Q42]] travelling quickly, but his waggons, [[Q43]] the gold and valuables they had been [[Q44]], were now full of farming tools and bags of [[Q45]]. He was rushing back to help them out of poverty.",
+      "parts": [
+        {
+          "key": "Q26",
+          "number": "26",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "loss",
+            "expectations",
+            "success",
+            "problems"
+          ]
+        },
+        {
+          "key": "Q27",
+          "number": "27",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "standing",
+            "travelling",
+            "gathering",
+            "running"
+          ]
+        },
+        {
+          "key": "Q28",
+          "number": "28",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "faraway",
+            "poor",
+            "different",
+            "ancient"
+          ]
+        },
+        {
+          "key": "Q29",
+          "number": "29",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "unless",
+            "because",
+            "so",
+            "if"
+          ]
+        },
+        {
+          "key": "Q30",
+          "number": "30",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "them",
+            "anything",
+            "nothing",
+            "those"
+          ]
+        },
+        {
+          "key": "Q31",
+          "number": "31",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "curious",
+            "worrying",
+            "dangerous",
+            "puzzling"
+          ]
+        },
+        {
+          "key": "Q32",
+          "number": "32",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "the villagers",
+            "his servants",
+            "the others",
+            "the rest"
+          ]
+        },
+        {
+          "key": "Q33",
+          "number": "33",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "could",
+            "might",
+            "should",
+            "must"
+          ]
+        },
+        {
+          "key": "Q34",
+          "number": "34",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "interest",
+            "concern",
+            "use",
+            "attraction"
+          ]
+        },
+        {
+          "key": "Q35",
+          "number": "35",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "returned",
+            "gained",
+            "offered",
+            "received"
+          ]
+        },
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "remain",
+            "last",
+            "supply",
+            "share"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "turned back",
+            "set out",
+            "showed off",
+            "speeded up"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "village",
+            "land",
+            "field",
+            "road"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "whether",
+            "how",
+            "where",
+            "when"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "good",
+            "certain",
+            "true",
+            "strange"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "welcomed",
+            "met",
+            "accepted",
+            "persuaded"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "still",
+            "already",
+            "always",
+            "indeed"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "except for",
+            "instead of",
+            "apart from",
+            "along with"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "loading",
+            "treasuring",
+            "carrying",
+            "earning"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "food",
+            "jewels",
+            "money",
+            "seeds"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 23,
+      "no": "46–48",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。\n{{table}}",
+      "table": [
+        [
+          "{{media:001}}"
+        ]
+      ],
+      "score": 6,
+      "passage": "PALACE THEATRE & OPERA HOUSE\nMANCHESTER\nHOW TO BOOK\nBy phone:\nCall Ticketmaster 24 hr Booking Line on 0844 847 2484\nOnline:\nwww.PalaceandOperaHouse.org.uk or www.ticketmaster.co.uk\nIn Person:\nThe Palace Theatre Ticket Centre, Oxford Street, Manchester, M1 6FT\n(Mon-Sat 10am-8pm)\nBy Post:\nStating the performance and choice of seats, enclosing (附寄) a cheque, postal order, or your credit card details to The Palace Theatre Ticket Centre, Oxford Street, Manchester, M1 6FT. Please enclose a stamped addressed envelope.\nLive Nation LIVE CARD\nSave pounds on tickets NOW!\nJoin Live Nation’s Card for just £30 a year and enjoy a whole range of discounts and benefits. You’ll save money from the first time you use your Live Card—not just on tickets, but on programmes and reduced booking fees. Live Card members often join the audience on opening nights or enjoy generous discounts throughout the run of a show.\nCall 0844 499 6699 to join Live Card today.\nLive Nation GROUPS 10+\nGet it Together!\nBy getting together as a group of 10 or more you can save money on tickets for your favourite shows.\nGroup bookers benefit from a direct free telephone booking line, and don’t pay booking fees. Invitations to parties and book-now-pay-later programmes are all part of our great service to group bookers. Join the hundreds of people already taking advantage of our group booking.\nCall 0800 587 5007 to talk to one of our group booking assistants about your group visit to the Palace Theatre or Opera House.\nFor further information please call 0161 245 6609.",
+      "parts": [
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "If you want to join Live Card to save money on tickets, you can call ________.",
+          "score": 2,
+          "choices": [
+            "0844 847 2484",
+            "0800 587 5007",
+            "0844 499 6699",
+            "0161 245 6609"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "How can you pay for a ticket when you book by post?",
+          "score": 2,
+          "choices": [
+            "By visiting the website of a post office.",
+            "By going to your local bank in person.",
+            "By enclosing your Live Card in an envelope.",
+            "By providing your credit card information."
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "What benefit can group bookers enjoy according to the text?",
+          "score": 2,
+          "choices": [
+            "Delayed payment for tickets.",
+            "Invitations to opening nights.",
+            "Reduced booking fees by phone.",
+            "Generous discounts on tickets."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "no": "49–52",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Most people know that Marie Curie was the first woman to win the Nobel Prize, and the first person to win it twice. However, few people know that she was also the mother of a Nobel Prize winner.\nBorn in September, 1897, Irene Curie was the first of the Curies’ two daughters. Along with nine other children whose parents were also famous scholars, Irene studied in their own school, and her mother was one of the teachers. She finished her high school education at the College of Sévigné in Paris.\nIrene entered the University of Paris in 1914 to prepare for a degree in mathematics and physics. When World War I began, Irene went to help her mother, who was using X-ray facilities (设备) to help save the lives of wounded soldiers. Irene continued the work by developing X-ray facilities in military hospitals in France and Belgium. Her services were recognised in the form of a Military Medal by the French government.\nIn 1918, Irene became her mother’s assistant at the Curie Institute. In December 1924, Frederic Joliot joined the Institute, and Irene taught him the techniques required for his work. They soon fell in love and were married in 1926. Their daughter Helene was born in 1927 and their son Pierre five years later.\nLike her mother, Irene combined family and career. Like her mother, Irene was awarded a Nobel Prize, along with her husband, in 1935. Unfortunately, also like her mother, she developed leukemia because of her work with radioactivity (辐射能). Irene Joliot-Curie died from leukemia on March 17, 1956.",
+      "parts": [
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "Why was Irene Curie awarded a Military Medal?",
+          "score": 2,
+          "choices": [
+            "Because she received a degree in mathematics.",
+            "Because she contributed to saving the wounded.",
+            "Because she won the Nobel Prize with Frederic.",
+            "Because she worked as a helper to her mother."
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "Where did Irene Curie meet her husband Frederic Joliot?",
+          "score": 2,
+          "choices": [
+            "At the Curie Institute.",
+            "At the University of Paris.",
+            "At a military hospital.",
+            "At the College of Sévigné."
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "When was the second child of Irene Curie and Frederic Joliot born?",
+          "score": 2,
+          "choices": [
+            "In 1932.",
+            "In 1927.",
+            "In 1897.",
+            "In 1926."
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "In which of the following aspects was Irene Curie different from her mother?",
+          "score": 2,
+          "choices": [
+            "Irene worked with radioactivity.",
+            "Irene combined family and career.",
+            "Irene won the Nobel Prize once.",
+            "Irene died from leukemia."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 25,
+      "no": "53–56",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "In early autumn I applied for admission to college. I wanted to go nowhere but to Cornell University, but my mother fought strongly against it. When she saw me studying a photograph of my father on the sports ground of Cornell, she tore it up.\n“You can’t say it’s not a great university, just because Papa went there.”\n“That’s not it at all. And it is a top university.” She was still holding the pieces in her hand. “But we can’t afford to send you to college.”\n“I wouldn’t dream of asking you for money. Do you want me to get a job to help support you and Papa? Things aren’t that bad, are they?”\n“No,” she said. “I don’t expect you to help support us.”\nFather borrowed money from his rich cousins to start a small jewellery shop. His chief customers were his old college friends. To get new customers, my mother had to help. She picked up a long-forgotten membership in the local league of women, so that she could get to know more people. Whether those people would turn into customers was another question. I knew that my parents had to wait for quite a long time before their small investment (投资) could show returns. What’s more, they had not wanted enough to be rich and successful; otherwise they could not possibly have managed their lives so badly.\nI was torn between the desire to help them and change their lives, and the determination not to repeat their mistakes. I had a strong belief in my power to get what I wanted. After months of hard study I won a full college scholarship (奖学金). My father could hardly contain his pride in me, and my mother eventually gave in before my success.",
+      "parts": [
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "The author was not allowed to go to Cornell University mainly because ________.",
+          "score": 2,
+          "choices": [
+            "his father graduated from the university",
+            "his mother did not think it a great university",
+            "his parents needed him to help support the family",
+            "his parents did not have enough money for him"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "The father started his small shop with the money from ________.",
+          "score": 2,
+          "choices": [
+            "a local league",
+            "his university",
+            "his relatives",
+            "his college friends"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "Why did the mother renew her membership in the league?",
+          "score": 2,
+          "choices": [
+            "To help with her husband’s business.",
+            "To raise money for her son.",
+            "To meet her long-forgotten friends.",
+            "To better manage her life."
+          ]
+        },
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "According to the text, what was the author determined to do in that autumn?",
+          "score": 2,
+          "choices": [
+            "To get a well-paid job for himself.",
+            "To improve relations with his mother.",
+            "To go to his dream university.",
+            "To carry on with his father’s business."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "no": "57–60",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Ever since they were first put on the market in the early 1990s, genetically modified (GM, 转基因) foods have been increasingly developed and marketed in many countries in the world, mainly on the basis of their promise to end the worldwide food crisis. But can GM technology solve world hunger problems? Even if it would, is it the best solution?\nDespite what it promises, GM technology actually has not increased the production potential (潜力) of any crop. In fact, studies show that the most widely grown GM crop, GM soybeans, has suffered reduced productivity. For instance, a report that analysed nearly two decades of research on major GM food crops shows that GM engineering has failed to significantly increase US crop production.\nSomething else, however, has been on the rise. While GM seeds are expensive, GM companies tell farmers that they will make good profits by saving money on pesticides (杀虫剂). On the contrary, US government data show that GM crops in the US have produced an overall increase in pesticide use compared to traditional crops. “The promise was that you could use less chemicals and boost production. But neither is true,” said Bill Christison, President of the US National Family Farm Coalition.\nAt the same time, the authors of the book World Hunger: Twelve Myths argue that there actually is more than enough food in the world and that the hunger crisis is not caused by production, but by problems in food distribution and politics. These indeed deserve our efforts and money. Meanwhile, the rise in food prices results from the increased use of crops for fuel rather than food, according to a 2008 World Bank report.\nAs a matter of fact, scientists see better ways to feed the world. Another World Bank report concluded that GM crops have little to offer to the challenges of worldwide poverty and hunger, because better ways out are available, among which “green” farming is supposed to be the first choice.",
+      "parts": [
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "The author develops the second paragraph mainly ________.",
+          "score": 2,
+          "choices": [
+            "by classification",
+            "by comparison",
+            "by example",
+            "by process"
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "What does the underlined word “boost” in the third paragraph probably mean?",
+          "score": 2,
+          "choices": [
+            "Control.",
+            "Evaluate.",
+            "Obtain.",
+            "Increase."
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "GM companies promise farmers that they will benefit from ________.",
+          "score": 2,
+          "choices": [
+            "practising “green” farming",
+            "use of less chemicals",
+            "fair distribution of their crops",
+            "using more crops for fuel"
+          ]
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "Which of the following best describes the attitude of the author towards GM technology?",
+          "score": 2,
+          "choices": [
+            "Optimistic.",
+            "Defensive.",
+            "Disapproving.",
+            "Casual."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "61–65",
+      "section": "段落主题匹配",
+      "task": "匹配",
+      "stem": "根据短文内容，从 A—F 选项中选出能概括每段主题的最佳选项。选项中有一项为多余项。\nA.A sense of humour is not an inborn ability.\nB.A sense of humour can be developed in our life.\nC.A sense of humour helps us from several aspects.\nD.A sense of humour means more than telling jokes.\nE.A sense of humour can be expressed in many ways.\nF.A sense of humour helps people to better enjoy life.",
+      "score": 10,
+      "passage": "(a) ________\nAs awareness of the benefits of humour increases, most of us want to get all the laughs we can. It seems that almost every day there is another new discovery about the power of humour to help us physically, mentally, emotionally, and spiritually. Every system of the body responds to laughter in some important or positive way.\n(b) ________\nMany people mistakenly believe that we are born with a sense of humour. They think that when it comes to a sense of humour, “either you’ve got it or you don’t.” This is false! What is true, however, is that the ability to laugh and smile is actually something we are born with. For example, we laugh when we are tickled under the arm, even without thinking about how to react.\n(c) ________\nThe parts of the brain and central nervous system that control laughing and smiling are mature at birth in human infants, but that is not the same thing as having a sense of humour. (After all, when a baby laughs in his small bed we don’t rush over and say, “That kid has a great sense of humour!”) Your sense of humour is something you can develop over a lifetime. Don’t be nervous before others and try to laugh at yourself—then you will make them laugh too.\n(d) ________\nHumour includes a lot more than laughing and joke telling. Many people worry needlessly that they do not have a good sense of humour because they are not good joke tellers. More than jokes, a sense of humour requires being willing and able to see the funny side of life’s situations as they happen. In fact, one of the best definitions (定义) of a sense of humour is “the ability to see the nonserious element in a situation.”\n(e) ________\nThere may be a thousand different ways to express your sense of humour, but joke telling is only one of those ways. As more is discovered about how humour benefits our life, more people will be able to see and enjoy the humour when they are in a difficult situation. Life depends on air, food and water, but it is made easier to live with a good sense of humour.",
+      "parts": [
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "第 (a) 段的标题",
+          "score": 2
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "第 (b) 段的标题",
+          "score": 2
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "第 (c) 段的标题",
+          "score": 2
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "第 (d) 段的标题",
+          "score": 2
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "第 (e) 段的标题",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "66",
+      "section": "单词拼写",
+      "task": "词汇运用",
+      "stem": "根据下列句子及所给汉语注释，在空缺处写出各单词的正确形式。每空只写一词。",
+      "score": 1,
+      "passage": "The smell of ________（新鲜的） bread and frying eggs filled the kitchen.",
+      "parts": [
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "请按要求填写单词。",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "67",
+      "section": "单词拼写",
+      "task": "词汇运用",
+      "stem": "根据下列句子及所给汉语注释，在空缺处写出各单词的正确形式。每空只写一词。",
+      "score": 1,
+      "passage": "He has devoted his whole life to world ________（和平）.",
+      "parts": [
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "请按要求填写单词。",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "68",
+      "section": "单词拼写",
+      "task": "词汇运用",
+      "stem": "根据下列句子及所给汉语注释，在空缺处写出各单词的正确形式。每空只写一词。",
+      "score": 1,
+      "passage": "Alexander Graham Bell became famous overnight by ________（发明） the telephone.",
+      "parts": [
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "请按要求填写单词。",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "69",
+      "section": "单词拼写",
+      "task": "词汇运用",
+      "stem": "根据下列句子及所给汉语注释，在空缺处写出各单词的正确形式。每空只写一词。",
+      "score": 1,
+      "passage": "Several companies have announced their intention to ________（竞争） for the construction project.",
+      "parts": [
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "请按要求填写单词。",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "70",
+      "section": "单词拼写",
+      "task": "词汇运用",
+      "stem": "根据下列句子及所给汉语注释，在空缺处写出各单词的正确形式。每空只写一词。",
+      "score": 1,
+      "passage": "Both my parents were born in ________（十月）, but five years apart.",
+      "parts": [
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "请按要求填写单词。",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "71",
+      "section": "单词拼写",
+      "task": "词汇运用",
+      "stem": "根据下列句子及所给汉语注释，在空缺处写出各单词的正确形式。每空只写一词。",
+      "score": 1,
+      "passage": "The symptoms of flu may be unpleasant, but they ________（消失） within a few days.",
+      "parts": [
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "请按要求填写单词。",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 34,
+      "no": "72",
+      "section": "单词拼写",
+      "task": "词汇运用",
+      "stem": "根据下列句子及所给汉语注释，在空缺处写出各单词的正确形式。每空只写一词。",
+      "score": 1,
+      "passage": "Christophe Pires was born and brought up in France, but he speaks English ________（流利地）.",
+      "parts": [
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "请按要求填写单词。",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 35,
+      "no": "73",
+      "section": "单词拼写",
+      "task": "词汇运用",
+      "stem": "根据下列句子及所给汉语注释，在空缺处写出各单词的正确形式。每空只写一词。",
+      "score": 1,
+      "passage": "Among the many ________（业余爱好） of his are reading, music and tennis.",
+      "parts": [
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "请按要求填写单词。",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 36,
+      "no": "74",
+      "section": "单词拼写",
+      "task": "词汇运用",
+      "stem": "根据下列句子及所给汉语注释，在空缺处写出各单词的正确形式。每空只写一词。",
+      "score": 1,
+      "passage": "Sue Wood was only nine when her first short story was ________（出版）.",
+      "parts": [
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "请按要求填写单词。",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 37,
+      "no": "75",
+      "section": "单词拼写",
+      "task": "词汇运用",
+      "stem": "根据下列句子及所给汉语注释，在空缺处写出各单词的正确形式。每空只写一词。",
+      "score": 1,
+      "passage": "I have an ________（道歉） to make to you — I’m afraid I opened your letter by mistake.",
+      "parts": [
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "请按要求填写单词。",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 38,
+      "no": "第三部分第二节",
+      "section": "短文改错",
+      "task": "综合运用",
+      "stem": "假定英语课上老师要求同桌之间交换修改作文，请你修改你同桌写的以下作文。文中共有 10 处语言错误，每句中最多有两处。每处错误仅涉及一个单词的增加、删除或修改。\n增加：在缺词处加一个漏字符号（^），并在其下面写出该加的词。\n删除：把多余的词用斜线（＼）划掉。\n修改：在错的词下画一横线，并在该词下面写出修改后的词。\n注意：\n1. 每处错误及其修改均仅限一词；\n2. 只允许修改 10 处，多者（从第 11 处起）不计分。",
+      "score": 15,
+      "passage": "Last Sunday morning, when I was having a walk in the park near my home, I came across a crew make a new film with one of my favourite actor. I didn’t have my camera with me at that time, but I rushed back home to get. Unfortunately, by the time I got back, they have finished the scene and the actor couldn’t be seen everywhere. I was really disappointing and about to leave when he walked out a building. He was right there in the front of me! I couldn’t believe my luck—not only did I had my photo taken with him, but he signed his name on my shirt!",
+      "parts": [
+        {
+          "key": "Edit",
+          "number": "1",
+          "stem": "按要求修改原文中的十处错误。",
+          "score": 15
+        }
+      ]
+    },
+    {
+      "order": 39,
+      "no": "第三部分第三节",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "假定你是中学生李华。在一位名叫 TigerMom 的学生家长的博客上，你看到如下内容。请你根据博客内容、写作要点和要求，给这位家长回复。\nI’m the mother of a fourteen-year-old. I have a rule for my daughter: be among the top 5 students or get punished in one way or another. She has been doing very well in school, but some friends of mine keep telling me that I put too much pressure on her. Am I wrong?\n写作要点：\n1. 表明自己的看法；\n2. 陈述自己的理由（可举例说明）；\n3. 提出至少两条建议。\n要求：\n1. 短文须写在答题卡的指定区域。\n2. 短文词数不少于 100（不含已写好的部分）；\n3. 内容充实，结构完整，语意连贯；\n4. 书写须清晰、工整。\nHi, TigerMom,\nWhat puzzles you is actually a puzzle for many parents in China. My idea is ________",
+      "score": 30,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 30
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "001": {
+      "web": "figures/001.svg",
+      "print": "figures/001.pdf"
+    }
+  },
+  "figureHashes": {
+    "figures/001.svg": "1585cb63aaab3a37ecd00bc279b186dc07c0892003abfe6d7541e349b2573381",
+    "figures/001.pdf": "d244ec319fa478c10a8b75822673d4057d4dcbae2fd34e49fedca0bcd2e5fee8"
+  }
+}

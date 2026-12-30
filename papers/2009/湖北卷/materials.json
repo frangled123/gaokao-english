@@ -1,0 +1,1487 @@
+{
+  "year": 2009,
+  "paper": "湖北卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "新浪教育同期分题图和参考页",
+  "items": 81,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Shall we go for a walk, Julie?"
+        },
+        {
+          "speaker": "B",
+          "text": "Is it warm outside?"
+        },
+        {
+          "speaker": "A",
+          "text": "No, you need a coat."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I think I'll stay at home, then."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What will the woman do?",
+          "choices": [
+            "Stay indoors.",
+            "Have a walk.",
+            "Get a coat."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I'd like a coffee. What about you?"
+        },
+        {
+          "speaker": "B",
+          "text": "Mm...me, too. And the kids will drink Coke. But just ask for one bottle. They never finish a bottle each."
+        },
+        {
+          "speaker": "A",
+          "text": "Orange juice is much better for them."
+        },
+        {
+          "speaker": "B",
+          "text": "I know, but they always refuse to drink it."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What will the speakers order?",
+          "choices": [
+            "Coke and orange juice.",
+            "Orange juice and coffee.",
+            "Coffee and Coke."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Have you heard there's been a big fire in the old paper factory?"
+        },
+        {
+          "speaker": "A",
+          "text": "Are you sure? There is nothing in the newspaper about it."
+        },
+        {
+          "speaker": "B",
+          "text": "I was there last night. Go and watch TV. There might be something about it."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "How did the woman know about the fire?",
+          "choices": [
+            "She read about it.",
+            "She witnessed it.",
+            "She saw it on TV."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I can't believe this traffic."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, it's rush hour."
+        },
+        {
+          "speaker": "A",
+          "text": "We'll never make it on time unless the match is delayed."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, we will. Don't worry about it."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What is the man worried about?",
+          "choices": [
+            "The match may be delayed.",
+            "Their car may go out of control.",
+            "They may arrive late for the game."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Alan, you're back. How was your vacation?"
+        },
+        {
+          "speaker": "A",
+          "text": "Just don't ask. I wish I had never had it."
+        },
+        {
+          "speaker": "B",
+          "text": "What went wrong?"
+        },
+        {
+          "speaker": "A",
+          "text": "What didn't go wrong? That would be a better question."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What does the man mean?",
+          "choices": [
+            "He had a terrible vacation.",
+            "He remained at home all the time.",
+            "The woman asked a silly question."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hi, Cathy. It's Jason."
+        },
+        {
+          "speaker": "B",
+          "text": "Hi, Jason. I haven't heard from you in a while."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I've been busy. I've started my own company."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, what kind of business is it?"
+        },
+        {
+          "speaker": "A",
+          "text": "Just a small on-line store. I'm hiring staff and want you to come to work for me."
+        },
+        {
+          "speaker": "B",
+          "text": "Actually I just got started working at the old company again."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, I didn't realize you were going back. Well, can you recommend someone else?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "What does the man ask the woman to do?",
+          "choices": [
+            "To work for her former employer.",
+            "To recommend a customer.",
+            "To join his company."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What is the woman doing?",
+          "choices": [
+            "Working for a company.",
+            "Running a business.",
+            "Hunting for a job."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Helen, I heard that you wanted to be a gym teacher, didn't you?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I did think about it. But it was going to be too expensive."
+        },
+        {
+          "speaker": "A",
+          "text": "You mean the training?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, you need to pay for the use of all the equipment, you know."
+        },
+        {
+          "speaker": "A",
+          "text": "So you went to a nursing college."
+        },
+        {
+          "speaker": "B",
+          "text": "I did. And I have no regrets."
+        },
+        {
+          "speaker": "A",
+          "text": "Really? You enjoyed it?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, very much."
+        },
+        {
+          "speaker": "A",
+          "text": "Didn't you feel sad that you couldn't become a teacher?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, in a way. But as time went on, I really began to like my job."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "Why did the woman give up her dream to be a gym teacher?",
+          "choices": [
+            "She didn't have the equipment.",
+            "She couldn't afford the expense.",
+            "She found the training too hard."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "How does the woman feel about her job?",
+          "choices": [
+            "Satisfied.",
+            "Regretful.",
+            "Disappointed."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–12",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hi, Susan. Are you interested in buying some used books for school? You can really save some money that way."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, what do you have?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, let's see. I have a science book, called “Today's World”. And I'm selling it for 30 dollars."
+        },
+        {
+          "speaker": "B",
+          "text": "30? That's too expensive for a broken book like that."
+        },
+        {
+          "speaker": "A",
+          "text": "Maybe so, but I bought it for 60, and I wrote a lot of notes in the book. That should help you with the class if you could read my writing."
+        },
+        {
+          "speaker": "B",
+          "text": "What else are you selling?"
+        },
+        {
+          "speaker": "A",
+          "text": "OK. I have an English writing textbook, for 14 dollars, a math book, for 23 and a novel, for only 7."
+        },
+        {
+          "speaker": "B",
+          "text": "Um."
+        },
+        {
+          "speaker": "A",
+          "text": "It's up to you. You know, these things go fast."
+        },
+        {
+          "speaker": "B",
+          "text": "OK. I'll take the writing book and the novel. I need both of those for sure."
+        },
+        {
+          "speaker": "A",
+          "text": "No more textbooks?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not now. Teachers are always changing their minds about textbooks."
+        },
+        {
+          "speaker": "A",
+          "text": "All right."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What does the woman say about the science book?",
+          "choices": [
+            "It's of little value.",
+            "It's in bad condition.",
+            "It's an old edition."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "How much will the woman pay the man?",
+          "choices": [
+            "＄30.",
+            "＄23.",
+            "＄21."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "Why is the woman unwilling to buy more textbooks?",
+          "choices": [
+            "She isn't sure what textbooks will be used.",
+            "She hasn't enough money to buy more.",
+            "She doesn't like books marked with notes."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13–16",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hello, Darling. I've just heard I have to go to Italy for a couple of days. I'm flying this evening."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, David. Do you really have to go? You know the Johnsons are coming around to see us tonight."
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, I know. But I can't help it. They'll have to come some other time."
+        },
+        {
+          "speaker": "B",
+          "text": "Then we won't be able to go to the theatre tomorrow."
+        },
+        {
+          "speaker": "A",
+          "text": "No, I'm afraid we'll have to change all our plans."
+        },
+        {
+          "speaker": "B",
+          "text": "All right, David. When exactly are you leaving, then?"
+        },
+        {
+          "speaker": "A",
+          "text": "I'm taking the 7:00 plane to Rome."
+        },
+        {
+          "speaker": "B",
+          "text": "Are you coming home before you go to the airport?"
+        },
+        {
+          "speaker": "A",
+          "text": "I'm afraid I can't. I'm still having a talk with my boss here."
+        },
+        {
+          "speaker": "B",
+          "text": "What about your suitcase?"
+        },
+        {
+          "speaker": "A",
+          "text": "I'm afraid you'll have to pack it for me."
+        },
+        {
+          "speaker": "B",
+          "text": "And who's fetching it for you?"
+        },
+        {
+          "speaker": "A",
+          "text": "You are bringing it, Darling."
+        },
+        {
+          "speaker": "B",
+          "text": "Why me?"
+        },
+        {
+          "speaker": "A",
+          "text": "Because you are coming with me. It's your birthday on Saturday. And this trip is my birthday present for you. I'll meet you at the airport, three quarters before the flight. Don't forget anything and don't be late. See you later, Darling."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "Where is the man?",
+          "choices": [
+            "At home.",
+            "At the office.",
+            "At a travel agency."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What are the speakers going to do?",
+          "choices": [
+            "To travel abroad.",
+            "To go to the theatre.",
+            "To meet their friends."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "When will the speakers meet?",
+          "choices": [
+            "At 3:15 pm.",
+            "At 7:00 pm.",
+            "At 6:15 pm."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What do we know about the man?",
+          "choices": [
+            "He is sensitive.",
+            "He is humorous.",
+            "He is dishonest."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "17–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Hi. I'm Adam with the news headlines. It's Thursday, 23rd of April. To start with, it's the fourth day of our inquiry. And today we'll talk about what makes you most afraid. We spoke to a thousand students from across the UK. And school violence came up top. On the other hand, one in five of you feel unsafe on the streets. Other top stories. Parents at schools in Glasgow are reacting against the plans to shut down 25 primary schools and nurseries. This afternoon, some parents moved into the schools. Others gathered on the roofs of the buildings. The city government says closing the schools will save three million pounds. A final decision is expected later. Litter pickers in Manchester are taking the day off. It's part of a plan to encourage people to clean up after themselves and not to drop rubbish. The city government will still be collecting litter that's been put in public dustbins, though. In sport. Last night, Liverpool beat Barcelona 3-1. It will play AC Milan in the European Cup final, which is to be held in Moscow on May 28th."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "What is the first news headline about?",
+          "choices": [
+            "Street violence.",
+            "Personal safety.",
+            "Students' health."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "Why did some parents gather at schools in Glasgow?",
+          "choices": [
+            "To prevent the close-down of the schools.",
+            "To call for better primary education.",
+            "To participate in school activities."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "What are the litter pickers doing?",
+          "choices": [
+            "Collecting private rubbish.",
+            "Having a one-day break.",
+            "Cleaning themselves up."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "Which teams will play in the European Cup final?",
+          "choices": [
+            "AC Milan and Barcelona.",
+            "Barcelona and Liverpool.",
+            "Liverpool and AC Milan."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "Would you please ________ the paper for me and see if there are any obvious mistakes?",
+      "score": 1,
+      "choices": [
+        "look around",
+        "look into",
+        "look up",
+        "look through"
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "During the war there was a serious lack of food. It was not unusual that even the wealthy families had to ________ bread for days.",
+      "score": 1,
+      "choices": [
+        "eat up",
+        "give away",
+        "do without",
+        "deal with"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "The loss has not yet been ________ accurately, but it is believed to be well beyond a hundred million dollars.",
+      "score": 1,
+      "choices": [
+        "calculated",
+        "considered",
+        "completed",
+        "controlled"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "Some parents are just too protective. They want to ________ their kids from every kind of danger, real or imagined.",
+      "score": 1,
+      "choices": [
+        "spot",
+        "dismiss",
+        "shelter",
+        "distinguish"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "Hiking by oneself can be fun and good for health. It may also be good for ________ building.",
+      "score": 1,
+      "choices": [
+        "respect",
+        "friendship",
+        "reputation",
+        "character"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "In our class, when the bell rang and the teacher closed his book, it was a ________ for everyone to stand up.",
+      "score": 1,
+      "choices": [
+        "signal",
+        "chance",
+        "mark",
+        "measure"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "As there is less and less coal and oil, scientists are exploring new ways of making use of ________ energy, such as sunlight, wind and water for power and fuel.",
+      "score": 1,
+      "choices": [
+        "primary",
+        "alternative",
+        "instant",
+        "unique"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "The questionnaire takes ________ ten to fifteen minutes to complete and can be used along with the assessment interview.",
+      "score": 1,
+      "choices": [
+        "mainly",
+        "punctually",
+        "approximately",
+        "precisely"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "You’d sound a lot more polite if you make a request ________ a question.",
+      "score": 1,
+      "choices": [
+        "in search of",
+        "in the form of",
+        "in need of",
+        "in the direction of"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "His efforts to raise money for his program were ________ because no one showed any intention to take a cent out of their pockets.",
+      "score": 1,
+      "choices": [
+        "in place",
+        "in sight",
+        "in effect",
+        "in vain"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31–50",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 30.0,
+      "passage": "There was a very special teacher who made a far-reaching difference in my life.\nFall, 1959, the first day of class at Bethesda Chevy Chase High School was about to begin. “Who”, I asked a senior, “is Mrs. McNamara, my 10th grade English teacher?” He just [[Q31]] and said something about my being in [[Q32]]. Soon, I understood what he meant. Mrs. McNamara had a pattern of [[Q33]] that she repeated again and again. We would have a literature reading task for [[Q34]]. The next day, when we came to class, there would be two or three topics on the blackboard [[Q35]] to the homework reading. We were [[Q36]] to write an in-class essay about one of the topics. The following day, she would [[Q37]] the corrected and graded essays and each person would be called [[Q38]] to stand in front of the class and to [[Q39]] his/her essay. The class were required to criticize (评论) that essay, [[Q40]] the grade of everyone in class would be reduced.\nThe first time that I [[Q41]] her read-write-criticize method, I had not [[Q42]] to do the homework and had written something without knowing what it meant. [[Q43]] the extreme embarrassment I suffered, standing before my classmates, [[Q44]] myself. No one laughed at me; no one would be [[Q45]] enough, or foolish enough, to do that in Mrs. McNamara’s class. The embarrassment came from [[Q46]] and along with it came a strong [[Q47]] not to let it happen again.\nMrs. McNamara kept all of our written work in files; it was easy to see the [[Q48]] in writing that had occurred. What was not so easy to see was the inner transformation that had taken place, at least for me. What Mrs. McNamara [[Q49]] me to do was to see myself as others see me and, having done that, I could improve myself. And I [[Q50]]. Thank you, Mrs. McNamara.",
+      "parts": [
+        {
+          "key": "Q31",
+          "number": "31",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "nodded",
+            "laughed",
+            "apologized",
+            "shouted"
+          ]
+        },
+        {
+          "key": "Q32",
+          "number": "32",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "trouble",
+            "sorrow",
+            "danger",
+            "anger"
+          ]
+        },
+        {
+          "key": "Q33",
+          "number": "33",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "behaviour",
+            "evaluation",
+            "activity",
+            "thought"
+          ]
+        },
+        {
+          "key": "Q34",
+          "number": "34",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "review",
+            "performance",
+            "practice",
+            "homework"
+          ]
+        },
+        {
+          "key": "Q35",
+          "number": "35",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "added",
+            "related",
+            "contributed",
+            "compared"
+          ]
+        },
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "expected",
+            "persuaded",
+            "allowed",
+            "advised"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "collect",
+            "return",
+            "send",
+            "receive"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "on purpose",
+            "at first",
+            "by chance",
+            "in turn"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "talk through",
+            "hand over",
+            "read out",
+            "show off"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "so",
+            "and",
+            "but",
+            "or"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "tried",
+            "adopted",
+            "examined",
+            "experienced"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "undertaken",
+            "attempted",
+            "bothered",
+            "hesitated"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "Remember",
+            "Predict",
+            "Bear",
+            "Imagine"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "playing jokes on",
+            "making a fool of",
+            "setting a trap for",
+            "taking advantage of"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "brave",
+            "careless",
+            "proud",
+            "selfish"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "above",
+            "within",
+            "behind",
+            "below"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "tendency",
+            "preference",
+            "determination",
+            "sense"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "improvements",
+            "pains",
+            "difficulties",
+            "advantages"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "trusted",
+            "invited",
+            "forced",
+            "permitted"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "did",
+            "could",
+            "had",
+            "would"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 22,
+      "no": "51–54",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "My grandfather came from Hungary and was the only one in his family who settled down in the United States. The rest of his family remained in Europe. When World War I broke out, he seemed to have become another man, downhearted. Such obvious change was not born out of concern for his welfare, but out of fear: if his only son, my uncle, had to go to war, it would be cousin fighting against cousin.\nOne day in 1918, my Uncle Milton received his draft notice. My grandparents were very upset. But my mother, at the age of 10, felt on top of the world about her soldier brother going off to war. Realizing how he was regarded by his little sister and all of her friends, my uncle bought them all service pins, which meant that they had a loved one in the service. All the little girls were delighted.\nThe moment came when my uncle and the other soldiers, without any training but all in uniforms, boarded the train. The band played and the crowd cheered. Although no one noticed, I’m sure my grandmother had a tear in her eye for the only son. The train slowly pulled out, but not about a thousand yards when it suddenly paused. Everyone stared in wonder as the train slowly returned to the station. There was a dead silence before the doors opened and the men started to step out. Someone shouted, “The war is over!” For a moment, nobody moved, but then the people heard someone bark orders at the soldiers. The men lined up in two lines, walked down the steps, and with the band playing, marched down the street, as returning heroes, to be welcomed home. My mother said it was a great day, but she was just a little disappointed that it didn’t last a tiny bit longer.",
+      "parts": [
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "What the grandfather was most worried about was _____.",
+          "score": 2,
+          "choices": [
+            "the spread of the world war",
+            "the safety of his two cousins",
+            "a drop in his living standards",
+            "his relatives killing each other"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "The underlined phrase “draft notice” means “________”.",
+          "score": 2,
+          "choices": [
+            "order for army service",
+            "train ticket for Europe",
+            "letter of rejection",
+            "note of warning"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "What did the “service pins” (in Para. 2) stand for in the eyes of the little girls?",
+          "score": 2,
+          "choices": [
+            "Strength.",
+            "Courage.",
+            "Victory.",
+            "Honor."
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "Which of the following words can best describe the ending of the story?",
+          "score": 2,
+          "choices": [
+            "Disappointing.",
+            "Unexpected.",
+            "Uncertain.",
+            "Inspiring."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 23,
+      "no": "55–58",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Three years ago, five parrots were set free in a wild place of Arizona, thousands of miles from the Channel Islands in Jersey where they had been looked after by zookeepers. No evolutionary strategies informed them how to behave in this new landscape of mountainous pine forest unoccupied by their kind for 50 years. To the researchers’ surprise, they failed to make contact with a group of wild parrots imported from Mexico and set free at the same time. Within 24 hours the reintroducing ended in failure, and the poor birds were back in cages, on their way to the safety of the Arizona reintroduction programme.\nEver since then, the programme has enjoyed great success, mainly because the birds now being set free are Mexican birds illegally caught in the wild, confiscated (没收) on arrival north of the border, and raised by their parents in the safety of the programme. The experience shows how little we know about the behaviour and psychology (心理) of parrots, as Peter Bennett, a bird researcher, points out: “Reintroducing species of high intelligence like parrots is a lot more difficult. People like parrots, always treating them as nothing more than pets or valuable ‘collectables’.”\nNow that many species of parrot are in immediate danger of dying out, biologists are working together to study the natural history and the behaviour of this family of birds. Last year was an important turning point: conservationists founded the World Parrot Trust, based at Hayle in Cornwall, to support research into both wild and caged birds.\nResearch on parrots is vital for two reasons. First, as the Arizona programme showed, when reintroducing parrots to the wild, we need to be aware of what the birds must know if they are to survive in their natural home. We also need to learn more about the needs of parrots kept as pets, particularly as the Trust’s campaign does not attempt to discourage the practice, but rather urges people who buy parrots as pets to choose birds raised by humans.",
+      "parts": [
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "What do we know about the area where the five parrots were reintroduced?",
+          "score": 2,
+          "choices": [
+            "Its landscape is new to parrots of their kind.",
+            "It used to be home to parrots of their kind.",
+            "It is close to where they had been kept.",
+            "Pine trees were planted to attract birds."
+          ]
+        },
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "The reintroducing experience three years ago shows that man-raised parrots _____.",
+          "score": 2,
+          "choices": [
+            "can find their way back home in Jersey",
+            "are unable to recognize their parents",
+            "are unable to adapt to the wild",
+            "can produce a new species"
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "Why are researches on parrots important according to the passage?",
+          "score": 2,
+          "choices": [
+            "The Trust shows great concern for the programme.",
+            "We need to know more about how to preserve parrots.",
+            "Many people are interested in collecting parrots.",
+            "Parrots’ intelligence may some day benefit people."
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "According to the passage, people are advised ______.",
+          "score": 2,
+          "choices": [
+            "to treat wild and caged parrots equally",
+            "to set up comfortable homes for parrots",
+            "not to keep wild parrots as pets",
+            "not to let more parrots go to the wild"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "no": "59–62",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "When I was seven, my father gave me a Timex, my first watch. I loved it, wore it for years, and haven’t had another one since it stopped ticking a decade ago. Why? Because I don’t need one. I have a mobile phone and I’m always near someone with an iPod or something like that. All these devices (装置) tell the time — which is why, if you look around, you’ll see lots of empty wrists; sales of watches to young adults have been going down since 2007.\nBut while the wise have realized that they don’t need them, others — apparently including some distinguished men of our time — are spending total fortunes on them. Brands such as Rolex, Patek Philippe and Breitling command shocking prices, up to £250,000 for a piece.\nThis is ridiculous. Expensive cars go faster than cheap cars. Expensive clothes hang better than cheap clothes. But these days all watches tell the time as well as all other watches. Expensive watches come with extra functions — but who needs them? How often do you dive to 300 metres into the sea or need to find your direction in the area around the South Pole? So why pay that much of five years’ school fees for watches that allow you to do these things?\nIf justice were done, the Swiss watch industry should have closed down when the Japanese discovered how to make accurate watches for a five-pound note. Instead the Swiss reinvented the watch, with the aid of millions of pounds’ worth of advertising, as a message about the man wearing it. Rolexes are for those who spend their weekends climbing icy mountains; a Patek Philippe is for one from a rich or noble family; a Breitling suggests you like to pilot planes across the world.\nWatches are now classified as “investments” (投资). A 1994 Philippe recently sold for nearly £350,000, while 1960s Rolexes have gone from £15,000 to £30,000 plus in a year. But a watch is not an investment. It’s a toy for self-satisfaction, a matter of fashion. Prices may keep going up — they’ve been rising for 15 years. But when fashion moves on, the owner of the £350,000 beauty will suddenly find his pride and joy is no more a good investment than my childhood Timex.",
+      "parts": [
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "The sales of watches to young people have fallen because they ______.",
+          "score": 2,
+          "choices": [
+            "have other devices to tell the time",
+            "think watches too expensive",
+            "prefer to wear an iPod",
+            "have no sense of time"
+          ]
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "It seems ridiculous to the writer that ______.",
+          "score": 2,
+          "choices": [
+            "people dive 300 metres into the sea",
+            "expensive clothes sell better than cheap ones",
+            "cheap cars don’t run as fast as expensive ones",
+            "expensive watches with unnecessary functions still sell"
+          ]
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "What can be learnt about Swiss watch industry from the passage?",
+          "score": 2,
+          "choices": [
+            "It targets rich people as its potential customers.",
+            "It’s hard for the industry to beat its competitors.",
+            "It wastes a huge amount of money in advertising.",
+            "It’s easy for the industry to reinvent cheap watches."
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "Which would be the best title for the passage?",
+          "score": 2,
+          "choices": [
+            "Timex or Rolex?",
+            "My Childhood Timex",
+            "Watches? Not for Me!",
+            "Watches — a Valuable Collection"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 25,
+      "no": "63–66",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "A few years ago, Paul Gerner began to gather a group of architects in Las Vegas to ask them what it would take to design a public school that used 50 percent less energy, cost much less to build and obviously improved student learning. “I think half of them fell off their chairs,” Gerner says.\nGerner manages school facilities (设施) for Clark County, Nevada, a district roughly the size of Massachusetts. By 2018, 143,000 additional students will enter the already crowded public-education system. Gerner needs 73 new schools to house them. Four architecture teams have nearly finished designing primary school prototypes (样品); they plan to construct their schools starting in 2009. The district will then assess how well the schools perform, and three winners will copy those designs in 50 to 70 new buildings.\nGreen schools are appearing all over, but in Clark County, which stands out for its vastness, such aggressive targets are difficult because design requirements like more natural light for students go against the realities of a desert climate. “One of the biggest challenges is getting the right site orientation (朝向),” Mark McGinty, a director at SH Architecture, says. His firm recently completed a high school in Las Vegas. “You have the same building, same set of windows, but if its orientation is incorrect and it faces the sun, it will be really expensive to cool.”\nSurprisingly, the man responsible for one of the most progressive green-design competitions has doubts about ideas of eco-friendly buildings. “I don’t believe in the new green religion,” Gerner says. “Some of the building technologies that you get are impractical. I’m interested in those that work.” But he wouldn’t mind if some green features inspire students. He says he hopes to set up green energy systems that allow them to learn about the process of harvesting wind and solar power. “You never know what’s going to start the interest of a child to study math and science,” he says.",
+      "parts": [
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "How did the architects react to Gerner’s design requirements?",
+          "score": 2,
+          "choices": [
+            "They lost balance in excitement.",
+            "They showed strong disbelief.",
+            "They expressed little interest.",
+            "They burst into cheers."
+          ]
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "Which order of steps is followed in carrying out the project?",
+          "score": 2,
+          "choices": [
+            "Assessment — Prototype — Design — Construction.",
+            "Assessment — Design — Prototype — Construction.",
+            "Design — Assessment — Prototype — Construction.",
+            "Design — Prototype — Assessment — Construction."
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "What makes it difficult to build green schools in Clark County?",
+          "score": 2,
+          "choices": [
+            "The large size.",
+            "Limited facilities.",
+            "The desert climate.",
+            "Poor natural resources."
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "What does Gerner think of the ideas of green schools?",
+          "score": 2,
+          "choices": [
+            "They are questionable.",
+            "They are out of date.",
+            "They are advanced.",
+            "They are practical."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "no": "67–70",
+      "section": "阅读 E",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Sunday is more like Monday than it used to be. Places of business that used to keep daytime “business hours” are now open late into the night. And on the Internet, the hour of the day and the day of the week have become irrelevant (不相关的). A half century ago in the United States, most people experienced strong and precise dividing lines between days of rest and days of work, school time and summer time. Today the boundaries still exist, but they seem not clear.\nThe law in almost all states used to require stores to close on Sunday; in most, it no longer does. It used to keep the schools open in all seasons except summer; in most, it still does. And whether the work week should strengthen its legal limits, or whether it should become more “flexible,” is often debated. How should we, as a society, organize our time? Should we go even further in relaxing the boundaries of time until we live in a world in which every minute is much like every other?\nThese are not easy questions even to ask. Part of the difficulty is that we rarely recognize the “law of time” even when we meet it face to face. We know as children that we have to attend school a certain number of hours, a certain number of days, a certain number of years — but unless we meet the truant officer (学监), we may well think that we should go to school due to social custom and parents’ demand rather than to the law. As adults we are familiar with “extra pay for overtime working,” but less familiar with the fact that what constitutes (构成) “overtime” is a matter of legal definition. When we turn the clock forward to start daylight-saving time, have we ever thought to ourselves: “Here is the law in action”? As we shall see, there is a lot of law that has great influence on how we organize and use time: compulsory education law, overtime law, and daylight-saving law — as well as law about Sunday closing, holidays, being late to work, time zones, and so on. Once we begin to look for it, we will have no trouble finding a law of time to examine and assess.",
+      "parts": [
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "By saying “Sunday is more like Monday than it used to be,” the writer means that _____.",
+          "score": 2,
+          "choices": [
+            "work time is equal to rest time",
+            "many people have a day off on Monday",
+            "it is hard for people to decide when to rest",
+            "the line between work time and rest time is unclear"
+          ]
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "The author raises the questions in Paragraph 2 to introduce the fact that people _____.",
+          "score": 2,
+          "choices": [
+            "fail to make full use of their time",
+            "enjoy working overtime for extra pay",
+            "are unaware of the law of time",
+            "welcome flexible working hours"
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "According to the passage, most children tend to believe that they go to school because they _____.",
+          "score": 2,
+          "choices": [
+            "need to acquire knowledge",
+            "have to obey their parents",
+            "need to find companions",
+            "have to observe the law"
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "What is the main idea of the passage?",
+          "score": 2,
+          "choices": [
+            "Our life is governed by the law of time.",
+            "How to organize time is not worth debating.",
+            "New ways of using time change our society.",
+            "Our time schedule is decided by social customs."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "71",
+      "section": "完成句子",
+      "task": "综合运用",
+      "stem": "阅读下列句子，根据括号内的汉语提示，用句末括号内的英语单词完成句子。",
+      "score": 1.5,
+      "passage": "________（多亏了） her assistance, we succeeded in starting the engine. (owe)",
+      "parts": [
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "填写所缺的英语部分。",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "72",
+      "section": "完成句子",
+      "task": "综合运用",
+      "stem": "阅读下列句子，根据括号内的汉语提示，用句末括号内的英语单词完成句子。",
+      "score": 1.5,
+      "passage": "When you are finished with the electric iron, don’t forget ________（关掉它）. (turn)",
+      "parts": [
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "填写所缺的英语部分。",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "73",
+      "section": "完成句子",
+      "task": "综合运用",
+      "stem": "阅读下列句子，根据括号内的汉语提示，用句末括号内的英语单词完成句子。",
+      "score": 1.5,
+      "passage": "During his last lecture, the scientist ________（觉得） easier to explain the theory to those with some background knowledge. (find)",
+      "parts": [
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "填写所缺的英语部分。",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "74",
+      "section": "完成句子",
+      "task": "综合运用",
+      "stem": "阅读下列句子，根据括号内的汉语提示，用句末括号内的英语单词完成句子。",
+      "score": 1.5,
+      "passage": "________（获得奖学金） gave Martin the chance to go to a college in one of the northern states. (win)",
+      "parts": [
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "填写所缺的英语部分。",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "75",
+      "section": "完成句子",
+      "task": "综合运用",
+      "stem": "阅读下列句子，根据括号内的汉语提示，用句末括号内的英语单词完成句子。",
+      "score": 1.5,
+      "passage": "If times ________（变了）, have our ways of thinking changed too? (change)",
+      "parts": [
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "填写所缺的英语部分。",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "76",
+      "section": "完成句子",
+      "task": "综合运用",
+      "stem": "阅读下列句子，根据括号内的汉语提示，用句末括号内的英语单词完成句子。",
+      "score": 1.5,
+      "passage": "At the award ceremony, Mr. Jackson said, “For me, there has been ________（没有更大的回报） than your support.” (great)",
+      "parts": [
+        {
+          "key": "Q76",
+          "number": "76",
+          "stem": "填写所缺的英语部分。",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "77",
+      "section": "完成句子",
+      "task": "综合运用",
+      "stem": "阅读下列句子，根据括号内的汉语提示，用句末括号内的英语单词完成句子。",
+      "score": 1.5,
+      "passage": "________（任何计划好了的事） is sure to change as one puts it into practice. (whatever)",
+      "parts": [
+        {
+          "key": "Q77",
+          "number": "77",
+          "stem": "填写所缺的英语部分。",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 34,
+      "no": "78",
+      "section": "完成句子",
+      "task": "综合运用",
+      "stem": "阅读下列句子，根据括号内的汉语提示，用句末括号内的英语单词完成句子。",
+      "score": 1.5,
+      "passage": "Such knowledge is still useful ________（当应用） to similar situations in other countries. (when)",
+      "parts": [
+        {
+          "key": "Q78",
+          "number": "78",
+          "stem": "填写所缺的英语部分。",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 35,
+      "no": "79",
+      "section": "完成句子",
+      "task": "综合运用",
+      "stem": "阅读下列句子，根据括号内的汉语提示，用句末括号内的英语单词完成句子。",
+      "score": 1.5,
+      "passage": "After circling around the earth for three days, Shenzhou Spaceship received the command from the ground that ________（它着陆） as scheduled the next day. (land)",
+      "parts": [
+        {
+          "key": "Q79",
+          "number": "79",
+          "stem": "填写所缺的英语部分。",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 36,
+      "no": "80",
+      "section": "完成句子",
+      "task": "综合运用",
+      "stem": "阅读下列句子，根据括号内的汉语提示，用句末括号内的英语单词完成句子。",
+      "score": 1.5,
+      "passage": "Learning strategies, to ________（老师们认为） importance, have not yet drawn enough attention of students. (attach)",
+      "parts": [
+        {
+          "key": "Q80",
+          "number": "80",
+          "stem": "填写所缺的英语部分。",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 37,
+      "no": "第四部分第二节",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "假设你是华华，与英国网友汤姆约定用对方的母语通信，以提高各自的外语水平。最近你收到汤姆的电子邮件（附后），发现有一个成语使用不当。请根据下列要点，用英文回一封电子邮件。\n要点：\n1) 不应使用“无所不为”，应使用“无所事事”；\n2) 说明这两个成语的用法；\n3) 给予鼓励。\n注意：1、词数为100左右；\n2、参考释义：无所不为- do all kinds of bad things\n无所事事- have nothing to do;\n3、除以上两个成语外，邮件中不得使用其他汉字或拼音；\n4、电子邮件的开头和结尾已为你写好（不计入你所写词数），但不得抄入答题卡。\n附（汤姆的邮件）：\n华华，你好！\n近几天在忙什么事？有什么有意思的事吗？我们的学校放假了，所以这几天在家无所不为，饱食终日，只好上网发伊妹儿。没意思。我决定找份工作，做个自食其力的人。祝好！\n汤姆\n(以下所给内容不得抄入答题卡)\nHi! Tom,\nNice to read your e-mail today. I notice you’ve begun to use Chinese idioms and used most of them correctly.\n…\nHope you’ll find a job soon.\nHuahua",
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

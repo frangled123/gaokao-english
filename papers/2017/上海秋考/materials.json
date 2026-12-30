@@ -1,0 +1,779 @@
+{
+  "year": 2017,
+  "paper": "上海秋考",
+  "category": "主目录",
+  "status": "部分题组",
+  "missing": "听力 17–20、语法填空 21–30、词汇填空 31–40、阅读 56–70、书面表达 76",
+  "evidence": "有考后材料混入的重排稿",
+  "items": 36,
+  "listeningStatus": "可读 12 组听力原文，以本页已列材料为准",
+  "listeningGroups": 12,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · Section A · 第1段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Programming is too tough for me to learn. I'll quit."
+        },
+        {
+          "speaker": "B",
+          "text": "Keep trying. You can make it."
+        },
+        {
+          "speaker": "N",
+          "text": "What does the woman mean?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "Listen and choose.",
+          "choices": [
+            "The man should stop the program.",
+            "The program is too difficult to learn.",
+            "She can help the man learn the program.",
+            "The man should keep learning the program."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · Section A · 第2段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Just look at today's paper. Nothing but accidents or gossip."
+        },
+        {
+          "speaker": "B",
+          "text": "Right. Nothing is worth reading."
+        },
+        {
+          "speaker": "N",
+          "text": "What is the speaker's attitude towards today's paper?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "Listen and choose.",
+          "choices": [
+            "They like reading today's paper.",
+            "They are interested in today's paper.",
+            "They found nothing interesting in today's paper.",
+            "They have no idea what the paper is about."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · Section A · 第3段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Jane, have you turned off your mobile phone? The musical is about to start."
+        },
+        {
+          "speaker": "B",
+          "text": "Okay, I can't wait to see Lucas Wong, my favorite actor."
+        },
+        {
+          "speaker": "N",
+          "text": "Where does this conversation most probably take place?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "Listen and choose.",
+          "choices": [
+            "In a theatre.",
+            "In a concert.",
+            "In a park.",
+            "In an exhibition."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · Section A · 第4段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Before feeding the dog, I'm going to clear up its house."
+        },
+        {
+          "speaker": "B",
+          "text": "It's about time. Look at the mess! It smells terrible."
+        },
+        {
+          "speaker": "N",
+          "text": "What is the man most probably going to do first?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Feed the dog.",
+            "Clean the dog's house.",
+            "Give the dog a bath.",
+            "Find something to eat."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · Section A · 第5段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Shall we buy some magazines on home decoration before furnishing our new house?"
+        },
+        {
+          "speaker": "A",
+          "text": "We could, but considering the information, don't you think they are overpriced?"
+        },
+        {
+          "speaker": "N",
+          "text": "What does the man think of such magazines?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Expensive.",
+            "Cheap.",
+            "Unsuitable.",
+            "Unnecessary."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6",
+      "section": "听力 · Section A · 第6段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Ms. Fong, for tomorrow's test, can we use a calculator?"
+        },
+        {
+          "speaker": "B",
+          "text": "No. You should learn basic calculation skills."
+        },
+        {
+          "speaker": "N",
+          "text": "Which test is the man most probably going to take?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Math test.",
+            "English test.",
+            "Biology test.",
+            "History test."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "7",
+      "section": "听力 · Section A · 第7段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Why didn't you go to the concert? It was marvellous."
+        },
+        {
+          "speaker": "A",
+          "text": "I was tired out. I just came back from Chengdu by train that morning."
+        },
+        {
+          "speaker": "N",
+          "text": "Why was the man absent from the concert?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Because he was in Chengdu.",
+            "Because the concert was held in Chengdu.",
+            "Because he was too tired to attend the concert.",
+            "Because the concert was not good enough."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "8",
+      "section": "听力 · Section A · 第8段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Robbie, I can't carry those books to the classroom. Would you please help me?"
+        },
+        {
+          "speaker": "A",
+          "text": "Sorry, Mary. I have an appointment with Professor Hanks now. Why not use your bicycle?"
+        },
+        {
+          "speaker": "N",
+          "text": "What does Robbie imply?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "Listen and choose.",
+          "choices": [
+            "He couldn't help Mary.",
+            "He could lend Mary his bicycle.",
+            "Mary could ask someone else for help.",
+            "Professor Hanks would help Mary."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "9",
+      "section": "听力 · Section A · 第9段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Some doctors love to lecture people about their life styles."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I don't think they can make a difference."
+        },
+        {
+          "speaker": "N",
+          "text": "What does the woman mean?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Doctors should not lecture people about life styles.",
+            "Doctors' own life styles are different from others.",
+            "She doesn't agree with the man.",
+            "Doctors' lecture is of little use."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "10",
+      "section": "听力 · Section A · 第10段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Alex, do you like team sports? Football? Basketball?"
+        },
+        {
+          "speaker": "A",
+          "text": "Sure. But I'm a spectator rather than a player."
+        },
+        {
+          "speaker": "N",
+          "text": "What can we learn about the man?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "Listen and choose.",
+          "choices": [
+            "He likes watching instead of playing.",
+            "He is a good team sports player.",
+            "He doesn't like any kinds of sports.",
+            "He likes taking part in team sports."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "11–13",
+      "section": "听力 · Section B · 第11段",
+      "task": "听力",
+      "stem": "Listen to the passage twice and the questions once. Choose the best answer to each question you hear.",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "That long-awaited trip is about to begin. You've been working hard getting everything organized. I'm here to give you the tips you need to make that packing task easier. The golden rule is: The lighter, the better. Most shampoo manufacturers seem to make a special point of packaging their products in containers which are either large or heavy. One way to decrease the weight in your bag is to buy some small bottles and pour into them just enough shampoo for the holiday. Another idea is to collect samples of shampoo throughout the year. Ready for use when holiday time comes around. What else needs to go in the suitcase? Clothes, of course! Don't forget to roll them up. It not only saves space but also helps reduce wrinkling. Remember to put an alarm clock, washing powder, and medicine in the suitcase. Still on the subject of the suitcase. To keep your cases safe, keep them simple. If you use very expensive designer suitcases, you will invite theft. A plain case won't be noticed as much by thieves."
+        },
+        {
+          "speaker": "N",
+          "text": "According to the speaker, how can we decrease the weight in the bag?"
+        },
+        {
+          "speaker": "N",
+          "text": "What does the speaker tell us to do to prevent theft?"
+        },
+        {
+          "speaker": "N",
+          "text": "What is the speaker mainly talking about?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Buy some small bottles to hold shampoo.",
+            "Collect samples of shampoo for holiday use.",
+            "Take more clothes in case of emergency.",
+            "Roll up clothes to save space and reduce wrinkling."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Put a lock on the suitcase.",
+            "Take a plain case instead of an expensive one.",
+            "Draw some symbols on the suitcase.",
+            "Do not take a suitcase."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "Listen and choose.",
+          "choices": [
+            "How to keep yourself safe during a holiday.",
+            "How to make the packing easier for a trip.",
+            "How to keep yourself away from theft.",
+            "How to make your suitcase simple and plain."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "no": "14–16",
+      "section": "听力 · Section B · 第12段",
+      "task": "听力",
+      "stem": "Listen to the passage twice and the questions once. Choose the best answer to each question you hear.",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Some people believe that spending quiet hours reading and thinking in a library is the best way to prepare for a debate contest. Most memory experts, however, would recommend preparing with team members. Doing so increases the rate of learning and the likelihood of remembering. When members of a debate team prepare together, they learn facts and master issues faster and more effectively than each individual could alone. Communication is essential to the ability to remember well, says a well-known psychologist. He has found that isolating yourself is about the worst thing you can do if you want to remember information. In other words, when you talk with others, whether it is to describe a movie or complain about a difficult chapter in a textbook, you are actually strengthening your memory. The human memory works like a filing system. For a filing system to be effective, information has to be put in a logical place inside a folder that includes related information. When the members of a debate team practise by using facts in support of an argument, they are exactly gathering related pieces of information into a single mental folder. And during an actual debate, when the pressure is on, they will be more easily recalled than those memorized as isolated pieces of information."
+        },
+        {
+          "speaker": "N",
+          "text": "What do memory experts think of reading and thinking quietly in debate preparation?"
+        },
+        {
+          "speaker": "N",
+          "text": "In which situation are people most likely to improve their memory?"
+        },
+        {
+          "speaker": "N",
+          "text": "In what way does human memory work like a filing system?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "Listen and choose.",
+          "choices": [
+            "It can increase the rate of learning and the likelihood of remembering.",
+            "It can help gather related information.",
+            "The information can be easily recalled during an actual debate.",
+            "It makes remembering information difficult."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Reading and thinking alone.",
+            "Talking about a movie to friends.",
+            "Writing down what they've read.",
+            "Read the information loudly."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Related information is put together logically.",
+            "All the information is put together.",
+            "Information is related and can be recalled.",
+            "You can recall any information anytime."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "no": "41–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "Directions: For each blank in the following passage there are four words or phrases marked A, B, C and D. Fill in each blank with the word or phrase that best fits the context.",
+      "score": 15,
+      "passage": "Famous people often say that the key to becoming both happy and successful is to “do what you love”. But mastering a skill, even one that you deeply love, [[Q41]] a huge amount of dull work. Anyone who wants to master a skill must run through the cycle of practice, [[Q42]] feedback, modification, and increasing improvement again, again and again. Some people seem able to concentrate on practicing an activity like this for years and take pleasure in their gradual improvement. Yet others find this kind of focused, time-intensive work to be [[Q43]] or boring. Why?\nThe difference may turn on the ability to enter into a state of “flow,” the feeling of being completely [[Q44]] in what you are doing. Whether you call it being “in the zone,” or something else, a flow state is a special experience. Since Mihaly Csikszentmihalyi developed the [[Q45]] of flow in the 1970's, it has been a mainstay of positive-psychology research. Flow states can happen in the course of any activity, and they are most common when a task has well-defined goals and is at a(n) [[Q46]] skill level, and where the individual is able to [[Q47]] their performance to clear and immediate feedback.\nCsikszentmihalyi suggested that those who most [[Q48]] entered into flow states had an “autotelic personality(自带目的性人格)”—a disposition to seek out challenges and get into a state of flow. While those without such a personality see difficulties, autotelic individuals see opportunities to build skills. Autotelic individuals are receptive and open to new challenges. They are also [[Q49]] and have low levels of self-centeredness. Such people, with their capacity for “disinterested interest” have a great [[Q50]] over others in developing their innate abilities.\nFortunately for those of us who aren't [[Q51]] blessed with an autotelic personality, there is evidence that flow states can be [[Q52]] by environmental factors. [[Q53]], the learning framework prescribed by Montessori schools seems to encourage flow states.\nWhile there isn't (yet) a pill that can turn boring practice into a thrilling activity for anyone, it is heartening that we seem, at least to some [[Q54]], to be able to nudge(轻推) ourselves toward flow states. By giving ourselves unstructured, open-ended time, minimal [[Q55]], and a task set at a moderate level of difficulty, we may be able to love what we're doing while we put in the hard work practicing the things we love doing.",
+      "parts": [
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "inquires",
+            "requires",
+            "acquires",
+            "gains"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "preventable",
+            "maintainable",
+            "sustainable",
+            "critical"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "frustrating",
+            "encouraging",
+            "concerning",
+            "instructing"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "improved",
+            "indicated",
+            "involved",
+            "inspired"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "concept",
+            "receipt",
+            "reception",
+            "condition"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "alternative",
+            "appropriate",
+            "approximate",
+            "sufficient"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "make",
+            "adopt",
+            "adapt",
+            "adjust"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "fully",
+            "really",
+            "readily",
+            "accidentally"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "generous",
+            "persistent",
+            "courageous",
+            "resistant"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "addict",
+            "advance",
+            "advantage",
+            "admire"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "necessarily",
+            "obviously",
+            "gradually",
+            "occasionally"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "forbidden",
+            "functioned",
+            "fastened",
+            "facilitated"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "In particular",
+            "For example",
+            "In conclusion",
+            "In comparison"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "intention",
+            "extent",
+            "purpose",
+            "intent"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "temptation",
+            "charming",
+            "attractions",
+            "distractions"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 21,
+      "no": "71",
+      "section": "概要写作",
+      "task": "概要写作",
+      "stem": "Directions: Read the following passage. Summarize the main idea and the main point(s) of the passage in no more than 60 words. Use your own words as far as possible.",
+      "score": 10,
+      "passage": "Learning by Rote in the Digital Age\nRote learning has become seen as an outdated method of teaching. The dictionary defines learning ‘by rote’ as: ‘from memory, without thought of the meaning: in a mechanical way’.\nThe decline of rote learning has been quickened by technology. No one needs to memorize friends’ phone numbers or email addresses because such data is conveniently stored and accessible electronically. And why remember when and where World War Two broke out when you can find the answer on the internet in about 6 seconds? But now there are voices for a need to return to rote learning.\nIn fact, memorizing key data is essential to learning any skill. Doctoring requires knowledge of medicine and lawyering requires knowledge of cases and laws. Of course, being able to recall things will not further your understanding of those things but without memorizing these foundation elements you cannot progress to a deeper understanding of a subject.\nWhile the internet and computers have weakened the need for us to remember things, it may well be that mobile learning can help bring this style of learning back to life by making it more convenient and more fun.\nDrilling yourself—with flashcards or by repetition—is usually hard and boring work, which is why most people need their multiplication tables to be drilled into them by teachers or parents. Rote learning without a willing third party can be a battle of discipline and motivation. But mobile learning can make those flashcards and drills more appropriate to individual study; our digital devices can challenge and inform us at the same time and also keep us motivated, whether through game-like structures or recording our progress.\nOnce you’ve acquired the essentials of a subject by rote learning, you will find it easier to go deeper in the application of knowledge which is important.",
+      "parts": [
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "按要求概括短文。",
+          "score": 10
+        }
+      ]
+    },
+    {
+      "order": 22,
+      "no": "72",
+      "section": "翻译",
+      "task": "翻译",
+      "stem": "Directions: Translate the following sentences into English, using the words given in the brackets.",
+      "score": 3,
+      "passage": "李雷宁愿受罚也不愿说谎。(would rather)",
+      "parts": [
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "请用所给词完成翻译。",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "order": 23,
+      "no": "73",
+      "section": "翻译",
+      "task": "翻译",
+      "stem": "Directions: Translate the following sentences into English, using the words given in the brackets.",
+      "score": 3,
+      "passage": "在投资项目的过程中出现了一些问题。(arise)",
+      "parts": [
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "请用所给词完成翻译。",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "no": "74",
+      "section": "翻译",
+      "task": "翻译",
+      "stem": "Directions: Translate the following sentences into English, using the words given in the brackets.",
+      "score": 4,
+      "passage": "在过去三年中，他一直致力于研究信息的传播速度和人们生活节奏的关系。(commit)",
+      "parts": [
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "请用所给词完成翻译。",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "order": 25,
+      "no": "75",
+      "section": "翻译",
+      "task": "翻译",
+      "stem": "Directions: Translate the following sentences into English, using the words given in the brackets.",
+      "score": 5,
+      "passage": "有人声称这个减肥丸效果显著，立竿见影，且对身体无害。但事实远非如此。(It)",
+      "parts": [
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "请用所给词完成翻译。",
+          "score": 5
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

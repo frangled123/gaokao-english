@@ -1,0 +1,1140 @@
+{
+  "year": 2022,
+  "paper": "浙江1月",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "《金考卷》10 真第 20 套",
+  "items": 67,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Professor Jackson, could I talk to you about my paper sometime today?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure. When the class is over, I need to go to the lab first and then I'll be in the cafeteria at about 12:30. Let's meet then."
+        },
+        {
+          "speaker": "A",
+          "text": "Okay, thanks, Professor Jackson."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "Where are the speakers going to meet?",
+          "choices": [
+            "In a lab.",
+            "In a cafeteria.",
+            "In a classroom."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What are you cooking? It smells delicious."
+        },
+        {
+          "speaker": "B",
+          "text": "I'm making a carrot cake."
+        },
+        {
+          "speaker": "A",
+          "text": "Nice. I see a roast chicken and an apple pie over there too."
+        },
+        {
+          "speaker": "B",
+          "text": "The chicken is for dinner and the pie is for Jeff. He has to take something to school tomorrow."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What will Jeff take to school tomorrow?",
+          "choices": [
+            "An apple pie.",
+            "A carrot cake.",
+            "A roast chicken."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "This neighborhood really needs a library. How can we get one?"
+        },
+        {
+          "speaker": "A",
+          "text": "I think we should have a meeting to talk about it."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What are the speakers talking about?",
+          "choices": [
+            "Visiting a neighbor.",
+            "Getting a library.",
+            "Attending a meeting."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hi, Jim. How's your new job going?"
+        },
+        {
+          "speaker": "A",
+          "text": "It's very exciting. And I'm really learning a lot, but it's also quite tiring. I feel like a good break this weekend."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What will Jim probably do this weekend?",
+          "choices": [
+            "Finish a project.",
+            "Take a class.",
+            "Have a rest."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Amanda, what skill would you like to develop?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I want to learn to play the guitar. I love writing songs, you know. And I think it would be lovely if I could play my own music and entertain people."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "Why does Amanda want to learn to play the guitar?",
+          "choices": [
+            "To record popular songs.",
+            "To perform her own music.",
+            "To become a guitar teacher."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hello, City Bank. Can I help you?"
+        },
+        {
+          "speaker": "B",
+          "text": "Hi, I'm calling for information on opening a savings account."
+        },
+        {
+          "speaker": "A",
+          "text": "Have you had any accounts in our bank before?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, I don't think so."
+        },
+        {
+          "speaker": "A",
+          "text": "Then you have to go in person to one of our branches and talk to a clerk there."
+        },
+        {
+          "speaker": "B",
+          "text": "I see. Is there a bank near Brown College?"
+        },
+        {
+          "speaker": "A",
+          "text": "We have one branch at 135 Dudley Road and one at 512 Kingfield Street."
+        },
+        {
+          "speaker": "B",
+          "text": "I think I will go to the one on Dudley. Thank you."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "What does the woman want to do?",
+          "choices": [
+            "Open a bank account.",
+            "Cancel a credit card.",
+            "Withdraw some money."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "Where will the woman go?",
+          "choices": [
+            "Brown College.",
+            "Dudley Road.",
+            "Kingfield Street."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–10",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Good morning. Frank Sampson's."
+        },
+        {
+          "speaker": "A",
+          "text": "Good morning. This is Peter Clifford from Smart Tech. Could I speak to Mr. Smith please?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm sorry. Mr. Smith is having a meeting right now. Would you like to leave a message or call back later?"
+        },
+        {
+          "speaker": "A",
+          "text": "What time is the meeting over?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, it started at one o'clock and it usually lasts about two hours."
+        },
+        {
+          "speaker": "A",
+          "text": "All right. In that case, could you please tell him to check his email? I've sent him an important document. I'm waiting for his reply."
+        },
+        {
+          "speaker": "B",
+          "text": "Certainly. Anything else, sir?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, I'd like to know what would be the best time for us to meet before Friday. I must meet him this week. Please tell him to include the time in his reply."
+        },
+        {
+          "speaker": "B",
+          "text": "Do you want to meet him in our office or in your office, sir?"
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, either is fine."
+        },
+        {
+          "speaker": "B",
+          "text": "All right, sir. I'll tell him when he is back."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What does the woman do?",
+          "choices": [
+            "She's a secretary.",
+            "She's a manager.",
+            "She's a salesperson."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What time will the meeting probably be over?",
+          "choices": [
+            "At 1:00.",
+            "At 2:00.",
+            "At 3:00."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What does the man want to do before Friday?",
+          "choices": [
+            "Meet Mr. Smith.",
+            "Write a document.",
+            "Move to a new office."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "11–13",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hi, Annie. That's a very lovely bunch of flowers."
+        },
+        {
+          "speaker": "B",
+          "text": "It's for my sister. It's her graduation day today."
+        },
+        {
+          "speaker": "A",
+          "text": "It must cost you a fortune."
+        },
+        {
+          "speaker": "B",
+          "text": "I paid $60 for it, but it's worth it. Jane worked very hard for her degree over the last four years. Today is a very important day for her. And I want it to be special."
+        },
+        {
+          "speaker": "A",
+          "text": "That's very nice of you. I wish it were our graduation day too."
+        },
+        {
+          "speaker": "B",
+          "text": "Another three years and we'll be done too."
+        },
+        {
+          "speaker": "A",
+          "text": "Where are they going to hold the graduation ceremony?"
+        },
+        {
+          "speaker": "B",
+          "text": "In the conference hall at 2:00 pm. It'll be a big ceremony."
+        },
+        {
+          "speaker": "A",
+          "text": "I guess you should be there early, otherwise you won't get a seat."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. I'll try to find a seat close to the stage. I want to take some good pictures of my sister."
+        },
+        {
+          "speaker": "A",
+          "text": "Have fun, Annie. Give Jane my best wishes."
+        },
+        {
+          "speaker": "B",
+          "text": "Thanks. Bye, Steve."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "Whose graduation day is it today?",
+          "choices": [
+            "Annie's.",
+            "Steve's.",
+            "Jane's."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What does the man suggest the woman do?",
+          "choices": [
+            "Arrive early.",
+            "Sit near the stage.",
+            "Take some pictures."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What is the relationship between the speakers?",
+          "choices": [
+            "Brother and sister.",
+            "Fellow teachers.",
+            "Schoolmates."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "14–17",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Oh, I can't believe it. Peter, I haven't seen you for ages. How are you?"
+        },
+        {
+          "speaker": "A",
+          "text": "Hi, Laura. Nice to meet you here. I'm pretty good. How about you?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm fine. It's really great to see you. Do you have time to sit down?"
+        },
+        {
+          "speaker": "A",
+          "text": "I was leaving, but I can join you for a few minutes."
+        },
+        {
+          "speaker": "B",
+          "text": "Great. So tell me how is your family?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, it keeps getting bigger. We have four kids now, all boys."
+        },
+        {
+          "speaker": "B",
+          "text": "Four boys? I suppose they keep you busy."
+        },
+        {
+          "speaker": "A",
+          "text": "They sure do. The baby is only one month old, so Sally is not working right now. And what's new with you and Jim?"
+        },
+        {
+          "speaker": "B",
+          "text": "Believe it or not. He's home with the kids."
+        },
+        {
+          "speaker": "A",
+          "text": "You're kidding."
+        },
+        {
+          "speaker": "B",
+          "text": "No, I'm not. Jim chose to work from home, so we could spend less on childcare. I love it, because he does all the shopping and cleaning."
+        },
+        {
+          "speaker": "A",
+          "text": "Good point. Yikes, it's already 12:30. I have to go now. I have an important meeting this afternoon. Tell Jim I said hi. And I'll call you, so we can have dinner sometime."
+        },
+        {
+          "speaker": "B",
+          "text": "Great. And say hi to Sally and the kids. See you."
+        },
+        {
+          "speaker": "A",
+          "text": "See you."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "How does Laura sound at the beginning of the conversation?",
+          "choices": [
+            "Anxious.",
+            "Regretful.",
+            "Surprised."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What do we know about Peter?",
+          "choices": [
+            "He has got a new job.",
+            "He has four children.",
+            "He has a big house."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "Why did Jim choose to work from home?",
+          "choices": [
+            "To look after the kids.",
+            "To get more sleep.",
+            "To accompany his wife."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "What is Peter going to do this afternoon?",
+          "choices": [
+            "Hold a dinner.",
+            "Give Sally a call.",
+            "Attend a meeting."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "18–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Good evening, everyone. I'm Jennifer Green. Thanks for joining us. In today's edition, Our Perfect Life, our guest is Brock Bastian, a social psychologist from The University of Melbourne. Professor Bastian's research focuses on pain, happiness and morality. Recently, he published a book on the role of pain in promoting pleasure. The title of the book is The Other Side of Happiness. In this book, he argues that as we seek to escape pain or sorrow, we're weakening ourselves and may lose our adaptability to deal with pain in the future. Painful experiences are in fact vital for our development and how we face the unavoidable challenges ahead and they play a key role in helping us develop our ability to feel truly happy. Now, let's welcome Professor Bastian to talk about his ideas in the book."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "What is Jennifer Green doing?",
+          "choices": [
+            "Conducting a class.",
+            "Presenting a speaker.",
+            "Recommending a book."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "What is Professor Bastian's book about?",
+          "choices": [
+            "Tips for escaping unhappiness.",
+            "Benefits of painful experiences.",
+            "Ways to develop reading ability."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "What is Professor Bastian going to do next?",
+          "choices": [
+            "Share his stories.",
+            "Discuss his plans.",
+            "Explain his views."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21–23",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+      "score": 7.5,
+      "passage": "For nearly a decade now, Merebeth has been a self-employed pet transport specialist. Her pet transport job was born of the financial crisis （危机） in the late 2000s. The downturn hit the real estate （房地产） firm where she had worked for ten years as an office manager. The firm went broke and left her looking for a new job. One day, while driving near her home, she saw a dog wandering on the road, clearly lost. She took it home, and her sister in Denver agreed to take it. This was a loving home for sure, but 1,600 miles away. It didn't take long for Merebeth to decide to drive the dog there herself. It was her first road trip to her new job.\n\nMerebeth's pet delivery service satisfies her wanderlust. It has taken her to every state in the US except Montana, Washington and Oregon, she says proudly. If she wants to visit a new place, she will simply find a pet with transport needs there. She travels in all weathers. She has driven through 55 mph winds in Wyoming, heavy flooding and storms in Alabama and total whiteout conditions in Kansas.\n\nThis wanderlust is inherited from her father, she says. He moved their family from Canada to California when she was one year old, because he wanted them to explore a new place together. As soon as she graduated from high school she left home to live on Catalina Island off the California coast, away from her parents, where she enjoyed a life of sailing and off-road biking.\n\nIt turns out that pet transporting pays quite well at about $30,000 per year before tax. She doesn't work in summer, as it would be unpleasantly hot for the animals in the car, even with air conditioning. As autumn comes, she gets restless—the same old wanderlust returning. It's a call she must handle alone, though. Merebeth says, \"When I'm on the road I'm just in my own world. I've always been independent-spirited and I just feel strongly that I must help animals.\"",
+      "parts": [
+        {
+          "key": "Q21",
+          "number": "21",
+          "stem": "Why did Merebeth change her job?",
+          "score": 2.5,
+          "choices": [
+            "She wanted to work near her home.",
+            "She was tired of working in the office.",
+            "Her sister asked her to move to Denver.",
+            "Her former employer was out of business."
+          ]
+        },
+        {
+          "key": "Q22",
+          "number": "22",
+          "stem": "The word “wanderlust” in paragraph 2 means a desire to ______.",
+          "score": 2.5,
+          "choices": [
+            "make money",
+            "try various jobs",
+            "be close to nature",
+            "travel to different places"
+          ]
+        },
+        {
+          "key": "Q23",
+          "number": "23",
+          "stem": "What can we learn about Merebeth in her new job?",
+          "score": 2.5,
+          "choices": [
+            "She has chances to see rare animals.",
+            "She works hard throughout the year.",
+            "She relies on herself the whole time.",
+            "She earns a basic and tax-free salary."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "no": "24–26",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+      "score": 7.5,
+      "passage": "The United States rose to global power on the strength of its technology, and the lifeblood of that technology has long been electricity. By providing long-distance communication and energy, electricity created the modern world. Yet properly understood, the age of electricity is merely the second stage in the age of steam, which began a century earlier.\n\n\"It is curious that no one has put together a history of both the steam and electric revolutions,\" writes Maury Klein in his book The Power Makers: Steam, Electricity, and the Men Who Invented Modern America. Klein, a noted historian of technology, spins a narrative (叙述) so lively that at times it reads like a novel.\n\nThe story begins in the last years of the 18th century in Scotland, where Watt perfected \"the machine that changed the world\". Klein writes, \"America did not invent the steam engine, but once they grasped its possibilities they put it to more uses than anyone else.\"\n\nMeanwhile, over the course of the 19th century, electricity went from mere curiosity to a basic necessity. Morse invented a code for sending messages over an electromagnetic circuit. Bell then gave the telegraph a voice. Edison perfected an incandescent bulb (白炽灯泡) that brought electric light into the American home.\n\nMost importantly, Edison realized that success depended on mass electrification, which he showed in New York City. With help from Tesla, Westinghouse's firm developed a system using alternating current (交流电), which soon became the major form of power delivery.\n\nTo frame his story, Klein creates the character of Ned, a fictional witness to the progress brought about by the steam and electric revolutions in America during one man's lifetime. It's a technique that helps turn a long narrative into an interesting one.",
+      "parts": [
+        {
+          "key": "Q24",
+          "number": "24",
+          "stem": "What is Klein's understanding of the age of electricity?",
+          "score": 2.5,
+          "choices": [
+            "It is closely linked to the steam age.",
+            "It began earlier than people thought.",
+            "It is a little-studied period of history.",
+            "It will come to an end sooner or later."
+          ]
+        },
+        {
+          "key": "Q25",
+          "number": "25",
+          "stem": "What can be inferred about Ned?",
+          "score": 2.5,
+          "choices": [
+            "He was born in New York City.",
+            "He wrote many interesting stories.",
+            "He created an electricity company.",
+            "He lived mainly in the 19th century."
+          ]
+        },
+        {
+          "key": "Q26",
+          "number": "26",
+          "stem": "What is the text?",
+          "score": 2.5,
+          "choices": [
+            "A biography.",
+            "A book review.",
+            "A short story.",
+            "A science report."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "no": "27–30",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+      "score": 10.0,
+      "passage": "The benefits of regular exercise are well documented but there’s a new bonus to add to the ever-growing list. New research found that middle-aged women who were physically fit could be nearly 90 percent less likely to develop dementia (失智症) in later life — and if they did, it came on a decade later than less sporty women.\n\nLead researcher Dr Helena Hörder, of the University of Gothenburg in Sweden, said: \"These findings are exciting because it’s possible that improving people's cardiovascular （心血管的） fitness in middle age could delay or even prevent them from developing dementia.\"\n\nFor the study, 191 women with an average age of 50 took a bicycle exercise test until they were tired out to measure their peak （最大值的） cardiovascular capacity. The average peak workload was measured at 103 watts.\n\nA total of 40 women met the criteria for a high fitness level with a capacity of 120 watts or higher, while 92 women were in the medium fitness category. A total of 59 were of low fitness level, with a peak workload of 80 watts or less, or having their tests stopped because of health problems.\n\nThese women were then tested for dementia six times over the following four decades. During that time, 44 of the women developed dementia. Five percent of the highly fit women developed dementia, compared to 25 percent of the women with medium fitness and 32 percent of the women with low fitness.\n\n\"However, this study does not show cause and effect between cardiovascular fitness and dementia, it only shows an association,\" said Hörder. \"More research is needed to see if improved fitness could have a positive effect on the risk of dementia and also to look at when during a lifetime a high fitness level is most important.\" She also admitted that a relatively small number of women were studied, all of whom were from Sweden, so the results might not be applicable to other groups.",
+      "parts": [
+        {
+          "key": "Q27",
+          "number": "27",
+          "stem": "What is on the ever-growing list mentioned in the first paragraph?",
+          "score": 2.5,
+          "choices": [
+            "Positive effects of doing exercise.",
+            "Exercises suitable for the middle-aged.",
+            "Experimental studies on dementia.",
+            "Advantages of sporty women over men."
+          ]
+        },
+        {
+          "key": "Q28",
+          "number": "28",
+          "stem": "Why did the researchers ask the women to do bicycle exercise?",
+          "score": 2.5,
+          "choices": [
+            "To predict their maximum heart rate.",
+            "To assess their cardiovascular capacity.",
+            "To change their habit of working out.",
+            "To detect their potential health problems."
+          ]
+        },
+        {
+          "key": "Q29",
+          "number": "29",
+          "stem": "What do we know about Dr Hörder’s study?",
+          "score": 2.5,
+          "choices": [
+            "It aimed to find a cure for dementia.",
+            "Data collection was a lengthy process.",
+            "Some participants withdrew from it.",
+            "The results were far from satisfactory."
+          ]
+        },
+        {
+          "key": "Q30",
+          "number": "30",
+          "stem": "Which of the following is the best title for the text?",
+          "score": 2.5,
+          "choices": [
+            "More Women Are Exercising to Prevent Dementia",
+            "Middle-Aged Women Need to Do More Exercise",
+            "Fit Women Are Less Likely to Develop Dementia",
+            "Biking Improves Women's Cardiovascular Fitness"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "no": "31–35",
+      "section": "阅读第二节",
+      "task": "七选五",
+      "stem": "阅读下面短文，从短文后的选项中选出可以填入空白处的最佳选项。选项中有两项为多余选项。\nA. Speed up.\nB. Be an active learner.\nC. Stop trying to balance time between them all.\nD. Make choices about what is meaningful in your life.\nE. The things you do well usually give you greater joy.\nF. Perhaps these tips will help you make the most of your time.\nG. This is why making lists is important in any productivity handbook.",
+      "score": 10,
+      "passage": "I have the same 24 hours in a day as you do, but I have made specific choices that allow me to make the most of every day, and still feel happy and relaxed. [[Q31]]\n\nPick the most important.\n\n[[Q32]] Focus on spending time that for you is fun and productive. I chose the life of an adviser because I like to work with companies, but don't want the life of a big company CEO. My choices are based on the lifestyle I want.\n\nCombine your activities.\n\nMany people go crazy trying to figure out how to spend time with friends, family, work, play, etc. [[Q33]] Find ways to enjoy them in a combined manner. Build your social life around people in your work environment. Find people in your company who share common interests and develop your career (职业) around the people and activities you love.\n\n[[Q34]]\n\nYou would think learning takes more time from you, but actually there are always new ways of doing things that can save you time on daily tasks, freeing you up for the most important. Always be looking for a new way to gain back an hour here or there.\n\nLighten up.\n\nThe world won't come to an end in most cases just because you left a few things undone. Celebrate progress and keep refining (改进) toward a happy productive existence. [[Q35]] Every completion is a small victory that adds up in a big way.",
+      "parts": [
+        {
+          "key": "Q31",
+          "number": "31",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q32",
+          "number": "32",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q33",
+          "number": "33",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q34",
+          "number": "34",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q35",
+          "number": "35",
+          "stem": "空位",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "no": "36–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从每题所给的 A、B、C、D 四个选项中选出可以填入空白处的最佳选项。",
+      "score": 30.0,
+      "passage": "When Beverley Burdeyney turned seventy-four last year, she started having problems with her [[Q36]], notably dryness and discomfort.\n\n\"I was simply [[Q37]] a terrible experience,\" Ms. Burdeyney said at her home in Toronto. \"I felt so helpless and insecure because the quality of my [[Q38]] was affected.\"\n\nMs. Burdeyney talked to some friends who had [[Q39]] problems and discovered that they were largely suffering in [[Q40]]. \"Nobody chooses to talk about it because it seems so [[Q41]],\" she said. \"But more and more are suffering and lives are being [[Q42]].\"\n\nEventually, Ms. Burdeyney learned about plans for an eye research [[Q43]] at Tel Aviv University in Israel. The research team [[Q44]] Canadian doctor Allan Slomovic, who has done [[Q45]] work on eye care using stem cells. Seeing a ray of hope, Ms. Burdeyney began raising [[Q46]] for the project with a friend, Toronto businessman Meyer Zeifman. [[Q47]], she has raised $110,000 with another $40,000 [[Q48]].\n\n\"I'm trying to get more and more people to [[Q49]] that there are solutions （解决办法） said Ms. Burdeyney, a trained nurse who is still working as a personal trainer after [[Q50]]. \"I say there is no old [[Q51]], there's only neglect （忽视）. Don't stand [[Q52]], do something about it.\"\n\nMs. Burdeyney [[Q53]] that she is hoping to do more for the research project. \"I just want to bring [[Q54]] into people's eyes and this is just the [[Q55]]. There is still a long way to go.\"",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "throat",
+            "skin",
+            "lungs",
+            "eyes"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "getting over",
+            "going through",
+            "holding on",
+            "passing down"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "story",
+            "treatment",
+            "life",
+            "relationship"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "similar",
+            "various",
+            "personal",
+            "special"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "turn",
+            "peace",
+            "vain",
+            "silence"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "unbearable",
+            "abnormal",
+            "insignificant",
+            "disturbing"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "compromised",
+            "forgotten",
+            "substituted",
+            "separated"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "course",
+            "program",
+            "paper",
+            "conference"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "informed",
+            "doubted",
+            "included",
+            "dismissed"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "part-time",
+            "controversial",
+            "voluntary",
+            "ground-breaking"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "money",
+            "standards",
+            "awareness",
+            "questions"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "As ever",
+            "So far",
+            "In return",
+            "Once again"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "wasted",
+            "donated",
+            "expected",
+            "earned"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "imagine",
+            "confirm",
+            "remember",
+            "understand"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "retirement",
+            "childbirth",
+            "graduation",
+            "marriage"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "time",
+            "rule",
+            "age",
+            "tale"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "straight",
+            "still",
+            "firm",
+            "alone"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "commented",
+            "learned",
+            "reminded",
+            "added"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "light",
+            "joy",
+            "color",
+            "beauty"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "future",
+            "beginning",
+            "truth",
+            "meaning"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "no": "56–65",
+      "section": "语法填空",
+      "task": "语法填空",
+      "stem": "阅读下面短文，在空白处填入 1 个适当的单词或括号内单词的正确形式。",
+      "score": 15.0,
+      "passage": "Kim Cobb, a professor at the Georgia Institute of Technology in Atlanta, is one of a small but growing minority of academics [[Q56]] are cutting back on their air travel because of climate change. Travelling to conferences, lectures, workshops, and the like — frequently by plane — [[Q57]] as important for scientists to get together and exchange information. But Cobb and others [[Q58]] now questioning that idea — pushing conferences to provide more chances to participate remotely and [[Q59]] their personal behavior to do their part in dealing with the climate change crisis. On a website called No Fly Climate Sci, for example, [[Q60]] 200 academics — many of them climate scientists — [[Q61]] to fly as little as possible since the effort started two years ago.\n\nCobb, for her part, started to ask conference organizers who invited her to speak [[Q62]] she could do so remotely; about three-quarters of [[Q63]] time, they agreed. When the answer was no, she declined the [[Q64]]. That approach brought Cobb's air travel last year down by 75%, and she plans [[Q65]] the practice. \"It has been fairly rewarding,\" she says — \"a really positive change.\"",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "view",
+          "score": 1.5
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "be",
+          "score": 1.5
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "change",
+          "score": 1.5
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "rough",
+          "score": 1.5
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "promise",
+          "score": 1.5
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "invite",
+          "score": 1.5
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "continue",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "no": "第四部分第一节",
+      "section": "写作第一节",
+      "task": "书面表达",
+      "stem": "假定你是李华，在“中国—爱尔兰文化节”活动中结识了爱尔兰朋友 Chris，现在他已回国。请你给他写一封邮件，内容包括：\n1. 回忆活动经历；\n2. 分享个人收获；\n3. 希望保持联系。\n注意：\n1. 词数80左右；\n2. 可适当增加细节，以使行文连贯。",
+      "score": 15,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 15
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "no": "第四部分第二节",
+      "section": "读后续写",
+      "task": "读后续写",
+      "stem": "阅读下面短文，根据所给情节进行续写，使之构成一个完整的故事。\n注意：\n1. 所续写短文的词数应为150左右；\n2. 至少使用5个短文中标有下划线的关键词语（下文用〔 〕示出）；\n3. 续写部分分为两段，每段的开头语已为你写好；\n4. 续写完成后，请用下划线标出你所使用的关键词语。\n\nParagraph 1:\nWe started to meet regularly to draw up our plans. ______\nParagraph 2:\nOne day I got word that he was admitted to the hospital for a serious disease. ______",
+      "score": 25,
+      "passage": "When 〔Dr. Henderson〕 was assigning (指定) 〔project〕 mates for his psychology class, I secretly hoped he would pair me with my best friend or at least a classmate I could have some fun with. Above all, I hoped he wouldn't assign me to work with the fiercely competitive, extremely 〔serious〕 fellow who always wore dark clothes and apparently had a personality to match. As fate (命运) would have it, Dr. Henderson very deliberately matched everyone in class and announced that I would be working with the one person in class I wanted to avoid.\n\nI went up to my new 〔teammate〕 and introduced myself. He looked at me as though I weren't there. I felt he treated me as though I would hold him back and probably make him fail to get an A in the course. He wasn't mean or abusive; he just gave me the impression that he could do whatever project we dreamed up better if he did it 〔alone〕.\n\nNeedless to say, I didn't look forward to an entire term of being brushed off, but I tried to make the best of it and didn't say anything for fear that I would make things worse.\n\nThe project required each team to develop a hypothesis （假说）, set up an experiment to test the hypothesis, do the statistical analysis and present the 〔findings〕. Whatever 〔grade〕 the team received would be 〔shared〕 by both students.\n\nWhen my teammate and I met to 〔discuss〕 our project, I was uneasy. Here was this challenging student who had a reputation for single-mindedness and good grades—the exact opposite of me. I actually wanted to drop the class at one point, but stopped short because I didn't want to give him the 〔satisfaction〕 of my chickening out. I decided to stick to it no matter what.\n\nAfter long discussions we somehow agreed to do a study on the psychological well-being of teenagers. I wasn't sure what it meant exactly, but at least we had a topic.",
+      "parts": [
+        {
+          "key": "Continue",
+          "number": "1",
+          "stem": "根据给出的段落开头语完成续写。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

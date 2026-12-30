@@ -1,0 +1,186 @@
+{
+  "year": 2012,
+  "paper": "广东 2012 F",
+  "category": "分场",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "按场次与适用地区对照，见分场及卷型另核表",
+  "items": 10,
+  "listeningStatus": "可读 2 组听力原文，朗读材料见题面",
+  "listeningGroups": 2,
+  "groups": [
+    {
+      "order": 1,
+      "no": "Part A",
+      "section": "英语听说 · 模仿朗读",
+      "task": "口语",
+      "stem": "Watch the video clip and read after the speaker in the video.",
+      "score": 20,
+      "passage": "The night skies were once filled with stars. Today our own lights eclipse the darkness and spread steadily each day. In 15 years there will be 8 billion human beings on Earth. Slowly, the dark places in Africa become the last refuge for one of our planet's most iconic animals. Fifty years ago 450,000 lions lived here. And today there may be as few as 20,000. And yet, in these remote places, some of the most dramatic stories on Earth are played out. This is a story of some of the last wild lions on Earth.",
+      "parts": [
+        {
+          "key": "A1",
+          "number": "A1",
+          "stem": "模仿朗读所给短文。",
+          "score": 20
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "Part B",
+      "section": "英语听说 · 角色扮演",
+      "task": "听力",
+      "stem": "Listen to the conversation. Ask the speaker three questions in English, then answer five questions in English.\n角色：你是 Mary。\n任务：（1）与 Tom 谈论校园兼职工作；（2）根据谈话内容回答同学的提问。",
+      "score": 16,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hi, Tom. I hear you are looking for a part-time job at the student center."
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, Mary. I just had an interview yesterday."
+        },
+        {
+          "speaker": "B",
+          "text": "What job are you applying for?"
+        },
+        {
+          "speaker": "A",
+          "text": "I'm applying for the job of a salesman at the bookstore."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, how did the interview go?"
+        },
+        {
+          "speaker": "A",
+          "text": "I think I did well. The man just said he would make a decision by Friday."
+        },
+        {
+          "speaker": "B",
+          "text": "Where did you find the job information?"
+        },
+        {
+          "speaker": "A",
+          "text": "I found the information on the school website."
+        },
+        {
+          "speaker": "B",
+          "text": "What are the chances of getting the job?"
+        },
+        {
+          "speaker": "A",
+          "text": "Chances are good. I think I will get it. The man just seems to like me. He says I am the best of the five students he interviewed."
+        },
+        {
+          "speaker": "A",
+          "text": "The working hours will be from 9:00 am to 5:00 pm on Saturday and from 7:30 pm to 9:00 pm on Sunday. The man just said it would be great if I got work on workdays."
+        },
+        {
+          "speaker": "A",
+          "text": "I don't think so. I think I can balance my work and my study. That's why I told the manager I would rather love to work on weekdays. A student should always put his study as the first task. What's more, I can study during my working hours when there are no customers."
+        },
+        {
+          "speaker": "A",
+          "text": "The good thing about working at the bookstore is like applying the skills of selling products in practice. I've been attending a course on the subject for two terms. Also I can read a lot of books for free at the bookstore."
+        },
+        {
+          "speaker": "N",
+          "text": "How many students were interviewed for the job?"
+        },
+        {
+          "speaker": "N",
+          "text": "When will the manager make a decision?"
+        },
+        {
+          "speaker": "N",
+          "text": "When will Tom be working on Sunday night?"
+        },
+        {
+          "speaker": "N",
+          "text": "What is the first task of a student according to Tom?"
+        },
+        {
+          "speaker": "N",
+          "text": "What course has Tom been attending for two terms?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "BQ1",
+          "number": "BQ1",
+          "stem": "提问　如果你得到这份工作，工作时间是什么时候？",
+          "score": 2
+        },
+        {
+          "key": "BQ2",
+          "number": "BQ2",
+          "stem": "提问　你的兼职工作会影响你的学习吗？",
+          "score": 2
+        },
+        {
+          "key": "BQ3",
+          "number": "BQ3",
+          "stem": "提问　为什么你想在书店工作？",
+          "score": 2
+        },
+        {
+          "key": "BA1",
+          "number": "BA1",
+          "stem": "听第一个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA2",
+          "number": "BA2",
+          "stem": "听第二个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA3",
+          "number": "BA3",
+          "stem": "听第三个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA4",
+          "number": "BA4",
+          "stem": "听第四个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA5",
+          "number": "BA5",
+          "stem": "听第五个口播问题，用英语作答。",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "Part C",
+      "section": "英语听说 · 故事复述",
+      "task": "听力",
+      "stem": "Listen to the monologue twice, then retell the story in your own words.\n梗概：Tom 在乘车高峰期搭乘伦敦地铁，下车后发现自己坐错了方向。\n关键词：underground railway（地铁） station（车站） platform（站台） crowded（拥挤的） opposite（相反的）",
+      "score": 24,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "It was Tom's first visit to London. He decided to ride on the underground railway of London. He entered the station shortly after five o'clock in the afternoon. This was a bad time to travel in London, because crowds of people were going home from work at this hour. So he had to join a long queue of people who were waiting for tickets. When at last his turn came, he bought a ticket. With the ticket, Tom went to the platform. The platform was also very crowded, so he did not manage to get on the first train. He had to wait for the next one. When the second train came in, Tom got on it. The door of the train closed and the train moved off. The train was so crowded that Tom was unable to see the names of the stations where the train stopped, but he knew that his station was on the sixth stop along the line. When the train reached the sixth station, Tom got off the train. But when he saw the name of the station, he suddenly realized that he had caught a train going in the opposite direction."
+        }
+      ],
+      "parts": [
+        {
+          "key": "C1",
+          "number": "C1",
+          "stem": "用自己的话以英语口头复述故事。",
+          "score": 24
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

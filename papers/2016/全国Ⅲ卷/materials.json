@@ -1,0 +1,1143 @@
+{
+  "year": 2016,
+  "paper": "全国Ⅲ卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "高考英语真题数据库、斐然英语全国合编稿",
+  "items": 72,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Lucy, would you like to have lunch with me tomorrow?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, I'd really love to, but I have an appointment with my dentist at 11:30. Thanks for inviting me."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What will Lucy do at 11:30 tomorrow?",
+          "choices": [
+            "Go out for lunch.",
+            "See her dentist.",
+            "Visit a friend."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Peter, how is the weather now? Is it still raining?"
+        },
+        {
+          "speaker": "A",
+          "text": "No, but there's still lots of clouds. The weatherman said the sun wouldn't come out until next week."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What is the weather like now?",
+          "choices": [
+            "It's sunny.",
+            "It's rainy.",
+            "It's cloudy."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I'm sorry I was late for class today, Dr. Simpson."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I'll let it go this time. But you saw it disturbed the rest of the class."
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, I realized that. I won't let it happen again."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "Why does the man talk to Dr. Simpson?",
+          "choices": [
+            "To make an apology.",
+            "To ask for help.",
+            "To discuss his studies."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hi, Mike. Listen, I'm coming back this afternoon, and I'll take a bus from the railway station. So, you don't need to come and pick me up."
+        },
+        {
+          "speaker": "A",
+          "text": "OK, take care, and see you soon."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "How will the woman get back from the railway station?",
+          "choices": [
+            "By train.",
+            "By car.",
+            "By bus."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Jenny, there's an opening for an assistant manager in our company. You should give it a try."
+        },
+        {
+          "speaker": "B",
+          "text": "Thank you George, but I've decided to travel a bit before finding another job."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What does Jenny decide to do first?",
+          "choices": [
+            "Look for a job.",
+            "Go on a trip.",
+            "Get an assistant."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "By the way, do you know what time it is?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, it's a quarter to two."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, I've got to go."
+        },
+        {
+          "speaker": "B",
+          "text": "See Linda in the library?"
+        },
+        {
+          "speaker": "A",
+          "text": "No. Actually I'm going to meet with Professor Smith at ten past two. You may continue our project discussion with Michael."
+        },
+        {
+          "speaker": "B",
+          "text": "All right."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "What time is it now?",
+          "choices": [
+            "1:45.",
+            "2:10.",
+            "2:15."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What will the man do?",
+          "choices": [
+            "Work on a project.",
+            "See Linda in the library.",
+            "Meet with Professor Smith."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–10",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Harry, guess what? I've just received an email from Pamela. She and Peter are coming down to see us this weekend."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, that's good news! We haven't seen them for ages."
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah. The last time we met them was at our wedding three years ago."
+        },
+        {
+          "speaker": "A",
+          "text": "Did Pamela mention how long they'll stay?"
+        },
+        {
+          "speaker": "B",
+          "text": "About one week."
+        },
+        {
+          "speaker": "A",
+          "text": "Great! I can't wait to show them around our new house."
+        },
+        {
+          "speaker": "B",
+          "text": "Me too. We haven't had any guests since we moved in here. If the weather is fine, we can have a barbecue in the garden."
+        },
+        {
+          "speaker": "A",
+          "text": "Good idea. I'll go to the market tomorrow to buy all the things we'll need."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What are the speakers talking about?",
+          "choices": [
+            "Having guests this weekend.",
+            "Going out for sightseeing.",
+            "Moving into a new house."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What is the relationship between the speakers?",
+          "choices": [
+            "Neighbors.",
+            "Husband and wife.",
+            "Host and visitor."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What will the man do tomorrow?",
+          "choices": [
+            "Work in his garden.",
+            "Have a barbecue.",
+            "Do some shopping."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "11–13",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hello, everyone. Welcome to our program. Today, we are fortunate to have a special guest with us. Some of you may have heard of him before. He's an artist. His works have received many prizes and have been shown in over one hundred exhibitions across the country — Los Angeles, New York, Philadelphia, to name just a few. His name is Chris Cucksy. So Chris, tell us a bit about yourself."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I was born in Springfield, Missouri, and grew up in Kansas. I didn't come from a family with wealth or position, but I did manage to get a master's degree in fine arts."
+        },
+        {
+          "speaker": "B",
+          "text": "When did you first start to make art? And what was the turning point in your life that made you an artist?"
+        },
+        {
+          "speaker": "A",
+          "text": "I always liked drawing as early as I can remember, so right from then, I knew what I was going to be: an artist."
+        },
+        {
+          "speaker": "B",
+          "text": "What is it that always inspires you to create?"
+        },
+        {
+          "speaker": "A",
+          "text": "Nature is the biggest inspiration. I'm always inspired by things of beauty and harmony."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "Where was the man born?",
+          "choices": [
+            "In Philadelphia.",
+            "In Springfield.",
+            "In Kansas."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What did the man like doing when he was a child?",
+          "choices": [
+            "Drawing.",
+            "Traveling.",
+            "Reading."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What inspires the man most in his work?",
+          "choices": [
+            "Education.",
+            "Family love.",
+            "Nature."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "14–17",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You must be pretty excited about your trip to Europe, Dorothy. When are you leaving?"
+        },
+        {
+          "speaker": "B",
+          "text": "In just two weeks, and I am excited. I've been looking forward to this training program for a long time. But there are still a few things I need to do before I go."
+        },
+        {
+          "speaker": "A",
+          "text": "Like what?"
+        },
+        {
+          "speaker": "B",
+          "text": "Like renewing my passport and figuring out what to do with my apartment while I'm gone."
+        },
+        {
+          "speaker": "A",
+          "text": "You are not going to give it up, are you?"
+        },
+        {
+          "speaker": "B",
+          "text": "No way! I'll never find another apartment like it around here. But I don't like the idea of paying three months for an empty apartment, either. So, I'm looking for someone to take it while I'm away."
+        },
+        {
+          "speaker": "A",
+          "text": "Um, let me think. Oh, I know just a person. An old colleague of mine, Jim Thomas. He is coming here to do some research this summer, from June to August."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, that's exactly when I'll be away!"
+        },
+        {
+          "speaker": "A",
+          "text": "Tell you what: I'll be calling Jim late this week anyway, so I'll mention it to him."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, thanks, Bill."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "Why is Dorothy going to Europe?",
+          "choices": [
+            "To attend a training program.",
+            "To carry out some research.",
+            "To take a vacation."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "How long will Dorothy stay in Europe?",
+          "choices": [
+            "A few days.",
+            "Two weeks.",
+            "Three months."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What does Dorothy think of her apartment?",
+          "choices": [
+            "It's expensive.",
+            "It's satisfactory.",
+            "It's inconvenient."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "What does Bill offer to do for Dorothy?",
+          "choices": [
+            "Recommend her apartment to Jim.",
+            "Find a new apartment for her.",
+            "Take care of her apartment."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "18–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "I hope I've given you a clear idea of the schedule for your London weekend. And, before I finish, let me just give you some advice which should make your stay more enjoyable. Firstly, please do remember to put on some comfortable shoes. London is a big place, and whatever you do, you'll find yourself doing quite a lot of walking. So, comfortable shoes are really necessary. And secondly, let me ask you to please look after your money. Keep it safe at all times, and then you will not have any unpleasant accident, which could ruin your whole weekend. You'll find a copy of your weekend's schedule in your room. Take a look at it, and make sure you're clear about everything. Well, that's all from me for now. Go and leave your luggage in your rooms. I'll be seeing you here again in fifteen minutes. Goodbye for now!"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "What are the tourists advised to do when touring London?",
+          "choices": [
+            "Take their tour schedule.",
+            "Watch out for the traffic.",
+            "Wear comfortable shoes."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "What will the tourists do in fifteen minutes?",
+          "choices": [
+            "Meet the speaker.",
+            "Go to their rooms.",
+            "Change some money."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "Where probably is the speaker?",
+          "choices": [
+            "In a park.",
+            "In a hotel.",
+            "In a shopping centre."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21–24",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Music\nOpera at Music Hall: 1243 Elm Street. The season runs June through August, with additional performances in March and September. The Opera honors Enjoy the Arts membership discounts. Phone: 241-2742. http://www.cityopera.com.\nChamber Orchestra: The Orchestra plays at Memorial Hall at 1406 Elm Street, which offers several concerts from March through June. Call 723-1182 for more information. http://www.chamberorch.com.\nSymphony Orchestra: At Music Hall and Riverbend. For ticket sales, call 381-3300. Regular season runs September through May at Music Hall in summer at Riverbend. http://www.symphony.org/home.asp.\nCollege Conservatory of Music (CCM): Performances are on the main campus (校园) of the university, usually at Patricia Cobbett Theater. CCM organizes a variety of events, including performances by the well-known LaSalle Quartet, CCM’s Philharmonic Orchestra, and various groups of musicians presenting Baroque through modern music. Students with I.D. cards can attend the events for free. A free schedule of events for each term is available by calling the box office at 556-4183. http://www.ccm.uc.edu/events/calendar.\nRiverbend Music Theater: 6295 Kellogg Ave. Large outdoor theater with the closest seats under cover (price difference). Big name shows all summer long! Phone: 232-6220. http://www.riverbendmusic.com.",
+      "parts": [
+        {
+          "key": "Q21",
+          "number": "21",
+          "stem": "Which number should you call if you want to see an opera?",
+          "score": 2,
+          "choices": [
+            "241-2742.",
+            "723-1182.",
+            "381-3300.",
+            "232-6220."
+          ]
+        },
+        {
+          "key": "Q22",
+          "number": "22",
+          "stem": "When can you go to a concert by Chamber Orchestra?",
+          "score": 2,
+          "choices": [
+            "February.",
+            "May.",
+            "August.",
+            "November."
+          ]
+        },
+        {
+          "key": "Q23",
+          "number": "23",
+          "stem": "Where can students go for free performances with their I.D. cards?",
+          "score": 2,
+          "choices": [
+            "Music Hall.",
+            "Memorial Hall.",
+            "Patricia Cobbett Theater.",
+            "Riverbend Music Theater."
+          ]
+        },
+        {
+          "key": "Q24",
+          "number": "24",
+          "stem": "How is Riverbend Music Theater different from the other places?",
+          "score": 2,
+          "choices": [
+            "It has seats in the open air.",
+            "It gives shows all year round.",
+            "It offers membership discounts.",
+            "It presents famous musical works."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "no": "25–27",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 6,
+      "passage": "On one of her trips to New York several years ago, Eudora Welty decided to take a couple of New York friends out to dinner. They settled in at a comfortable East Side cafe and within minutes, another customer was approaching their table.\n“Hey, aren’t you from Mississippi?” the elegant, white-haired writer remembered being asked by the stranger. “I’m from Mississippi too.”\nWithout a second thought, the woman joined the Welty party. When her dinner partner showed up, she also pulled up a chair.\n“They began telling me all the news of Mississippi,” Welty said. “I didn’t know what my New York friends were thinking.”\nTaxis on a rainy New York night are rarer than sunshine. By the time the group got up to leave, it was pouring outside. Welty’s new friends immediately sent a waiter to find a cab. Heading back downtown toward her hotel, her big-city friends were amazed at the turn of events that had changed their Big Apple dinner into a Mississippi state reunion (团聚).\n“My friends said: ‘Now we believe your stories,’” Welty added. “And I said: ‘Now you know. These are the people that make me write them.’”\nSitting on a sofa in her room, Welty, a slim figure in a simple gray dress, looked pleased with this explanation.\n“I don’t make them up,” she said of the characters in her fiction these last 50 or so years. “I don’t have to.”\nBeauticians, bartenders, piano players and people with purple hats, Welty’s people come from afternoons spent visiting with old friends, from walks through the streets of her native Jackson, Miss., from conversations overheard on a bus. It annoys Welty that, at 78, her left ear has now given out. Sometimes, sitting on a bus or a train, she hears only a fragment (片段) of a particularly interesting story.",
+      "parts": [
+        {
+          "key": "Q25",
+          "number": "25",
+          "stem": "What happened when Welty was with her friends at the cafe?",
+          "score": 2,
+          "choices": [
+            "Two strangers joined her.",
+            "Her childhood friends came in.",
+            "A heavy rain ruined the dinner.",
+            "Some people held a party there."
+          ]
+        },
+        {
+          "key": "Q26",
+          "number": "26",
+          "stem": "The underlined word “them” in Paragraph 6 refers to Welty’s ________.",
+          "score": 2,
+          "choices": [
+            "readers",
+            "parties",
+            "friends",
+            "stories"
+          ]
+        },
+        {
+          "key": "Q27",
+          "number": "27",
+          "stem": "What can we learn about the characters in Welty’s fiction?",
+          "score": 2,
+          "choices": [
+            "They live in big cities.",
+            "They are mostly women.",
+            "They come from real life.",
+            "They are pleasure seekers."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "no": "28–31",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "If you are a fruit grower — or would like to become one — take advantage of Apple Day to see what’s around. It’s called Apple Day but in practice it’s more like Apple Month. The day itself is on October 21, but since it has caught on, events now spread out over most of October around Britain.\nVisiting an apple event is a good chance to see, and often taste, a wide variety of apples. To people who are used to the limited choice of apples such as Golden Delicious and Royal Gala in supermarkets, it can be quite an eye opener to see the range of classical apples still in existence, such as Decio which was grown by the Romans. Although it doesn’t taste of anything special, it’s still worth a try, as is the knobbly (多疙瘩的) Cat’s Head which is more of a curiosity than anything else.\nThere are also varieties developed to suit specific local conditions. One of the very best varieties for eating quality is Orleans Reinette, but you’ll need a warm, sheltered place with perfect soil to grow it, so it’s a pipe dream for most apple lovers who fall for it.\nAt the events, you can meet expert growers and discuss which ones will best suit your conditions, and because these are family affairs, children are well catered for with apple-themed fun and games.\nApple Days are being held at all sorts of places with an interest in fruit, including stately gardens and commercial orchards (果园). If you want to have a real orchard experience, try visiting the National Fruit Collection at Brogdale, near Faversham in Kent.",
+      "parts": [
+        {
+          "key": "Q28",
+          "number": "28",
+          "stem": "What can people do at the apple events?",
+          "score": 2,
+          "choices": [
+            "Attend experts’ lectures.",
+            "Visit fruit-loving families.",
+            "Plant fruit trees in an orchard.",
+            "Taste many kinds of apples."
+          ]
+        },
+        {
+          "key": "Q29",
+          "number": "29",
+          "stem": "What can we learn about Decio?",
+          "score": 2,
+          "choices": [
+            "It is a new variety.",
+            "It has a strange look.",
+            "It is rarely seen now.",
+            "It has a special taste."
+          ]
+        },
+        {
+          "key": "Q30",
+          "number": "30",
+          "stem": "What does the underlined phrase “a pipe dream” in Paragraph 3 mean?",
+          "score": 2,
+          "choices": [
+            "A practical idea.",
+            "A vain hope.",
+            "A brilliant plan.",
+            "A selfish desire."
+          ]
+        },
+        {
+          "key": "Q31",
+          "number": "31",
+          "stem": "What is the author’s purpose in writing the text?",
+          "score": 2,
+          "choices": [
+            "To show how to grow apples.",
+            "To introduce an apple festival.",
+            "To help people select apples.",
+            "To promote apple research."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "no": "32–35",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Bad news sells. If it bleeds, it leads. No news is good news, and good news is no news. Those are the classic rules for the evening broadcasts and the morning papers. But now that information is being spread and monitored (监控) in different ways, researchers are discovering new rules. By tracking people’s e-mails and online posts, scientists have found that good news can spread faster and farther than disasters and sob stories.\n“The ‘if it bleeds’ rule works for mass media,” says Jonah Berger, a scholar at the University of Pennsylvania. “They want your eyeballs and don’t care how you’re feeling. But when you share a story with your friends, you care a lot more how they react. You don’t want them to think of you as a Debbie Downer.”\nResearchers analyzing word-of-mouth communication — e-mails, Web posts and reviews, face-to-face conversations — found that it tended to be more positive than negative (消极的), but that didn’t necessarily mean people preferred positive news. Was positive news shared more often simply because people experienced more good things than bad things? To test for that possibility, Dr. Berger looked at how people spread a particular set of news stories: thousands of articles on The New York Times’ website. He and a Penn colleague analyzed the “most e-mailed” list for six months. One of his first findings was that articles in the science section were much more likely to make the list than non-science articles. He found that science amazed Times’ readers and made them want to share this positive feeling with others.\nReaders also tended to share articles that were exciting or funny, or that inspired negative feelings like anger or anxiety, but not articles that left them merely sad. They needed to be aroused (激发) one way or the other, and they preferred good news to bad. The more positive an article, the more likely it was to be shared, as Dr. Berger explains in his new book, “Contagious: Why Things Catch On.”",
+      "parts": [
+        {
+          "key": "Q32",
+          "number": "32",
+          "stem": "What do the classic rules mentioned in the text apply to?",
+          "score": 2,
+          "choices": [
+            "News reports.",
+            "Research papers.",
+            "Private e-mails.",
+            "Daily conversations."
+          ]
+        },
+        {
+          "key": "Q33",
+          "number": "33",
+          "stem": "What can we infer about people like Debbie Downer?",
+          "score": 2,
+          "choices": [
+            "They’re socially inactive.",
+            "They’re good at telling stories.",
+            "They’re inconsiderate of others.",
+            "They’re careful with their words."
+          ]
+        },
+        {
+          "key": "Q34",
+          "number": "34",
+          "stem": "Which tended to be the most e-mailed according to Dr. Berger’s research?",
+          "score": 2,
+          "choices": [
+            "Sports news.",
+            "Science articles.",
+            "Personal accounts.",
+            "Financial reviews."
+          ]
+        },
+        {
+          "key": "Q35",
+          "number": "35",
+          "stem": "What can be a suitable title for the text?",
+          "score": 2,
+          "choices": [
+            "Sad Stories Travel Far and Wide",
+            "Online News Attracts More People",
+            "Reading Habits Change with the Times",
+            "Good News Beats Bad on Social Networks"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "no": "36–40",
+      "section": "七选五",
+      "task": "七选五",
+      "stem": "根据短文内容，从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。\nA. Do not buy it.\nB. The easiest is to steam it.\nC. This is how you can do it.\nD. It just requires a little knowledge.\nE. The fish will go bad within hours.\nF. When buying fish, you should first smell it.\nG. The fats in fish are thought to help prevent heart disease.",
+      "score": 10,
+      "passage": "Everyone knows that fish is good for health. [[Q36]] But it seems that many people don’t cook fish at home. Americans eat only about fifteen pounds of fish per person per year, but we eat twice as much fish in restaurants as at home. Buying, storing, and cooking fish isn’t difficult. [[Q37]] This text is about how to buy and cook fish in an easy way.\n[[Q38]] Fresh fish should smell sweet: you should feel that you’re standing at the ocean’s edge. Any fishy or strong smell means the fish isn’t fresh. [[Q39]] When you have bought a fish and arrive home, you’d better store the fish in the refrigerator if you don’t cook it immediately, but fresh fish should be stored in your fridge for only a day or two. Frozen fish isn’t as tasty as the fresh one.\nThere are many common methods used to cook fish. [[Q40]] First, clean it and season it with your choice of spices (调料). Put the whole fish on a plate and steam it in a steam pot for 8 to 10 minutes if it weighs about one pound. (A larger one will take more time.) Then, it’s ready to serve.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "no": "41–60",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 30.0,
+      "passage": "When I was 13 my only purpose was to become the star on our football team. That meant [[Q41]] Miller King, who was the best [[Q42]] at our school.\nFootball season started in September and all summer long I worked out. I carried my football everywhere for [[Q43]].\nJust before September, Miller was struck by a car and lost his right arm. I went to see him after he came back from [[Q44]]. He looked very [[Q45]], but he didn’t cry.\nThat season, I [[Q46]] all of Miller’s records while he [[Q47]] the home games from the bench. We went 10-1 and I was named most valuable player, [[Q48]] I often had crazy dreams in which I was to blame for Miller’s [[Q49]].\nOne afternoon, I was crossing the field to go home and saw Miller [[Q50]] going over a fence—which wasn’t [[Q51]] to climb if you had both arms. I’m sure I was the last person in the world he wanted to accept [[Q52]] from. But even that challenge he accepted. I [[Q53]] him move slowly over the fence. When we were finally [[Q54]] on the other side, he said to me, “You know, I didn’t tell you this during the season, but you did [[Q55]]. Thank you for filling in for [[Q56]].”\nHis words freed me from my bad [[Q57]]. I thought to myself, how even without an arm he was more of a leader. Damaged but not defeated, he was [[Q58]] ahead of me. I was right to have [[Q59]] him. From that day on，I grew [[Q60]] and a little more real.",
+      "parts": [
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "cheering for",
+            "beating out",
+            "relying on",
+            "staying with"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "coach",
+            "student",
+            "teacher",
+            "player"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "practice",
+            "show",
+            "comfort",
+            "pleasure"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "school",
+            "vacation",
+            "hospital",
+            "training"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "pale",
+            "calm",
+            "relaxed",
+            "ashamed"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "held",
+            "broke",
+            "set",
+            "tried"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "reported",
+            "judged",
+            "organized",
+            "watched"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "and",
+            "then",
+            "but",
+            "thus"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "decision",
+            "mistake",
+            "accident",
+            "sacrifice"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "stuck",
+            "hurt",
+            "tired",
+            "lost"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "steady",
+            "hard",
+            "fun",
+            "fit"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "praise",
+            "advice",
+            "assistance",
+            "apology"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "let",
+            "helped",
+            "had",
+            "noticed"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "dropped",
+            "ready",
+            "trapped",
+            "safe"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "fine",
+            "wrong",
+            "quickly",
+            "normally"
+          ]
+        },
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "us",
+            "yourself",
+            "me",
+            "them"
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "memories",
+            "ideas",
+            "attitudes",
+            "dreams"
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "still",
+            "also",
+            "yet",
+            "just"
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "challenged",
+            "cured",
+            "invited",
+            "admired"
+          ]
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "healthier",
+            "bigger",
+            "cleverer",
+            "cooler"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "no": "61–70",
+      "section": "语法填空",
+      "task": "语法填空",
+      "stem": "阅读下面短文，在空白处填入 1 个适当的单词或括号内单词的正确形式。",
+      "score": 15.0,
+      "passage": "In much of Asia, especially the so-called “rice bowl” cultures of China, Japan, Korea, [[Q61]] Vietnam, food is usually eaten with chopsticks.\nChopsticks are usually two long, thin pieces of wood or bamboo. They can also be made of plastic, animal bone or metal. Sometimes chopsticks are quite artistic. Truly elegant chopsticks might [[Q62]] of gold and silver with Chinese characters. Skilled workers also combine various hardwoods and metal [[Q63]] special designs.\nThe Chinese have used chopsticks for five thousand years. People probably cooked their food in large pots, [[Q64]] twigs (树枝) to remove it. Over time, [[Q65]] the population grew, people began cutting food into small pieces so it would cook more quickly. Food in small pieces could be eaten easily with twigs which [[Q66]] turned into chopsticks.\nSome people think that the great Chinese scholar Confucius, [[Q67]] lived from roughly 551 to 479 B.C., influenced the [[Q68]] of chopsticks. Confucius believed knives would remind people of killings and [[Q69]] too violent for use at the table.\nChopsticks are not used everywhere in Asia. In India, for example, most people traditionally eat [[Q70]] their hands.",
+      "parts": [
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "make",
+          "score": 1.5
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "create",
+          "score": 1.5
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "use",
+          "score": 1.5
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "gradual",
+          "score": 1.5
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "develop",
+          "score": 1.5
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "be",
+          "score": 1.5
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "无提示词",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "no": "第四部分第一节",
+      "section": "短文改错",
+      "task": "综合运用",
+      "stem": "假定英语课上老师要求同桌之间交换修改作文，请你修改你同桌写的以下作文。文中共有 10 处语言错误，每句中最多有两处。每处错误仅涉及一个单词的增加、删除或修改。\n增加：在缺词处加一个漏字符号（^），并在其下面写出该加的词。\n删除：把多余的词用斜线（＼）划掉。\n修改：在错的词下画一横线，并在该词下面写出修改后的词。\n注意：\n1. 每处错误及其修改均仅限一词；\n2. 只允许修改 10 处，多者（从第 11 处起）不计分。",
+      "score": 10,
+      "passage": "The teenage year from 13 to 19 were the most difficult time for me. They were also the best and worse years in my life. At the first, I thought I knew everything and could make decisions by yourself. However, my parents didn’t seem to think such. They always tell me what to do and how to do it. At one time, I even felt my parents couldn’t understand me so I hoped I could be freely from them. I showed them I was independent by wear strange clothes. Now I am leaving home to college. At last, I will be on my own, but I still want to have my parents to turn to whenever need help.",
+      "parts": [
+        {
+          "key": "Edit",
+          "number": "1",
+          "stem": "按要求修改原文中的十处错误。",
+          "score": 10
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "no": "第四部分第二节",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "假定你是李华，与留学生朋友Bob约好一起去书店，因故不能赴约。请给他写封邮件，内容包括：\n1．表示歉意；\n2．说明原因；\n3．另约时间。\n注意：\n1．词数100左右；\n2．可以适当增加细节，以使行文连贯。",
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

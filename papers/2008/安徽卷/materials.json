@@ -1,0 +1,1390 @@
+{
+  "year": 2008,
+  "paper": "安徽卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "同期媒体分题原图，1–86 题",
+  "items": 86,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I think it's going to rain."
+        },
+        {
+          "speaker": "B",
+          "text": "I guess so. The skies are dark and cloudy."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What is the weather like?",
+          "choices": [
+            "It's raining.",
+            "It's cloudy.",
+            "It's sunny."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Lucy is going back to China next month, Alice."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, really?"
+        },
+        {
+          "speaker": "A",
+          "text": "And she will not take Richard this time."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "Who will go to China next month?",
+          "choices": [
+            "Lucy.",
+            "Alice.",
+            "Richard."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I hate to say it. But Jacky isn't doing well in the film."
+        },
+        {
+          "speaker": "A",
+          "text": "Well. I think he's only playing a different type of role. My sister thinks he is still the best."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What are the speakers talking about?",
+          "choices": [
+            "The man's sister.",
+            "A film.",
+            "An actor."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Professor Miners, could I talk to you about my paper?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure. Come to my office between two to three. It's Room 340."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "Where will the speakers meet?",
+          "choices": [
+            "In Room 340.",
+            "In Room 314.",
+            "In Room 223."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "OK. Time to go home."
+        },
+        {
+          "speaker": "A",
+          "text": "I can't. I haven't finished the report about the newly opened restaurant."
+        },
+        {
+          "speaker": "B",
+          "text": "Well. If you carry on working like that, you'll make yourself ill."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "Where does the conversation most probably take place?",
+          "choices": [
+            "In a restaurant.",
+            "In an office.",
+            "At home."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–8",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I haven't seen you for a long time. Where have you been?"
+        },
+        {
+          "speaker": "B",
+          "text": "I went to New York to visit my sister and stayed there for two months. Actually, I really went to meet my new nephew."
+        },
+        {
+          "speaker": "A",
+          "text": "That's great! How old is he?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well. He was five months old when I got there. And he could possibly be the most beautiful baby I have ever seen."
+        },
+        {
+          "speaker": "A",
+          "text": "What did you do in your sister's home?"
+        },
+        {
+          "speaker": "B",
+          "text": "I held the baby and played with him a lot, which was nice. But what I enjoyed most was feeding him."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Why did the woman go to New York?",
+          "choices": [
+            "To spend some time with the baby.",
+            "To look after her sister.",
+            "To find a new job."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "How old was the baby when the woman left New York?",
+          "choices": [
+            "Two months.",
+            "Five months.",
+            "Seven months."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What did the woman like doing most with the baby?",
+          "choices": [
+            "Holding him.",
+            "Playing with him.",
+            "Feeding him."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "9–11",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Air pollution is so bad in this city. I think the government should stop people from driving cars on certain days."
+        },
+        {
+          "speaker": "B",
+          "text": "You have a point. Air pollution is a problem. But not letting people drive on certain days is a bad idea. People have to go to work by car."
+        },
+        {
+          "speaker": "A",
+          "text": "I'm afraid I don't agree with you there. Reducing air pollution is really important. People are so used to driving that they don't think of other ways to do things. If we stop them from driving on certain days, maybe they could think of new ways to get around."
+        },
+        {
+          "speaker": "B",
+          "text": "I see your point. But I still think it wouldn't be possible to stop people from driving."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What are the speakers talking about?",
+          "choices": [
+            "A way to improve air quality.",
+            "A problem with traffic rules.",
+            "A suggestion for city planning."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What does the man suggest?",
+          "choices": [
+            "Limiting the use of cars.",
+            "Encouraging people to walk.",
+            "Warning drivers of air pollution."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What does the woman think about the man's idea?",
+          "choices": [
+            "It's interesting.",
+            "It's worth trying.",
+            "It's impractical."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "12–14",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Let's go and have lunch together."
+        },
+        {
+          "speaker": "B",
+          "text": "OK!"
+        },
+        {
+          "speaker": "A",
+          "text": "By the way, I'm thinking of going to New Zealand around Christmas for three weeks. It's such a beautiful country. I've never been there before."
+        },
+        {
+          "speaker": "B",
+          "text": "Have you booked a flight?"
+        },
+        {
+          "speaker": "A",
+          "text": "Not yet. I'm planning to book my flight in two weeks' time."
+        },
+        {
+          "speaker": "B",
+          "text": "Book your flight right now."
+        },
+        {
+          "speaker": "A",
+          "text": "Why?"
+        },
+        {
+          "speaker": "B",
+          "text": "Because the longer you leave it, the more expensive it will be. As a matter of fact, the prices may double at Christmas time. New Zealanders usually go home for Christmas."
+        },
+        {
+          "speaker": "A",
+          "text": "Then I'm going to book my flight tomorrow morning."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "How long will the man probably stay in New Zealand?",
+          "choices": [
+            "One week.",
+            "Two weeks.",
+            "Three weeks."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What advice does the woman give to the man?",
+          "choices": [
+            "Go to New Zealand after Christmas.",
+            "Book his flight as soon as possible.",
+            "Save more money for his trip."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What can we learn about flights to New Zealand at Christmas time?",
+          "choices": [
+            "They require early booking.",
+            "They can be twice as expensive.",
+            "They are on special offer."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "15–17",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hello!"
+        },
+        {
+          "speaker": "B",
+          "text": "Hello, Mike! This is Jane."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh. Hello, Jane!"
+        },
+        {
+          "speaker": "B",
+          "text": "Listen, Mike! I've got a real problem."
+        },
+        {
+          "speaker": "A",
+          "text": "What is it?"
+        },
+        {
+          "speaker": "B",
+          "text": "The car's broken down."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, not again."
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah. I checked the oil and I checked almost everything. It's just not starting at all."
+        },
+        {
+          "speaker": "A",
+          "text": "You have to get rid of it, you know."
+        },
+        {
+          "speaker": "B",
+          "text": "I know, I know. But look, the thing is, I've got to pick Tom up at the airport. Can I...?"
+        },
+        {
+          "speaker": "A",
+          "text": "Use my car? Yes, of course."
+        },
+        {
+          "speaker": "B",
+          "text": "That'll be great! It's very kind of you."
+        },
+        {
+          "speaker": "A",
+          "text": "Come around when you like. I don't need it till tonight."
+        },
+        {
+          "speaker": "B",
+          "text": "OK! I'll be around in about an hour. Thanks a lot!"
+        },
+        {
+          "speaker": "A",
+          "text": "It's all right. See you then!"
+        },
+        {
+          "speaker": "B",
+          "text": "See you!"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "Why did Jane call Mike?",
+          "choices": [
+            "To ask him to meet her.",
+            "To tell him about Tom.",
+            "To borrow his car."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "Where will Jane be in about one hour?",
+          "choices": [
+            "At Mike's place.",
+            "At the airport.",
+            "At a garage."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "What can we infer from the conversation?",
+          "choices": [
+            "Jane has just learned to drive.",
+            "Jane's car is in bad condition.",
+            "Mike will go to the airport."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "18–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "OK! When we met last week, we talked about different kinds of short stories and some well-known short story writers. I remember that many of you said you liked the American writer Ernest Hemingway, right? I hope you all followed my advice and finished reading his story “A Day's Wait”, because as I said, we're going to study it together in today's lesson. Now since you're supposed to have read this story, let's have some discussion. Please look at the four questions on the blackboard. First, when and where does the story take place? Second, what does the boy wait for in the story and what kind of person does he show himself to be? Third, what kind of person is the boy's father? Fourth, what is the writer's main purpose of writing this story? I'd like you to work in groups of four or five and present your answers in ten minutes. Is everything clear?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "What did the speaker ask the students to do the week before?",
+          "choices": [
+            "Write a short story.",
+            "Prepare for the lesson.",
+            "Learn more about the writer."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "Why does the speaker ask the questions?",
+          "choices": [
+            "To check the students' understanding of the story.",
+            "To draw the students' attention to reading skills.",
+            "To let the students discuss father-son relationships."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "What will the students do in 10 minutes?",
+          "choices": [
+            "Ask more questions.",
+            "Discuss in groups.",
+            "Give their answers."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The two girls are getting on very well and share ________ with each other.",
+      "score": 1,
+      "choices": [
+        "little",
+        "much",
+        "some",
+        "none"
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Did you watch the basketball match yesterday?\n— Yes, I did. You know, my brother ________ in the match.",
+      "score": 1,
+      "choices": [
+        "is playing",
+        "was playing",
+        "has played",
+        "had played"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Fred entered without knocking and, very out of breath, sank ________ a chair.",
+      "score": 1,
+      "choices": [
+        "on",
+        "off",
+        "into",
+        "to"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "To save some of the human languages before they are forgotten, the students in our school started a discussion “Save Our ________ ”.",
+      "score": 1,
+      "choices": [
+        "Sky",
+        "Life",
+        "Arts",
+        "Voices"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— I have some big news for you. You’ve been accepted as a member of our club.\n— ________ That’s great!",
+      "score": 1,
+      "choices": [
+        "Have I?",
+        "Pardon?",
+        "Congratulations!",
+        "Good idea!"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "All the neighbors admire this family, ________ the parents are treating their child like a friend.",
+      "score": 1,
+      "choices": [
+        "why",
+        "where",
+        "which",
+        "that"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Hi, Mark. How was the musical evening?\n— Excellent! Alex and Andy performed ________ and they won the first prize.",
+      "score": 1,
+      "choices": [
+        "skillfully",
+        "commonly",
+        "willingly",
+        "nervously"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Are you happy with your new computer?\n— No, it is ________ me a lot of trouble.",
+      "score": 1,
+      "choices": [
+        "showing",
+        "leaving",
+        "giving",
+        "sparing"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Students are always interested in finding out ________ they can go with a new teacher.",
+      "score": 1,
+      "choices": [
+        "how far",
+        "how soon",
+        "how often",
+        "how long"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "________ in the fields on a March afternoon, he could feel the warmth of spring.",
+      "score": 1,
+      "choices": [
+        "To walk",
+        "Walking",
+        "Walked",
+        "Having walked"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Do you have a minute? I’ve got something to tell you.\n— OK, ________ you make it short.",
+      "score": 1,
+      "choices": [
+        "now that",
+        "if only",
+        "so long as",
+        "every time"
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Have you got any particular plans for the coming holiday?\n— Yes, ________, I’m going to visit some homes for the old in the city.",
+      "score": 1,
+      "choices": [
+        "If ever",
+        "If busy",
+        "If anything",
+        "If possible"
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "I like these English songs and they ________ many times on the radio.",
+      "score": 1,
+      "choices": [
+        "taught",
+        "have taught",
+        "are taught",
+        "have been taught"
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Good evening. Huangshan Hotel.\n— Good evening. ________?",
+      "score": 1,
+      "choices": [
+        "Do you still have a room for tonight",
+        "What would you like, please",
+        "Is there anything I can do for you",
+        "Who is that speaking, please"
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Don’t be so discouraged. If you ________ such feelings, you will do better next time.",
+      "score": 1,
+      "choices": [
+        "carry on",
+        "get back",
+        "break down",
+        "put away"
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 30.0,
+      "passage": "There are many different ways of seeing a town for the first time. One of them is to walk around it, guide-book [[Q36]] hand. Of course, we may [[Q37]] with our guide-books the history and [[Q38]] developments of a town and get to know them. [[Q39]] then, if we take our time and [[Q40]] in a town for a while, we may get to know it better. When we [[Q41]] it as a whole, we begin to have some [[Q42]], which even the best guide-books do not answer. Why is the town just [[Q43]] this, this shape, this plan, this size? Why do its streets [[Q44]] in this particular way, and not in any [[Q45]] way?\nHere even the best guide-book [[Q46]] us. One can’t find in it the information about how a town has developed to the [[Q47]] appearance. It may not describe the original (最初的) [[Q48]] of a town. However, one may get some idea of what it [[Q49]] look like by walking around the town. One can also imagine [[Q50]] the town was first planned and built. Then one can learn more about in what direction the town [[Q51]] to develop.\nWhat is the [[Q52]] of studying towns in this way? For me, it is [[Q53]] that one gets a greater depth of pleasure by visiting and seeing a town with one’s own eyes. A [[Q54]] visit to a town may help one better understand why it is attractive [[Q55]] just reading about it in a guide-book.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "in",
+            "at",
+            "by",
+            "on"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "write",
+            "study",
+            "tell",
+            "remember"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "strange",
+            "similar",
+            "separate",
+            "special"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "But",
+            "Before",
+            "Since",
+            "Until"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "march",
+            "work",
+            "stay",
+            "wait"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "look at",
+            "look after",
+            "look for",
+            "look up"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "ideas",
+            "opinions",
+            "feelings",
+            "questions"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "of",
+            "for",
+            "like",
+            "as"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "open",
+            "run",
+            "begin",
+            "move"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "one",
+            "more",
+            "other",
+            "such"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "helps",
+            "tricks",
+            "fails",
+            "satisfies"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "old",
+            "normal",
+            "first",
+            "present"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "capital",
+            "meaning",
+            "design",
+            "change"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "used to",
+            "seemed to",
+            "had to",
+            "happened to"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "what",
+            "how",
+            "when",
+            "where"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "stops",
+            "appears",
+            "starts",
+            "continues"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "point",
+            "view",
+            "problem",
+            "difficulty"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "nearly",
+            "simply",
+            "generally",
+            "hardly"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "costly",
+            "formal",
+            "group",
+            "personal"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "from",
+            "than",
+            "through",
+            "with"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "56–59",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "When I was a child, I often dreamed of the time when I could leave home and escape to the city. We lived on a farm and, in the winter especially, we were quite cut off from the outside world. As soon as I left school, I packed my bags and moved to the capital. However, I soon discovered that city life has its problems too.\nOne big disadvantage is money. It costs so much to go out, not to mention basics like food and housing. Another disadvantage is pollution. I suffer from asthma (哮喘), and at times the air is so bad that I am afraid to go outside. Then there is the problem of traveling round. Although I have a car, I seldom use it because of the traffic jams. One choice is to go by bicycle, but that can be quite dangerous.\nOf course there are advantages. First, there is so much to do in the city, whatever your tastes in culture or entertainment (娱乐活动). Besides, there are wonderful jobs and greater chances of moving to a more important job or position. Finally, if you like shopping, the variety of goods is very surprising —and, what is more, shops are often only a short walk away.\nIs life better then, in the city? Perhaps it is, when you are in your teens (十几岁) or twenties. However, as you get older, and especially if you have small children, the peace of the countryside may seem preferable. I certainly hope to move back there soon.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "What was the writer always thinking about when he was a child?",
+          "score": 2,
+          "choices": [
+            "Staying on the farm.",
+            "Moving to the countryside.",
+            "Leaving home for the city.",
+            "Running away from the school."
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "Which of the following is true about the writer?",
+          "score": 2,
+          "choices": [
+            "He is very old now.",
+            "He is in good health.",
+            "He prefers driving a car.",
+            "He lives in the city now."
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "In the passage, the writer tries to __________.",
+          "score": 2,
+          "choices": [
+            "express his opinions about way of life",
+            "describe his life in the countryside",
+            "show an interest in the outside world",
+            "persuade the reader to live in the city"
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "How is the passage mainly developed?",
+          "score": 2,
+          "choices": [
+            "By inferring.",
+            "By comparing.",
+            "By listing examples.",
+            "By giving explanations."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "60–63",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Part-time Front Desk Position\nKirchoff, Inc., a book development company, is looking for a part-time front desk office worker. This position is perfect for a person who is cheerful, dependable, and pleasant to work with. Also, you should be able to welcome guests, redirect phone calls, and take messages. More importantly, you can stay cool under pressure. You are expected to work 5:00 — 6:00 pm weekdays. You need to fill in some forms if you are interested.\nForms can be collected at\nKirchoff, Inc.\n866 United Nations Plaza, #525\nNew York, NY 10017\nImportant Points to Remember When Swimming\n· Wait at least an hour after meals.\n· Follow the advice of lifeguards.\n· Don’t dive into unknown waters. Always swim in line with the shore.\n· Find out at the seaside when and where it is safe to swim.\n· Don’t use floating toys on the water. Wind can easily sweep them out to sea.\n· Get out of the water if you feel tired or cold. Cold can kill even strong swimmers.\nHelp Telephone: 212-543-5902\nAtlantic City Beach Office\n________\nArrive on time.\nIntroduce yourself in a polite manner.\nRead company materials while you wait.\nHave a firm handshake.\nListen.\nUse body language to show interest.\nSmile and nod to the interviewers.\nAsk about the next thing you should do.\nThank the interviewer.\nWrite a thank-you letter to anyone you have spoken to.\nFor more information, please visit jobweb.com\n368 Cooper Square, New York, NY 10008",
+      "parts": [
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "If you want to work in an office, where can you get the forms to fill in?",
+          "score": 2,
+          "choices": [
+            "Website: jobweb.com.",
+            "Atlantic City Beach Office.",
+            "368 Cooper Square, New York, NY 10008.",
+            "866 United Nations Plaza, #525, New York, NY 10017."
+          ]
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "What does a person need most to be fit for the one-hour weekday job?",
+          "score": 2,
+          "choices": [
+            "He should be cheerful, dependable, and easy-going.",
+            "He has to work from Monday to Friday.",
+            "He can remain calm in a difficult situation.",
+            "He can welcome guests and deal with phone calls."
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "According to the above information, what is the right thing to do when you swim?",
+          "score": 2,
+          "choices": [
+            "To keep close to the beach.",
+            "To dive into unknown waters.",
+            "To use floating toys on the water.",
+            "To swim soon after lunch."
+          ]
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "The best title for the last piece of information would be _________.",
+          "score": 2,
+          "choices": [
+            "Tips on Showing Interest in a Job",
+            "Steps to a Successful Interview",
+            "Advice on Introducing Yourself Politely",
+            "Roles of Body Language in an Interview"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "64–67",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "People believe that climbing can do good to health. Where can you learn the skill of climbing then? If you think that you have to go to the mountains to learn how to climb, you’re wrong. Many Americans are learning to climb in city gyms (体育馆). Here, people are learning on special climbing walls. The climbing wall goes straight up and has small holding places for hands and feet.\nHow do people climb the wall? To climb, you need special shoes and a harness (保护带) around your chest to hold you. There are ropes (绳索) tied to your harness. The ropes hold you in place so that you don’t fall. A beginner’s wall is usually about 15 feet high, and you climb straight up. There are small pieces of metal that stick out for you to stand on and hold on to. Sometimes it’s easy to see the next piece of metal. Sometimes, it’s not. The most difficult part is to control your fear. It’s normal for humans to be afraid of falling, so it’s difficult not to feel fear. But when you move away from the wall, the harness and the ropes hold you, and you begin to feel safe. You move slowly until you reach the top.\nClimbing attracts people because it’s good exercise for almost everyone. You use your whole body, especially your arms and legs. This sport gives your body a complete workout. When you climb, both your mind and your body can become stronger.",
+      "parts": [
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "What can we infer from the passage?",
+          "score": 2,
+          "choices": [
+            "People are fairly interested in climbing nowadays.",
+            "It is impossible to build up one’s body by climbing.",
+            "People can only learn the skill of climbing outdoors.",
+            "It is always easy to see holding places in climbing."
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "The most difficult thing to do in wall climbing is _______.",
+          "score": 2,
+          "choices": [
+            "to tie ropes to your harness",
+            "to control your fear",
+            "to move away from the wall",
+            "to climb straight up"
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "The word “workout” underlined in the last paragraph most probably means _________.",
+          "score": 2,
+          "choices": [
+            "settlement",
+            "exercise",
+            "excitement",
+            "tiredness"
+          ]
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "Why does the author write this passage?",
+          "score": 2,
+          "choices": [
+            "To tell people where to find gyms.",
+            "To prove the basic need for climbing",
+            "To encourage people to climb mountains.",
+            "To introduce the sport of wall climbing"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "68–71",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Some people think that as more and more people have televisions in their homes, fewer and fewer people will buy books and newspapers. Why read an article in the newspaper, when the TV news can bring you the information in a few minutes and with pictures? Why read the life story of a famous man, when a short television program can tell you all that you want to know?\nTelevision has not killed reading, however. Today, newspapers sell in very large numbers. And books of every kind are sold more than ever before. Books are still a cheap way to get information and enjoyment. Although some books with hard covers are expensive, many books are printed today as paperbacks (平装本), which are quite cheap. A paperback collection of short stories, for example, is always cheaper than an evening at the cinema or the theater, and you can keep a book for ever and read it many times.\nBooks are a wonderful provider of knowledge and pleasure and some types of books should be in every home. Every home should have a good dictionary. A good encyclopedia (百科全书), though expensive, is useful, too, because you can find information on any subject. Besides, you can have such books as history books, science textbooks, cookbooks, and collections of stories and poems. Then from time to time you can take a book of poems off your shelves and read the thoughts and feelings of your favorite poets.",
+      "parts": [
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "It can be inferred from the passage that ________.",
+          "score": 2,
+          "choices": [
+            "TV programs are a chief provider of knowledge",
+            "cinemas are the best choice in getting information",
+            "reading is a cheap way of learning and having fun",
+            "newspapers are an expensive way to enjoy oneself"
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "What does the sentence “Television has not killed reading, however” underlined in the second paragraph suggest?",
+          "score": 2,
+          "choices": [
+            "People only need reading, though.",
+            "Reading is still necessary today.",
+            "Reading is more fun than television.",
+            "Watching television doesn’t help reading."
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "Which of the following is mainly discussed in the last paragraph?",
+          "score": 2,
+          "choices": [
+            "Types of books.",
+            "Kinds of dictionaries.",
+            "Lists of history books.",
+            "Collections of stories and poems."
+          ]
+        },
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "What can we learn from the passage?",
+          "score": 2,
+          "choices": [
+            "Fewer and fewer people will buy books.",
+            "A good dictionary should be kept in every home.",
+            "Books with hard covers sell better than paperbacks.",
+            "More people like TV programs about famous men."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "72–75",
+      "section": "阅读 E",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "The small number of newborn babies, which has been caused by high prices and the changing social situation of women, is one of the most serious problems in Asia. When people talk about it, you can hear a word invented in Japan, “DINKS”, which means Double Income No Kids (小孩).\nIn many major Asian cities like Seoul, Singapore, and Tokyo, the cost of a house is extremely high. A young couple who want to buy their own house may have to pay about $300,000 (though prices have fallen). For a flat with one bedroom, one dining-room, a kitchen, and a bathroom, the couple will pay about $900 a month. What’s more, if they want to have a child, the child’s education is very expensive. For example, most kindergarten charges are at least $5,000 a year. In such a situation, it’s difficult to afford children.\nThe number of married women who want to continue working increases rapidly because they enjoy their jobs. However, if they want to have children, they immediately have serious problems. Though most companies allow women to leave their jobs for a short time to have a baby, they expect women with babies to give up their jobs. In short, if they want to bring up children properly, both parents have to work, but it is hard for mothers to work. Indeed, women who want to continue working have to choose between having children and keeping their jobs.\nIn a word, Asian governments must take steps to improve the present situation as soon as possible.",
+      "parts": [
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "What is the main problem being discussed in the passage?",
+          "score": 2,
+          "choices": [
+            "The small number of newborn babies.",
+            "The changing social situation of women.",
+            "The high prices of houses and education.",
+            "The necessary steps of Asian governments."
+          ]
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "According to the passage, which of the following is true?",
+          "score": 2,
+          "choices": [
+            "It is easy for a couple to afford a child in Asia.",
+            "The prices of houses in Asia are quite low now.",
+            "Fewer and fewer married women want to have a job.",
+            "The word “DINKS” appeared in an Asian country."
+          ]
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "To buy a flat and send a child to kindergarten, how much will a couple pay each year?",
+          "score": 2,
+          "choices": [
+            "＄5,000",
+            "＄5,900",
+            "＄10,800",
+            "＄15,800"
+          ]
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "The writer seems to believe that Asian governments should ________.",
+          "score": 2,
+          "choices": [
+            "let women stay at home and have a baby",
+            "allow one of the parents to go out to work",
+            "care for the growing needs of women for jobs.",
+            "punish the companies that permit women to leave."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "76–85",
+      "section": "短文改错",
+      "task": "综合运用",
+      "stem": "对短文中标有行号的每一行作出判断。如无错误，画一个勾（√）。如有错误，每行只有一个错误，请按下列情况改正。\n此行多一个词：把多余的词用斜线（＼）划掉，写出该词并也用斜线划掉。\n此行缺一个词：在缺词处加一个漏字符号（^），写出该加的词。\n此行错一个词：在错的词下划一横线，写出改正后的词。\n注意：原行没有错的不要改。",
+      "score": 10,
+      "passage": "L1  One day, while my friend and I was traveling through\nL2  Germany, we were not very hungry but we only had a little\nL3  money. We decided stop at a village market to buy\nL4  something to eat. We choose the cheapest biscuits and\nL5  ate it under a tree. We thought the biscuits were great.\nL6  “Let’s got some more,” I said. “They’re cheap and they\nL7  really taste well.” My friend could read some German, but\nL8  I couldn’t, and I gave her the biscuit bag to find the name.\nL9  She looked at it and started to laugh. “How are you laughing?”\nL10  I asked. “Because they’re dog biscuits!” she said.",
+      "parts": [
+        {
+          "key": "Q76",
+          "number": "76",
+          "stem": "第 1 行",
+          "score": 1
+        },
+        {
+          "key": "Q77",
+          "number": "77",
+          "stem": "第 2 行",
+          "score": 1
+        },
+        {
+          "key": "Q78",
+          "number": "78",
+          "stem": "第 3 行",
+          "score": 1
+        },
+        {
+          "key": "Q79",
+          "number": "79",
+          "stem": "第 4 行",
+          "score": 1
+        },
+        {
+          "key": "Q80",
+          "number": "80",
+          "stem": "第 5 行",
+          "score": 1
+        },
+        {
+          "key": "Q81",
+          "number": "81",
+          "stem": "第 6 行",
+          "score": 1
+        },
+        {
+          "key": "Q82",
+          "number": "82",
+          "stem": "第 7 行",
+          "score": 1
+        },
+        {
+          "key": "Q83",
+          "number": "83",
+          "stem": "第 8 行",
+          "score": 1
+        },
+        {
+          "key": "Q84",
+          "number": "84",
+          "stem": "第 9 行",
+          "score": 1
+        },
+        {
+          "key": "Q85",
+          "number": "85",
+          "stem": "第 10 行",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "第四部分第二节",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "假定你是李华，David 是你的美国笔友。他对中国鼓励使用环保购物袋很感兴趣，来信向你询问此事。请你给他写封回信。主要内容如下：\n1. 感谢他的关注；\n2. 简要介绍相关情况；\n3. 谈谈你的感想。\n注意：\n1. 词数 100 左右，信的格式已为你写好。\n2. 可根据内容要点适当增加细节，以使行文连贯。\n3. 参考词汇：环保购物袋 — environment-friendly shopping bag；关注 — concern。\nJune 8\nDear David,\n________\nYours,\nLi Hua",
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

@@ -1,0 +1,1155 @@
+{
+  "year": 2015,
+  "paper": "全国Ⅰ卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "大众网同期公开卷面，16 页",
+  "items": 72,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "What time is your train leaving?"
+        },
+        {
+          "speaker": "A",
+          "text": "It leaves at ten. I've got fifty minutes left."
+        },
+        {
+          "speaker": "B",
+          "text": "You'd better hurry, or you won't be able to catch it."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What time is it now?",
+          "choices": [
+            "9:10.",
+            "9:50.",
+            "10:00."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Nice weather we're having, don't you think?"
+        },
+        {
+          "speaker": "B",
+          "text": "No. It is too cold."
+        },
+        {
+          "speaker": "A",
+          "text": "I think it is just right."
+        },
+        {
+          "speaker": "B",
+          "text": "I'd prefer it a few degrees warmer."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What does the woman think of the weather?",
+          "choices": [
+            "It's nice.",
+            "It's warm.",
+            "It's cold."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Now, let's stop talking and get going. I need to be in my office in fifteen minutes, or I'll be late for a meeting."
+        },
+        {
+          "speaker": "B",
+          "text": "Okay, bye."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What will the man do?",
+          "choices": [
+            "Attend a meeting.",
+            "Give a lecture.",
+            "Leave his office."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "This course is really difficult."
+        },
+        {
+          "speaker": "B",
+          "text": "I don't think it's all that bad. And we'll benefit a lot from it."
+        },
+        {
+          "speaker": "A",
+          "text": "So, you're taking it too?"
+        },
+        {
+          "speaker": "B",
+          "text": "That's true."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What is the woman's opinion about the course?",
+          "choices": [
+            "Too hard.",
+            "Worth taking.",
+            "Very easy."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Could you turn that off? I can't hear myself think."
+        },
+        {
+          "speaker": "A",
+          "text": "What?"
+        },
+        {
+          "speaker": "B",
+          "text": "The radio."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh! Sorry."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What does the woman want the man to do?",
+          "choices": [
+            "Speak louder.",
+            "Apologize to her.",
+            "Turn off the radio."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hi Michael! I heard you just came back from a holiday."
+        },
+        {
+          "speaker": "A",
+          "text": "Yes. I stayed for a week in China, and five days in India."
+        },
+        {
+          "speaker": "B",
+          "text": "You do travel a lot, don't you? Last year, you went to Norway, right?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I've been to quite some countries, but not yet to Norway. Last summer, I toured Russia for two weeks."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "How long did Michael stay in China?",
+          "choices": [
+            "Five days.",
+            "One week.",
+            "Two weeks."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "Where did Michael go last year?",
+          "choices": [
+            "Russia.",
+            "Norway.",
+            "India."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Sally, do you like seafood?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, of course."
+        },
+        {
+          "speaker": "A",
+          "text": "Is there anything you especially like?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I really don't know. I can never remember the names."
+        },
+        {
+          "speaker": "A",
+          "text": "Okay. Is there any food you don't eat?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I don't eat chicken. And I don't like eggs, either. But I like all kinds of fish and vegetables."
+        },
+        {
+          "speaker": "A",
+          "text": "Then let's look at the menu and see what they've got for us."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What food does Sally like?",
+          "choices": [
+            "Chicken.",
+            "Fish.",
+            "Eggs."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What are the speakers going to do?",
+          "choices": [
+            "Cook dinner.",
+            "Go shopping.",
+            "Order dishes."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–12",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You look pale, Stephanie. What's wrong?"
+        },
+        {
+          "speaker": "B",
+          "text": "I don't feel good. I have a bad headache. In fact, I haven't got much sleep this past week, and I feel really tired."
+        },
+        {
+          "speaker": "A",
+          "text": "Why don't you go to see a doctor?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, I think I should. But I have a report due tomorrow. Ms. Jenkins needs it for the board meeting next Monday."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, it's Wednesday today. Why don't you talk to Ms. Jenkins, and ask if you can hand it in on Friday morning?"
+        },
+        {
+          "speaker": "B",
+          "text": "Maybe I should try. I guess I just need a good sleep. Thanks, George."
+        },
+        {
+          "speaker": "A",
+          "text": "If you need any help with the report, just let me know."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "Where are the speakers?",
+          "choices": [
+            "In a hospital.",
+            "In the office.",
+            "At home."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "When is the report due?",
+          "choices": [
+            "Thursday.",
+            "Friday.",
+            "Next Monday."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What does George suggest Stephanie do with the report?",
+          "choices": [
+            "Improve it.",
+            "Hand it in later.",
+            "Leave it with him."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13–16",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Anything interesting in the paper today, dear?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, yeah. There are a few here that might interest us. Here's one for just four hundred dollars. It only has one bedroom, but it sounds nice, near Lake Street."
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah. Let me see what the cheapest two-bedroom apartment is. Oh, here's one on Market Street. It's a real bargain. Only three hundred and fifty dollars. But it doesn't have any furniture."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, it costs a lot to buy all the furniture."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, here's another one for just over four hundred dollars. This sounds very interesting! It's on South Street. That's a nice area."
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, it's quiet. Did you say two bedrooms?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, at four hundred and fifteen dollars."
+        },
+        {
+          "speaker": "A",
+          "text": "Why don't we go and have a look?"
+        },
+        {
+          "speaker": "B",
+          "text": "Okay, I'll give them a call."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What is the probable relationship between the speakers?",
+          "choices": [
+            "Salesperson and customer.",
+            "Homeowner and cleaner.",
+            "Husband and wife."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What kind of apartment do the speakers prefer?",
+          "choices": [
+            "One with two bedrooms.",
+            "One without furniture.",
+            "One near a market."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "How much rent should one pay for the one-bedroom apartment?",
+          "choices": [
+            "＄350.",
+            "＄400.",
+            "＄415."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "Where is the apartment the speakers would like to see?",
+          "choices": [
+            "On Lake Street.",
+            "On Market Street.",
+            "On South Street."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "17–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Look at this picture. It's the London Tea Trade Centre. As you can see, it is on the north bank of the river Thames. It is the center of an important industry in the everyday lives of the British people. Tea is the British national drink. Every man, woman, and child over ten years of age has on average over four cups a day. Or some one thousand, five hundred cups annually. About thirty percent of the world's exports of tea makes its way to London. And Britain is by far the largest importer of tea in the world. Now, in the second picture, you can see how tea is tasted in the Tea Trade Center before it is sold. Here, different types of tea are tasted by skilled tea tasters, before they're sold at each week's tea sale. It's amazing to see them at work. Over a hundred kinds of tea are laid out in a line on long tables. The tasters generally taste teas with milk, since that is how the majority of British people drink their tea. The tasters move down the line with surprising speed, tasting from a spoon and deciding what is a fair price for each tea. After that, they..."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "What percentage of the world's tea exports go to Britain?",
+          "choices": [
+            "Almost 15%.",
+            "About 30%.",
+            "Over 40%."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "Why do tea tasters taste tea with milk?",
+          "choices": [
+            "Most British people drink tea that way.",
+            "Tea tastes much better with milk.",
+            "Tea with milk is healthy."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "Who suggests a price for each tea?",
+          "choices": [
+            "Tea tasters.",
+            "Tea exporters.",
+            "Tea companies."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "What is the speaker talking about?",
+          "choices": [
+            "The life of tea tasters.",
+            "Afternoon tea in Britain.",
+            "The London Tea Trade Centre."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21–23",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 6,
+      "passage": "Monthly Talks at London Canal Museum\nOur monthly talks start at 19:30 on the first Thursday of each month except August. Admission is at normal charges and you don’t need to book. They end around 21:00.\nNovember 7th\nThe Canal Pioneers, by Chris Lewis. James Brindley is recognized as one of the leading early canal engineers. He was also a major player in training others in the art of canal planning and building. Chris Lewis will explain how Brindley made such a positive contribution to the education of that group of early “civil engineers”.\nDecember 5th\nIce for the Metropolis, by Malcolm Tucker. Well before the arrival of freezers, there was a demand for ice for food preservation and catering. Malcolm will explain the history of importing natural ice and the technology of building ice wells, and how London’s ice trade grew.\nFebruary 6th\nAn Update on the Cotswold Canals, by Liz Payne. The Stroudwater Canal is moving towards reopening. The Thames and Severn Canal will take a little longer. We will have a report on the present state of play.\nMarch 6th\nEyots and Aits — Thames Islands, by Miranda Vickers. The Thames has many islands. Miranda has undertaken a review of all of them. She will tell us about those of greatest interest.\nOnline bookings: www.canalmuseum.org.uk/book\nMore info: www.canalmuseum.org.uk/whatson\nLondon Canal Museum\n12-13 New Wharf Road, London NI 9RT\nwww.canalmuseum.org.uk　www.canalmuseum.mobi\nTel: 020 7713 0836",
+      "parts": [
+        {
+          "key": "Q21",
+          "number": "21",
+          "stem": "When is the talk on James Brindley?",
+          "score": 2,
+          "choices": [
+            "February 6th.",
+            "March 6th.",
+            "November 7th.",
+            "December 5th."
+          ]
+        },
+        {
+          "key": "Q22",
+          "number": "22",
+          "stem": "What is the topic of the talk in February?",
+          "score": 2,
+          "choices": [
+            "The Canal Pioneers.",
+            "Ice for the Metropolis.",
+            "Eyots and Aits — Thames Islands.",
+            "An Update on the Cotswold Canals."
+          ]
+        },
+        {
+          "key": "Q23",
+          "number": "23",
+          "stem": "Who will give the talk on the islands in the Thames?",
+          "score": 2,
+          "choices": [
+            "Miranda Vickers.",
+            "Malcolm Tucker.",
+            "Chris Lewis.",
+            "Liz Payne."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "no": "24–27",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "The freezing Northeast hasn’t been a terribly fun place to spend time this winter, so when the chance came for a weekend to Sarasota, Florida, my bags were packed before you could say “sunshine”. I left for the land of warmth and vitamin C (维生素C), thinking of beaches and orange trees. When we touched down to blue skies and warm air, I sent up a small prayer of gratefulness. Swimming pools, wine tasting, and pink sunsets (at normal evening hours, not 4 in the afternoon) filled the weekend, but the best part — particularly to my taste, dulled by months of cold-weather root vegetables — was a 7 a.m. adventure to the Sarasota farmers’ market that proved to be more than worth the early wake-up call.\nThe market, which was founded in 1979, sets up its tents every Saturday from 7 a.m. to 1 p.m., rain or shine, along North Lemon and State streets. Baskets of perfect red strawberries, the red-painted sides of the Java Dawg coffee truck; and most of all, the tomatoes: amazing, large, soft and round red tomatoes.\nDisappointed by many a broken, vine-ripened (蔓上成熟的) promise, I’ve refused to buy winter tomatoes for years. No matter how attractive they look in the store, once I get them home they’re unfailingly dry, hard, and tasteless. But I homed in, with uncertainty, on one particular table at the Brown’s Grove Farm’s stand, full of fresh and soft tomatoes the size of my fist. These were the real deal — and at that moment, I realized that the best part of Sarasota in winter was going to be eating things that back home in New York I wouldn’t be experiencing again for months.\nDelighted as I was by the tomatoes in sight, my happiness deepened when I learned that Brown’s Grove Farm is one of the suppliers for Jack Dusty, a newly opened restaurant at the Sarasota Ritz Carlton, where — luckily for me — I was planning to have dinner that very night. Without even seeing the menu, I knew I’d be ordering every tomato on it.",
+      "parts": [
+        {
+          "key": "Q24",
+          "number": "24",
+          "stem": "What did the author think of her winter life in New York?",
+          "score": 2,
+          "choices": [
+            "Exciting.",
+            "Boring.",
+            "Relaxing.",
+            "Annoying."
+          ]
+        },
+        {
+          "key": "Q25",
+          "number": "25",
+          "stem": "What made the author’s getting up early worthwhile?",
+          "score": 2,
+          "choices": [
+            "Having a swim.",
+            "Breathing in fresh air.",
+            "Walking in the morning sun.",
+            "Visiting a local farmers’ market."
+          ]
+        },
+        {
+          "key": "Q26",
+          "number": "26",
+          "stem": "What can we learn about tomatoes sold in New York in winter?",
+          "score": 2,
+          "choices": [
+            "They are soft.",
+            "They look nice.",
+            "They taste great.",
+            "They are juicy."
+          ]
+        },
+        {
+          "key": "Q27",
+          "number": "27",
+          "stem": "What was the author going to do that evening?",
+          "score": 2,
+          "choices": [
+            "Go to a farm.",
+            "Check into a hotel.",
+            "Eat in a restaurant.",
+            "Buy fresh vegetables."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "no": "28–31",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Salvador Dali (1904—1989) was one of the most popular of modern artists. The Pompidou Centre in Paris is showing its respect and admiration for the artist and his powerful personality with an exhibition bringing together over 200 paintings, sculptures, drawings and more. Among the works and masterworks on exhibition the visitor will find the best pieces, most importantly The Persistence of Memory. There is also L’ Enigme sans Fin from 1938, works on paper, objects, and projects for stage and screen and selected parts from television programmes reflecting the artist’s showman qualities.\nThe visitor will enter the World of Dali through an egg and is met with the beginning, the world of birth. The exhibition follows a path of time and subject with the visitor exiting through the brain.\nThe exhibition shows how Dali draws the viewer between two infinities (无限), “From the infinity small to the infinity large, contraction and expansion coming in and out of focus: amazing Flemish accuracy and the showy Baroque of old painting that he used in his museum-theatre in Figueras,” explains the Pompidou Centre.\nThe fine selection of the major works was done in close collaboration (合作) with the Museo Nacional Reina Sofia in Madrid, Spain, and with contributions from other institutions like the Salvador Dali Museum in St. Petersburg, Florida.",
+      "parts": [
+        {
+          "key": "Q28",
+          "number": "28",
+          "stem": "Which of the following best describes Dali according to Paragraph 1?",
+          "score": 2,
+          "choices": [
+            "Optimistic.",
+            "Productive.",
+            "Generous.",
+            "Traditional."
+          ]
+        },
+        {
+          "key": "Q29",
+          "number": "29",
+          "stem": "What is Dali’s The Persistence of Memory considered to be?",
+          "score": 2,
+          "choices": [
+            "One of his masterworks.",
+            "A successful screen adaptation.",
+            "An artistic creation for the stage.",
+            "One of the best TV programmes."
+          ]
+        },
+        {
+          "key": "Q30",
+          "number": "30",
+          "stem": "How are the exhibits arranged at the World of Dali?",
+          "score": 2,
+          "choices": [
+            "By popularity.",
+            "By importance.",
+            "By size and shape.",
+            "By time and subject."
+          ]
+        },
+        {
+          "key": "Q31",
+          "number": "31",
+          "stem": "What does the word \"contributions\" in the last paragraph refer to?",
+          "score": 2,
+          "choices": [
+            "Artworks.",
+            "Projects.",
+            "Donations.",
+            "Documents."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "no": "32–35",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Conflict is on the menu tonight at the café La Chope. This evening, as on every Thursday night, psychologist Maud Lehanne is leading two of France’s favorite pastimes, coffee drinking and the “talking cure”. Here they are learning to get in touch with their true feelings. It isn’t always easy. The customers — some thirty Parisians who pay just under $2 (plus drinks) per session — are quick to intellectualize (高谈阔论), slow to open up and connect. “You are forbidden to say ‘one feels’ or ‘people think’” Lehanne told them. “Say ‘I think,’ ‘Think me’.”\nA café society where no intellectualizing is allowed? It couldn’t seem more un-French. But Lehanne’s psychology café is about more than knowing oneself: It’s trying to help the city’s troubled neighborhood cafes. Over the years, Parisian cafes have fallen victim to changes in the French lifestyle — longer working hours, a fast food boom and a younger generation’s desire to spend more time at home. Dozens of new theme cafes appear to change the situation. Cafes focused around psychology, history, and engineering are catching on, filling tables well into the evening.\nThe city’s “psychology cafes”, which offer great comfort, are among the most popular places. Middle-aged homemakers, retirees, and the unemployed come to such cafes to talk about love, anger, and dreams with a psychologist. And they come to Lehanne’s group just to learn to say what they feel. “There’s a strong need in Paris for communication,” says Maurice Frisch, a café La Chope regular who works as a religious instructor in a nearby church. “People have few real friends. And they need to open up”. Lehanne says she’d like to see psychology cafes all over France. “If people had normal lives, these cafes wouldn’t exist,” she says. “If life weren’t a battle, people wouldn’t need a special place just to speak.” But then, it wouldn’t be France.",
+      "parts": [
+        {
+          "key": "Q32",
+          "number": "32",
+          "stem": "What are people encouraged to do at the cafe La Chope?",
+          "score": 2,
+          "choices": [
+            "Learn a new subject.",
+            "Keep in touch with friends.",
+            "Show off their knowledge.",
+            "Express their true feelings."
+          ]
+        },
+        {
+          "key": "Q33",
+          "number": "33",
+          "stem": "How are cafes affected by French lifestyle changes?",
+          "score": 2,
+          "choices": [
+            "They are less frequently visited.",
+            "They stay open for longer hours.",
+            "They have bigger night crowds.",
+            "They start to serve fast food."
+          ]
+        },
+        {
+          "key": "Q34",
+          "number": "34",
+          "stem": "What are theme cafes expected to do?",
+          "score": 2,
+          "choices": [
+            "Create more jobs.",
+            "Supply better drinks.",
+            "Save the cafe business.",
+            "Serve the neighborhood."
+          ]
+        },
+        {
+          "key": "Q35",
+          "number": "35",
+          "stem": "Why are psychology cafes becoming popular in Paris?",
+          "score": 2,
+          "choices": [
+            "They bring people true friendship.",
+            "They give people spiritual support.",
+            "They help people realize their dreams.",
+            "They offer a platform for business links."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "no": "36–40",
+      "section": "七选五",
+      "task": "七选五",
+      "stem": "根据短文内容，从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。\nA. Learn to really trust yourself.\nB. It is putting confidence in someone.\nC. Stop regarding yourself as the victim.\nD. Remember that you can expect the best in return.\nE. They’ve been too badly hurt and they can’t bear to let it happen again.\nF. This knowledge carries over in their attitude toward their future relationships.\nG. Seeing the positive side of things doesn’t mean you’re ignoring what happened.",
+      "score": 10,
+      "passage": "Building Trust in a Relationship Again\nTrust is a learned behavior that we gain from past experiences. [[Q36]] Trust is a risk. But you can’t be successful when there’s a lack of trust in a relationship that results from an action where the wrongdoer takes no responsibility to fix the mistake.\nUnfortunately, we’ve all been victims of betrayal. Whether we’ve been stolen from, lied to, misled, or cheated on, there are different levels of losing trust. Sometimes people simply can’t trust anymore. [[Q37]] It’s understandable, but if you’re willing to build trust in a relationship again, we have some steps you can take to get you there.\n• [[Q38]] Having confidence in yourself will help you make better choices because you can see what the best outcome would be for your well-being.\n• [[Q39]] If you’ve been betrayed, you are the victim of your circumstance. But there’s a difference between being a victim and living with a “victim mentality”. At some point in all of our lives, we’ll have our trust tested or violated.\n• You didn’t lose “everything”. Once trust is lost, what is left? Instead of looking at the situation from this hopeless angle, look at everything you still have and be thankful for all of the good in your life. [[Q40]] Instead, it’s a healthy way to work through the experience to allow room for positive growth and forgiveness.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "no": "41–60",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 30.0,
+      "passage": "My kids and I were heading into the supermarket over the weekend. On the way, we spotted a man holding a piece of paper that said, “[[Q41]] my job. Family to Feed.”\nAt this store, a [[Q42]] like this is not normal. My 10-year-old noticed him and made a [[Q43]] on how bad it must be to have to stand [[Q44]] in the cold wind.\nIn the store, I asked each of my kids to [[Q45]] something they thought our “friend” there would [[Q46]]. They got apples, a sandwich and a bottle of juice. Then my 17-year-old suggested giving him a [[Q47]]. I thought about it. We were [[Q48]] on cash ourselves, but… well, sometimes [[Q49]] from our need instead of our abundance is [[Q50]] what we need to do! All the kids [[Q51]] something they could do away with for the week.\nWhen we handed him the bag of [[Q52]], he lit up and thanked us with [[Q53]] eyes. When I handed him the gift card, saying he could use it for [[Q54]] his family might need, he burst into tears.\nThis has been a wonderful [[Q55]] for our family. For days the kids have been looking for others we can [[Q56]]! Things would have played out so [[Q57]] if I had simply said, “No, we really don’t have [[Q58]] to give more.” Stepping out not only helped a brother in [[Q59]], it also gave my kids the [[Q60]] taste of helping others. It’ll go a long way with them.",
+      "parts": [
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "Lost",
+            "Changed",
+            "Quit",
+            "Finished"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "condition",
+            "place",
+            "sight",
+            "show"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "suggestion",
+            "comment",
+            "decision",
+            "call"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "outside",
+            "proudly",
+            "by",
+            "angrily"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "draw",
+            "say",
+            "arrange",
+            "pick"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "order",
+            "supply",
+            "appreciate",
+            "discover"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "dollar",
+            "job",
+            "hot meal",
+            "gift card"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "easy",
+            "low",
+            "soft",
+            "loose"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "giving",
+            "saving",
+            "spending",
+            "begging"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "yet",
+            "even",
+            "still",
+            "just"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "declared",
+            "shared",
+            "ignored",
+            "expected"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "toys",
+            "medicine",
+            "food",
+            "clothes"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "sleepy",
+            "watery",
+            "curious",
+            "sharp"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "whoever",
+            "whatever",
+            "whichever",
+            "whenever"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "experience",
+            "example",
+            "message",
+            "adventure"
+          ]
+        },
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "rely on",
+            "respect",
+            "learn from",
+            "help"
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "suddenly",
+            "vividly",
+            "differently",
+            "perfectly"
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "time",
+            "power",
+            "patience",
+            "money"
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "fear",
+            "love",
+            "need",
+            "memory"
+          ]
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "strong",
+            "sweet",
+            "strange",
+            "simple"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "no": "61–70",
+      "section": "语法填空",
+      "task": "语法填空",
+      "stem": "阅读下面短文，在空白处填入 1 个适当的单词或括号内单词的正确形式。",
+      "score": 15.0,
+      "passage": "Yangshuo, China\nIt was raining lightly when I [[Q61]] in Yangshuo just before dawn. But I didn’t care. A few hours [[Q62]], I’d been at home in Hong Kong, with [[Q63]] choking smog. Here, the air was clean and fresh, even with the rain.\nI’d skipped nearby Guilin, a dream place for tourists seeking the limestone mountain tops and dark waters of the Li River [[Q64]] are pictured by artists in so many Chinese [[Q65]]. Instead, I’d headed straight for Yangshuo. For those who fly to Guilin, it’s only an hour away [[Q66]] car and offers all the scenery of the better-known city.\nYangshuo [[Q67]] really beautiful. A study of travelers [[Q68]] by the website TripAdvisor names Yangshuo as one of the top 10 destinations in the world. And the town is fast becoming a popular weekend destination for people in Asia. Abercrombie & Kent, a travel company in Hong Kong, says it [[Q69]] arranges quick getaways here for people [[Q70]] in Shanghai and Hong Kong.",
+      "parts": [
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "arrive",
+          "score": 1.5
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "it",
+          "score": 1.5
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "painting",
+          "score": 1.5
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "be",
+          "score": 1.5
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "conduct",
+          "score": 1.5
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "regular",
+          "score": 1.5
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "live",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "no": "第四部分第一节",
+      "section": "短文改错",
+      "task": "综合运用",
+      "stem": "假定英语课上老师要求同桌之间交换修改作文，请你修改你同桌写的以下作文。文中共有 10 处语言错误，每句中最多有两处。每处错误仅涉及一个单词的增加、删除或修改。\n增加：在缺词处加一个漏字符号（^），并在其下面写出该加的词。\n删除：把多余的词用斜线（＼）划掉。\n修改：在错的词下画一横线，并在该词下面写出修改后的词。\n注意：\n1. 每处错误及其修改均仅限一词；\n2. 只允许修改 10 处，多者（从第 11 处起）不计分。",
+      "score": 10,
+      "passage": "When I was a child, I hoped to live in the city. I think I would be happy there. Now I am living in a city, but I miss my home in countryside. There the air is clean or the mountains are green. Unfortunately, on the development of industrialization, the environment has been polluted. Lots of studies have been shown that global warming has already become a very seriously problem. The airs we breathe in is getting dirtier and dirtier. Much rare animals are dying out. We must found ways to protect your environment. If we fail to do so, we’ll live to regret it.",
+      "parts": [
+        {
+          "key": "Edit",
+          "number": "1",
+          "stem": "按要求修改原文中的十处错误。",
+          "score": 10
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "no": "第四部分第二节",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "假定你是李华，你校英文报“外国文化”栏目拟刊登介绍美国节日风俗和中学生生活的短文。请给美国朋友彼得写信约稿，要点如下：\n1. 栏目介绍；\n2. 稿件内容；\n3. 稿件长度：约 400 词；\n4. 交稿日期：6月28 日前。\n注意：\n1. 词数 100 左右；\n2. 可以适当增加细节，以使行文连贯；\n3. 开头语已为你写好。\nDear Peter,\nI’d like to ask you to write an article for our school’s English newspaper.\n________\nYours,\nLi Hua",
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

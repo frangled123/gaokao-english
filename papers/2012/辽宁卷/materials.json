@@ -1,0 +1,1314 @@
+{
+  "year": 2012,
+  "paper": "辽宁卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "高考英语真题数据库、GaokaoGuru",
+  "items": 77,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Excuse me, Madam."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes?"
+        },
+        {
+          "speaker": "A",
+          "text": "How long can I keep the book?"
+        },
+        {
+          "speaker": "B",
+          "text": "For one month. Please make sure you return the book before it's due."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "Where does this conversation probably take place?",
+          "choices": [
+            "In a bookstore.",
+            "In a classroom.",
+            "In a library."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hurry up, Jenny! It's already 7. We'll be late for the film."
+        },
+        {
+          "speaker": "B",
+          "text": "Don't worry, dear. We still have 20 minutes, and it takes us only 15 minutes to get there. We'll be there just in time."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "At what time will the film begin?",
+          "choices": [
+            "7:20.",
+            "7:15.",
+            "7:00."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I heard on the radio that it'll be sunny during the holiday weekend. Maybe we can take a trip to Boston."
+        },
+        {
+          "speaker": "B",
+          "text": "That sounds great! I'll call Jane to see if she'd like to join us."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What are the two speakers mainly talking about?",
+          "choices": [
+            "Their friend Jane.",
+            "A weekend trip.",
+            "A radio programme."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "It's nearly eight. If you want to catch the 9 o'clock train, you'd better go now."
+        },
+        {
+          "speaker": "A",
+          "text": "Don't worry. I'll drive to the station."
+        },
+        {
+          "speaker": "B",
+          "text": "In that case, let me go with you and you drop me off at the City Center. I'll go to the open market."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What will the woman probably do?",
+          "choices": [
+            "Catch a train.",
+            "See the man off.",
+            "Go shopping."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I'm sorry the cake is late. We'll do better next time, I promise."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I'm sorry too. You'll have to take it back. The birthday party is over and we don't need the cake any more."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "Why did the woman apologize?",
+          "choices": [
+            "She made a late delivery.",
+            "She went to the wrong place.",
+            "She couldn't take the cake back."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Oh, it's broken! Jack is not going to be happy when he sees this. It's his favorite CD. He'll tell Mum."
+        },
+        {
+          "speaker": "A",
+          "text": "Please, Kathy, can I borrow ten dollars? I'll buy him a new one, and I'll clean up your room."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Whose CD is broken?",
+          "choices": [
+            "Kathy's.",
+            "Mum's.",
+            "Jack's."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What does the boy promise to do for the girl?",
+          "choices": [
+            "Buy her a new CD.",
+            "Do some cleaning.",
+            "Give her 10 dollars."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "How did you like the dishes, Sir?"
+        },
+        {
+          "speaker": "A",
+          "text": "Delicious! Everything was excellent here, thank you!"
+        },
+        {
+          "speaker": "B",
+          "text": "Do you want some coffee? Tea, sir?"
+        },
+        {
+          "speaker": "A",
+          "text": "No thanks. I'm fine. I'll just have the bill, please. How much is your service charge?"
+        },
+        {
+          "speaker": "B",
+          "text": "15% and it's included in your bill. Thank you very much, sir. We look forward to seeing you again."
+        },
+        {
+          "speaker": "A",
+          "text": "Sure, good night."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What did the man think of the meal?",
+          "choices": [
+            "Just so-so.",
+            "Quite satisfactory.",
+            "A bit disappointing."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What was the 15% on the bill paid for?",
+          "choices": [
+            "The food.",
+            "The drinks.",
+            "The service."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–12",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Can I help you?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, my daughter bought this camera here for my wife's birthday, but it doesn't work, so I'd like to change it for another one."
+        },
+        {
+          "speaker": "B",
+          "text": "I see. Let me have a look... Well, we'll be happy to change it for you, but I am afraid we don't have another pink one."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, what will I do then?"
+        },
+        {
+          "speaker": "B",
+          "text": "Would you like to choose a different colour? We do have this camera in black and orange."
+        },
+        {
+          "speaker": "A",
+          "text": "My wife doesn't like either of those colours."
+        },
+        {
+          "speaker": "B",
+          "text": "If you want, we can order another camera just like this one. There wouldn't be any extra charge for it."
+        },
+        {
+          "speaker": "A",
+          "text": "That sounds fine. Would you please go ahead and do that?"
+        },
+        {
+          "speaker": "B",
+          "text": "We'd be very happy to. But it'll take at least a week, maybe ten days. We'll call you when it comes in."
+        },
+        {
+          "speaker": "A",
+          "text": "Thank you very much."
+        },
+        {
+          "speaker": "B",
+          "text": "You're welcome."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "Why is the man at the shop?",
+          "choices": [
+            "To order a camera for his wife.",
+            "To have a camera repaired.",
+            "To get a camera changed."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What colour does the man want?",
+          "choices": [
+            "Pink.",
+            "Black.",
+            "Orange."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What will the man do afterwards?",
+          "choices": [
+            "Make a phone call.",
+            "Wait until further notice.",
+            "Come again the next day."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13–16",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hi, Joe. Many people in our department are leaving for Thanksgiving. What are you going to do?"
+        },
+        {
+          "speaker": "A",
+          "text": "I think I'll just stay at home. I may see some friends and watch a few DVDs. And I probably would go to the Ottawa Car Show. What about you, Ariel? What's your plan?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm going to do some traveling with my family."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, where to?"
+        },
+        {
+          "speaker": "B",
+          "text": "Toronto. And on our way we're going to visit my aunt Betty in Kingston."
+        },
+        {
+          "speaker": "A",
+          "text": "That's exciting. How long do you plan to stay?"
+        },
+        {
+          "speaker": "B",
+          "text": "Two days. I have a get-together party with my college friends on the 10th in Toronto. Oh, I'm afraid I've got to go now. My husband is waiting for me and we'll have to pick up Daniel from school. Have a nice holiday, Joe!"
+        },
+        {
+          "speaker": "A",
+          "text": "Thank you. You too!"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What would Joe probably do during the Thanksgiving holiday?",
+          "choices": [
+            "Go to a play.",
+            "Stay at home.",
+            "Visit Kingston."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What is Ariel going to do in Toronto?",
+          "choices": [
+            "Attend a party.",
+            "Meet her aunt.",
+            "See a car show."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "Why is Ariel in a hurry to leave?",
+          "choices": [
+            "To call up Betty.",
+            "To buy some DVDs.",
+            "To pick up Daniel."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What might be the relationship between the speakers?",
+          "choices": [
+            "Classmates.",
+            "Fellow workers.",
+            "Guide and tourist."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "17–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Where can you look if you want to know how tall the tallest person in the world is, or who the oldest person in the world is? There's only one place where you'll find all this information and that's in The Guinness Book of Records. This morning, we have someone from the Guinness Company that produced that famous book, Thomas Manning. Welcome to the program, Thomas."
+        },
+        {
+          "speaker": "A",
+          "text": "Thanks, Sue, it's a pleasure to be here."
+        },
+        {
+          "speaker": "B",
+          "text": "Perhaps you could start by telling us where the idea for the book came from."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, it was first suggested in the early 1950s. Sir Hugh Beaver, the managing director of Guinness, was out shooting birds with some friends. A bird flew away so quickly that no one was able to shoot it. Sir Hugh wondered whether this bird was the fastest bird in Europe, and if it wasn't the fastest, he wondered what was."
+        },
+        {
+          "speaker": "B",
+          "text": "So, I suppose he went to the nearest library to look for the information and he couldn't find it?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, that's exactly what happened and this made Sir Hugh think there must be other people in the same situation who wanted this kind of information. He thought that, like himself, people would be interested in finding facts about records to satisfy their curiosity."
+        },
+        {
+          "speaker": "B",
+          "text": "So the idea for a book of records was born. And when did the first book come out?"
+        },
+        {
+          "speaker": "A",
+          "text": "A few years later, in 1955. So, to answer your first question, the tallest person in the world is 231.7 cm tall. And the oldest person is Jeanne L. Calment who was born in February, 1875."
+        },
+        {
+          "speaker": "B",
+          "text": "There are also some rather strange records, aren't there, Thomas?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, that's right. Did you know, Sue, that the shortest time it has taken..."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "Where does Thomas Manning work?",
+          "choices": [
+            "In the Guinness Company.",
+            "At a radio station.",
+            "In a museum."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "Where did the idea of a book of records come from?",
+          "choices": [
+            "A bird-shooting trip.",
+            "A visit to Europe.",
+            "A television talk show."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "When did Sir Hugh's first book of records appear?",
+          "choices": [
+            "In 1875.",
+            "In 1950.",
+            "In 1955."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "What are the two speakers going to talk about next?",
+          "choices": [
+            "More records of unusual facts.",
+            "The founder of the company.",
+            "The oldest person in the world."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "I woke up with ________ bad headache, yet by ________ evening the pain had gone.",
+      "score": 1,
+      "choices": [
+        "the; the",
+        "the; an",
+        "a; the",
+        "a; an"
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "We used to see each other ________, but I haven’t heard from him since last year.",
+      "score": 1,
+      "choices": [
+        "especially",
+        "regularly",
+        "particularly",
+        "approximately"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— I’m terribly sorry to interrupt, but may I use your phone? It’s rather urgent.\n— Yes, ________.",
+      "score": 1,
+      "choices": [
+        "with pleasure",
+        "no hurry",
+        "it doesn’t matter",
+        "of course"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "One of our rules is that every student ________ wear school uniform while at school.",
+      "score": 1,
+      "choices": [
+        "might",
+        "could",
+        "shall",
+        "will"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The old couple often take a walk after supper in the park with their pet dog ________ them.",
+      "score": 1,
+      "choices": [
+        "to follow",
+        "following",
+        "followed",
+        "follows"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Rod loves ________ clocks. However, he never manages to put them together again.",
+      "score": 1,
+      "choices": [
+        "taking apart",
+        "giving away",
+        "making up",
+        "turning off"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The Well Hotel stands in a quiet place ________ the main road at the far end of the lake.",
+      "score": 1,
+      "choices": [
+        "to",
+        "for",
+        "off",
+        "out"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "If you’re buying today’s paper from the stand, could you get ________ for me?",
+      "score": 1,
+      "choices": [
+        "one",
+        "such",
+        "this",
+        "that"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "This machine is very easy ________. Anybody can learn to use it in a few minutes.",
+      "score": 1,
+      "choices": [
+        "operating",
+        "to be operating",
+        "operated",
+        "to operate"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Leave your key with your neighbor ________ you lock yourself out one day.",
+      "score": 1,
+      "choices": [
+        "as long as",
+        "even though",
+        "in case",
+        "as if"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "I feel so excited! At this time tomorrow morning I ________ to Shanghai.",
+      "score": 1,
+      "choices": [
+        "will be flying",
+        "will fly",
+        "have been flying",
+        "have flown"
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Not until he retired from teaching three years ago ________ having a holiday abroad.",
+      "score": 1,
+      "choices": [
+        "he had considered",
+        "had he considered",
+        "he considered",
+        "did he consider"
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Jack is a great talker. It’s high time that he ________ something instead of just talking.",
+      "score": 1,
+      "choices": [
+        "will do",
+        "has done",
+        "do",
+        "did"
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The newcomer went to the library the other day and searched for ________ he could find about Mark Twain.",
+      "score": 1,
+      "choices": [
+        "wherever",
+        "however",
+        "whatever",
+        "whichever"
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Mum, I was wondering if you could lend me a few dollars until I ________ on Friday.",
+      "score": 1,
+      "choices": [
+        "get paid",
+        "got paid",
+        "have paid",
+        "had been paid"
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 30.0,
+      "passage": "When Glen Kruger picked a small cat from an animal shelter, he did not expect much. Yet right from the start, eight years ago, there was an uncommon connection between him and the small black cat. He [[Q36]] her Inky.\n“I grew up on a hundred-acre farm and had only cats [[Q37]] playmates,” Kruger, the seventy-year-old man, says. “My hearing was damaged by the [[Q38]] of farm equipment, so I learned to connect with [[Q39]]. They react to what they see and what you do.”\nInky was a gentle cat, [[Q40]] the house with five other cats. But on a January night in 2009, Inky did [[Q41]] that would set her apart from [[Q42]] cats forever.\nKruger had gone down to the basement to [[Q43]] the wood stove for the night. When he was finished, he [[Q44]] to the top of the stairs and reached to turn off the lights. In doing so, he slipped and [[Q45]] his back against an old shelf. The heavy shelf came crashing down and sent Kruger down the stairs.\n[[Q46]] in a pool of blood on the basement floor, Kruger felt [[Q47]] going into shock (休克). He shouted for help, [[Q48]] his wife, Brenda, was asleep in their bedroom at the opposite end of the house. [[Q49]] Kruger noticed Inky watching from the top of the stairs.\n“Go get Brenda,” Kruger said to Inky.\nInky [[Q50]] to the bedroom door and scratched [[Q51]] until Brenda opened it. Then Inky led her to the [[Q52]]. Brenda found her husband [[Q53]] the stairs and called 911. Kruger was rushed to the hospital. “I spent six months [[Q54]] there,” says Kruger. “Although I became lame, I was blessed.” Since the accident, Inky has [[Q55]] left Kruger’s side.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "gave",
+            "chose",
+            "named",
+            "remembered"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "like",
+            "as",
+            "except",
+            "among"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "sound",
+            "alarm",
+            "noise",
+            "voice"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "animals",
+            "friends",
+            "farmers",
+            "neighbors"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "sharing",
+            "visiting",
+            "dividing",
+            "discovering"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "anything",
+            "nothing",
+            "something",
+            "everything"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "familiar",
+            "lovely",
+            "ordinary",
+            "outstanding"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "shut out",
+            "shut off",
+            "shut down",
+            "shut up"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "marched",
+            "flew",
+            "struggled",
+            "climbed"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "bent",
+            "hit",
+            "shook",
+            "pulled"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "Falling",
+            "Lying",
+            "Appearing",
+            "Thinking"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "it",
+            "itself",
+            "him",
+            "himself"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "and",
+            "but",
+            "or",
+            "so"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "Thus",
+            "Otherwise",
+            "Then",
+            "Rather"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "walked",
+            "ran",
+            "returned",
+            "withdrew"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "rapidly",
+            "suddenly",
+            "madly",
+            "urgently"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "bedroom",
+            "basement",
+            "yard",
+            "house"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "at the bottom of",
+            "in the middle of",
+            "at the top of",
+            "in the front of"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "regretting",
+            "resting",
+            "relaxing",
+            "recovering"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "never",
+            "ever",
+            "still",
+            "already"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "56–59",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Mini Book Excerpts (节选)\nBiography\nWhen Salinger learned that a car park was to be built on the land, the middle-aged writer was shocked and quickly bought the neighboring area to protect it… The townspeople never forgot the rescue and came to help their most famous neighbor.\nJ. D. Salinger: A Life by Kenneth Slawenski (Random House, $27)\nMystery (疑案小说)\n“You’re a smart boy. Benny’s death was no accident, and you’re the only one who saw it happen. Do you think the murderer should get away with it?” The boy was staring stubbornly at his lap again.\nA thought suddenly occurred to Annika. “Did you… You recognized the man in the car, didn’t you?”\nThe boy hesitated, twisting his fingers. “Maybe,” he said quietly.\nRed Wolf by Liza Marklund (Atria Books, $25.99)\nShort Stories\nShe wants to say to him what she has learned, none of it in class: Some women are born stupid, and some women are too smart for their own good. Some women are born to give, and some women only know how to take. Some women learn who they want to be from their mothers, some who they don’t want to be. Some mothers suffer so their daughters won’t. Some mothers love so their daughters won’t.\nYou Are Free by Danzy Senna (Riverhead Books, $15)\nHumor\nDo your kids like to have fun? Come to Fun Times! Do you like to watch your kids having fun? Bring them to Fun Times! Fun Times!’s “amusement cycling” is the most fun you can have, legally, in the United States right now. Why spend thousands of dollars flying to Disney World when you can spend less than half of that within a day’s drive of most cities?\nHappy: And Other Bad Thoughts by Larry Doyle (Ecco, $14.99)",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "If the readers want to know about the life of Salinger, they should buy the book published by ________.",
+          "score": 2,
+          "choices": [
+            "Ecco",
+            "Atria Books",
+            "Riverhead Books",
+            "Random House"
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "The book Happy: And Other Bad Thoughts is intended for ________.",
+          "score": 2,
+          "choices": [
+            "young children",
+            "Disney World workers",
+            "middle school teachers",
+            "parents with young children"
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "Which book describes women with characters of their own?",
+          "score": 2,
+          "choices": [
+            "Happy: And Other Bad Thoughts",
+            "J.D. Salinger: A Life",
+            "You Are Free",
+            "Red Wolf"
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "After finishing the book Red Wolf, the readers would learn that ________.",
+          "score": 2,
+          "choices": [
+            "the boy helped arrest the murderer",
+            "Benny died of an accident",
+            "the murderer got away with the crime",
+            "Annika carried out the crime"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "60–63",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Astronauts on shorter shuttle missions (使命) often work very long days. Tasks are scheduled so tightly that break times are often used to finish the day’s work. This type of schedule is far too demanding for long missions on the International Space Station (ISS). ISS crewmembers usually live in space for at least a quarter of a year. They work five days on and two days off to mimic the normal way they do things on Earth as much as possible. Weekends give the crew valuable time to rest and do a few hours of housework. They can communicate with family and friends by email, Internet phone and through private video conferences.\nWhile astronauts cannot go to a baseball game or a movie in orbit, there are many familiar activities that they can still enjoy. Before a mission, the family and friends of each ISS crewmember put together a collection of family photos, messages, videos and reading material for the astronauts to look at when they will be floating 370 kilometers above the Earth. During their mission, the crew also receives care packages with CDs, books, magazines, photos and letters. And as from early 2010, the Internet became available on the ISS, giving astronauts the chance to do some “Web surfing (冲浪)” in their personal time. Besides relaxing with these more common entertainments, astronauts can simply enjoy the experience of living in space.\nMany astronauts say that one of the most relaxing things to do in space is to look out the window and stare at the universe and the Earth. Both the shuttle and the ISS circle the planet several times each day, and every moment offers a new view of the Earth’s vast land mass and oceans.",
+      "parts": [
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "What does the word “mimic” in Paragraph 1 probably mean?",
+          "score": 2,
+          "choices": [
+            "Find.",
+            "Copy.",
+            "Change.",
+            "Lose."
+          ]
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "Which of the following best describes the families of the astronauts on the ISS?",
+          "score": 2,
+          "choices": [
+            "They are caring and thoughtful.",
+            "They are worried and upset.",
+            "They are impatient and annoyed.",
+            "They are excited and curious."
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "In the final paragraph, the author shows that astronauts ________.",
+          "score": 2,
+          "choices": [
+            "get more pleasure in space than on the Earth",
+            "find living in space a bit boring and tiring",
+            "regard space life as common",
+            "love to see the Earth from space"
+          ]
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "The passage mainly discusses how astronauts ________.",
+          "score": 2,
+          "choices": [
+            "work for longer missions in space",
+            "connect with people on the Earth",
+            "observe the Earth from space",
+            "spend their free time in space"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "64–67",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "If Confucius (孔子) were still alive today and could celebrate his September 28 birthday with a big cake, there would be a lot of candles. He’d need a fan or a strong wind to help him put them out.\nWhile many people in China will remember Confucius on his special day, few people in the United States will give him a passing thought. It’s nothing personal. Most Americans don’t even remember the birthdays of their own national heroes.\nBut this doesn’t mean that Americans don’t care about Confucius. In many ways he has become a bridge that foreigners must cross if they want to reach a deeper understanding of China.\nIn the past two decades, the Chinese studies programs have gained huge popularity in Western universities. More recently, the Chinese government has set up Confucius Institutes in more than 80 countries. These schools teach both Chinese language and culture. The main courses of Chinese culture usually include Chinese art, history and philosophy (哲学). Some social scientists suggest that Westerners should take advantage of the ancient Chinese wisdom to make up for the drawbacks of Western philosophy. Students in the United States, at the same time, are racing to learn Chinese. So they will be ready for life in a world where China is an equal power with the United States. Businessmen who hope to make money in China are reading books about Confucius to understand their Chinese customers.\nSo the old thinker’s ideas are still alive and well.\nToday China attracts the West more than ever, and it will need more teachers to introduce Confucius and Chinese culture to the West.\nAs for the old thinker, he will not soon be forgotten by people in the West, even if his birthday is.",
+      "parts": [
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "The opening paragraph is mainly intended to ________.",
+          "score": 2,
+          "choices": [
+            "provide some key facts about Confucius",
+            "attract the readers’ interest in the subject",
+            "show great respect for the ancient thinker",
+            "prove the popularity of modern birthday celebrations"
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "We can learn from Paragraph 4 that American students ________.",
+          "score": 2,
+          "choices": [
+            "have a great interest in studying Chinese",
+            "take an active part in Chinese competitions",
+            "try to get high scores in Chinese exams",
+            "fight for a chance to learn Chinese"
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "What is the best title for the passage?",
+          "score": 2,
+          "choices": [
+            "Forgotten Wisdom in America",
+            "Huge Fans of the Chinese Language",
+            "Chinese Culture for Westerners",
+            "Old Thinker with a Big Future"
+          ]
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "The passage is likely to appear in ________.",
+          "score": 2,
+          "choices": [
+            "a biography",
+            "a history paper",
+            "a newspaper",
+            "a philosophy textbook"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "68–70",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 6,
+      "passage": "Inside the pleasingly fragrant cafe, So All May Eat (SAME) in downtown Denver, the spirit of generosity (慷慨) is instantly noticeable: A donation box stands in place of a cash register. Customers here pay only what they can afford, no questions asked.\nA risky business plan, perhaps, but SAME Cafe has done one unchangeable thing in the Mile High City for six years: Open only at midday, the restaurant provides poor local people with healthy, delicious lunches six days a week. Those unable to pay for their meals can instead volunteer as waiters and waitresses, and dishwashers, or look after the buildings and equipment for the cafe.\n“It’s based on trust, and it’s working all right,” says co-owner Brad Birky, who started the cafe in 2006 with his wife Libby. Previously volunteering at soup kitchens, the Birkys were dissatisfied with the often unhealthy meals they served there.\n“We wanted to offer quality food in a restaurant where everyone felt comfortable, regardless of their circumstances,” Birky says. SAME’s special lunch menu changes daily and most food materials are natural and grown by local farmers.\nThe cafe now averages 65 to 70 customers (and eight volunteers) a day. And the spirit of generosity behind the project appears to be spreading. In early 2007, one volunteer who had cleared snow for his meals during the long winter said goodbye to the Birkys. “He said he was going to New Orleans to help with the hurricane cleanup,” says Birky.",
+      "parts": [
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "What can we learn about the soup kitchens the Birkys previously worked for?",
+          "score": 2,
+          "choices": [
+            "They refused to have volunteers.",
+            "They offered low quality food.",
+            "They provided customers with a good environment.",
+            "They closed down because of poor management."
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "According to the passage, which of the following is TRUE?",
+          "score": 2,
+          "choices": [
+            "The customers who cannot pay can work as volunteers instead.",
+            "More volunteers will go to New Orleans for the hurricane cleanup.",
+            "Many new cafes will be opened to offer free lunches in the town.",
+            "The lunch menu has remained the same since the cafe was started."
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "The author’s attitude towards running such a cafe is ________.",
+          "score": 2,
+          "choices": [
+            "unfavorable",
+            "approving",
+            "doubtful",
+            "cautious"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "71–75",
+      "section": "七选五",
+      "task": "七选五",
+      "stem": "根据短文内容，从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。\nA. Be cheerful.\nB. Do things together.\nC. Do not wait to be spoken to.\nD. Try not to find fault with your friends.\nE. Making new friends comes easy for some people.\nF. For a friendship to develop you need to stay in touch.\nG. So you will need to give your friend time to react to you.",
+      "score": 10,
+      "passage": "How to Make Friends\nFriendship is a very important human relationship and everyone needs good friends. Good friendship has many benefits. It offers companionship, improves self-worth and promotes good health. There are times in our lives such as when we have recently moved into a new town, or changed our jobs or schools. Such changes often leave us without a friend. [[Q71]] But for many of us the process is difficult and requires courage. Below are some helpful suggestions on how to make and keep friends.\n1. Associate with others.\nThe first step to making friends is associating with other people. You can go to public places to meet new people. Besides, you will need to make yourself known by becoming an active member of such places.\n2. Start a conversation.\nStarting a conversation is the second most important step in making new friends. [[Q72]] You can always start the conversation. Being able to make small talk is a very useful skill in relating with other people.\n3. [[Q73]]\nChoosing friends with common interests is important in building friendship as these interests would always bring you and your friend together. Hanging out will always be a pleasant experience.\n4. Let it grow.\nIt is a good thing to stay in touch. However, try not to press your new friend with calls, messages or visits as this would likely wear him or her out and finally you may lose your friend. [[Q74]] The best friendships are the ones that grow naturally.\n5. Enjoy your friendship.\nThe best way to enjoy your friendship is to allow your friends to be themselves. [[Q75]] Try not to change them from who they are to what you want them to be. Become the kind of friend you will want your friend to be to you.",
+      "parts": [
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "空位",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "第四部分第一节",
+      "section": "短文改错",
+      "task": "综合运用",
+      "stem": "假定英语课上老师要求同桌之间交换修改作文，请你修改你同桌写的以下作文。文中共有 10 处语言错误，每句中最多有两处。每处错误仅涉及一个单词的增加、删除或修改。\n增加：在缺词处加一个漏字符号（^），并在其下面写出该加的词。\n删除：把多余的词用斜线（＼）划掉。\n修改：在错的词下画一横线，并在该词下面写出修改后的词。\n注意：\n1. 每处错误及其修改均仅限一词；\n2. 只允许修改 10 处，多者（从第 11 处起）不计分。",
+      "score": 10,
+      "passage": "Dear Diana,\nThank you for the lovely day we have with you. It was so kind for you to let us bring Anne’s friend, Gina. Unfortunate, the only problem was the journey home. There had been a terrible accident on the highway and, for a result, there was a long line of traffic for at least six mile. In the end, we drove to a service station and waited there unless the road was clear. In the car park here Gina nearly got knocked over as car drove out far too quickly from behind a lorry. They finally dropped Gina off at her parents’ and made our own way to home.\nMuch love,\nFiona",
+      "parts": [
+        {
+          "key": "Edit",
+          "number": "1",
+          "stem": "按要求修改原文中的十处错误。",
+          "score": 10
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "第四部分第二节",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "假定你是某中学的学生李华。请用英语给出版社的编辑写一封信，表达你对现在使用的英语教材的看法，内容主要包括：\n优点：1. 话题广泛；\n2. 图片丰富；\n3. 有助于提高学习兴趣。\n建议：适当降低词汇难度。\n注意：\n1. 词数 100 左右；\n2. 可以适当增加细节，以使行文连贯；\n3. 开头语已为你写好，不计入总词数。\nDear Editor,\nAs a student reader, I am writing to talk about the English textbooks published by your house. ________",
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

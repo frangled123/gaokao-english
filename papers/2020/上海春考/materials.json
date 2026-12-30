@@ -1,0 +1,1225 @@
+{
+  "year": 2020,
+  "paper": "上海春考",
+  "category": "主目录",
+  "status": "部分题组",
+  "missing": "语法填空（21–30）、听力 · Section A · 第7段（7）",
+  "evidence": "公开项目题文",
+  "items": 65,
+  "listeningStatus": "可读 12 组听力原文，以本页已列材料为准",
+  "listeningGroups": 12,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · Section A · 第1段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Good morning. Please have a seat here. What's the problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "I've taken the pills as you instructed, but I still keep sneezing."
+        },
+        {
+          "speaker": "N",
+          "text": "What is most probably the man?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "Listen and choose.",
+          "choices": [
+            "A teacher.",
+            "A doctor.",
+            "A policeman.",
+            "A boss."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · Section A · 第2段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Jean was reported missing yesterday, but it turned out to be a false alarm."
+        },
+        {
+          "speaker": "A",
+          "text": "Great. You can't imagine how worried I was yesterday."
+        },
+        {
+          "speaker": "N",
+          "text": "How is the man feeling now?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Worried.",
+            "Anxious.",
+            "At ease.",
+            "Excited."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · Section A · 第3段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I never fancy you playing the violin so wonderfully."
+        },
+        {
+          "speaker": "A",
+          "text": "Thanks. This year's competition is just around the corner."
+        },
+        {
+          "speaker": "N",
+          "text": "What can we learn about the man?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "Listen and choose.",
+          "choices": [
+            "He plays the violin very well.",
+            "He was surprised by the woman's skills.",
+            "He never knew the woman before.",
+            "He will win the competition."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · Section A · 第4段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Don't you think the ticket is cheaper for this week's ballet show?"
+        },
+        {
+          "speaker": "A",
+          "text": "Cheaper? Maybe for you."
+        },
+        {
+          "speaker": "N",
+          "text": "What does the man mean?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "Listen and choose.",
+          "choices": [
+            "The ticket is still expensive.",
+            "The ticket is very cheap.",
+            "He is jealous of the girl.",
+            "He doesn't want to buy the ticket."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · Section A · 第5段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "The rhythm is slow and weird. Who on earth wrote it?"
+        },
+        {
+          "speaker": "A",
+          "text": "I'm in the dark as much as you are."
+        },
+        {
+          "speaker": "N",
+          "text": "What are the speakers most probably talking about?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "Listen and choose.",
+          "choices": [
+            "They are talking about a song.",
+            "They are talking about an opera.",
+            "They are talking about a film.",
+            "They are talking about a novel."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6",
+      "section": "听力 · Section A · 第6段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What do you think of our most valuable player of this year?"
+        },
+        {
+          "speaker": "B",
+          "text": "I don't want to talk about our basketball team anymore. Every time I thought we would win, I was discouraged."
+        },
+        {
+          "speaker": "N",
+          "text": "What does the woman mean?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Listen and choose.",
+          "choices": [
+            "She doesn't like basketball.",
+            "She thinks there is no valuable player.",
+            "She doesn't want to talk with the man.",
+            "She is disappointed with their basketball team."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "8",
+      "section": "听力 · Section A · 第8段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I am taking a badminton class this afternoon. Do you want to go with me?"
+        },
+        {
+          "speaker": "A",
+          "text": "Why not? I need to do some exercise to lose weight."
+        },
+        {
+          "speaker": "N",
+          "text": "What are the speakers most probably going to do this afternoon?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "Listen and choose.",
+          "choices": [
+            "They will have a date.",
+            "They will go shopping together.",
+            "They will attend class in the school.",
+            "They will play badminton together."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "9",
+      "section": "听力 · Section A · 第9段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Wow, that's a big assignment we've got for the project."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, it's not as bad as it looks. It isn't due until next month."
+        },
+        {
+          "speaker": "N",
+          "text": "What does the man imply?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "Listen and choose.",
+          "choices": [
+            "They have enough time to finish this work.",
+            "They are unlucky to do this big assignment.",
+            "He doesn't think it's a big assignment.",
+            "He will not start working on this task until next month."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "10",
+      "section": "听力 · Section A · 第10段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Excuse me. Can you tell me how to get to the nearest Bank of China?"
+        },
+        {
+          "speaker": "A",
+          "text": "It's over there, but it's open on weekdays only. You'd better go the day after tomorrow."
+        },
+        {
+          "speaker": "N",
+          "text": "On what day does the conversation most probably take place?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "Listen and choose.",
+          "choices": [
+            "On Monday.",
+            "On Saturday.",
+            "On Thursday.",
+            "On Sunday."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "11–13",
+      "section": "听力 · Section B · 第11段",
+      "task": "听力",
+      "stem": "Listen to the passage twice and the questions once. Choose the best answer to each question you hear.",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "When you order a pizza online, it goes through quite a journey before arriving at your door from kitchen oven to warming counter to the backseat of a car. That is why it can be only slightly warm by the time you take your first bite. A pizza house in New York has fixed that. Its secret weapons are robots. After a customer places an online order, the request comes into its central kitchen at its headquarters. There, robots and a few humans on staff start preparing the pizza. Each robot has a name and a duty, like spreading the sauce or putting the pizzas into the oven. Each pizza is baked first for 90 seconds in an 800-degree oven, then the half-baked pizza is loaded into one of the mobile ovens in the truck. Another robot takes over the task of loading and reloading the pizza into the truck's oven. When the truck is four minutes away from its destination, the oven containing the order will turn on to finish cooking the pizza. Thanks to the assistance of robots, delivery orders take an average of 20 minutes, 10 minutes less than before. The pizzas are hot when they reach you."
+        },
+        {
+          "speaker": "N",
+          "text": "What problem has the pizza house in New York solved?"
+        },
+        {
+          "speaker": "N",
+          "text": "On average how long did it take the pizza house to deliver an order in the past?"
+        },
+        {
+          "speaker": "N",
+          "text": "What can we learn about the pizza house?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "Listen and choose.",
+          "choices": [
+            "The pizzas become cold when they reach you.",
+            "The pizzas need a long time to deliver.",
+            "The pizzas need a long time to cook.",
+            "It takes too much manpower to make pizzas."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "Listen and choose.",
+          "choices": [
+            "10 minutes.",
+            "20 minutes.",
+            "Half an hour.",
+            "An hour."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Online shopping can stimulate consumption.",
+            "Working together with robots can improve our efficiency.",
+            "We should take the good use of the fragmented time.",
+            "The pizza house improved the speed of making pizzas."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "no": "14–16",
+      "section": "听力 · Section B · 第12段",
+      "task": "听力",
+      "stem": "Listen to the passage twice and the questions once. Choose the best answer to each question you hear.",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "The next time you end up on the slowest moving queue at the supermarket, don't blame your bad luck anymore. According to queuing theorists, mathematicians who predict queue lengths and waiting times, you are not alone in such an unpleasant situation. Queuing theory explains why there's probably no way you can always be in the fastest line. The explanation goes something like this. A supermarket tries to have enough checkout counters open to get all their customers through with minimum delay. Despite the well trained workforce and ever upgrading security systems, there are always going to be busy periods. Because supermarkets don't have the physical space to add more checkout lines during these busier times, their system becomes overloaded. One small interruption, such as a price check or a chatty customer, results in a chain of reactions to affect the entire line behind them. If there are three lines at a store, these delays will happen randomly at different checkout counters. The chances of your line being the quickest are only one in three. So you are not just imagining it. Another line probably is moving faster than yours."
+        },
+        {
+          "speaker": "N",
+          "text": "According to the passage, why are there long queues in supermarkets during busy hours?"
+        },
+        {
+          "speaker": "N",
+          "text": "What does queuing theory try to tell us?"
+        },
+        {
+          "speaker": "N",
+          "text": "What is the passage mainly about?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Because the workforce is not well-trained.",
+            "Because supermarkets don't have the space to add more checkout lines.",
+            "Because their security systems is never upgraded.",
+            "Because there are always many interruptions."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "Listen and choose.",
+          "choices": [
+            "We should make sure that each customer has a checkout counters.",
+            "Another line is always moving faster than yours.",
+            "The chances of your line being the quickest is lower.",
+            "We are in bad luck if we choose the slowest line."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "Listen and choose.",
+          "choices": [
+            "How can we choose the fastest line when we check out.",
+            "We can beat the system if given the chance",
+            "Queueing theory can provide an explanation to checkout at the store.",
+            "More complex problems are passed up to people with more training."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "no": "17–20",
+      "section": "听力 · Section B · 第13段",
+      "task": "听力",
+      "stem": "Listen to the conversation twice and the questions once. Choose the best answer to each question you hear.",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Jake, I want to talk to you about our little brother, George."
+        },
+        {
+          "speaker": "A",
+          "text": "What's the matter with him?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm worried about him. We must do something. He's been in low spirits for weeks."
+        },
+        {
+          "speaker": "A",
+          "text": "Come on, Maggie, you know George. He's changeable like the weather. He could be laughing next week."
+        },
+        {
+          "speaker": "B",
+          "text": "Jake, he's our brother. And we are supposed to be there for him, aren't we?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, but you know how independent he is. We can't help him if he doesn't want it, can we?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I feel guilty. He is family after all. We mustn't ignore problems in the family or they will just get bigger."
+        },
+        {
+          "speaker": "A",
+          "text": "Do you want me to encourage him to consult a psychologist?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, you don't have to do that. But he should talk about things with people that he knows."
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, he should. He coops all things inside."
+        },
+        {
+          "speaker": "B",
+          "text": "Exactly. Just talking will help him so much."
+        },
+        {
+          "speaker": "A",
+          "text": "He's very unhappy about not getting the promotion he was promised."
+        },
+        {
+          "speaker": "B",
+          "text": "Of course, we should get George to know every cloud has a silver lining."
+        },
+        {
+          "speaker": "A",
+          "text": "You think?"
+        },
+        {
+          "speaker": "B",
+          "text": "He can't get any better chance in his terrible apartment, can he? Watching baseball 24 hours a day?"
+        },
+        {
+          "speaker": "A",
+          "text": "Basketball."
+        },
+        {
+          "speaker": "B",
+          "text": "Please, Jake. I hate to see George like that. Do something next week. You must get him out of that apartment. Get him doing something new."
+        },
+        {
+          "speaker": "A",
+          "text": "I'll do it. I hope you'll help me like this if the same thing happens to me."
+        },
+        {
+          "speaker": "B",
+          "text": "You bet! We are family."
+        },
+        {
+          "speaker": "N",
+          "text": "What is Maggie trying to do?"
+        },
+        {
+          "speaker": "N",
+          "text": "What does Jake think of George?"
+        },
+        {
+          "speaker": "N",
+          "text": "What happened to George?"
+        },
+        {
+          "speaker": "N",
+          "text": "What can be concluded about Maggie from the conversation?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "Listen and choose.",
+          "choices": [
+            "She will talk with George and help him out.",
+            "She will take George to consult a psychologist.",
+            "She will take George to play baseball.",
+            "She will help George to get the promotion."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "Listen and choose.",
+          "choices": [
+            "He thinks George is good at cooking.",
+            "He thinks George will be fine.",
+            "He thinks George needs to consult a psychologist.",
+            "He think George is a sentimental man."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "Listen and choose.",
+          "choices": [
+            "George just wanted to stay alone.",
+            "George's favorite basketball team was lost in the game.",
+            "George was crossed in love recently.",
+            "George didn't get the promotion he was promised."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Maggie loves Jack very much.",
+            "Maggie is George's sister.",
+            "Maggie takes George and Jake like a family.",
+            "Maggie is not optimistic at all."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "no": "31–40",
+      "section": "选词填空",
+      "task": "匹配",
+      "stem": "Directions: Fill in each blank with a proper word chosen from the box. Each word can be used only once. Note that there is one word more than you need.\nA. focused    B. collaborating    C. assumed    D. occupations\nE. frustrations    F. widespread    G. necessarily    H. extension\nI. experiences    J. mistakes    K. crucially",
+      "score": 10,
+      "passage": "Burnout in the Hospital: Why Doctors Are Set Up for Stress\nSome experts call physician burnout “inevitable”, given the high-pressure environment in which they must make potentially life-saving, and almost always life-altering, choices on a constant basis. Research shows that up to 40% of U.S. doctors experience emotional, physical, and psychological burnout from their jobs, and the consequences are no different for them than they are for people in other (a) ________ — substance abuse and cutting corners.\nIn the premiere issue of the journal Burnout Research, which is devoted to research on the topic, Anthony Montgomery, an associate professor in the Psychology of Work and Organizations in the University of Macedonia in Greece, (b) ________ on physician burnout, and argues that the way doctors are trained may set them up for a career of (c) ________ and high-stress situations. And the consequences may be hurting the care they provide patients.\nHe says that while doctors interact with people on a daily basis, their training and their worth as physicians are focused almost entirely on their technical capabilities, leaving them with few tools for understanding and navigating social interactions and for (d) ________ as part of a larger team or organization.\nMontgomery argues that most medical students are chosen because of their high test scores, so medical school becomes like a(n) (e) ________ of school. They then become residents, thrown into a more social environment in which they are expected to interact with patients, hospital staff and colleagues in ways they may not have expected to or been prepared to do. It's (f) ________ they have the leadership skills and the proper emotional capacity to guide patients through extremely stressful and often traumatic (g) ________, but not having the tools to manage these situations can be stressful on the doctors themselves. While burnout among physicians is (h) ________, some studies have shown surgeons and OBGYNs can be at a particularly high risk.\n“The irony is that doctors are the one group of people we don't want to be stressed, yet we are increasing the possibility for them to make (i) ________,” says Montgomery. “Doctors understand that their job is to be the best doctor they can, but they do not (j) ________ understand their part in helping the hospital as a whole better serve the community.” In his practice, for example, Montgomery says that his colleagues admitted to learning skills like communication and teamwork on the job, after they left medical school.",
+      "parts": [
+        {
+          "key": "Q31",
+          "number": "31",
+          "score": 1,
+          "stem": "(a) 空"
+        },
+        {
+          "key": "Q32",
+          "number": "32",
+          "score": 1,
+          "stem": "(b) 空"
+        },
+        {
+          "key": "Q33",
+          "number": "33",
+          "score": 1,
+          "stem": "(c) 空"
+        },
+        {
+          "key": "Q34",
+          "number": "34",
+          "score": 1,
+          "stem": "(d) 空"
+        },
+        {
+          "key": "Q35",
+          "number": "35",
+          "score": 1,
+          "stem": "(e) 空"
+        },
+        {
+          "key": "Q36",
+          "number": "36",
+          "score": 1,
+          "stem": "(f) 空"
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "score": 1,
+          "stem": "(g) 空"
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "score": 1,
+          "stem": "(h) 空"
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "score": 1,
+          "stem": "(i) 空"
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "score": 1,
+          "stem": "(j) 空"
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "no": "41–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "Directions: For each blank in the following passage there are four words or phrases marked A, B, C and D. Fill in each blank with the word or phrase that best fits the context.",
+      "score": 15,
+      "passage": "“Clean eating” is a phrase thrown around a lot in the health-and-wellness scene. I use it all the time. I [[Q41]] it because there's no formal definition, and it's not a one-size-fits-all plan. Let's face it: There isn't one perfect plan that will work for everyone, [[Q42]] or behaviorally. Our bodies work differently from one another. Some physiologically need more fat, some need more carbs, and all need different mixes of vitamins and minerals.\nBehaviorally, there isn't one plan that fits everyone's [[Q43]], either. Some of us [[Q44]] daily, while some of us can't make toast. For some, food is often out of their control, and they [[Q45]] hotels, airports and restaurants, while others raise, grow and cook their own food. We also have different [[Q46]]. Some have had a health scare or are feeling low-energy and sluggish, and are curious about whether food could make them feel better; some are concerned about the environment and ecology, and the impact of how foods are grown and sold; some have yet other [[Q47]].\nThese [[Q48]] are important, because your version of clean will depend on your values and goals. Forcing yourself or someone else into an eating plan is [[Q49]] a foundation for success. Instead, understanding why you are doing what you are doing will help you make choices you can stick with and make you feel better about how you eat.\nWhen I think of eating clean, what comes to mind is knowing exactly what I'm putting into my body and making mindful decisions that are [[Q50]] my values. You have seen people who ask several questions before ordering at a restaurant or making a choice at a grocery store. While it can be entertaining (or frustrating) to watch, being curious about what's in your food is fair game and, I would argue, important. We live in a world where we must ask questions because we can't [[Q51]] that we're eating whole foods. I don't necessarily need to meet the farmer growing my spuds, but when I eat mashed potatoes, I want to be sure they are, well, actual [[Q52]]. I don't think that's too much to ask.\nThe best first step toward clean eating is knowing what's on your [[Q53]]. Everything on it! We are trained to look at calories and grams on food labels, but I [[Q54]] you to look at ingredients first. Do you understand what is in the food you are about to eat? Are you okay with eating those ingredients? Not all food products are the same. Take a moment and compare products based on ingredients, [[Q55]] solely calories, to decide whether they're what you want.",
+      "parts": [
+        {
+          "key": "Q41",
+          "number": "41",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "change",
+            "favor",
+            "charge",
+            "alter"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "accidently",
+            "deliberately",
+            "physiologically",
+            "crucially"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "lifestyle",
+            "handwork",
+            "willpower",
+            "income"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "cook",
+            "buy",
+            "sell",
+            "handle"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "center in",
+            "go on",
+            "catch in",
+            "rely on"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "ambitions",
+            "compliments",
+            "motivations",
+            "procedures"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "challenges",
+            "concerns",
+            "benefits",
+            "damages"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "scales",
+            "declines",
+            "ranges",
+            "distinctions"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "rarely",
+            "really",
+            "mostly",
+            "largely"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "in search of",
+            "in honor of",
+            "in line with",
+            "with respect to"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "maintain",
+            "deny",
+            "guarantee",
+            "separate"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "potatoes",
+            "tomatoes",
+            "heroes",
+            "zeroes"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "desk",
+            "plate",
+            "pot",
+            "handle"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "persuade",
+            "encourage",
+            "provide",
+            "convince"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "apart from",
+            "more than",
+            "less than",
+            "rather than"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "no": "56–59",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "Directions: Read the following passage. Each question or unfinished statement has four choices marked A, B, C and D. Choose the one that fits best according to the information given in the passage you have just read.",
+      "score": 8,
+      "passage": "When I was in high school, I wanted to attend an Ivy League university on the East Coast. I had the grades and SAT scores to get into Harvard but my father refused to pay even though tuition back then was much more affordable than it is today, well within the means of our family. I went to UCLA instead, a good university but not an Ivy. I worked at least 20 hours per week throughout my four years and have always felt that I missed out on a lot of college. I feel that I didn't have enough time to devote to my studies. One of my biggest regrets is not having had the kind of immersion experience that my oldest son enjoyed. I envy him, but it's not a bitter feeling. It doesn't make me lose sight of my own accomplishments and the very real goodness in my life so far.\nI believe my own father envied me, too. Early in high school, he had to drop out and help support his family during the Depression. Although he never said as much, I know he wished he could have finished high school and gone on to higher education. I was the only one of his children to do so. When I earned my doctorate and built a life as a professional, he felt a mixture of pride, vicarious fulfillment and envy.\nI graduated first in my high school class. Years later, I learned that for months after, Dad had carried the little slip announcing my class rank in his pocket, showing it to friends and business associates. He was obviously proud, though he never told me so. It strikes me as a narcissistic sort of pride, about him rather than me. Many of you will relate to this experience. In your comments to my posts, you've told me about parents who exploited you for narcissistic gain. I don't think my father was a bad man, or that his experience of pride was particularly unusual. Don't most parents like to brag about their child's success because it reflects well upon them? When I speak of my sons' lives, I feel pride in them as well as myself.\nEnvy gets a bad rap but there's nothing unusual about it. Envy, as I've said before, can teach you what you want. Problems only arise when it links up with shame, as I've written about before. When the success/beauty/youth enjoyed by someone else makes us feel like a loser in comparison, our envy may become poisonous. In the illogical unconscious, we may feel as if it is precisely because the other person has the trait or thing we want that we cannot have it. We may feel that the only possible relief would be to destroy the object of our envy.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "score": 2,
+          "stem": "According to the text, the author envies his son because ________.",
+          "choices": [
+            "his son possesses the precious years of youth",
+            "his son has a perfect and impressive childhood",
+            "his son gets into Harvard successfully",
+            "his son has the immersion experience on his study"
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "score": 2,
+          "stem": "It can be learned that most parents are proud of their children because ________.",
+          "choices": [
+            "they want to exploit their children for narcissistic gain",
+            "they regard the success as their own and also feel pride in themselves",
+            "they like to brag about their child's success",
+            "they want to catch their friends' attention"
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "score": 2,
+          "stem": "Which of the following is TRUE of this passage?",
+          "choices": [
+            "The author studied in an Ivy League university on the East Coast.",
+            "The author's son completed author's unfinished studies.",
+            "Problems only arise when envy links up with shame.",
+            "The author's father didn't care about his study and dropped out."
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "score": 2,
+          "stem": "What is the author's attitude toward envy?",
+          "choices": [
+            "Negative.",
+            "Positive.",
+            "Skeptical.",
+            "Indifferent."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "no": "60–62",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "Directions: Read the following passage. Each question or unfinished statement has four choices marked A, B, C and D. Choose the one that fits best according to the information given in the passage you have just read.\n{{table}}",
+      "table": [
+        [
+          "{{media:001}}",
+          "{{media:002}}"
+        ],
+        [
+          "Carbon Emissions Calculator",
+          "Fooducate"
+        ],
+        [
+          "{{media:003}}",
+          "{{media:004}}"
+        ],
+        [
+          "Locavore",
+          "Zimride"
+        ]
+      ],
+      "score": 6,
+      "passage": "Top Apps For Climate Activists\nThe world population is at 7 billion and it's predicted that by the end of this year there will be one smartphone for every five people in the world. That's a lot of phones and a lot of information literally at our fingertips.\nInformation is constantly changing and those of us working hard to protect the environment for ourselves and future generations need to have access to up-to-date material. Being a climate change activist can be time consuming. But...There's an app (or ten) for that! The number of apps out there is staggering.\n\nCarbon Emissions Calculator for Air Travel (iOS-Free) This app allows passengers to estimate the carbon emissions attributed to their air travel. It is simple to use - just select your origin and destination airports, specify the class of travel and number of passengers. View the carbon footprint and the distance traveled for your trip.\n\nFooducate (iOS and Android - ＄4.99) This app empowers food shoppers everywhere to make healthy, informed decisions while at the supermarket. Scan your food and Fooducate generates a letter grade ( A, B, C, or D) for each product scanned, along with brief explanations and warnings about its nutrients and ingredients. There is also an option to enter the bar code manually. The app will recommend minimally processed, real foods which are naturally rich in nutrients and antioxidants.\n\nLocavore (iOS and Android-Free) If you're looking for the closest farmers market selling your favorite in season produce, then Locavore is the app for you. Locavore is a great app for those searching for local, in season, organic foods in your area. The app has one-click access to thousands of healthy, seasonal recipes and other information that can be shared with your friends and family. I like how the app not only lets you know which fruits and veggies are in season - it also lets you know how long they'll be in season.\n\nZimride (iOS and Android-Free) Ridesharing apps are all the rage. Zimride is a new spin on ridesharing, using social networks to enable real connections. Once you set up a profile you are able to book a ride in your area, or post a ride of your own. Drivers can charge for rides and Zimride doesn't take a cut. Rides seem to be reasonably priced and since profiles are linked with Facebook it's easy to check out your potential ride companions.\n\nWith these apps you'll be amazed at how easy it is to stay in the know when it comes to your health, and the health of the environment.",
+      "parts": [
+        {
+          "key": "Q60",
+          "number": "60",
+          "score": 2,
+          "stem": "According to this text, the author recommends APPs because ___________.",
+          "choices": [
+            "those APPs could help people gain the up-to-date material",
+            "those APPs could forecast the changing climate accurately",
+            "those APPs could help people who have a fast-paced lifestyle",
+            "those APPs are free for those people who have a designated phone"
+          ]
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "score": 2,
+          "stem": "If you want to find in season foods, which Apps should you download?",
+          "choices": [
+            "Zimride",
+            "Fooducate",
+            "Locavore",
+            "Findfood"
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "score": 2,
+          "stem": "Which of the following is true about the APPs mentioned in this passage?",
+          "choices": [
+            "Carbon Emissions Calculator for Air Travel could calculate the accurate carbon emissions of passengers.",
+            "Locavore can not only tell us which fruits and meat are in season, it also tell us how long they'll be in season.",
+            "Zimride will charge for rides and then take a cut and the rest is belong to drivers.",
+            "Fooducate will recommend minimally processed foods which are naturally rich in nutrients and antioxidants."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "no": "63–66",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "Directions: Read the following passage. Each question or unfinished statement has four choices marked A, B, C and D. Choose the one that fits best according to the information given in the passage you have just read.",
+      "score": 8,
+      "passage": "Our green spaces are shrinking, despite all the benefits they give us. If we want to save them, we need to value the ecosystem and health and wellbeing services they offer. Sheffield city council's balance sheet shows its parks as a £16m liability. Traditional accountancy methods focus on a park's saleable value, or its operational costs associated with maintenance. So England's 27,000 parks are considered as financial liabilities rather than the amazing asset to our health and wellbeing that any of their 37 million regular users could vouch for. They also deliver a range of ecosystem services such as improved air and water quality, flood risk mitigation by absorbing water run-off, and cooling the urban environment as well as providing much-needed habitat for wildlife. By using a “natural capital” accounting approach that puts a value on all these social, environmental and economic contributions, Sheffield discovered that for every £1 spent on its parks, they generate £34 of benefits.\nYet this true value is not widely measured or recognised. As Ian Walmsley, Stockport council's green space manager told the Communities and Local Government select committee parks inquiry, “an argument has never been successfully made that if you spend x on a park, there will be a saving in the health budget and therefore you should take money out of the health budget and put it into parks”. As a result, the MPs inquiry report published last week warned that parks are at a tipping point of decline, ravaged by a 92% reduction in their budgets since 2010-11 because of local authority cuts. Less money means fewer park rangers, less maintenance, more litter, dog poo and antisocial behaviour, including gang and drug-related activities, and gradually much-loved local parks turn into dangerous eyesores. Tragically it's the small, green spaces in poorer, built-up areas that suffer disproportionate cuts to park rangers and maintenance. We have been here before. Uncared-for, litter-strewn parks were emblematic of Thatcher's Britain before an injection of public spending by a Labour government and £850m of lottery cash revived them.\nBut it doesn't have to be this way. Andrew Hinchley, green space development officer at the London Borough of Camden, told MPs if we had new ways of valuing the services parks provide for improving water quality, for example, then you could ask water companies to pay towards their upkeep.\nThe committee wants councils to publish strategic plans to recognise the real value of parks and to set out how they will be managed (possibly by a charitable trust, as Newcastle is looking into) to maximise their contribution to wider local authority goals such as promoting healthier lifestyles. It suggests the government's obesity strategy could fund parks. It also suggests that it could be a legal requirement for councils to produce such strategies.",
+      "parts": [
+        {
+          "key": "Q63",
+          "number": "63",
+          "score": 2,
+          "stem": "According to the text, parks are regarded as financial liabilities because ___________.",
+          "choices": [
+            "the area of the park is gradually decreasing due to poor protection",
+            "the budget for the construction of the park is gradually decreasing",
+            "the value of the park is low by using a “natural capital” accounting approach",
+            "the traditional accountancy methods focus on a park's saleable value"
+          ]
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "score": 2,
+          "stem": "According to the text, which of the following is NOT the benefit of the park?",
+          "choices": [
+            "Improving air and water quality.",
+            "Symbolizing the city civilization.",
+            "Cooling the urban environment.",
+            "Providing much-needed habitat for wildlife"
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "score": 2,
+          "stem": "Due to the reduction in budgets, what could probably happen?",
+          "choices": [
+            "The government will take money out of the health budget.",
+            "The local authorities will centralize the management of the park.",
+            "Much-loved local parks will turn into dangerous eyesores.",
+            "The true value of the park will be widely measured or recognised."
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "score": 2,
+          "stem": "What can be learned from the last two paragraphs?",
+          "choices": [
+            "The committee has published strategic plans to recognise the real value of park.",
+            "It could be a legal requirement for councils to produce such strategies.",
+            "The local citizens should pay for the improving water quality.",
+            "The Labour government will spend £850m of lottery cash to revive the park."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 20,
+      "no": "67–70",
+      "section": "六选四",
+      "task": "匹配",
+      "stem": "Directions: Read the following passage. Fill in each blank with a proper sentence given in the box. Each sentence can be used only once. Note that there are two more sentences than you need.\nA. Then I took them all off the shelf and started again.\nB. I opened one of books and enjoyed the beautiful words about fairy.\nC. This sky belongs in my book of fairy tales, I thought.\nD. There were dark circles under my eyes; my hair was a tangled brown mess.\nE. I put my book of fairy tales on the bedside table; it didn't live with my other books.\nF. At night, some animals wandered around the window, whispering about what they saw.",
+      "score": 8,
+      "passage": "That night I couldn't sleep.\nI spent an hour or more sitting on the floor of my bedroom in my nightgown, unpacking my books from the traveling trunk and putting them on the bookshelf. I arranged them alphabetically: Louisa May Alcott, Frances Hodgson Burnett, Lewis Carroll, Charles Dickens... (a) ________ This time I used the spines to create a rainbow of color — blue, green, gray, black...\n(b) ________ My brother, Robert, had given it to me for my twelfth birthday, very nearly a year ago. It was filled with the most beautiful pictures you could ever imagine — page after page of enchanted forests, underwater cities, and royal palaces. The longer you looked at those pictures, the more you would see—there were pictures within the pictures, worlds within worlds.\nMy new bedroom was at the back of the house overlooking the garden and the woods beyond. I opened the heavy curtains and stood at the dark window, but all I could see was my own reflection looking back at me.\n(c) ________ A year ago, Mama would have laughed and said, “You look like you've been dragged through a hedge by a runaway pony, Hen.” She would have pulled me toward her and gently brushed at the bird's nest until my hair shone. She would have kissed me good night.\nI blinked away the tears, and pulled the curtains together behind me to shut out the light.\nThe darkness beyond the window was vast and deep, nothing like the hazy gray of London at night. (d) ________ An evil queen's black velvet cloak, embroidered with diamonds...\nAnd then I saw the smoke.\nIt was drifting up in a thin wisp from the shadowy woods. As I squinted at it, I saw a tiny orange light flickering among the trees. A fire. Someone has lit a fire in our forest.",
+      "parts": [
+        {
+          "key": "Q67",
+          "number": "67",
+          "score": 2,
+          "stem": "(a) 空"
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "score": 2,
+          "stem": "(b) 空"
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "score": 2,
+          "stem": "(c) 空"
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "score": 2,
+          "stem": "(d) 空"
+        }
+      ]
+    },
+    {
+      "order": 21,
+      "no": "71",
+      "section": "概要写作",
+      "task": "概要写作",
+      "stem": "Directions: Read the following passage. Summarize the main idea and the main point(s) of the passage in no more than 60 words. Use your own words as far as possible.",
+      "score": 10,
+      "passage": "Global Cooperation\nIn the 21st century, we've seen a new trend that is pushing the boundaries (边界) of human invention and innovation—global cooperation. Scientific and technical research and development is now so complicated that no one scientist can know it all. So, increasingly, innovation is coming from the combining of cutting-edge expertise (专业知识) from different scientific fields.\nThere are now over 8,000 scientific journals worldwide and it is impossible to be an expert in all areas. Therefore, in this highly specialized world, scientists, medics and engineers have to cooperate in order to innovate. Professor Bob Langer at Massachusetts Institute of Technology (MIT) has made significant breakthroughs in the field of biomedical engineering. But he hasn't done it on his own. He has invited experts from around the world in different fields to form a global team to design new substances which can go inside the body, deliver medicines and then dissolve.\nAlso at MIT, when Cesar Harada heard about the oil spill in the Gulf of Mexico in 2010, he quit his dream job there and tried to develop a more efficient way to remove the oil. But rather than focusing on profit, he decided to 'open-source' the design. He shared his own ideas on the web for free and then got experts from all around the world to contribute ideas and even donations. Thanks to this free, not-for-profit way of sharing ideas and intellectual property on the internet, a boat capable of cleaning oil quickly came into being. Obviously, international cooperation based on sharing information freely has produced innovative approaches to solving problems.\nIt appears that the days of brilliant individuals working in their garages on their own are over. Global teams with a united purpose building on everyone's expertise can collectively do far more than one brilliant individual. Today's world calls for global cooperators, sharers, and not protectors of ideas.",
+      "parts": [
+        {
+          "key": "Q71",
+          "number": "71",
+          "score": 10,
+          "stem": "按要求完成概要。"
+        }
+      ]
+    },
+    {
+      "order": 22,
+      "no": "72",
+      "section": "翻译",
+      "task": "翻译",
+      "stem": "Directions: Translate the following sentence into English, using the word(s) given in brackets.",
+      "score": 3,
+      "passage": "我们非常感激他们为保护上海方言所付出的努力。（appreciate）",
+      "parts": [
+        {
+          "key": "Q72",
+          "number": "72",
+          "score": 3,
+          "stem": "按所给提示完成翻译。"
+        }
+      ]
+    },
+    {
+      "order": 23,
+      "no": "73",
+      "section": "翻译",
+      "task": "翻译",
+      "stem": "Directions: Translate the following sentence into English, using the word(s) given in brackets.",
+      "score": 3,
+      "passage": "就像那个小册子介绍的那样，这里的司机有礼让行人的习惯。（as）",
+      "parts": [
+        {
+          "key": "Q73",
+          "number": "73",
+          "score": 3,
+          "stem": "按所给提示完成翻译。"
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "no": "74",
+      "section": "翻译",
+      "task": "翻译",
+      "stem": "Directions: Translate the following sentence into English, using the word(s) given in brackets.",
+      "score": 4,
+      "passage": "每周三，那些大学生们总是雷打不动地前往孤儿院，教孩子们剪纸与编织。（a rule）",
+      "parts": [
+        {
+          "key": "Q74",
+          "number": "74",
+          "score": 4,
+          "stem": "按所给提示完成翻译。"
+        }
+      ]
+    },
+    {
+      "order": 25,
+      "no": "75",
+      "section": "翻译",
+      "task": "翻译",
+      "stem": "Directions: Translate the following sentence into English, using the word(s) given in brackets.",
+      "score": 5,
+      "passage": "当这首歌在今年的艺术节上首发时，因为它节奏明快，风格诙谐而引起轰动，然而这只是昙花一现。（when）",
+      "parts": [
+        {
+          "key": "Q75",
+          "number": "75",
+          "score": 5,
+          "stem": "按所给提示完成翻译。"
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "no": "76",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "Directions: Write an English composition in 120-150 words according to the instructions given below in Chinese.\n如果你是明启中学的高三学生李华，你在某英语节目中看到一超市对于临近保质期的食物处理办法向公众征求意见，请给超市经理写一封信谈谈你的看法。",
+      "score": 25,
+      "parts": [
+        {
+          "key": "Q76",
+          "number": "76",
+          "score": 25,
+          "stem": "按要求完成写作。"
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "001": {
+      "web": "figures/001.png",
+      "print": "figures/001.png"
+    },
+    "002": {
+      "web": "figures/002.svg",
+      "print": "figures/002.pdf"
+    },
+    "003": {
+      "web": "figures/003.svg",
+      "print": "figures/003.pdf"
+    },
+    "004": {
+      "web": "figures/004.svg",
+      "print": "figures/004.pdf"
+    }
+  },
+  "figureHashes": {
+    "figures/001.png": "3606968f06a0574f2f7a4e6e8e20920bba1c397aae92c93585429b0d539b21da",
+    "figures/002.svg": "de46e226c71432b5334255c11a9ec8bcd0fb4ffe0464d02269c02e06635a15c1",
+    "figures/002.pdf": "d9e4e30cb1b51bb5e08f7e6d600c54d74f4ec95072c787bf95cedbc1b925bf12",
+    "figures/003.svg": "a05e4192405b53c11c24cdda87c50b09342a079c946958d2bde5197a1cdb46e0",
+    "figures/003.pdf": "82f45c5677e70293407b4b2b062be629bba8a3a73d61b9762bbeab0522dd89c5",
+    "figures/004.svg": "b9eb388d2ea22ea61df6e119c9b5b19e9faab99f1821b31a2ad8970d47109ced",
+    "figures/004.pdf": "e4b864c7fa407a1717c3a37a90f602d95f5e30407773ca97cb2a8aa93fe3a1eb"
+  }
+}

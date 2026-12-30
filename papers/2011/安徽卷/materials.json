@@ -1,0 +1,1363 @@
+{
+  "year": 2011,
+  "paper": "安徽卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "同期高考网文档、沪江题页、两张参考图与解析稿",
+  "items": 86,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Jack, how do you like the play?"
+        },
+        {
+          "speaker": "A",
+          "text": "It's a simple story with a happy ending, but luckily they had a very strong actor and he managed to carry the whole play."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What does the man like about the play?",
+          "choices": [
+            "The story.",
+            "The ending.",
+            "The actor."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Have we missed it? The man said it's only 5 blocks away, opposite the bank."
+        },
+        {
+          "speaker": "B",
+          "text": "Wait a minute. The Chinese restaurant, the national bank... There it is, the Radisson Hotel."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "Which place are the speakers trying to find?",
+          "choices": [
+            "A hotel.",
+            "A bank.",
+            "A restaurant."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Let's meet at twenty to five."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, could we make it twenty past five?"
+        },
+        {
+          "speaker": "A",
+          "text": "That's a bit late for me. I could manage ten past."
+        },
+        {
+          "speaker": "B",
+          "text": "OK. See you then."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "At what time will the two speakers meet?",
+          "choices": [
+            "5:20.",
+            "5:10.",
+            "4:40."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What time are we leaving for the outing?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'll phone you tomorrow—I should have everything sorted out by then."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What will the man do?",
+          "choices": [
+            "Change the plan.",
+            "Wait for a phone call.",
+            "Sort things out."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Thanks for all you've done for me. Hey, listen, would you like to go to see a film sometime?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yeah, that'd be great. I'd love it."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What does the woman want to do?",
+          "choices": [
+            "See a film with the man.",
+            "Offer the man some help.",
+            "Listen to some great music."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hey, where is everybody?"
+        },
+        {
+          "speaker": "A",
+          "text": "They took Ben to the park. Where have you been?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sorry I'm late. I picked up the cake and it took me longer than I expected. When will the party start?"
+        },
+        {
+          "speaker": "A",
+          "text": "Ben invited 8 children from school and they'll arrive at about two in the afternoon."
+        },
+        {
+          "speaker": "B",
+          "text": "Okay then, I'll put the candles on the cake and leave it in the kitchen, and then I'll come and help set the table."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Where is Ben?",
+          "choices": [
+            "In the kitchen.",
+            "At school.",
+            "In the park."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What will the children do in the afternoon?",
+          "choices": [
+            "Help set the table.",
+            "Have a party.",
+            "Do their homework."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "So Macy, how was your holiday?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, we loved it. Tom liked Germany best, but France was my favorite."
+        },
+        {
+          "speaker": "A",
+          "text": "So did Rachel finally go with you?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, she wasn't able to. She was called away for a business trip to China."
+        },
+        {
+          "speaker": "A",
+          "text": "That's a pity. So where exactly did you go and visit?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, we traveled all over, Italy, Spain and Holland. We even bathed in a Swiss lake."
+        },
+        {
+          "speaker": "A",
+          "text": "You did? Really?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What are the two speakers talking about?",
+          "choices": [
+            "A family holiday.",
+            "A business trip.",
+            "A travel plan."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "Where did Rachel go?",
+          "choices": [
+            "Spain.",
+            "Italy.",
+            "China."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–12",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Bob, I'm sure you know about second-hand smoke."
+        },
+        {
+          "speaker": "A",
+          "text": "Of course, I do."
+        },
+        {
+          "speaker": "B",
+          "text": "But have you heard about third-hand smoke?"
+        },
+        {
+          "speaker": "A",
+          "text": "Third-hand smoke? I'm afraid not. What is it then?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, it's here in today's paper. “Parents may think they are protecting children from second-hand smoke when they smoke outside their home or only when the children are not there. But now researchers are warning about what they call'third-hand smoke.' When you smoke, dangerous matter from cigarettes gets into your hair and clothing. As babies are the weakest, when you come to a baby, you pass it to the baby and increase the chances of disease in the baby.”"
+        },
+        {
+          "speaker": "A",
+          "text": "Is that so? In that case I have to say that I should never get close to a baby."
+        },
+        {
+          "speaker": "B",
+          "text": "That's right. Actually all smoking parents should do the same. Or, better give it up completely."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "How did the woman get to know about third-hand smoke?",
+          "choices": [
+            "From young smokers.",
+            "From a newspaper article.",
+            "From some smoking parents."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "Why does the man say that he should keep away from babies?",
+          "choices": [
+            "He has just become a father.",
+            "He wears dirty clothes.",
+            "He is a smoker."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What does the woman suggest smoking parents should do?",
+          "choices": [
+            "Stop smoking altogether.",
+            "Smoke only outside their houses.",
+            "Reduce dangerous matter in cigarettes."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13–16",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hello, welcome to our program Today's City. I'm Larry. We're going to Louisville, Kentucky, where our guest Michelle Ray comes from. She is proud of her “middle-sized city with a small-town feel and big-city dreams.” Now Michelle, tell us about your city."
+        },
+        {
+          "speaker": "B",
+          "text": "Thank you Larry. Here's my city. Louisville is my city. The first place I take a visitor from out of town is to the Highlands for shopping and nightlife. When I have delicious Asian food, I always go to the Zen Garden, which provides wonderful, all vegetable dishes."
+        },
+        {
+          "speaker": "A",
+          "text": "Wow, that's interesting. Many people go for healthy food now."
+        },
+        {
+          "speaker": "B",
+          "text": "You can say that again! If I want to go camping and fishing, I go to the Red River area. For complete quiet, I can hide away in my house with a good book from one of our public libraries."
+        },
+        {
+          "speaker": "A",
+          "text": "That all sounds very exciting! I'm sure some of our listeners will include Louisville in their travel plan for their next holiday. Thank you, Michelle."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "Where does Michelle Ray come from?",
+          "choices": [
+            "A middle-sized city.",
+            "A small town.",
+            "A big city."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "Which place would Michelle Ray take her visitors to for shopping?",
+          "choices": [
+            "The Zen Garden.",
+            "The Highlands.",
+            "The Red River area."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What does Michelle Ray do for complete quiet?",
+          "choices": [
+            "Go camping.",
+            "Study in a library.",
+            "Read at home."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What are the speakers talking about in general?",
+          "choices": [
+            "Late-night shopping.",
+            "Asian food.",
+            "Louisville."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "17–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "We are glad to have Dr. Garfield to talk to us today about dreams. Let me start by asking the first question: Does everyone dream?"
+        },
+        {
+          "speaker": "B",
+          "text": "It appears that everyone does. Mostly when people say that they never dream, what they really mean is that they don't remember their dreams or they don't think their dreams are important. The reason behind is that they might have been made fun of as a child when they first reported their dreams or it was so frightening that they just turned off dreaming completely. The other day, someone named Davis came to me and said that he used to be a great dreamer but suddenly he stopped having dreams. I asked him what had happened. It turned out that his brother died of a heart attack and he never expected that such a terrible thing would happen to a young person. Generally, when there was some frightening event, and to dream about it was too terrible, people prefer not to dream about it. Actually, the worst thing you can do is stop dreaming, because it means that the bad experience was too painful to even appear in dreams. As long as you're dreaming about it and even if the dreams are frightening, your mind is working on it. My personal opinion about what dreams do is that they help us deal with our problems. We see certain patterns take place in dreams when a person is hurt deep inside, when a person is seriously ill, or when a person has been really sad. If people turn off their dreams totally, it means they don't allow themselves to even think about it."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "Why do some people say they never have dreams according to Dr. Garfield?",
+          "choices": [
+            "They forget about their dreams.",
+            "They don't want to tell the truth.",
+            "They have no bad experiences."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "Why did Davis stop having dreams?",
+          "choices": [
+            "He got a serious heart attack.",
+            "He was too sad about his brother's death.",
+            "He was frightened by a terrible dream."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "What is Dr. Garfield's opinion about dreaming?",
+          "choices": [
+            "It is very useful.",
+            "It makes things worse.",
+            "It prevents the mind from working."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "Why do some people turn off their dreams completely?",
+          "choices": [
+            "To sleep better.",
+            "To recover from illnesses.",
+            "To stay away from their problems."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "As the story ________, the truth about the strange figure is slowly discovered.",
+      "score": 1,
+      "choices": [
+        "begins",
+        "happens",
+        "ends",
+        "develops"
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Surprisingly, Susan’s beautiful hair reached below her knees and made ________ almost an overcoat for her.",
+      "score": 1,
+      "choices": [
+        "them",
+        "her",
+        "itself",
+        "herself"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Oh, you sounded just like a native.\n— ________, I still have trouble expressing myself.",
+      "score": 1,
+      "choices": [
+        "Well, not quite",
+        "I don’t care",
+        "Yes, you’re right",
+        "I’m glad you like it"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "To be great, you must be smart, confident, and, ________, honest.",
+      "score": 1,
+      "choices": [
+        "therefore",
+        "above all",
+        "however",
+        "after all"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Sometimes proper answers are not far to seek ________ food safety problems.",
+      "score": 1,
+      "choices": [
+        "in",
+        "to",
+        "on",
+        "after"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— What do you think of store shopping in the future?\n— Personally, I think it will exist along with home shopping but ________.",
+      "score": 1,
+      "choices": [
+        "will never replace",
+        "would never replace",
+        "will never be replaced",
+        "would never be replaced"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The factory used 65 percent of the raw materials, the rest of which ________ saved for other purposes.",
+      "score": 1,
+      "choices": [
+        "is",
+        "are",
+        "was",
+        "were"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Whatever is left over may be put into the refrigerator, ________ it will keep for two or three weeks.",
+      "score": 1,
+      "choices": [
+        "when",
+        "which",
+        "where",
+        "while"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— You can have a pet dog, but suppose you get bored with it in a few days? ________?\n— We won’t, we promise!",
+      "score": 1,
+      "choices": [
+        "Then what",
+        "All right",
+        "How come",
+        "So what"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Tom asked the candy makers if they could make the chocolate easier ________ into small pieces.",
+      "score": 1,
+      "choices": [
+        "break",
+        "breaking",
+        "broken",
+        "to break"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "________, I managed to get through the game and the pain was worth it in the end.",
+      "score": 1,
+      "choices": [
+        "Hopefully",
+        "Normally",
+        "Thankfully",
+        "Conveniently"
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— I didn’t ask for the name list. Why ________ on my desk?\n— I put it there just now in case you needed it.",
+      "score": 1,
+      "choices": [
+        "does it land",
+        "has it landed",
+        "will it land",
+        "had it landed"
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "His writing is so confusing that it’s difficult to make out ________ it is he is trying to express.",
+      "score": 1,
+      "choices": [
+        "that",
+        "how",
+        "who",
+        "what"
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "If you ________ faults but you still want the bicycle, ask the shop assistant to reduce the price.",
+      "score": 1,
+      "choices": [
+        "come across",
+        "care about",
+        "look for",
+        "focus upon"
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— We got here Tuesday afternoon.\n— ________ Why didn’t you call us earlier?",
+      "score": 1,
+      "choices": [
+        "Good luck!",
+        "You did?",
+        "It’s no surprise.",
+        "You are welcome."
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 30.0,
+      "passage": "When I began planning to move to Auckland to study, my mother was worried about a lack of jobs and cultural differences. Ignoring these [[Q36]], I got there in July 2010. [[Q37]] I arrived, I realized the importance of getting a job [[Q38]] my living expenses. Determined to do this [[Q39]], I spent several weeks going door-to-door for a job, but found [[Q40]] response (回应).\nOne afternoon, I walked into a building to ask [[Q41]] there were any job opportunities (机会). The people there advised me not to continue my job search in that [[Q42]]. As I was about to [[Q43]], a man who had been listening approached me and asked me to wait outside [[Q44]]. Nearly ten minutes later, he [[Q45]]. He asked me about my plans and encouraged me to stay [[Q46]]. Then he offered to take me to Royal Oak to [[Q47]] a job.\nI was a little surprised, but had a [[Q48]] feeling about him. Along the way, I realized that I had [[Q49]] résumés (简历). Seeing this, the man [[Q50]] at his business partner’s office to make me fifteen [[Q51]] copies. He also gave me some [[Q52]] on dressing and speaking. I handed out my résumés and went home feeling very [[Q53]]. The following day, I received a [[Q54]] from a store in Royal Oak offering me a job.\nIt seems that the world always [[Q55]] to you when you need it. And this time, it was a complete stranger who turned out to be a real blessing.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "doubts",
+            "concerns",
+            "instructions",
+            "reasons"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "Even if",
+            "Every time",
+            "Now that",
+            "Soon after"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "of",
+            "at",
+            "for",
+            "with"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "on my own",
+            "on my way",
+            "by any chance",
+            "by the day"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "any",
+            "much",
+            "some",
+            "little"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "why",
+            "wherever",
+            "whether",
+            "whenever"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "direction",
+            "attitude",
+            "language",
+            "manner"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "answer",
+            "work",
+            "leave",
+            "refuse"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "for ever",
+            "at any time",
+            "as usual",
+            "for a while"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "returned",
+            "hesitated",
+            "passed",
+            "regretted"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "silent",
+            "busy",
+            "positive",
+            "comfortable"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "pick out",
+            "search for",
+            "take on",
+            "give up"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "dull",
+            "good",
+            "guilty",
+            "general"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "made use of",
+            "taken care of",
+            "run out of",
+            "become tired of"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "stopped",
+            "knocked",
+            "glanced",
+            "appeared"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "right",
+            "more",
+            "former",
+            "different"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "pressures",
+            "agreements",
+            "impressions",
+            "suggestions"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "lonely",
+            "funny",
+            "disappointed",
+            "satisfied"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "call",
+            "tip",
+            "present",
+            "report"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "turns off",
+            "goes over",
+            "gives back",
+            "looks up"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "56–59",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Passage 1\nThe Information Highway is the road that links computer users to a large number of on-line services: the Web, e-mail, and software, to mention just a few. Not long ago, the Information Highway was a new road, with not many users. Now, everyone seems to want to take a drive, with over 30 million families connected worldwide. Not surprisingly, this well-traveled highway is starting to look like a well-traveled highway. Traffic jams can cause many serious problems, forcing the system to close down for repair. Naturally, accidents will happen on such a crowded road, and usually victims are some files, gone forever. Then, of course, there’s Mr. Cool, with his new broad-band connection, who speeds down the highway faster than most of us can go. But don’t trick yourself; he pays for that speeding.\nPassage 2\nWant to know more about global warming and how you can help prevent it? Doctor Herman Friedman, who is considered a leading expert on the subject, will speak at Grayson Hall next Friday. Friedman studied environmental science at three well-known universities around the world before becoming a professor in the subject. He has also traveled around the world observing environmental concerns. The gradual bleaching (变白) of the Great Barrier Reef, which came into the public eye in 2002, is his latest interest. Signed copies of his colorful book, which was published just last month, will be on sale after his talk.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "The Information Highway ________.",
+          "score": 2,
+          "choices": [
+            "is free from traffic accidents",
+            "is crowded with car drivers",
+            "offers just a few on-line services",
+            "appeals to a large number of users"
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "How does Mr. Cool manage to travel the Information Highway so fast?",
+          "score": 2,
+          "choices": [
+            "By storing fewer files.",
+            "By repairing the system.",
+            "By buying a better computer.",
+            "By using a broad-band connection."
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "What can be learned from Passage 2?",
+          "score": 2,
+          "choices": [
+            "There will be a book show at Grayson Hall.",
+            "Friedman is now studying the Great Barrier Reef.",
+            "There will be a talk on global warming this week.",
+            "Friedman is a leading expert on computer science."
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "Passage 2 is most probably ________.",
+          "score": 2,
+          "choices": [
+            "a poster about a lecture",
+            "an ad for a new book",
+            "a note to a doctor in a university",
+            "an introduction to a professor"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "60–63",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Think about the different ways that people use the wind. You can use it to fly a kite or to sail a boat. Wind is one of our cleanest and richest power sources (来源), as well as one of the oldest. Evidence shows that windmills (风车) began to be used in ancient Iran back in the seventh century BC. They were first introduced to Europe during the 1100s, when armies returned from the Middle East with knowledge of using wind power.\nFor many centuries, people used windmills to grind (磨碎) wheat into flour or pump water from deep underground. When electricity was discovered in the late 1800s, people living in remote areas began to use them to produce electricity. This allowed them to have electric lights and radio. However, by the 1940s when electricity was available to people in almost all areas of the United States, windmills were rarely used.\nDuring the 1970s, people started becoming concerned about the pollution that is created when coal and gas are burned to produce electricity. People also realized that the supply of coal and gas would not last forever. Then, wind was rediscovered, though it means higher costs. Today, there is a global movement to supply more and more of our electricity through the use of wind.",
+      "parts": [
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "From the text we know that windmills ________.",
+          "score": 2,
+          "choices": [
+            "were invented by European armies",
+            "have a history of more than 2,800 years",
+            "used to supply power to radio in remote areas",
+            "have rarely been used since electricity was discovered"
+          ]
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "What was a new use for wind power in the late 19th century?",
+          "score": 2,
+          "choices": [
+            "Sailing a boat.",
+            "Producing electricity.",
+            "Grinding wheat into flour.",
+            "Pumping water from underground."
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "One of the reasons wind was rediscovered in the 1970s is that ________.",
+          "score": 2,
+          "choices": [
+            "wind power is cleaner",
+            "it is one of the oldest power sources",
+            "it was cheaper to create energy from wind",
+            "the supply of coal and gas failed to meet needs"
+          ]
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "What would the author probably discuss in the paragraph that follows?",
+          "score": 2,
+          "choices": [
+            "The advantages of wind power.",
+            "The design of wind power plants.",
+            "The worldwide movement to save energy.",
+            "The global trend towards producing power from wind."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "64–67",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "They are the sort of friends who are so close they trust each other with their lives. If one falls, the other is there to catch him.\nThey are Wellman, whose legs were permanently injured nine years ago in a rock-climbing accident, and Corbett, an experienced rock climber. Together, they climbed up Half Dome, the famous 2,000-foot rock in the Yosemite National Park, through one of the most difficult routes (路线).\nDuring the climb, Corbett took the lead, hit in the metal spikes (尖状物) that guided the ropes and climbed up. Then, after Wellman pulled himself up the rope, Corbett went down to remove the spikes and climbed up again. This process was repeated time and again, inch by inch, for 13 days.\nWellman’s job was not easy either. He got himself up the rope through upper body strength alone. In all, Wellman figured that he had done 5,000 pull-ups up the rope on the climb.\nHowever, when the two men first met, they never talked about climbing. “He knew that was how I got injured.” Wellman said. Until one day Wellman decided that he wanted to climb again and they started training.\nTheir climb of Half Dome was not all smooth. At one point, pieces of rock gave way, and Corbett dropped down quickly. Wellman locked their rope in place, stopping the fall at 20 feet. His quick action probably saved his friend’s life.\n“Your partner can save your life—you can save your partner’s life,” Wellman said as the pair received congratulations from friends. “There are real close ties.”",
+      "parts": [
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "Which of the following was a challenge for Corbett in climbing Half Dome?",
+          "score": 2,
+          "choices": [
+            "To climb up to remove the spikes.",
+            "To climb it twice.",
+            "To do 5,000 pull-ups up the rope.",
+            "To lock the rope in place."
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "Why did the two men never talk about climbing when they first met?",
+          "score": 2,
+          "choices": [
+            "Corbett was poorly trained.",
+            "Wellman had lost interest in climbing.",
+            "Corbett didn’t want to hurt Wellman.",
+            "Wellman hadn’t decided whether to climb again."
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "What do we know about Wellman?",
+          "score": 2,
+          "choices": [
+            "He climbed Half Dome by himself.",
+            "He was disabled in a traffic accident.",
+            "He stopped rock-climbing for some time.",
+            "He was saved by Corbett during the climb."
+          ]
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "The main idea of the text is that ________.",
+          "score": 2,
+          "choices": [
+            "two heads are better than one",
+            "friendship is precious in life",
+            "the disabled should never give up",
+            "a man can be destroyed but cannot be defeated"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "68–71",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Ireland has had a very difficult history. The problems started in the 16th century when English rulers tried to conquer (征服) Ireland. For hundreds of years, the Irish people fought against the English. Finally, in 1921, the British government was forced to give independence to the south of Ireland. The result is that today there are two “Irelands”. Northern Ireland, in the north, is part of the United Kingdom. The Republic of Ireland, in the south, is an independent country.\nIn the 1840s the main crop, potatoes, was affected by disease and about 750,000 people died of hunger. This, and a shortage (短缺) of work, forced many people to leave Ireland and live in the USA, the UK, Australia and Canada. As a result of these problems, the population fell from 8.2 million in 1841 to 6.6 million in 1851.\nFor many years, the majority of Irish people earned their living as farmers. Today, many people still work on the land but more and more people are moving to the cities to work in factories and offices. Life in the cities is very different from life in the countryside, where things move at a quieter and slower pace.\nThe Irish are famous for being warm-hearted and friendly. Oscar Wilde, a famous Irish writer, once said that the Irish were “the greatest talkers since the Greeks”. Since independence, Ireland has revived (复兴) its own culture of music, language, literature and singing. Different areas have different styles of old Irish songs which are sung without instruments. Other kinds of Irish music use many different instruments such as the violin, whistles, etc.",
+      "parts": [
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "What does the author tell us in Paragraph 1?",
+          "score": 2,
+          "choices": [
+            "How the Irish fought against the English.",
+            "How Ireland gained independence.",
+            "How English rulers tried to conquer Ireland.",
+            "How two “Irelands” came into being."
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "We learn from the text that in Ireland ________.",
+          "score": 2,
+          "choices": [
+            "food shortages in the 1840s led to a decline in population",
+            "people are moving to the cities for lack of work in the countryside",
+            "it is harder to make a living as a farmer than as a factory worker",
+            "different kinds of old Irish songs are all sung with instruments"
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "The last paragraph is mainly about ________.",
+          "score": 2,
+          "choices": [
+            "the Irish character",
+            "Irish culture",
+            "Irish musical instruments",
+            "a famous Irish writer"
+          ]
+        },
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "What can be the best title for the text?",
+          "score": 2,
+          "choices": [
+            "Life in Ireland",
+            "A Very Difficult History",
+            "Ireland, Past and Present",
+            "The Independence of Ireland"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "72–75",
+      "section": "阅读 E",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "George Prochnik would like the world to put a sock in it. He makes his case in a new book, Listening for Meaning in a World of Noise. Here he explains himself (using his indoor voice):\n“We’ve become so accustomed to noise, there’s almost a deep prejudice against the idea that silence might be beneficial. If you tell someone to be quiet, you sound like an old man. But it’s never been more important to find continuing quiet. Silence focuses us, improves our health, and is a key to lasting peace and satisfaction.\n“We need to excite people about the sounds you start to hear if you merely quiet things down a little. During a Japanese tea ceremony, the smallest sounds become a kind of art—the spoons making a light ringing sound on a bowl, the edges of a kimono (和服) brushing against the floor.\n“Deaf people are very attentive (专注的) in almost every aspect of life. If two deaf people are walking together, using sign language, they constantly watch out for each other and protect each other by paying steady attention to the other. They are connected yet also fully aware of their surroundings. Even deaf teenagers! We in the hearing world can learn from them. If we remove the powerful blasts (一阵阵) of noise, we become aware of an extraordinarily rich world around us—of little soft sounds and the sound of footsteps, of bird songs and ice cracking (开裂声). It’s astonishing how beautiful things sound when you can really listen.”",
+      "parts": [
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "What does the phrase “to put a sock in it” in Paragraph 1 probably mean?",
+          "score": 2,
+          "choices": [
+            "to be quiet",
+            "to be colorful",
+            "to be full of love",
+            "to be attentive to someone"
+          ]
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "What does Prochnik say about us?",
+          "score": 2,
+          "choices": [
+            "We are used to quietness.",
+            "We have to put up with noise.",
+            "We do not think silence to be beneficial.",
+            "We do not believe lasting peace to be available."
+          ]
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "Which of the following is true according to Prochnik?",
+          "score": 2,
+          "choices": [
+            "We need more sounds in our lives.",
+            "There is nothing to be learned from the deaf.",
+            "We are not aware how rich the world around us is.",
+            "There is too much noise at a Japanese tea ceremony."
+          ]
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "It can be inferred from the text that ________.",
+          "score": 2,
+          "choices": [
+            "we can benefit a lot from old people",
+            "it is a good idea to use sign language",
+            "there is no escape from the world of sound",
+            "it is possible to find how beautiful things sound"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "76–85",
+      "section": "任务型读写",
+      "task": "阅读理解",
+      "stem": "阅读下面短文，根据所读内容在表格中的空白处填入恰当的单词。\n注意：每个空格只填一个单词。表中 (a) 至 (j) 依次与各小问对应。\n{{table}}",
+      "table": [
+        [
+          "{{media:001}}"
+        ]
+      ],
+      "score": 10,
+      "passage": "If we agree that the function of education is to prepare us for life, then there is very little time to waste. So, while we can, we ought to concentrate on teaching children something really useful. Here is what our schools should teach.\nPoliteness is a mark of civilization. The sooner children learn this, the better. In any case, a lot can be accomplished by a smile and good manners.\nLike it or not, our adult lives will be consumed by the struggle for money, but we don’t make an effort to teach children how to manage it. So our schools have a duty to teach them this ability from the beginning.\nWe’re likely to accept something we are told, but that’s not what educated people do. Educated people are reasonable and they look at facts. If our schools teach nothing else, they should at least teach critical (批判性的) thinking.\nChildren should learn to take care of their health. They should know that if they eat junk food (垃圾食品), they will become fat and unhealthy. They should be very clear about what happens to their bodies when they drink or smoke.\nAll of us are part of society. We have rights and responsibilities. We ought to understand what they are. We have to know a little bit of our history and geography, because we need to have an environment in which to relate to the people around us.\nHow will we test students on these? We can’t. But that’s not a reason to avoid teaching what is important. Our schools should spend every moment they have telling this to our children: “This is life, this is what you are going to face, and this is how you deal with it.”",
+      "parts": [
+        {
+          "key": "Q76",
+          "number": "76",
+          "stem": "表中 (a)",
+          "score": 1
+        },
+        {
+          "key": "Q77",
+          "number": "77",
+          "stem": "表中 (b)",
+          "score": 1
+        },
+        {
+          "key": "Q78",
+          "number": "78",
+          "stem": "表中 (c)",
+          "score": 1
+        },
+        {
+          "key": "Q79",
+          "number": "79",
+          "stem": "表中 (d)",
+          "score": 1
+        },
+        {
+          "key": "Q80",
+          "number": "80",
+          "stem": "表中 (e)",
+          "score": 1
+        },
+        {
+          "key": "Q81",
+          "number": "81",
+          "stem": "表中 (f)",
+          "score": 1
+        },
+        {
+          "key": "Q82",
+          "number": "82",
+          "stem": "表中 (g)",
+          "score": 1
+        },
+        {
+          "key": "Q83",
+          "number": "83",
+          "stem": "表中 (h)",
+          "score": 1
+        },
+        {
+          "key": "Q84",
+          "number": "84",
+          "stem": "表中 (i)",
+          "score": 1
+        },
+        {
+          "key": "Q85",
+          "number": "85",
+          "stem": "表中 (j)",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "第四部分第二节",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "某校英文报开辟了一个专栏：Experience。本期话题是如何解决学习中遇到的困难。请你以 “My Approach to Difficulties in Learning” 为题，用英语写一篇短文，谈谈自己的一些做法。\n要求：\n1. 词数 100 左右；\n2. 短文中不能出现本人的相关信息。",
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "001": {
+      "web": "figures/001.svg",
+      "print": "figures/001.pdf"
+    }
+  },
+  "figureHashes": {
+    "figures/001.svg": "8aed218690854b6882b5a96ea95e8f9475f0969f7fb36360710423090b8db751",
+    "figures/001.pdf": "138708445a8ad30cf3ec6f27ca1d40ee0fa7a8f920afbfd8e5153a1111d47c34"
+  }
+}

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="103mm" height="48.139mm" viewBox="0 0 950 444" stroke="#161616" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<g id="machine" transform="translate(-54 0)">
+<g id="back-runners">
+<path d="M387 425H358Q280 420 282 331M421 399H368Q297 391 294 331M615 414H807Q866 447 901 407Q923 387 849 373Q816 370 790 384L706 393" stroke-width="6"/>
+<path d="M608 407L711 405L833 298Q862 276 907 274L923 276M685 411L833 288Q874 256 914 257" stroke-width="6" fill="none" stroke="#676767"/>
+<path d="M909 250Q919 246 926 260L913 260ZM917 274L938 275L944 289L922 289Z" stroke-width="3" fill="#333"/>
+</g>
+<g id="rear-handles">
+<path d="M532 316L784 112C795 100 804 100 822 99L912 95C944 94 940 46 904 47L779 56" stroke-width="7" fill="none" stroke="#454545"/>
+<path d="M777 58L881 51" stroke-width="11"/>
+</g>
+<g id="beam">
+<path d="M424 168L487 178L514 216L397 234Z" stroke-width="4" fill="#969696"/>
+<path d="M490 174L664 185L659 201L492 189Z" stroke-width="4" fill="#a4a4a4"/>
+<path d="M494 179L650 188" stroke-width="3" fill="none" stroke="#efefef"/>
+</g>
+<g id="wheel">
+<ellipse cx="543" cy="306" rx="113" ry="104" fill="#fff"/>
+<ellipse cx="539" cy="311" rx="104" ry="90" fill="#eee"/>
+<path d="M446 263Q544 188 620 261Q543 228 446 263Z" stroke-width="2" fill="#afafaf"/>
+<path d="M454 361Q544 425 620 344Q549 444 454 361Z" stroke-width="3" fill="#858585"/>
+<path d="M434 273L527 297M432 343L532 314M430 278L445 356M457 254L549 224L608 229" />
+</g>
+<g id="base">
+<path d="M434 424L458 390Q520 422 573 395Q621 371 623 338L528 330Q492 317 529 285L616 272Q628 220 639 178Q648 101 718 19Q695 80 690 124Q715 133 716 167Q667 299 739 400L771 418Z" stroke-width="4" fill="#8c8c8c"/>
+<path d="M443 421Q579 413 712 414L735 404L767 418Z" stroke-width="2" fill="#555"/>
+<path d="M627 324Q648 224 659 171L686 166Q653 286 692 372L607 403Q630 364 627 324Z" stroke-width="2" fill="#aaa" stroke="#666"/>
+<ellipse cx="676" cy="136" rx="7" ry="7" fill="#fff"/>
+<ellipse cx="676" cy="136" rx="2" ry="2" stroke="none" fill="#161616"/>
+<ellipse cx="684" cy="88" rx="7" ry="7" fill="#fff"/>
+<ellipse cx="684" cy="88" rx="2" ry="2" stroke="none" fill="#161616"/>
+<ellipse cx="648" cy="177" rx="7" ry="7" fill="#fff"/>
+<ellipse cx="648" cy="177" rx="2" ry="2" stroke="none" fill="#161616"/>
+<ellipse cx="538" cy="305" rx="7" ry="7" fill="#fff"/>
+<ellipse cx="538" cy="305" rx="2" ry="2" stroke="none" fill="#161616"/>
+<ellipse cx="628" cy="319" rx="7" ry="7" fill="#fff"/>
+<ellipse cx="628" cy="319" rx="2" ry="2" stroke="none" fill="#161616"/>
+<ellipse cx="454" cy="412" rx="7" ry="7" fill="#fff"/>
+<ellipse cx="454" cy="412" rx="2" ry="2" stroke="none" fill="#161616"/>
+<ellipse cx="690" cy="396" rx="7" ry="7" fill="#fff"/>
+<ellipse cx="690" cy="396" rx="2" ry="2" stroke="none" fill="#161616"/>
+<ellipse cx="655" cy="399" rx="7" ry="7" fill="#fff"/>
+<ellipse cx="655" cy="399" rx="2" ry="2" stroke="none" fill="#161616"/>
+<ellipse cx="620" cy="402" rx="7" ry="7" fill="#fff"/>
+<ellipse cx="620" cy="402" rx="2" ry="2" stroke="none" fill="#161616"/>
+</g>
+<g id="seat">
+<path d="M204 215Q246 190 244 136L229 99L302 62Q321 73 315 132Q383 118 415 219L362 244Q306 199 204 215Z" stroke-width="4" fill="#eee"/>
+<path d="M238 177Q304 176 347 222M311 130Q301 148 259 171M244 93L270 78" stroke-width="5"/>
+<path d="M191 240Q211 220 245 180Q315 172 356 244L429 420L389 425L299 288Z" stroke-width="4" fill="#fff"/>
+<path d="M347 243Q403 217 418 219L424 234Q396 239 357 258Z" stroke-width="3" fill="#555"/>
+<path d="M360 260L390 353L520 317M421 237L458 394M433 390L415 423L342 423" stroke-width="5"/>
+</g>
+<g id="footboard">
+<path d="M103 303Q171 203 263 260L325 291L300 327Q208 235 111 318Z" stroke-width="4" fill="#ddd"/>
+<path d="M80 284Q121 233 189 240L112 286L98 307Z" stroke-width="3" fill="#fff"/>
+<path d="M261 257L298 268L315 275L306 254L283 229L348 254L360 286L328 276L316 288L343 309L315 301L290 340L278 350L277 329L295 295Z" stroke-width="3" fill="#727272"/>
+<ellipse cx="292" cy="287" rx="7" ry="7" fill="#fff"/>
+<ellipse cx="316" cy="267" rx="7" ry="7" fill="#fff"/>
+<ellipse cx="284" cy="341" rx="7" ry="7" fill="#fff"/>
+</g>
+<g id="forward-handle">
+<path d="M541 303L612 278L743 184L808 140Q821 134 843 134L940 131C994 131 984 70 942 76L796 84" stroke-width="9"/>
+<path d="M615 271L777 158M801 85L921 79" stroke-width="4" fill="none" stroke="#aaa"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,134 @@
+{
+  "year": 2025,
+  "paper": "北京 2025 届第 2 次英语听说 第 3、4 场（2025-03-15，考后整理）",
+  "category": "北京听说附卷",
+  "status": "部分题组",
+  "missing": "听后选择 1–14、未核实考场录音",
+  "evidence": "按场次核对的考后书面材料。没有可确认的考场原声，未采用教学录音转写。",
+  "items": 9,
+  "listeningStatus": "可读 1 组听力原文，朗读材料见题面，以本页已列材料为准",
+  "listeningGroups": 1,
+  "groups": [
+    {
+      "order": 10,
+      "no": "15–18及转述",
+      "section": "第二大题 · 听后记录并转述",
+      "task": "听力",
+      "stem": "先听短文两遍，根据所听内容和提示将表中缺少的关键信息补全，每空只填一个词。再听一遍，用英语转述短文内容。\n{{table}}",
+      "table": [
+        [
+          {
+            "text": "How to Impact Others Positively",
+            "colspan": 2
+          }
+        ],
+        [
+          {
+            "text": "Start with yourself",
+            "rowspan": 2
+          },
+          "Think about what brings you joy"
+        ],
+        [
+          "Get your own life in (a) ______"
+        ],
+        [
+          {
+            "text": "Complete a self-assessment",
+            "rowspan": 2
+          },
+          "Identify your skills and talents"
+        ],
+        [
+          "(b) ______ how much time you can devote to helping others and..."
+        ],
+        [
+          {
+            "text": "Change the (c) ______ for the better",
+            "rowspan": 2
+          },
+          "Find ways to help right now"
+        ],
+        [
+          "Look for (d) ______ ways to help"
+        ]
+      ],
+      "score": 15.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Hello, everyone! I'm Sam Smith. As we know, everyone can help improve the lives of others. Here are some tips for you. First, start with yourself. You should think about what brings you joy. This will help you figure out how you can spread happiness to others. And you should get your own life in order. It's hard to help others effectively if your life is in a mess. Second, complete a self-assessment. To better help others, you should know as much about yourself as possible. Identify your skills and talents by asking yourself what you're really good at. Decide how much time you can devote to helping others and identify the exact time periods you can spare. Third, change the world for the better. You should find ways to help right now. Take every possible chance you have at the moment to help others. Look for little ways to help like holding the door open for others. I hope these tips can help you impact others positively."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "(a) Get your own life in …",
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "(b) … how much time you can devote to helping others",
+          "score": 1.5
+        },
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "(c) Change the … for the better",
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "(d) Look for … ways to help",
+          "score": 1.5
+        },
+        {
+          "key": "RT",
+          "number": "5",
+          "stem": "从下面的提示开始口头转述。\nSam Smith gives some tips on how to impact others positively. According to Sam, ...",
+          "score": 9
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "短文朗读及回答1–3",
+      "section": "第三大题 · 短文朗读和回答问题",
+      "task": "口语",
+      "stem": "准备时阅读短文和三个问题。先朗读短文，再根据短文内容依次用英语口头回答问题。",
+      "score": 14,
+      "passage": "Have you ever heard of whale falls? Whale falls occur when a dead whale sinks to the ocean floor. This could happen naturally due to age or disease, or as a result of human activities such as whaling or accidental deaths from ship strikes.\n\nThe duration of a whale fall varies depending on several factors, including the size of the whale and the depth of the ocean floor. A typical whale fall can last from months to years.\n\nWhale falls are ecologically important in many ways. First, they provide a source of food and energy, which has a significant effect on the food chain of the surrounding area. Second, when whale bodies fall to the seafloor, they create new habitats for a range of creatures. Third, whale falls give scientists insights into deep sea lives.",
+      "parts": [
+        {
+          "key": "RD",
+          "number": "1",
+          "stem": "朗读短文。",
+          "score": 8
+        },
+        {
+          "key": "OR1",
+          "number": "OR1",
+          "stem": "When do whale falls occur?",
+          "score": 2
+        },
+        {
+          "key": "OR2",
+          "number": "OR2",
+          "stem": "How long can a typical whale fall last?",
+          "score": 2
+        },
+        {
+          "key": "OR3",
+          "number": "OR3",
+          "stem": "Please list two ways in which whale falls are ecologically important.",
+          "score": 2
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

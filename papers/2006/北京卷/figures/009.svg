@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24mm" height="28.844mm" viewBox="0 0 218 262" stroke="#161616" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85">
+<defs><linearGradient id="top-fill" x1="0%" y1="0%" x2="12%" y2="100%"><stop offset="0%" stop-color="#bbb"/><stop offset="29%" stop-color="#fff"/><stop offset="84%" stop-color="#444"/></linearGradient></defs>
+<defs><linearGradient id="back-fill" x1="0%" y1="0%" x2="12%" y2="100%"><stop offset="0%" stop-color="#333"/><stop offset="31%" stop-color="#444"/><stop offset="53%" stop-color="#999"/><stop offset="72%" stop-color="#fff"/><stop offset="100%" stop-color="#555"/></linearGradient></defs>
+<defs><linearGradient id="front-fill" x1="0%" y1="0%" x2="12%" y2="100%"><stop offset="0%" stop-color="#444"/><stop offset="17%" stop-color="#222"/><stop offset="52%" stop-color="#888"/><stop offset="69%" stop-color="#fff"/><stop offset="98%" stop-color="#444"/></linearGradient></defs>
+<g id="fold">
+<path d="M76 20C89 -1 129 -2 143 22L151 58C131 25 91 25 70 61Z" stroke-width="2.1" fill="url(#top-fill)" stroke="#5a5a5a"/>
+</g>
+<g id="back">
+<path d="M139 15C161 44 154 80 128 129L60 232Q53 239 47 233Q33 219 8 220C37 207 82 150 110 100C132 62 140 31 127 14Q131 8 139 15Z" stroke-width="1.8" fill="url(#back-fill)" stroke="#555"/>
+</g>
+<g id="front">
+<path d="M93 10C71 16 59 50 66 84C74 128 136 205 161 255Q177 222 211 214C164 164 125 108 108 71C98 48 100 21 119 9Q103 5 93 10Z" stroke-width="1.8" fill="url(#front-fill)" stroke="#494949"/>
+</g>
+</svg>

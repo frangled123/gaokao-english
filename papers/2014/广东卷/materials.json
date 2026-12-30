@@ -1,0 +1,681 @@
+{
+  "year": 2014,
+  "paper": "广东卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "同期媒体分题原图，1–52 题",
+  "items": 52,
+  "listeningStatus": "不要求随卷听力",
+  "listeningGroups": 0,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1–15",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 30,
+      "passage": "Parents feel that it is difficult to live with teenagers. Then again, teenagers have [[Q01]] feelings about their parents, saying that it is not easy living with them. According to a recent research, the most common [[Q02]] between parents and teenagers is that regarding untidiness and daily routine tasks. On the one hand, parents go mad over [[Q03]] rooms, clothes thrown on the floor and their children’s refusal to help with the [[Q04]]. On the other hand, teenagers lose their patience continually when parents blame them for [[Q05]] the towel in the bathroom, not cleaning up their room or refusing to do the shopping at the supermarket.\nThe research, conducted by St. George University, shows that different parents have different [[Q06]] to these problems. However, some approaches are more [[Q07]] than others. For example, those parents who yell at their children for their untidiness, but [[Q08]] clean the room for them, have fewer chances of changing their children’s [[Q09]]. On the contrary, those who let teenagers experience the [[Q10]] of their actions can do better. For example, when teenagers who don’t help their parents with the shopping don’t find their favorite drink in the refrigerator, they are forced to [[Q11]] their actions.\nPsychologists say that [[Q12]] is the most important thing in parent-child relationships. Parents should [[Q13]] to their children but at the same time they should lend an ear to what they have to say. Parents may [[Q14]] their children when they are untidy but they should also understand that their room is their own private space. Communication is a two-way process. It is only by listening to and [[Q15]] each other that problems between parents and children can be settled.",
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "natural",
+            "strong",
+            "guilty",
+            "similar"
+          ]
+        },
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "interest",
+            "argument",
+            "link",
+            "knowledge"
+          ]
+        },
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "noisy",
+            "crowded",
+            "messy",
+            "locked"
+          ]
+        },
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "homework",
+            "housework",
+            "problem",
+            "research"
+          ]
+        },
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "washing",
+            "using",
+            "dropping",
+            "replacing"
+          ]
+        },
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "approaches",
+            "contributions",
+            "introductions",
+            "attitudes"
+          ]
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "complex",
+            "popular",
+            "scientific",
+            "successful"
+          ]
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "later",
+            "deliberately",
+            "seldom",
+            "thoroughly"
+          ]
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "behavior",
+            "taste",
+            "future",
+            "nature"
+          ]
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "failures",
+            "changes",
+            "consequences",
+            "thrills"
+          ]
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "defend",
+            "delay",
+            "repeat",
+            "reconsider"
+          ]
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "communication",
+            "bond",
+            "friendship",
+            "trust"
+          ]
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "reply",
+            "attend",
+            "attach",
+            "talk"
+          ]
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "hate",
+            "scold",
+            "frighten",
+            "stop"
+          ]
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "loving",
+            "observing",
+            "understanding",
+            "praising"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "16–25",
+      "section": "语法填空",
+      "task": "语法填空",
+      "stem": "阅读下面短文，在空白处填入 1 个适当的单词或括号内单词的正确形式。",
+      "score": 15.0,
+      "passage": "Last year, my brother and I went to Miami for a vacation. Some of my friends who had been there before said [[Q16]] was a wonderful holiday destination. Before we went, we had planned for months. When the day came, we were ready.\nAfter our plane landed, we went to the hotel. We had made our reservation six months [[Q17]], but the man at the front desk said there had been a mistake. We [[Q18]] that our rooms hadn’t been reserved for that week, [[Q19]] for the week after. I didn’t understand [[Q20]] this would happen and my credit card had already been charged [[Q21]] the reservation. What’s worse, the hotel had been fully booked. When we were wondering what to do, the manager came out. She was [[Q22]] helpful. She apologized for the mistake and gave us a spare VIP room on [[Q23]] top floor. We had never stayed in such an amazing room, and we weren’t charged extra.\nThe next day, my brother and I went to the beach [[Q24]] we watched some people play volleyball. We got a little [[Q25]], but the day had been so relaxing that we didn’t mind.",
+      "parts": [
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "early",
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "tell",
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q21",
+          "number": "21",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q22",
+          "number": "22",
+          "stem": "surprise",
+          "score": 1.5
+        },
+        {
+          "key": "Q23",
+          "number": "23",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q24",
+          "number": "24",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q25",
+          "number": "25",
+          "stem": "sunburn",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "26–30",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 10,
+      "passage": "Samuel Osmond is a 19-year-old law student from Cornwall, England. He never studied the piano. However, he can play very difficult musical pieces by musicians such as Chopin and Beethoven just a few minutes after he hears them. He learns a piece of music by listening to it in parts. Then he thinks about the notes in his head. Two years ago, he played his first piece Moonlight Sonata （奏鸣曲） by Beethoven. He surprised everyone around him.\nAmazed that he remembered this long and difficult piece of music and played it perfectly, his teachers say Samuel is unbelievable. They say his ability is very rare, but Samuel doesn’t even realize that what he can do is special. Samuel wanted to become a lawyer as it was the wish of his parents, but music teachers told him he should study music instead. Now, he studies law and music.\nSamuel can’t understand why everyone is so surprised. “I grew up with music. My mother played the piano and my father played the guitar. About two years ago, I suddenly decided to start playing the piano, without being able to read music and without having any lessons. It comes easily to me—I hear the notes and can bear them in mind—each and every note,” says Samuel.\nRecently, Samuel performed a piece during a special event at his college. The piece had more than a thousand notes. The audience was impressed by his amazing performance. He is now learning a piece that is so difficult that many professional pianists can’t play it. Samuel says confidently, “It’s all about super memory—I guess I have that gift.”\nHowever, Samuel’s ability to remember things doesn’t stop with music. His family says that even when he was a young boy, Samuel heard someone read a story, and then he could retell the story word for word.\nSamuel is still only a teenager. He doesn’t know what he wants to do in the future. For now, he is just happy to play beautiful music and continue his studies.",
+      "parts": [
+        {
+          "key": "Q26",
+          "number": "26",
+          "stem": "What is special about Samuel Osmond?",
+          "score": 2,
+          "choices": [
+            "He has a gift for writing music.",
+            "He can write down the note he hears.",
+            "He is a top student at the law school.",
+            "He can play the musical piece he hears."
+          ]
+        },
+        {
+          "key": "Q27",
+          "number": "27",
+          "stem": "What can we learn from the passage?",
+          "score": 2,
+          "choices": [
+            "Samuel chose law against the wish of his parents.",
+            "Samuel planned to be a lawyer rather than a musician.",
+            "Samuel thinks of himself as a man of great musical ability.",
+            "Samuel studies law and music on the advice of his teachers."
+          ]
+        },
+        {
+          "key": "Q28",
+          "number": "28",
+          "stem": "Everyone around Samuel was surprised because he _________.",
+          "score": 2,
+          "choices": [
+            "received a good early education in music",
+            "played the guitar and the piano perfectly",
+            "could play the piano without reading music",
+            "could play the guitar better than his father"
+          ]
+        },
+        {
+          "key": "Q29",
+          "number": "29",
+          "stem": "What can we infer about Samuel in Paragraph 4?",
+          "score": 2,
+          "choices": [
+            "He became famous during a special event at his college.",
+            "He is proud of his ability to remember things accurately.",
+            "He plays the piano better than many professional pianists.",
+            "He impressed the audience by playing all the musical pieces."
+          ]
+        },
+        {
+          "key": "Q30",
+          "number": "30",
+          "stem": "Which of the following is the best title of the passage?",
+          "score": 2,
+          "choices": [
+            "The Qualities of a Musician",
+            "The Story of a Musical Talent",
+            "The Importance of Early Education",
+            "The Relationship between Memory and Music"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "31–35",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 10,
+      "passage": "It was a cold winter day. A woman drove up to the Rainbow Bridge tollbooth (收费站). “I’m paying for myself, and for the six cars behind me,” she said with a smile, handing over seven tickets. One after another, the next six drivers arriving at the tollbooth were informed, “Some lady up ahead already paid your fare.”\nIt turned out that the woman, Natalie Smith, had read something on a friend’s refrigerator: “Practice random kindness and senseless acts of beauty.” The phrase impressed her so much that she copied it down.\nJudy Foreman spotted the same phrase on a warehouse wall far away from home. When it stayed on her mind for days, she gave up and drove all the way back to copy it down. “I thought it was beautiful,” she said, explaining why she’d taken to writing it at the bottom of all her letters, “like a message from above.” Her husband, Frank, liked the phrase so much that he put it up on the classroom wall for his students, one of whom was the daughter of Alice Johnson, a local news reporter. Alice put it in the newspaper, admitting that though she liked it, she didn’t know where it came from or what it really meant.\nTwo days later, Alice got a call from Anne Herbert, a woman living in Marin. It was in a restaurant that Anne wrote the phrase down on a piece of paper, after turning it around in her mind for days.\n“Here’s the idea,” Anne says. “Anything you think there should be more of, do it randomly.” Her fantasies include painting the classrooms of shabby schools, leaving hot meals on kitchen tables in the poor part of town, and giving money secretly to a proud old lady. Anne says, “Kindness can build on itself as much as violence can.”\nThe acts of random kindness spread. If you were one of those drivers who found your fare paid, who knows what you might have been inspired to do for someone else later. Like all great events, kindness begins slowly, with every single act. Let it be yours!",
+      "parts": [
+        {
+          "key": "Q31",
+          "number": "31",
+          "stem": "Why did Natalie Smith pay for the six cars behind her?",
+          "score": 2,
+          "choices": [
+            "She knew the car drivers well.",
+            "She wanted to show kindness.",
+            "She hoped to please others.",
+            "She had seven tickets."
+          ]
+        },
+        {
+          "key": "Q32",
+          "number": "32",
+          "stem": "Judy Foreman copied down the phrase because she ________.",
+          "score": 2,
+          "choices": [
+            "thought it was beautifully written",
+            "wanted to know what it really meant",
+            "decided to write it on a warehouse wall",
+            "wanted her husband to put it up in the classroom"
+          ]
+        },
+        {
+          "key": "Q33",
+          "number": "33",
+          "stem": "Who came up with the phrase according to the passage?",
+          "score": 2,
+          "choices": [
+            "Judy Foreman.",
+            "Natalie Smith.",
+            "Alice Johnson.",
+            "Anne Herbert."
+          ]
+        },
+        {
+          "key": "Q34",
+          "number": "34",
+          "stem": "Which of the following statements is closest in meaning to the underlined sentence above “Kindness can build on itself as much as violence can”?",
+          "score": 2,
+          "choices": [
+            "Kindness and violence can change the world.",
+            "Kindness and violence can affect one’s behavior.",
+            "Kindness and violence can reproduce themselves.",
+            "Kindness and violence can shape one’s character."
+          ]
+        },
+        {
+          "key": "Q35",
+          "number": "35",
+          "stem": "What can we infer from the last paragraph?",
+          "score": 2,
+          "choices": [
+            "People should practice random kindness to those in need.",
+            "People who receive kindness are likely to offer it to others.",
+            "People should practice random kindness to strangers they meet.",
+            "People who receive kindness are likely to pay it back to the giver."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "36–40",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 10,
+      "passage": "Like many new graduates, I left university full of hope for the future but with no real idea of what I wanted to do. My degree, with honors, in English literature had not really prepared me for anything practical. I knew I wanted to make a difference in the world somehow, but I had no idea how to do that. That’s when I learned about the Lighthouse Project.\nI started my journey as a Lighthouse Project volunteer by reading as much as I could about the experiences of previous volunteers. I knew it would be a lot of hard work, and that I would be away from my family and friends for a very long time. In short, I did not take my decision to apply for the Lighthouse Project lightly. Neither did my family.\nEventually, however, I won the support of my family, and I sent in all the paperwork needed for application. After countless interviews and presentations, I managed to stand out among the candidates and survive the test alone. Several months later, I finally received a call asking me to report for duty. I would be going to a small village near Abuja, Nigeria. Where? What? Nigeria? I had no idea. But I was about to find out.\nAfter completing my training, I was sent to the village that was small and desperately in need of proper accommodation. Though the local villagers were poor, they offered their homes, hearts, and food as if I were their own family. I was asked to lead a small team of local people in building a new schoolhouse. For the next year or so, I taught in that same schoolhouse. But I sometimes think I learned more from my students than they did from me.\nSometime during that period, I realized that all those things that had seemed so strange or unusual to me no longer did, though I did not get anywhere with the local language, and I returned to the United States a different man. The Lighthouse Project had changed my life forever.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "What do we know about the author?",
+          "score": 2,
+          "choices": [
+            "His university education focused on theoretical knowledge.",
+            "His dream at university was to become a volunteer.",
+            "He took pride in having contributed to the world.",
+            "He felt honored to study English literature."
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "According to Paragraph 2, it is most likely that the author ________.",
+          "score": 2,
+          "choices": [
+            "discussed his decision with his family",
+            "asked previous volunteers about voluntary work",
+            "attended special training to perform difficult tasks",
+            "felt sad about having to leave his family and friends"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "In his application for the volunteer job, the author ________.",
+          "score": 2,
+          "choices": [
+            "participated in many discussions",
+            "went through challenging survival tests",
+            "wrote quite a few papers on voluntary work",
+            "faced strong competition from other candidates"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "On arrival at the village, the author was ________.",
+          "score": 2,
+          "choices": [
+            "asked to lead a farming team",
+            "sent to teach in a schoolhouse",
+            "received warmly by local villagers",
+            "arranged to live in a separate house"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "What can we infer from the author’s experiences in Nigeria?",
+          "score": 2,
+          "choices": [
+            "He found some difficulty adapting to the local culture.",
+            "He had learned to communicate in the local language.",
+            "He had overcome all his weaknesses before he left for home.",
+            "He was chosen as the most respectable teacher by his students."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "41–45",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 10,
+      "passage": "Scientists today are making greater effort to study ocean currents (洋流). Most do it using satellites and other high-tech equipment. However, ocean expert Curtis Ebbesmeyer does it in a special way—by studying movements of random floating garbage. A scientist with many years’ experience, he started this type of research in the early 1990s when he heard about hundreds of athletic shoes washing up on the shores of the northwest coast of the United States. There were so many shoes that people were setting up swap meets to try and match left and right shoes to sell or wear.\nEbbesmeyer found out in his researches that the shoes—about 60,000 in total—fell into the ocean in a shipping accident. He phoned the shoe company and asked if they wanted the shoes back. As expected, the company told him that they didn't. Ebbesmeyer realized this could be a great experiment. If he learned when and where the shoes went into the water and tracked where they landed, he could learn a lot about the patterns of ocean currents.\nThe Pacific Northwest is one of the world's best areas for beachcombing (海滩搜寻) because winds and currents join here, and as a result, there is a group of serious beachcombers in the area. Ebbesmeyer got to know a lot of them and asked for their help in collecting information about where the shoes landed. In a year he collected reliable information on 1,600 shoes. With this data, he and a colleague were able to test and improve a computer program designed to model ocean currents, and publish the findings of their study.\nAs the result of his work, Ebbesmeyer has become known as the scientist to call with questions about any unusual objects found floating in the ocean. He has even started an association of beachcombers and ocean experts, with 500 subscribers from West Africa to New Zealand. They have recorded all lost objects ranging from potatoes to golf gloves.",
+      "parts": [
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "The underlined phrase swap meets in Paragraph 1 is closest in meaning to __________.",
+          "score": 2,
+          "choices": [
+            "fitting rooms",
+            "trading fairs",
+            "business talks",
+            "group meetings"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "Ebbesmeyer phoned the shoe company to find out _____________.",
+          "score": 2,
+          "choices": [
+            "what caused the shipping accident",
+            "when and where the shoes went missing",
+            "whether it was all right to use their shoes",
+            "how much they lost in the shipping accident"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "How did Ebbesmeyer prove his assumption?",
+          "score": 2,
+          "choices": [
+            "By collecting information from beachcombers.",
+            "By studying the shoes found by beachcombers.",
+            "By searching the web for ocean currents models.",
+            "By researching ocean currents data in the library."
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "Ebbesmeyer is most famous for ________.",
+          "score": 2,
+          "choices": [
+            "traveling widely the coastal cities of the world",
+            "making records for any lost objects on the sea",
+            "running a global currents research association",
+            "phoning about any doubtful objects on the sea"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "What is the purpose of the author in writing this passage?",
+          "score": 2,
+          "choices": [
+            "To call people's attention to ocean pollution.",
+            "To warn people of shipping safety in the ocean.",
+            "To explain a unique way of studying ocean currents.",
+            "To give tips on how to search for lost objects on the beach."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "46–50",
+      "section": "信息匹配",
+      "task": "匹配",
+      "stem": "请阅读某大学为学生提供的项目信息，根据五位学生的意愿选择合适的项目，按 A 至 F 的字母作答。\n{{table}}",
+      "table": [
+        [
+          "A. {{media:001}}",
+          "B. {{media:002}}"
+        ],
+        [
+          "C. {{media:003}}",
+          "D. {{media:004}}"
+        ],
+        [
+          "E. {{media:005}}",
+          "F. {{media:006}}"
+        ]
+      ],
+      "score": 10,
+      "passage": "A. In-Company Experience\nChallenging posts in industry for gap year students. Use your academic and interpersonal skills to improve a product or service provided by a top name company—and get paid for it!\nB. Camp World\nWork in camps for young people in one or more of the five continents. You help organize sports activities and other outdoor pursuits and you could end up with a qualification as an instructor.\nC. Community Care\nVolunteer work at home and abroad with the physically and mentally handicapped, the homeless, the elderly and orphans. You will need to be committed, patient and sensitive to others.\nD. Academic Study Year\nSpend a whole year studying at a foreign university in Europe, the USA or even further afield, without the pressure of exams. Accommodation with local families. Grants available.\nE. Conservation International\nConservation and research work with teams of volunteers on nature reserves in South America and Africa. Projects include monitoring wildlife, path building and water and soil conservation.\nF. Language Teachers Abroad\nTeach your own language or English in almost any country in the world. Class sizes vary from one to one hundred and resources can be basic, but your students will welcome you with open arms.",
+      "parts": [
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "I grow up in a very big family. My parents have raised twelve kids and I am their first-born. It has been my duty to help my mom take care of my brothers and sisters. To handle them, often I have to organize an outdoor activity, like a softball game. I must say that I have the potential to work as an instructor.",
+          "score": 2
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "Last year, my dog got crippled after losing the fight to my neighbor’s bulldog. I rinsed its wound with some lotion and tied its leg with a stick. I had him take medicine every day for a full month. Finally he recovered. I think I can help the elderly and the disabled as well. I feel so good when I can offer help.",
+          "score": 2
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "I am a film buff. A big fan of Antonio Banderas. He is so wild and charming. Because of him, I fell in love with Spain. The Latin dance and the bullfight are really exciting. Oh, if only I could stay in Spain as an exchange student! I would be learning Spanish so well that I can watch a Spanish film without the dubbing.",
+          "score": 2
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "I had the experience of working as a social worker in Switzerland last summer. I love the country and its people. There are great mountains for climbers and the local people are so nice to strangers. I helped the kids with their English. My teaching skills improved greatly during my stay. Now I’m well prepared to work as a language instructor.",
+          "score": 2
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "I spent my gap year traveling all over Africa last year. It was definitely an eye-opening experience. The exotic clothes and tribal dances of the people really fascinated me. But I was most amazed by the wildlife there. I really took great pleasure in watching those animals hunting their prey. You know, I specialize in zoology, and I’m a good observer.",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "第三部分第一节",
+      "section": "基础写作",
+      "task": "书面表达",
+      "stem": "你接受一项写作任务，要为当地英语晚报写一篇报道。\n［写作内容］\n请根据以下信息写一篇英文报道，内容包括：\n人物：英国人理查德·阿维斯（Richard Avis）\n出生日期：1974 年12 月1 日\n事件：2011 年开始在世界各地寻找同年同月同日出生的人\n目的：理解不同文化中成功人生的含义\n相关信息：\n· 借助当地媒体寻找\n· 迄今找到32 名，其中男性17 名，女性15 名，来自13 个国家\n· 职业包括政府官员、运动员、司机、教师、艺术家等\n· 计划40 岁生日前找到40 位同年同月同日生的人\n· 打算根据此经历写一本书\n*同年同月同日生的人：time twin\n［写作要求］\n只能用5 个句子表达全部内容\n［评分标准］\n句子结构准确，信息内容完整，篇章结构连贯。",
+      "score": 15,
+      "parts": [
+        {
+          "key": "Write1",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 15
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "第三部分第二节",
+      "section": "读写任务",
+      "task": "综合读写",
+      "stem": "阅读下面短文，然后按照要求写一篇150 词左右的英语短文。\n[写作内容]\n1. 用约30 个词概括上文的主要内容。\n2. 用约120 个词就Miss McCarty 的捐助谈谈你的想法，内容包括：\n（1） 你如何看待她的捐助行为；\n（2） 你认为她的捐助对受惠学生有哪些影响；\n（3） 如果你自己要捐助，你会选择哪个群体并陈述理由。\n[写作要求]\n1. 作文中可以使用亲身经历或虚构的故事，也可以参照阅读材料的内容，但不得直接引用原文的句子。\n2. 作文中不得出现真实姓名和学校名称。\n[评分标准]\n概括准确，语言规范，内容合适，篇章连贯。",
+      "score": 25,
+      "passage": "Oseola McCarty spent more than 75 years washing and ironing other people’s clothes. As a laundrywoman, she was paid only a few dollars each time. Certainly nobody would consider her rich, so they were all amazed when Miss McCarty decided to donate $150,000 to the University of Southern Mississippi.\nThe money was in fact her life savings. She could save such a large amount of money because she lived a very simple life. She never learned to drive, and when she wanted to go somewhere, she just walked. She never flew to anywhere till the donation （捐助）, and in 50 years she had been out of the South only once. The house in which she lived was also a rather modest one her last uncle left her. Only after she became known in America did she begin to travel all over the country. Since then, she had been the subject of many interviews and articles and was even invited to the White House.\nHer donation was for students who clearly needed financial help. She herself left school in the sixth grade and had never married or had children. She said to the reporters that the idea of helping somebody’s child go to college gave her much pleasure.",
+      "parts": [
+        {
+          "key": "Write2",
+          "number": "1",
+          "stem": "概括短文并按要求谈谈对捐助的看法。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "001": {
+      "web": "figures/001.png",
+      "print": "figures/001.png"
+    },
+    "002": {
+      "web": "figures/002.png",
+      "print": "figures/002.png"
+    },
+    "003": {
+      "web": "figures/003.png",
+      "print": "figures/003.png"
+    },
+    "004": {
+      "web": "figures/004.png",
+      "print": "figures/004.png"
+    },
+    "005": {
+      "web": "figures/005.png",
+      "print": "figures/005.png"
+    },
+    "006": {
+      "web": "figures/006.png",
+      "print": "figures/006.png"
+    }
+  },
+  "figureHashes": {
+    "figures/001.png": "9e3d850974077e8eee575a5477f08dc9ae41e75b6f7f723428e8444578d3c8cd",
+    "figures/002.png": "591cd8b391c356905890950021e570544fa7c7fc720c4aee7f624cba3cfef368",
+    "figures/003.png": "46ac47a96c25ef2bf3276b918dd7cf0e856d742df3f5313ae0dc7200aaaa5266",
+    "figures/004.png": "b2730cb9e27db3f2463ab5ea909315fc8c83dfeec9a9d9bbe279507a4dccebde",
+    "figures/005.png": "33c0958378d913f8fab2a4d15bf95c266a1f1283911cc2101e32a4bae2919b5d",
+    "figures/006.png": "cf9dcbbd573622dcd8e66d10ef5d1921a23096daa84d3a1d7001fac7cae81aaa"
+  }
+}

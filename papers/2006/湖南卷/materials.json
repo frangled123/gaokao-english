@@ -1,0 +1,1524 @@
+{
+  "year": 2006,
+  "paper": "湖南卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "同期媒体分题原图，1–86 题",
+  "items": 86,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hi, Mike. Have you decided where to go for your holiday?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yesterday, I was thinking about going somewhere in Africa, somewhere like Egypt. But my parents suggested Europe, like Austria or Germany. Finally, I decided on France."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "Where will the man go for holiday?",
+          "choices": [
+            "France.",
+            "Egypt.",
+            "Austria."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "British Airways. Good morning!"
+        },
+        {
+          "speaker": "A",
+          "text": "Hello! My name is John Hill. I didn't get my luggage when I arrived here yesterday."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, sir. I'll put you on to our lost and found office. Just a second, please!"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "Why did the man make the phone call?",
+          "choices": [
+            "His luggage was lost.",
+            "His plane was late.",
+            "His office was locked."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hello! Er...I'd like to join the new language course."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, sir. That starts next week. The whole course is three terms. That's 120 dollars."
+        },
+        {
+          "speaker": "A",
+          "text": "I see. And what about for just one term?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, if you pay per term, it's 50 dollars, or 90 dollars for two terms."
+        },
+        {
+          "speaker": "A",
+          "text": "OK. Thanks!"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "How much is a two-term course?",
+          "choices": [
+            "＄50.",
+            "＄90.",
+            "＄120."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I bought this fish to cook for dinner tonight. But it doesn't look all that fresh to me now. Would you say it's still all right to eat?"
+        },
+        {
+          "speaker": "A",
+          "text": "Let's take a look. Oh... If I were you, I wouldn't even think of it."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What does the man mean?",
+          "choices": [
+            "He will not cook dinner.",
+            "He isn't good at cooking fish.",
+            "He prefers not to cook the fish."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hello! When does the next train leave for London, please?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, there are two trains to London, both leaving at 8 o'clock. The slow train gets to London at ten o'clock, and the fast one gets there at 9."
+        },
+        {
+          "speaker": "A",
+          "text": "All right, I'll take the fast train."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "When will the man probably get to London?",
+          "choices": [
+            "At 8 o'clock.",
+            "At 9 o'clock.",
+            "At 10 o'clock."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Susan, what happened?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, three teenagers ran out of the school and stole my new car. While they were driving away, they started arguing, and drove the car straight into a tree."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, No!"
+        },
+        {
+          "speaker": "B",
+          "text": "My car was badly damaged. But luckily the kids were not seriously hurt. They got arrested, but were soon sent back to the school. I was already thinking I'd get another car. Maybe a second-hand one this time."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "What can we learn from the dialogue?",
+          "choices": [
+            "The woman was badly hurt.",
+            "The car was terribly damaged.",
+            "The kids were seriously injured."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What was the woman thinking about?",
+          "choices": [
+            "Getting the car repaired.",
+            "Selling the damaged car.",
+            "Buying a second-hand car."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–10",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hi, Tom! What did you do last week?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I had a busy one. I wrote three essays for school, fixed my car over the weekend, and had to work every night at the restaurant until ten o'clock."
+        },
+        {
+          "speaker": "B",
+          "text": "Emm, that's too bad."
+        },
+        {
+          "speaker": "A",
+          "text": "It was, believe me. So how was your week?"
+        },
+        {
+          "speaker": "B",
+          "text": "Actually, it wasn't bad. I played tennis a couple of times, and watched several movies. I went to the beach with friends on Friday, and took a drive with Jack on Saturday."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What do we know about the man?",
+          "choices": [
+            "He wrote three essays last week.",
+            "He went to the beach with friends.",
+            "He drank late at a restaurant every night."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What did the woman do on Saturday?",
+          "choices": [
+            "She drove with a friend.",
+            "She watched movies.",
+            "She played tennis."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "Which word can best describe the woman's last week?",
+          "choices": [
+            "Quiet.",
+            "Enjoyable.",
+            "Unforgettable."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "11–13",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Spring Box Office. This is Linda speaking. Can I help you?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yeah, I want one ticket for Harry Potter on the fourth of October."
+        },
+        {
+          "speaker": "B",
+          "text": "Harry Potter? I'll just check for you. October the fourth. No, I'm sorry, sir. We're sold out."
+        },
+        {
+          "speaker": "A",
+          "text": "What about the other days, the third or the fifth?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, we've got a few tickets left on the third."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, Great! How much is it for just one ticket?"
+        },
+        {
+          "speaker": "B",
+          "text": "That'll be 36 pounds, including the booking fee of 1 pound."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, my Goodness! Forget it!"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "On which day are the tickets available to the man?",
+          "choices": [
+            "October 3.",
+            "October 4.",
+            "October 5."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "How much will the man pay if he books the ticket?",
+          "choices": [
+            "£35.",
+            "£36.",
+            "£37."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What can be inferred about the man?",
+          "choices": [
+            "He was angry with the woman.",
+            "He thought the price was reasonable.",
+            "He gave up the idea of booking the ticket."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "14–17",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hello, Tina! I'm Bob. Welcome to our program. So what's the title of your very short story?"
+        },
+        {
+          "speaker": "B",
+          "text": "It's Charlie Who. They're not in the 90 words of the story, though."
+        },
+        {
+          "speaker": "A",
+          "text": "And how long did it take you to write it?"
+        },
+        {
+          "speaker": "B",
+          "text": "I wrote it in one afternoon. About two hours, I think."
+        },
+        {
+          "speaker": "A",
+          "text": "So, where did you get the idea for the story?"
+        },
+        {
+          "speaker": "B",
+          "text": "I read something one day in the newspaper, about a man named Fred. He earned a lot of money abroad. And he had a party for everyone in his street. That gave me the idea."
+        },
+        {
+          "speaker": "A",
+          "text": "And what's the story about?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, it is about a man called Charlie. But it is also about success, and how people think about success."
+        },
+        {
+          "speaker": "A",
+          "text": "Did you expect to win the competition?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, I didn't. It was a complete surprise."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What is the relationship between the two speakers?",
+          "choices": [
+            "Writer and reader.",
+            "Teacher and student.",
+            "Interviewer and interviewee."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "How long did it take Tina to write the story?",
+          "choices": [
+            "A whole day.",
+            "About two hours.",
+            "Ninety minutes."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What do we know about the story?",
+          "choices": [
+            "It's about Fred.",
+            "It's about a party.",
+            "It's about success."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "What can we learn about Tina?",
+          "choices": [
+            "She has just been back from abroad.",
+            "She had a party for everyone in her street.",
+            "She won a writing competition unexpectedly."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "18–20",
+      "section": "听力 · 第三节",
+      "task": "听力",
+      "stem": "请听下面一段材料，根据所听到的内容补全表格，每空不超过三个单词。\n{{table}}",
+      "table": [
+        [
+          {
+            "text": "WANTED",
+            "colspan": 1
+          }
+        ],
+        [
+          "Voice needs (a) ______!"
+        ],
+        [
+          "Join us, please!"
+        ],
+        [
+          "• Experience not quite necessary"
+        ],
+        [
+          "• (b) ______ skills in great demand"
+        ],
+        [
+          "• Work not for money, but for (c) ______!"
+        ],
+        [
+          "Contact Chris Green immediately!"
+        ]
+      ],
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Hello! I'm Chris Green. As editor of The Voice, I'd like to introduce you to our school newspaper. We need new hands to help us who can tell the students what's new every day through our newspaper. Experience isn't quite necessary, but writing and typing skills are in great demand. We need people to read our articles, to type and check them. We could also use a good photographer and several engineers. Since The Voice comes out five days a week, we need good students who know how to make the best of their time. There is some money for salaries, depending on how much work you do, but don't expect to get rich. This isn't something you do for money. Mostly it's just for fun. Anyone who is interested in joining us should speak to me immediately after the meeting. Be prepared to start right away. Our first paper appears tomorrow."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "(a) Voice needs …",
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "(b) skills in great demand",
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "(c) not for money, but for …",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。\n例：It is generally considered unwise to give a child ______ he or she wants.\nA. however　B. whatever　C. whichever　D. whenever\n答案是 B。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q21",
+          "number": "21",
+          "stem": "The wild flowers looked like a soft orange blanket ______ the desert.",
+          "score": 1,
+          "choices": [
+            "covering",
+            "covered",
+            "cover",
+            "to cover"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q22",
+          "number": "22",
+          "stem": "In ______ review of 44 studies, American researchers found that men and women who ate six key foods daily cut the risk of ______ heart disease by 76%.",
+          "score": 1,
+          "choices": [
+            "a; the",
+            "the; a",
+            "a; 不填",
+            "不填; a"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q23",
+          "number": "23",
+          "stem": "A man cannot smile like a child, ______ a child smiles with his eyes, while a man smiles with his lips alone.",
+          "score": 1,
+          "choices": [
+            "so",
+            "but",
+            "and",
+            "for"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q24",
+          "number": "24",
+          "stem": "I was giving a talk to a large group of people, the same talk I ______ to half a dozen other groups.",
+          "score": 1,
+          "choices": [
+            "was giving",
+            "am giving",
+            "had given",
+            "have given"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q25",
+          "number": "25",
+          "stem": "Fred, who had expected how it would go with his daughter, had a great worry ______ his mind.",
+          "score": 1,
+          "choices": [
+            "on",
+            "in",
+            "with",
+            "at"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q26",
+          "number": "26",
+          "stem": "As the busiest woman in Norton, she made ______ her duty to look after all the other people’s affairs in that town.",
+          "score": 1,
+          "choices": [
+            "this",
+            "that",
+            "one",
+            "it"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q27",
+          "number": "27",
+          "stem": "______ achievement, last week’s ministerial meeting of the WTO here earned a low, though not failing, grade.",
+          "score": 1,
+          "choices": [
+            "In terms of",
+            "In case of",
+            "As a result of",
+            "In face of"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q28",
+          "number": "28",
+          "stem": "If you think that treating a woman well means always ______ her permission for things, think again.",
+          "score": 1,
+          "choices": [
+            "gets",
+            "got",
+            "to get",
+            "getting"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q29",
+          "number": "29",
+          "stem": "Although she did not know Boston well, she made her way ______ to the Home Circle Building.",
+          "score": 1,
+          "choices": [
+            "easy enough",
+            "enough easy",
+            "easily enough",
+            "enough easily"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q30",
+          "number": "30",
+          "stem": "We saw several natives advancing towards our party, and one of them came up to us, ______ we gave some bells and glasses.",
+          "score": 1,
+          "choices": [
+            "to which",
+            "to whom",
+            "with whom",
+            "with which"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q31",
+          "number": "31",
+          "stem": "I had just stepped out of the bathroom and was busily drying myself with a towel ______ I heard the steps.",
+          "score": 1,
+          "choices": [
+            "while",
+            "when",
+            "since",
+            "after"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q32",
+          "number": "32",
+          "stem": "Some aspects of a pilot’s job ______ be boring, and pilots often ______ work at inconvenient hours.",
+          "score": 1,
+          "choices": [
+            "can; have to",
+            "may; can",
+            "have to; may",
+            "ought to; must"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q33",
+          "number": "33",
+          "stem": "As the twentieth century came to a close, the raw materials for a great national literature were at hand, waiting ______.",
+          "score": 1,
+          "choices": [
+            "to use",
+            "to be used",
+            "to have used",
+            "to be using"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q34",
+          "number": "34",
+          "stem": "With his work completed, the businessman stepped back to his seat, feeling pleased ______ he was a man of action.",
+          "score": 1,
+          "choices": [
+            "which",
+            "that",
+            "what",
+            "whether"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q35",
+          "number": "35",
+          "stem": "In a room above the store, where a party ______, some workers were busily setting the table.",
+          "score": 1,
+          "choices": [
+            "was to be held",
+            "has been held",
+            "will be held",
+            "is being held"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36–55",
+      "section": "第二部分 英语知识运用 第二节 完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，掌握其大意，然后从各题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 30.0,
+      "passage": "I returned to Abuja, the capital of Nigeria, after college graduation. I had been there before my mother became a minister.\nTwo weeks later, I told my mother I was bored. She said, “Here’re the car keys. Go and buy some fruit.” [[Q36]], I jumped into the car and speeded off.\nSeeing me or rather my [[Q37]], a boy sprang up（跳起来）, [[Q38]] to sell his bananas and peanuts. “Banana 300 naira. Peanut 200 naira!”\nLooking at his black-striped bananas, I [[Q39]] to 200 total for the fruit and nuts. He [[Q40]].\nI handed him a 500 naira note. He didn’t have [[Q41]], so I told him not to worry. He was [[Q42]] and smiled a row of perfect teeth.\nWhen, two weeks later, I [[Q43]] this same boy, I was more aware of my position in Nigerian society. I should [[Q44]] this country as the son of a [[Q45]]. But it was hard to find pleasure in a place where it was so [[Q46]] to see a little boy who should have been in school selling fruit.\n“What’s up?” I asked. He answered in [[Q47]] English. “I … I no get money to buy book.” I took out two 500 naira notes. He looked around [[Q48]] before sticking his hand into the car [[Q49]] the bills. One thousand naira means a lot to a family that [[Q50]] only 50,000 each year.\nThe next morning, security officers told me, “In this place, when you give a little, people think you’re a fountain of opportunity（机会）.”\n[[Q51]] it’s right, but this happens everywhere in the world. I wondered if my little friend had actually used the money for [[Q52]].\nAfter six months’ work in northern Nigeria, I returned and saw him again standing on the road.\n“Are you in school now?”\nHe nodded.\nA silence fell as we looked at each other, then I [[Q53]] what he wanted. I held out a 500 naira note. “Take this.”\nHe shook his head fiercely and stepped back [[Q54]] hurt.\n“It’s a gift.” I said.\nShaking his head again, he handed me a basket of bananas and peanuts. “I’ve been waiting to [[Q55]] these to you.”",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "Encouraged",
+            "Disappointed",
+            "Delighted",
+            "Confused"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "car",
+            "mother",
+            "driver",
+            "keys"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "willing",
+            "afraid",
+            "eager",
+            "ashamed"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "got down",
+            "bargained down",
+            "put down",
+            "took down"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "explained",
+            "promised",
+            "agreed",
+            "admitted"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "change",
+            "notes",
+            "checks",
+            "bills"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "troubled",
+            "regretful",
+            "comfortable",
+            "grateful"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "ran after",
+            "ran into",
+            "ran over",
+            "ran to"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "protect",
+            "enjoy",
+            "help",
+            "support"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "minister",
+            "headmaster",
+            "manager",
+            "president"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "lucky",
+            "amazing",
+            "funny",
+            "common"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "old",
+            "broken",
+            "traditional",
+            "modern"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "proudly",
+            "madly",
+            "curiously",
+            "nervously"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "for",
+            "with",
+            "at",
+            "upon"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "spends",
+            "pays",
+            "makes",
+            "affords"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "Possibly",
+            "Actually",
+            "Certainly",
+            "Fortunately"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "joys",
+            "nuts",
+            "books",
+            "bananas"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "asked",
+            "imagined",
+            "reminded",
+            "realized"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "when",
+            "as if",
+            "even if",
+            "after"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "send",
+            "provide",
+            "sell",
+            "give"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "56–58",
+      "section": "第三部分 阅读理解 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。\n{{table}}",
+      "table": [
+        [
+          "{{media:001}}"
+        ]
+      ],
+      "score": 6,
+      "passage": "A NATIONWIDE BESTSELLER\nIt’s likely that everything you learned about America’s ancient history is wrong.\nThe new book, 1491, completely changes our understanding of the Americas before the arrival of Columbus in 1492.\nDID YOU KNOW?\nWhen Columbus landed there were probably more people in the Americas than there were in Europe.\nThe peoples of North America had such healthy life-styles that as late as the 19th century they continued to be the tallest people on earth.\nFacts have shown that the Americas were populated as long as 33,000 years ago.\n4,000 years ago Mesoamerican farmers developed corn in a feat（技艺） of genetic engineering that still isn’t completely understood.\nCOMMENTS ON 1491\n“In the tradition of Jared Diamond & John McPhee, a totally new view of pre-Columbian America”.\n— Richard Rhodes\n“Attractively written and really absorbing … Charles C. Mann has produced a book that’s part detective story, part epic（史诗） and part tragedy（悲剧）. He has taken on a vast topic: thousands of years, two huge continents, and cultures.”\n— Charles Matthews, San Jose Mercury News\n“Powerful and challenging”\n— Alan Taylor, Washington Post\n“A pleasure to read as well as a wonderful education”\n— Howard Zinn",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "On the whole, 1491 is a book mainly about America’s ______.",
+          "score": 2,
+          "choices": [
+            "life-styles",
+            "population",
+            "history",
+            "agriculture"
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "Which of the following is NOT TRUE about the comments on the book 1491?",
+          "score": 2,
+          "choices": [
+            "It is interesting and instructive.",
+            "It is attractive and culturally related.",
+            "It is challenging and revolutionary.",
+            "It is humorous and persuasive."
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "From this passage, we can learn ______.",
+          "score": 2,
+          "choices": [
+            "people settled in the Americas a little earlier than 1492",
+            "North Americans were the tallest in the 18th century in the world",
+            "Mesoamerican farmers knew genetic engineering 5,000 years ago",
+            "the population in the Americas was smaller than that in Europe in 1492"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "59–62",
+      "section": "第三部分 阅读理解 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。〔〕表示划线范围。",
+      "score": 8,
+      "passage": "For the first time in modern history, less than half of the U.S. adult population now reads literature, according to a recent survey. Reading at Risk: A Survey of Literary Reading in America presents a detailed review of the decline of reading’s role in the nation’s culture.\nReading at Risk is a survey of national fashion in adult literary reading. The data source for Reading at Risk is as reliable and objective（客观的） as any such survey can be. The key results of the survey are presented in the “Summary”, but the report can be further explained as: literary reading in America is not only declining rapidly among all groups, but the rate of decline has been speeded up, especially among the young. Reading at Risk merely shows a great 〔cultural change〕 that most Americans have already noted — our society’s great turn to electronic media for entertainment and information.\nReading a book requires a degree of active attention and devotion. Indeed, reading itself is a progressive skill that depends on years of education and practice. On the contrary, most electronic media such as television, recordings, and radio make fewer demands on their audiences, and indeed often require no more than passive participation. While oral culture has a rich reality and electronic media offer the considerable advantages of variety, print culture affords irreplaceable forms of focused attention and thought that make various communications and views possible. The decline in reading, therefore, equals a larger retreat（减少） from participation in public and cultural life.\nWhat is to be done? There is surely no single solution to the present problem, just as there is no single cause. The important thing now is to understand that America can no longer take active and devoted reading for granted.\nReading is not a timeless, common ability. As more Americans lose this ability, our nation becomes less informed, active, and independent minded. These are not qualities that a free, inventive, or productive society can afford to lose.",
+      "parts": [
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "The main purpose of the survey is to ______.",
+          "score": 2,
+          "choices": [
+            "focus on the role of electronic media and reading",
+            "show that American young people read less and less",
+            "give a report of the national fashion of literary reading",
+            "review that less than half of the population now reads literature"
+          ]
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "According to the passage, reading ______.",
+          "score": 2,
+          "choices": [
+            "requires less attention and devotion",
+            "demands no more than passive participation",
+            "limits various communications and views",
+            "means active participation in public and cultural life"
+          ]
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "The underlined phrase “cultural change” in Paragraph 2 refers to the change ______.",
+          "score": 2,
+          "choices": [
+            "from oral culture to electronic media",
+            "from print culture to electronic media",
+            "from electronic media to oral culture",
+            "from electronic media to print culture"
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "The author of the passage ______.",
+          "score": 2,
+          "choices": [
+            "misunderstands oral culture",
+            "doubts the results of the survey",
+            "encourages the Americans to read more",
+            "agrees to the solution to the present problem in reading"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "63–66",
+      "section": "第三部分 阅读理解 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。〔〕表示划线范围。",
+      "score": 8,
+      "passage": "The coyote（丛林狼）, that clever animal of wide-open spaces, has come to the nation’s capital. In fact, coyotes have spread to every corner of the United States, changing their behaviors to fit new environments and causing researchers to deal with a troublesome new kind of creature: the city coyote.\nThe coyote originally lived in the middle of the continent. One of its most obvious characters is its smartness, which has made the animal a notorious（臭名昭著的） pest. Hunters trapped, shot and poisoned more than a million coyotes in the 1900s. It’s still one of America’s most hunted animals. Yet the coyote has survived. How has the coyote shown this extraordinary ability? “I guess if you wanted to use one word, it’d be ‘〔plasticity〕’,” says Eric Gese, an expert at Utah State University. Coyotes can live alone, in pairs, or in large packs like wolves; hunt at night or during the day, occupy a small region or an area up to 40 square miles; and live on all sorts of food, from lizards（蜥蜴） and shoes, to ants and melons.\nUnbelievably people helped coyotes increase when they killed most of the wolves in the United States. The spreading of coyotes into city areas, though, is recent. They travel at night, crossing sidewalks and bridges, running along roads and ducking into culverts（钻入涵洞） and underpasses. No one knows why coyotes are moving into cities, but experts explain that cleverer, more human-tolerant（不怕人的） coyotes are teaching urban survival skills to new generations.\nOccasionally, coyotes might attack human beings. There have been about 160 attacks on people in recent years. Therefore, people have been consistently told not to feed coyotes or leave pet food unsecured. That, plus a large trapping program in the neighborhood, has cut down on the coyote population.",
+      "parts": [
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "The underlined word “plasticity” in Paragraph 2 refers to ______.",
+          "score": 2,
+          "choices": [
+            "the ability to fit the environment",
+            "notorious smartness",
+            "hunting ability",
+            "being human-tolerant"
+          ]
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "The aim of the passage is to ______.",
+          "score": 2,
+          "choices": [
+            "tell people how to fight against coyotes",
+            "tell us why the coyote is the most hunted animal",
+            "supply the reason why the coyote is a kind of notorious pest",
+            "explain how the coyote has spread to and survived in cities"
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "According to the passage, coyotes ______.",
+          "score": 2,
+          "choices": [
+            "originally lived in the west of the continent",
+            "sleep during the day but look for food at night",
+            "are teaching survival skills to their younger generations",
+            "suffered a population decrease because people killed wolves"
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "According to the passage, to cut down on the coyote population, people are advised to ______.",
+          "score": 2,
+          "choices": [
+            "leave pet food secured",
+            "keep coyotes in small regions",
+            "force coyotes to live alone",
+            "avoid using trapping programs"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "67–70",
+      "section": "第三部分 阅读理解 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。〔〕表示划线范围。",
+      "score": 8,
+      "passage": "The discovery of a dwarfed（矮个的） “human being” who lived in Flores, Indonesia, up to 18,000 years ago is changing the way we think about the human family. This “Flores Human” was three foot tall and her brain was smaller than that of the average chimp（黑猩猩）, yet she and her relatives apparently lived fully human lives. They seem to have made tools, worked together to find food and cook it, and perhaps even buried their dead with ceremony.\nIt was a major surprise to find tools associated with the new human family member. The tools are like those formerly seen only with European fossils（化石） from our own species, Homo sapiens（智人）, and the oldest of them were made 94,000 years ago. Homo sapiens is thought to have arrived in the island about 40,000 years ago, much too late to be responsible for the tools. If 〔this tiny human〕 made the tools, then the inside structure（结构） of its brain must have been more like our own than a chimp’s, despite being just a third the size of ours.\nThis “new human” was suspected to be a dwarfed branch of Homo erectus（直立人）. When creatures are separated in regions with rare resources but few enemies, being big is a disadvantage, and evolution tends to shrink them, a process known as island dwarfing. Could natural selection make a human smaller while keeping—even improving—mental ability? Quite possibly, believes Christopher Wills of the University of California.\nHas the “Flores Human” even shown the ability of language? “I find it difficult to imagine that people could make tools, use fire, and kill large animals without fairly advanced communication.” Wills says. Did “Flores Human” possess the basic components of human culture—such as the burying of the dead with ceremony? Emiliano Bruner of the Italian Institute points out that Indonesia’s hot, wet environment is bad for fossilization. It is reasonable to assume, he says, that the 18,000-year-old bones of the most complete Flores woman were well-preserved because she was buried with special care.",
+      "parts": [
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "According to the passage, “Flores Human” ______.",
+          "score": 2,
+          "choices": [
+            "lived a partly human life",
+            "was a branch of Homo sapiens",
+            "used tools before Homo sapiens arrived",
+            "had a brain as large as a common chimp’s"
+          ]
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "The underlined part “this tiny human” in Paragraph 2 refers to ______.",
+          "score": 2,
+          "choices": [
+            "a chimp",
+            "Flores Human",
+            "Homo sapiens",
+            "Homo erectus"
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "This passage mainly talks about ______.",
+          "score": 2,
+          "choices": [
+            "the tools made by “Flores Human”",
+            "the language used by “Flores Human”",
+            "the evolution of “Flores Human”",
+            "the major surprising findings about “Flores Human”"
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "According to the passage, it is believed that “Flores Human” ______.",
+          "score": 2,
+          "choices": [
+            "was dwarfed by its enemies",
+            "could use language",
+            "left a lot of fossils in the hot and wet environment",
+            "reached Flores 40,000 years ago"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "71–75",
+      "section": "第三部分 阅读理解 E",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。〔〕表示划线范围。",
+      "score": 10,
+      "passage": "Susan Sontag (1933-2004) was one of the most noticeable figures in the world of literature. For more than 40 years she made it morally necessary to know everything—to read every book worth reading, to see every movie worth seeing. When she was still in her early 30s, publishing essays in such important magazines as Partisan Review, she appeared as the symbol of American cultural life, trying hard to follow every new development in literature, film and art. With great effort and serious judgment, 〔Sontag walked at the latest edges of world culture.〕\nSeriousness was one of Sontag’s lifelong watchwords（格言）, but at a time when the barriers between the well-educated and the poor-educated were obvious, she argued for a true openness to the pleasures of pop culture. In “Notes on Camp”, the 1964 essay that first made her name, she explained what was then a little-known set of difficult understandings, through which she could not have been more famous. “Notes on Camp”, she wrote, represents “a victory of ‘form’ over ‘content’, ‘beauty’ over ‘morals’”.\nBy conviction（信念） she was a sensualist（感觉论者）, but by nature she was a moralist（伦理学者）, and in the works she published in the 1970s and 1980s, it was the latter side of her that came forward. In Illness as Metaphor—published in 1978, after she suffered cancer—she argued against the idea that cancer was somehow a special problem of repressed personalities（被压抑的个性）, a concept that effectively blamed the victim for the disease. In fact, re-examining old positions was her lifelong habit.\nIn America, her story of a 19th century Polish actress who set up a perfect society in California, won the National Book Award in 2000. But it was as a tireless, all-purpose cultural view that she made her lasting fame. “Sometimes,” she once said, “I feel that, in the end, all I am really defending … is the idea of seriousness, of true seriousness.” And in the end, she made us take it seriously too.",
+      "parts": [
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "The underlined sentence in Paragraph 1 means Sontag ______.",
+          "score": 2,
+          "choices": [
+            "was a symbol of American cultural life",
+            "developed world literature, film and art",
+            "published many essays about world culture",
+            "kept pace with the newest development of world culture"
+          ]
+        },
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "She first won her name through ______.",
+          "score": 2,
+          "choices": [
+            "her story of a Polish actress",
+            "her book Illness as Metaphor",
+            "publishing essays in magazines like Partisan Review",
+            "her explanation of a set of difficult understandings"
+          ]
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "According to the passage, Susan Sontag ______.",
+          "score": 2,
+          "choices": [
+            "was a sensualist as well as a moralist",
+            "looked down upon the pop culture",
+            "thought content was more important than form",
+            "blamed the victim of cancer for being repressed"
+          ]
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "As for Susan Sontag’s lifelong habit, she ______.",
+          "score": 2,
+          "choices": [
+            "misunderstood the idea of seriousness",
+            "re-examined old positions",
+            "argued for an openness to pop culture",
+            "preferred morals to beauty"
+          ]
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "Susan Sontag’s lasting fame was made upon ______.",
+          "score": 2,
+          "choices": [
+            "a tireless, all-purpose cultural view",
+            "her lifelong watchword: seriousness",
+            "publishing books on morals",
+            "enjoying books worth reading and movies worth seeing"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "76–85",
+      "section": "第四部分 书面表达 第一节 填空",
+      "task": "阅读理解",
+      "stem": "阅读短文，根据所读内容在图中各空填上适当的单词或短语，并将答案转写到答题卡上。每空不超过 3 个单词。图中字母仅用于标识空位。\n{{table}}",
+      "table": [
+        [
+          "{{media:002}}"
+        ]
+      ],
+      "score": 10,
+      "passage": "Quality after-school programs are designed to improve academic performance, decrease youth crimes and other high-risk behaviors, and help young people grow into healthy, successful adults.\nThe effect of quality after-school programs on academic performance is clear. Studies show that students who take part in such programs show better work habits, higher rates of homework completion, improved grades, and higher scores on achievement tests. They also have fewer absences and are less likely to blame. After-school programs also influence high-risk teen behavior. Various studies show decreased rates of crime, drug use, and teen sex among youth who join in well-run after-school programs when compared to similar youth who do not. Finally, after-school programs play an important role in supporting the following fields of development: physical development, mental development and social development. Thus, one can safely say that after-school programming is an effective method to help young people become contributing members of society.\nAlthough there is enough proof from both small and large assessments that after-school programs can make a positive difference, it is important to note that not all programs are equal. First, dosage（时量） matters—young people who attend the most hours over the most years benefit more than members who attend less often or over a shorter period of time. Next, after-school programs make a bigger difference for those students who need help most and have the fewest choices. Finally, program qualities matter. After-school programs work best when they create unique opportunities for youth. They should provide opportunities for positive relationships, skill building, meaningful involvement（参与）, expression, suggestion, service, and work. Staff characteristics make an important difference in the quality of a program. The adults should treat youth as partners, create safe and fair environments, encourage personalized（个性化的） involvement, and actively create learning opportunities. In short, although after-school programs have promising future, how they are designed and run matters.",
+      "parts": [
+        {
+          "key": "Q76",
+          "number": "76",
+          "stem": "图中 A 处",
+          "score": 1
+        },
+        {
+          "key": "Q77",
+          "number": "77",
+          "stem": "图中 B 处",
+          "score": 1
+        },
+        {
+          "key": "Q78",
+          "number": "78",
+          "stem": "图中 C 处",
+          "score": 1
+        },
+        {
+          "key": "Q79",
+          "number": "79",
+          "stem": "图中 D 处",
+          "score": 1
+        },
+        {
+          "key": "Q80",
+          "number": "80",
+          "stem": "图中 E 处",
+          "score": 1
+        },
+        {
+          "key": "Q81",
+          "number": "81",
+          "stem": "图中 F 处",
+          "score": 1
+        },
+        {
+          "key": "Q82",
+          "number": "82",
+          "stem": "图中 G 处",
+          "score": 1
+        },
+        {
+          "key": "Q83",
+          "number": "83",
+          "stem": "图中 H 处",
+          "score": 1
+        },
+        {
+          "key": "Q84",
+          "number": "84",
+          "stem": "图中 I 处",
+          "score": 1
+        },
+        {
+          "key": "Q85",
+          "number": "85",
+          "stem": "图中 J 处",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "第四部分 第二节",
+      "section": "第四部分 书面表达 第二节 写作",
+      "task": "书面表达",
+      "stem": "请根据下面的英文短诗，展开适当的想象，写一篇短文。\n标题为：My Teacher Mr. Moore\nThere’s a teacher Mr. Moore,\nWho is lovely and thirty-four.\nAlways encouraging us to try,\nHe leads us to a world of “why”.\nWe all admire him more and more.\n注意：\n1．不得照抄短诗原文。\n2．必须结合短诗的内容，发挥想象，适当展开。\n3．必须突出短诗的主题，结构完整，语意连贯。\n4．短文不能写成诗歌形式。\n5．词数：120 左右。",
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "请按要求写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "001": {
+      "web": "figures/001.png",
+      "print": "figures/001.png"
+    },
+    "002": {
+      "web": "figures/002.svg",
+      "print": "figures/002.pdf"
+    }
+  },
+  "figureHashes": {
+    "figures/001.png": "552956d808ba71280e6068e059e8c498539b9d321a164b5bae03046a9b158fbe",
+    "figures/002.svg": "f3b227a38874ebefd96381b368752ce687cc0bab2559e24798f403c01577e22e",
+    "figures/002.pdf": "0433bdbb6e3ac9d9c35fab1312feec8455e2f0293ac8189f5c2d607011d418a7"
+  }
+}

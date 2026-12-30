@@ -1,0 +1,1551 @@
+{
+  "year": 2005,
+  "paper": "全国Ⅰ卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "夜雨聆风学习网、考试酷 107102",
+  "items": 86,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Very nice skirts. How much are they?"
+        },
+        {
+          "speaker": "A",
+          "text": "$10 each and $1 off if people buy two. They're on sale."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "How much will the woman pay if she buys two skirts?",
+          "choices": [
+            "＄18.",
+            "＄19.",
+            "＄20."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I know you want to talk about this report. But I'd like to talk about my new computer."
+        },
+        {
+          "speaker": "B",
+          "text": "Let's keep to the point. We can talk about that later. All right?"
+        },
+        {
+          "speaker": "A",
+          "text": "OK."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What will the speakers discuss?",
+          "choices": [
+            "A report.",
+            "A computer.",
+            "A report on computer."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Bill, that is a lovely painting in your living-room."
+        },
+        {
+          "speaker": "A",
+          "text": "I'm glad you like it. It's a Christmas gift from my son."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, it's beautiful. Your son has very good taste."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What are the speakers talking about?",
+          "choices": [
+            "A child.",
+            "A room.",
+            "A present."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "So how is your new roommate?"
+        },
+        {
+          "speaker": "B",
+          "text": "She really makes me angry."
+        },
+        {
+          "speaker": "A",
+          "text": "What happened?"
+        },
+        {
+          "speaker": "B",
+          "text": "She's always making loud noises at midnight. When I remind her, she's always rude."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What can we learn from this conversation?",
+          "choices": [
+            "The woman does not get along well with the man.",
+            "The woman does not get along well with her roommate.",
+            "The man will talk with the woman's roommate."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Excuse me, I'm looking for Mr Tang."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, he is not on this floor. He is on the fourth floor. Go down the stairs and turn left."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "Where are the two speakers now?",
+          "choices": [
+            "On the first floor.",
+            "On the fourth floor.",
+            "On the fifth floor."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you finish typing that report?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I did, but I worked late."
+        },
+        {
+          "speaker": "A",
+          "text": "But it must be a long report, I guess."
+        },
+        {
+          "speaker": "B",
+          "text": "Exactly. Twelve pages. I spent three hours on it."
+        },
+        {
+          "speaker": "A",
+          "text": "By the way, what time did you go home?"
+        },
+        {
+          "speaker": "B",
+          "text": "I left the office at nine o'clock. I got home at ten."
+        },
+        {
+          "speaker": "A",
+          "text": "What did you have for dinner?"
+        },
+        {
+          "speaker": "B",
+          "text": "I sent out for a sandwich and ate at my desk."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "What was the woman doing before she went home?",
+          "choices": [
+            "Typing a report.",
+            "Rewriting a report.",
+            "Reviewing a report."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "Where did the woman have her dinner?",
+          "choices": [
+            "In a restaurant.",
+            "In her office.",
+            "At home."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Ricky, what's going on? Fred just told me that you're going to be leaving us."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I really feel bad about it. But B. N. D. came up with a really good offer."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I didn't know that you were going to look for a new job."
+        },
+        {
+          "speaker": "B",
+          "text": "Just between you and me, I think we have some real problems in this department. Don't get me wrong. It has nothing to do with you, Frank. Everybody says you are an excellent manager."
+        },
+        {
+          "speaker": "A",
+          "text": "Problems, what problems? Do we have time to talk about it?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "Why does the man feel surprised?",
+          "choices": [
+            "The woman has found a new job.",
+            "The woman doesn't feel like leaving.",
+            "The woman disagrees with him."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What does the woman say abut her department?",
+          "choices": [
+            "thee is a lack of trust.",
+            "There are serious problems.",
+            "There is too much pressure."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–12",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "You know I just finished some very interesting research for the newspaper about things people do in their spare time."
+        },
+        {
+          "speaker": "A",
+          "text": "Really? What did you learn?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I talked to 20 people and 19 of them watch TV."
+        },
+        {
+          "speaker": "A",
+          "text": "That's interesting. I never watch it, do you?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not much. Anyway, about half of them, 9 people, play some kind of sport."
+        },
+        {
+          "speaker": "A",
+          "text": "I'm not surprised. People are getting more exercise these days."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, a few of them go to movies."
+        },
+        {
+          "speaker": "A",
+          "text": "Mm, I do, too."
+        },
+        {
+          "speaker": "B",
+          "text": "But here is the most interesting result: only one of them reads."
+        },
+        {
+          "speaker": "A",
+          "text": "That's terrible."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What are the speakers talking about?",
+          "choices": [
+            "Popular sports events.",
+            "TV programs people like best.",
+            "Things people do after work."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "How did the woman do the research?",
+          "choices": [
+            "She talked to people.",
+            "She sent letters to people.",
+            "She collected information from newspapers."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What do most people do in their spare time?",
+          "choices": [
+            "Go to movies.",
+            "Read books.",
+            "Watch TV."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13–16",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Excuse me, do you mind if I sit here?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not at all. Go ahead."
+        },
+        {
+          "speaker": "A",
+          "text": "Thanks."
+        },
+        {
+          "speaker": "B",
+          "text": "Are you going somewhere or meeting someone?"
+        },
+        {
+          "speaker": "A",
+          "text": "I am on my way to Washington. And you?"
+        },
+        {
+          "speaker": "B",
+          "text": "I am on my way to San Francisco."
+        },
+        {
+          "speaker": "A",
+          "text": "Really? I think San Francisco is probably the most exciting place in the U-S."
+        },
+        {
+          "speaker": "B",
+          "text": "So do I. No other city has as many good restaurants or as much good music."
+        },
+        {
+          "speaker": "A",
+          "text": "Is San Francisco your hometown?"
+        },
+        {
+          "speaker": "B",
+          "text": "I am from a very small town in Pennsylvania. I wouldn't want to live there again, either. I don't like small-town living very much."
+        },
+        {
+          "speaker": "A",
+          "text": "Neither do I, really. But small towns have their advantages: less traffic —"
+        },
+        {
+          "speaker": "B",
+          "text": "And friendlier people. You know, I'm beginning to feel homesick. By the way, where are you from?"
+        },
+        {
+          "speaker": "A",
+          "text": "China."
+        },
+        {
+          "speaker": "B",
+          "text": "China? But you speak English like a native speaker. I didn't have any idea."
+        },
+        {
+          "speaker": "A",
+          "text": "Now, excuse me. It's time for my flight. Well, nice talking to you."
+        },
+        {
+          "speaker": "B",
+          "text": "Me too. Bye!"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "Where does this conversation take place?",
+          "choices": [
+            "At the airport.",
+            "In a restaurant.",
+            "On the street."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "Why does the woman like San Francisco?",
+          "choices": [
+            "It has less traffic.",
+            "It has the best food and music.",
+            "People there are friendlier."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "Where does the woman come from?",
+          "choices": [
+            "Pennsylvania.",
+            "San Francisco.",
+            "China."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What does the woman think of the man's English?",
+          "choices": [
+            "Excellent.",
+            "Acceptable.",
+            "Strange."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "17–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Could you suggest some ways to bring family members closer together?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I feel it is very important for families to have regular meals together. One of my good childhood memories was dinner with my parents and two sisters. Because my husband and I both worked and our three children are busy with their studies, we seldom had a chance to get together with the family. But we thought it would be possible for us to sit down and enjoy meals together every week. First we tried setting three fixed days: Mondays, Wednesdays, and Fridays. But almost everyone was unhappy. Then my son had the idea that everyone told me his or her most convenient days and I would choose the two best days. For a while the children were still unhappy with the idea. They said they would rather spend time with their friends playing sports. Gradually, though, they began to see these evenings together as interesting and helpful. We laughed a lot. We made plans for trips. We discussed each other's problems. After a couple of months anyone who had to miss a family meal felt regretful. And now we all feel that we have been able to build stronger relationships within the family than we had before."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "How many people are there in the woman's family?",
+          "choices": [
+            "Three.",
+            "Four.",
+            "Five."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "What did the children think about having dinner together at home?",
+          "choices": [
+            "They thought it was funny.",
+            "They disliked the idea at first.",
+            "They preferred eating with friends."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "How often did the family finally decide to have meals together?",
+          "choices": [
+            "Every Sunday.",
+            "Twice a week.",
+            "Three times a week."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "Who finally set the time for these family dinners?",
+          "choices": [
+            "The children.",
+            "The father.",
+            "The woman speaker."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。\n例：It is generally considered unwise to give a child ______ he or she wants.\nA. however　B. whatever　C. whichever　D. whenever\n答案是 B。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q21",
+          "number": "21",
+          "stem": "—Can I speak to Mr. Wang, please?\n—______",
+          "score": 1,
+          "choices": [
+            "Who are you?",
+            "I’m Wang.",
+            "Speaking.",
+            "Are you John?"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q22",
+          "number": "22",
+          "stem": "No one helped me. I did it all ______ myself.",
+          "score": 1,
+          "choices": [
+            "for",
+            "by",
+            "from",
+            "to"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q23",
+          "number": "23",
+          "stem": "Mary wrote an article on ______ the team had failed to win the game.",
+          "score": 1,
+          "choices": [
+            "why",
+            "what",
+            "who",
+            "that"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q24",
+          "number": "24",
+          "stem": "I have many friends, ______ some are businessmen.",
+          "score": 1,
+          "choices": [
+            "of them",
+            "from which",
+            "who of",
+            "of whom"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q25",
+          "number": "25",
+          "stem": "We haven’t enough books for ______; some of you will have to share.",
+          "score": 1,
+          "choices": [
+            "somebody",
+            "anybody",
+            "everybody",
+            "nobody"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q26",
+          "number": "26",
+          "stem": "Tom, you ______ leave all your clothes on the floor like this!",
+          "score": 1,
+          "choices": [
+            "wouldn’t",
+            "mustn’t",
+            "needn’t",
+            "may not"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q27",
+          "number": "27",
+          "stem": "They wanted to charge ＄5,000 for the car, ______ we managed to bring the price down.",
+          "score": 1,
+          "choices": [
+            "but",
+            "so",
+            "when",
+            "since"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q28",
+          "number": "28",
+          "stem": "—What would you do if it ______ tomorrow?\n—We have to carry it on, since we’ve got everything ready.",
+          "score": 1,
+          "choices": [
+            "rain",
+            "rains",
+            "will rain",
+            "is raining"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q29",
+          "number": "29",
+          "stem": "My parents will move back into town in a year or ______.",
+          "score": 1,
+          "choices": [
+            "later",
+            "after",
+            "so",
+            "about"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q30",
+          "number": "30",
+          "stem": "It wasn’t until nearly a month later ______ I received the manager’s reply.",
+          "score": 1,
+          "choices": [
+            "since",
+            "when",
+            "as",
+            "that"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q31",
+          "number": "31",
+          "stem": "—Oh dear! I’ve just broken a window.\n—______. It can’t be helped.",
+          "score": 1,
+          "choices": [
+            "Never mind",
+            "All right",
+            "That’s fine",
+            "Not at all"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q32",
+          "number": "32",
+          "stem": "The storm left, ______ a lot of damage to this area.",
+          "score": 1,
+          "choices": [
+            "caused",
+            "to have caused",
+            "to cause",
+            "having caused"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q33",
+          "number": "33",
+          "stem": "The hero’s story ______ differently in the newspapers.",
+          "score": 1,
+          "choices": [
+            "was reported",
+            "was reporting",
+            "reports",
+            "reported"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q34",
+          "number": "34",
+          "stem": "The coffee is wonderful! It doesn’t taste like anything I ______ before.",
+          "score": 1,
+          "choices": [
+            "was having",
+            "have",
+            "have ever had",
+            "had ever had"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q35",
+          "number": "35",
+          "stem": "The chairman thought ______ necessary to invite Professor Smith to speak at the meeting.",
+          "score": 1,
+          "choices": [
+            "that",
+            "it",
+            "this",
+            "him"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36–55",
+      "section": "第二部分 英语知识运用 第二节 完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，掌握其大意，然后从各题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 30.0,
+      "passage": "One afternoon I was sitting at my favorite table in a restaurant, waiting for the food I had ordered to arrive. Suddenly I [[Q36]] that a man sitting at a table near the window kept glancing in my direction, [[Q37]] he knew me. The man had a newspaper [[Q38]] in front of him, which he was [[Q39]] to read, but I could [[Q40]] that he was keeping an eye on me. When the waiter brought my [[Q41]], the man was clearly puzzled（困惑） by the [[Q42]] way in which the waiter and I [[Q43]] each other. He seemed even more puzzled as [[Q44]] went on and it became [[Q45]] that all the waiters in the restaurant knew me. Finally he got up and went into the [[Q46]]. When he came out, he paid his bill and [[Q47]] without another glance in my direction.\nI called the owner of the restaurant and asked what the man had [[Q48]]. “Well,” he said, “that man was a detective（侦探）. He [[Q49]] you here because he thought you were the man he [[Q50]].” “What?” I said, showing my [[Q51]]. The owner continued, “He came into the kitchen and showed me a photo of the wanted man. I [[Q52]] say he looked very much like you! Of course, since we know you, we told him that he had made a [[Q53]].” “Well, it’s really [[Q54]] I came to a restaurant where I’m known,” I said. “[[Q55]], I might have been in trouble.”",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "knew",
+            "understood",
+            "noticed",
+            "recognized"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "since",
+            "even if",
+            "though",
+            "as if"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "flat",
+            "open",
+            "cut",
+            "fixed"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "hoping",
+            "thinking",
+            "pretending",
+            "continuing"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "see",
+            "find",
+            "guess",
+            "learn"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "menu",
+            "bill",
+            "paper",
+            "food"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "direct",
+            "familiar",
+            "strange",
+            "funny"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "chatted with",
+            "looked at",
+            "laughed at",
+            "talked about"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "the waiter",
+            "time",
+            "I",
+            "the dinner"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "true",
+            "hopeful",
+            "clear",
+            "possible"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "restaurant",
+            "washroom",
+            "office",
+            "kitchen"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "left",
+            "acted",
+            "sat down",
+            "calmed down"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "wanted",
+            "tried",
+            "ordered",
+            "wished"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "met",
+            "caught",
+            "followed",
+            "discovered"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "was to beat",
+            "was dealing with",
+            "was to meet",
+            "was looking for"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "care",
+            "surprise",
+            "worry",
+            "regret"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "must",
+            "can",
+            "need",
+            "may"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "discovery",
+            "mistake",
+            "decision",
+            "fortune"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "a pity",
+            "natural",
+            "a chance",
+            "lucky"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "Thus",
+            "However",
+            "Otherwise",
+            "Therefore"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "56–58",
+      "section": "第三部分 阅读理解 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 6,
+      "passage": "Pet owners are being encouraged to take their animals to work, a move scientists say can be good for productivity, workplace morale（士气）, and the well-being of animals.\nA study found that 25% of Australian women would like to keep an office pet. Sue Chaseling of Petcare Information Service said the practice of keeping office pets was good both for the people and the pets. “On the pets’ side, they are not left on their own and won’t feel lonely and unhappy,” she said. A study of major US companies showed that 73% found office pets beneficial（有益的）, while 27% experienced a drop in absenteeism（缺勤）.\nXarni Riggs has two cats walking around her Global Hair Salon in Paddington. “My customers love them. They are their favorites,” she said. “They are not troublesome. They know when to go and have a sleep in the sun.”\nLittle black BJ has spent nearly all his two years “working” at Punch Gallery in Balmain. Owner Iain Powell said he had had cats at the gallery for 15 years. “BJ often lies in the shop window and people walking past tap on the glass,” he said.\nMs Chaseling said cats were popular in service industries because they enabled a point of conversation. But she said owners had to make sure both their co-workers and the cats were comfortable.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "The percentage of American companies that are in favor of keeping office pets is ______.",
+          "score": 2,
+          "choices": [
+            "73%",
+            "27%",
+            "25%",
+            "15%"
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "We know from the text that “BJ” ______.",
+          "score": 2,
+          "choices": [
+            "works in the Global Hair Salon",
+            "often greets the passers-by",
+            "likes to sleep in the sun",
+            "is a two-year-old cat"
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "The best title for this text would be ______.",
+          "score": 2,
+          "choices": [
+            "Pets Help Attract Customers",
+            "Your Favorite Office Pets",
+            "Pets Join the Workforce",
+            "Busy Life for Pets"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "59–62",
+      "section": "第三部分 阅读理解 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。〔〕表示划线范围。",
+      "score": 8,
+      "passage": "MONTREAL (Reuters) — Crossing the US-Canada border（边界） to go to church on a Sunday cost a US citizen $10,000 for breaking Washington’s strict new security（安全） rules.\nThe expensive trip to church was a surprise for Richard Albert, who lives right on the Canadian border. Like the other half-dozen people of Township 15, crossing the border is a daily occurrence for Albert. The nearby Quebec village of St. Pamphile is where they shop, eat and go to church.\nThere are many such situations in these areas along the largely unguarded 5,530-mile border between Canada and the US—which in some cases actually runs down the middle of streets or through buildings.\nAs a result, Albert says he did not expect any problems three weeks ago when he returned home to the US after attending church in Canada, as usual. The US customs（海关） station in this area is closed on Sundays, so he just drove around the locked gate, as he had done every weekend since the gate appeared last May, following a tightening of border security. Two days later, Albert was told to go to the customs office, where an officer told him he had been caught on camera crossing the border illegally（非法）.\nOttawa has given out special passes to some 300 US citizens in that area so they can enter the country when Canadian customs stations are closed, but the US stopped a similar program last May. That forces the people to a 200-mile 〔detour〕 along hilly roads to get home through another border checkpoint.\nAlbert has requested that the customs office change their decisions on the fine, but he has not attended a Sunday church since. “I feel like I’m living in a prison,” he said.",
+      "parts": [
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "We learn from the text that Richard Albert is ______.",
+          "score": 2,
+          "choices": [
+            "an American living in Township 15",
+            "a Canadian living in a Quebec village",
+            "a Canadian working in a customs station",
+            "an American working in a Canadian church"
+          ]
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "Albert was fined because he ______.",
+          "score": 2,
+          "choices": [
+            "failed to obey traffic rules",
+            "broke the American security rules",
+            "worked in St. Pamphile without a pass",
+            "damaged the gate of the customs office"
+          ]
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "The underlined word “detour” in paragraph 5 means ______.",
+          "score": 2,
+          "choices": [
+            "a drive through the town",
+            "a race across the fields",
+            "a roundabout way of travelling",
+            "a journey in the mountain area"
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "What would be the best title for the text?",
+          "score": 2,
+          "choices": [
+            "A Cross-country Trip",
+            "A Special Border Pass",
+            "An Unguarded Border",
+            "An Expensive Church Visit"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "63–65",
+      "section": "第三部分 阅读理解 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 6,
+      "passage": "Welcome to Adventureland!\nEveryone loves Adventureland! The Parks and Exhibitions were built for you to explore（探索）, enjoy, and admire their wonders. Every visit will be an unforgettable experience. You will go away enriched, longing to come back. What are you going to do this time?\nThe Travel Pavilion\nExplore places you have never been to before, and experience different ways of life.\nVisit the Amazon jungle（丛林） village, the Turkish market, the Tai floating market, the Berber mountain house and others. Talk to the people there who will tell you about their lives, and things they make. You can try making a carpet, making nets, fishing …\nThe Future Tower\nThis exhibition shows how progress will touch our lives. It allows us to look into the future and explore the cities of the next century and the way we’ll be living then. Spend some time in our space station and climb into our simulator（模拟装置） for the Journey to Mars!\nThe Nature Park\nThis is not really one park but several.\nIn the Safari Park you can drive among African animals in one of our Range Cruisers: see lions, giraffes, elephants in the wild. Move on to the Ocean Park to watch the dolphins and whales. And then there is still the Aviary to see …\nThe Pyramid\nThis is the center of Adventureland. Run out of film, need some postcards and stamps? For all these things and many more, visit our underground shopping center. Come here for information and ideas too.",
+      "parts": [
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "The Travel Pavilion is built to help visitors ______.",
+          "score": 2,
+          "choices": [
+            "realize the importance of travelling",
+            "become familiar with mountain countries",
+            "learn how to make things such as fishing nets",
+            "learn something about different places in the world"
+          ]
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "If you are interested in knowing about what people’s life will be, you may visit ______.",
+          "score": 2,
+          "choices": [
+            "the Travel Pavilion",
+            "the Future Tower",
+            "the Safari Park",
+            "the Pyramid"
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "If you want to get a toy lion to take home, where will you most likely go?",
+          "score": 2,
+          "choices": [
+            "The Pyramid.",
+            "The Nature Park.",
+            "The Future Tower.",
+            "The Travel Pavilion."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "66–70",
+      "section": "第三部分 阅读理解 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。〔〕表示划线范围。",
+      "score": 10,
+      "passage": "As any homemaker who has tried to keep order at the dinner table knows, there is far more to a family meal than food. Sociologist Michael Lewis has been studying 50 families to find out just how much more.\nLewis and his co-workers carried out their study by videotaping（录像） the families while they ate ordinary meals in their own homes. They found that parents with small families talk actively with each other and their children. But as the number of children gets larger, conversation gives way to the parents’ efforts to control the loud noise they make. That can have an important effect on the children. “In general the more question-asking the parents do, the higher the children’s IQ scores,” Lewis says. “And the more children there are, the less question-asking there is.”\nThe study also provides an explanation for why middle children often seem to have a harder time in life than their siblings（兄弟姐妹）. Lewis found that in families with three or four children, dinner conversation is likely to center on the oldest child, who has the most to talk about, and the youngest, who needs the most attention. “〔Middle children are invisible〕,” says Lewis. “When you see someone get up from the table and walk around during dinner, chances are it’s the middle child.” There is, however, one thing that stops all conversation and prevents anyone from having attention: “When the TV is on,” Lewis says, “dinner is a non-event.”",
+      "parts": [
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "The writer’s purpose in writing the text is to ______.",
+          "score": 2,
+          "choices": [
+            "show the relationship between parents and children",
+            "teach parents ways to keep order at the dinner table",
+            "report on the findings of a study",
+            "give information about family problems"
+          ]
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "Parents with large families ask fewer questions at dinner because ______.",
+          "score": 2,
+          "choices": [
+            "they are busy serving food to their children",
+            "they are busy keeping order at the dinner table",
+            "they have to pay more attention to younger children",
+            "they are tired out having prepared food for the whole family"
+          ]
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "By saying “Middle children are invisible” in paragraph 3, Lewis means that middle children ______.",
+          "score": 2,
+          "choices": [
+            "have to help their parents to serve dinner",
+            "get the least attention from the family",
+            "are often kept away from the dinner table",
+            "find it hard to keep up with other children"
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "Lewis’ research provides an answer to the question ______.",
+          "score": 2,
+          "choices": [
+            "why TV is important in family life",
+            "why parents should keep good order",
+            "why children in small families seem to be quieter",
+            "why middle children seem to have more difficulties in life"
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "Which of the following statements would the writer agree to?",
+          "score": 2,
+          "choices": [
+            "It is important to have the right food for children.",
+            "It is a good idea to have the TV on during dinner.",
+            "Parents should talk to each of their children frequently.",
+            "Elder children should help the younger ones at dinner"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "71–75",
+      "section": "第三部分 阅读理解 E",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 10,
+      "passage": "“Soon, you’re going to have to move out!” cried my neighbor upon seeing the largest tomato plant known to mankind, or at least known in my neighborhood.\nOne tiny 9-inch plant, bought for $1.25 in the spring, has already taken over much of my rose bed, covering much of other plants, and is well on its way to the front door.\nRoses require a good deal of care, and if it weren’t for the pleasure they give, it wouldn’t be worth the work. As it is, I have a garden full of sweet-smelling roses for most of the year. Bushes must be pruned（剪枝） in early spring, leaving ugly woody branches until the new growth appears a few weeks later. It was the space available（可用的） in the garden that led me into planting just one little tomato plant. A big mistake.\nSoil conditions made just perfect for roses turn out to be even more perfect for tomatoes. The daily watering coupled with full sun and regular fertilizing（施肥） have turned the little plant into a tall bush. The cage I placed around it as the plant grew has long since disappeared under the thick leaves.\nNow the task I face in harvesting the fruit is twofold: First, I have to find the red ones among the leaves, which means I almost have to stand on my head, and once found I have to reach down and under, pick the tomatoes and withdraw（缩回） my full fist without dropping the prize so dearly won. I found two full-blown white roses completely hidden as I picked tomatoes in June, but they were weak and the leaves already yellow for lack of light.\nHere I am faced with a painful small decision: To tear up a wonderful and productive tomato plant that offers up between ten and twenty ripe sweet tomatoes each day or say goodbye to several expensive and treasured roses. Like Scarlett in Gone With the Wind, I’ll think about that tomorrow.",
+      "parts": [
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "What are the requirements for the healthy growth of roses?",
+          "score": 2,
+          "choices": [
+            "A lot of care and the right soil.",
+            "Frequent pruning and fertilizing.",
+            "Tomato plants grown alongside.",
+            "Cages placed around the roots."
+          ]
+        },
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "The writer planted the tomato because ______.",
+          "score": 2,
+          "choices": [
+            "it cost only ＄1.25",
+            "the soil was just right for it",
+            "there was room for it in the garden",
+            "the roses’ branches needed to be covered"
+          ]
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "This year the writer’s roses were ______.",
+          "score": 2,
+          "choices": [
+            "removed from the rose bed",
+            "picked along with the tomatoes",
+            "mostly damaged by too much sunlight",
+            "largely hidden under the tomato plant"
+          ]
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "By saying “the prize so dearly won” in paragraph 5, the writer wants to ______.",
+          "score": 2,
+          "choices": [
+            "show the difficulty in picking the tomatoes",
+            "show the hardship of growing the roses",
+            "express her liking for the roses",
+            "express her care for the tomatoes"
+          ]
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "In the situation described in the text, one good thing is that ______.",
+          "score": 2,
+          "choices": [
+            "the roses cost the writer little money",
+            "the writer has a daily harvest of tomatoes",
+            "someone will help the writer make the decision",
+            "the writer can now enjoy both the roses and tomatoes"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "76–85",
+      "section": "第四部分 写作 第一节 短文改错",
+      "task": "综合运用",
+      "stem": "此题要求改正所给短文中的错误。对标有题号的每一行作出判断：如无错误，在该行右边横线上画一个勾（√）。如有错误（每行只有一个错误），则按下列情况改正：\n此行多一个词：把多余的词用斜线（＼）划掉，在该行右边横线上写出该词，并也用斜线划掉。\n此行缺一个词：在缺词处加一个漏字符号（^），在该行右边横线上写出该加的词。\n此行错一个词：在错的词下划一横线，在该行右边横线上写出改正后的词。\n注意：原行没有错的不要改。",
+      "score": 10,
+      "passage": "L1  There are advantage for students to work while\nL2  studying at school. One of them was that\nL3  they can earn money. For the most part,\nL4  students working to earn money for their own\nL5  use. Earning their own money allow them\nL6  to spend on anything as if they please.\nL7  They would have to ask their parents for\nL8  money or for permission to do things by\nL9  the money. Some students may also to save\nL10  up for our college or future use.",
+      "parts": [
+        {
+          "key": "Q76",
+          "number": "76",
+          "stem": "第 1 行",
+          "score": 1
+        },
+        {
+          "key": "Q77",
+          "number": "77",
+          "stem": "第 2 行",
+          "score": 1
+        },
+        {
+          "key": "Q78",
+          "number": "78",
+          "stem": "第 3 行",
+          "score": 1
+        },
+        {
+          "key": "Q79",
+          "number": "79",
+          "stem": "第 4 行",
+          "score": 1
+        },
+        {
+          "key": "Q80",
+          "number": "80",
+          "stem": "第 5 行",
+          "score": 1
+        },
+        {
+          "key": "Q81",
+          "number": "81",
+          "stem": "第 6 行",
+          "score": 1
+        },
+        {
+          "key": "Q82",
+          "number": "82",
+          "stem": "第 7 行",
+          "score": 1
+        },
+        {
+          "key": "Q83",
+          "number": "83",
+          "stem": "第 8 行",
+          "score": 1
+        },
+        {
+          "key": "Q84",
+          "number": "84",
+          "stem": "第 9 行",
+          "score": 1
+        },
+        {
+          "key": "Q85",
+          "number": "85",
+          "stem": "第 10 行",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "第四部分 第二节",
+      "section": "第四部分 写作 第二节 书面表达",
+      "task": "书面表达",
+      "stem": "假定你是李华，正在英国牛津参加短期语言培训，计划星期天去伦敦旅游。互联网上一则广告引起了你的注意，但一些具体信息不明确（箭头所指内容）。请给该旅行社发一封电子邮件，询问有关情况。\n{{table}}\n注意：\n1．词数 100 左右，信的格式已为你写好。\n2．可根据内容要点适当增加细节，以使行文连贯。\n3．参考词汇：牛津——Oxford　费用——fee\nDear Sir/Madame,\n\nYours,\nLi Hua",
+      "table": [
+        [
+          "{{media:001}}"
+        ]
+      ],
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "请按要求写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "001": {
+      "web": "figures/001.svg",
+      "print": "figures/001.pdf"
+    }
+  },
+  "figureHashes": {
+    "figures/001.svg": "ec3e5797c4ea1418e83cef6077e1542d1793efa87a0faf8b9bfda9cca849f8ac",
+    "figures/001.pdf": "b465d1005e8d631b9a0ab05da9acebcd01dbd7e2ab810196a2985616204bef60"
+  }
+}

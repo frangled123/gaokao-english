@@ -1,0 +1,1215 @@
+{
+  "year": 2019,
+  "paper": "全国Ⅱ卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "《金考卷》10 真，第 43 套",
+  "items": 72,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Excuse me. How can I find the book called The Class of 1998?"
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, I'm afraid it was sold out."
+        },
+        {
+          "speaker": "B",
+          "text": "It's all right. Thank you."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "Where does the conversation probably take place?",
+          "choices": [
+            "In a library.",
+            "In a bookstore.",
+            "In a classroom."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How did your dancing lesson go today?"
+        },
+        {
+          "speaker": "B",
+          "text": "Exciting, but it was hard work. I really need a rest now."
+        },
+        {
+          "speaker": "A",
+          "text": "Yeah, I can see that. Go and get relaxed."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "How does the woman feel now?",
+          "choices": [
+            "Relaxed.",
+            "Excited.",
+            "Tired."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How much is that in total?"
+        },
+        {
+          "speaker": "B",
+          "text": "100 dollars. But if you have a membership card, I can give you a 20% discount."
+        },
+        {
+          "speaker": "A",
+          "text": "Great. This is my membership card."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "How much will the man pay?",
+          "choices": [
+            "＄20.",
+            "＄80.",
+            "＄100."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Jane, I'm going out for a while."
+        },
+        {
+          "speaker": "B",
+          "text": "But you have an appointment with Mr. Douglas at 3 o'clock."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, please make it another day."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What does the man tell Jane to do?",
+          "choices": [
+            "Postpone his appointment.",
+            "Meet Mr. Douglas.",
+            "Return at 3 o'clock."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "David said he would quit his job at our school."
+        },
+        {
+          "speaker": "A",
+          "text": "Really? Why would he do that?"
+        },
+        {
+          "speaker": "B",
+          "text": "His friend started a firm in London. She wanted David to help her."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "Why would David quit his job?",
+          "choices": [
+            "To go back to school.",
+            "To start his own firm.",
+            "To work for his friend."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I'm going out for shopping. Do you need anything?"
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, yeah. I can't find my umbrella. Can you buy one?"
+        },
+        {
+          "speaker": "B",
+          "text": "Shouldn't it be in the cupboard?"
+        },
+        {
+          "speaker": "A",
+          "text": "I just checked. It wasn't there."
+        },
+        {
+          "speaker": "B",
+          "text": "Impossible. That was where I usually put it. Did you check the balcony?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, of course. Couldn't find it. Well, just get a new one then."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "What does the man want the woman to do?",
+          "choices": [
+            "Check the cupboard.",
+            "Clean the balcony.",
+            "Buy an umbrella."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What is the probable relationship between the speakers?",
+          "choices": [
+            "Husband and wife.",
+            "Employer and employee.",
+            "Shop assistant and customer."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–10",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hi, Lucy. How was your weekend?"
+        },
+        {
+          "speaker": "B",
+          "text": "Great. You know, we went mountain climbing in the forest park. The air was so different from the city, cool and fresh."
+        },
+        {
+          "speaker": "A",
+          "text": "Sounds great!"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah. There wasn't a cloud in the sky. And we could see for miles from the top. What about you? What did you do?"
+        },
+        {
+          "speaker": "A",
+          "text": "Busy packing."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, yes, of course. I forgot you and Jenny are moving into a new house. It's on Wednesday, isn't it?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yeah, two days after. I didn't realize there are so many things to do."
+        },
+        {
+          "speaker": "B",
+          "text": "Can I help out with anything?"
+        },
+        {
+          "speaker": "A",
+          "text": "Um, it'll be nice if you could take care of Henry for a couple of days."
+        },
+        {
+          "speaker": "B",
+          "text": "Henry?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, my dog."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, sure. No problem. You just focus on the move."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "Where did the woman go at the weekend?",
+          "choices": [
+            "The city centre.",
+            "The forest park.",
+            "The man's home."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "How did the man spend his weekend?",
+          "choices": [
+            "Packing for a move.",
+            "Going out with Jenny.",
+            "Looking for a new house."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What will the woman do for the man?",
+          "choices": [
+            "Take Henry to hospital.",
+            "Stay with his kid.",
+            "Look after his pet."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "11–13",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hello, can I speak to Mr. Stone, please?"
+        },
+        {
+          "speaker": "B",
+          "text": "Hello, but I'm afraid Mr. Stone is in a meeting until lunchtime. Can I take a message?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, yes. I'd like to make an appointment to see him. It's Harrison White here."
+        },
+        {
+          "speaker": "B",
+          "text": "Just a second, Mr. White. I'll look in the diary. So, when is convenient for you?"
+        },
+        {
+          "speaker": "A",
+          "text": "Sometime today, if possible. I hear he'll be away tomorrow."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, that's right. He'll be on a business trip for a week."
+        },
+        {
+          "speaker": "A",
+          "text": "I need to talk about my new program with him before he leaves. It's urgent. So, would this afternoon be OK?"
+        },
+        {
+          "speaker": "B",
+          "text": "Let me see. OK. Mr. Stone is free this afternoon after 3 o'clock."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, 3 o'clock is a bit difficult, but I could make it after 3:30."
+        },
+        {
+          "speaker": "B",
+          "text": "So, shall we say a quarter to four this afternoon in Mr. Stone's office?"
+        },
+        {
+          "speaker": "A",
+          "text": "That's great. Thanks."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What is Mr. Stone doing now?",
+          "choices": [
+            "Eating lunch.",
+            "Having a meeting.",
+            "Writing a diary."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "Why does the man want to see Mr. Stone?",
+          "choices": [
+            "To discuss a program.",
+            "To make a travel plan.",
+            "To ask for sick leave."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "When will the man meet Mr. Stone this afternoon?",
+          "choices": [
+            "At 3:00.",
+            "At 3:30.",
+            "At 3:45."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "14–16",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hello?"
+        },
+        {
+          "speaker": "A",
+          "text": "Hi, Cindy. This is Jake Lee at Fix-it Corporation. How are you today?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, hi, Jake. I'm fine. How are you?"
+        },
+        {
+          "speaker": "A",
+          "text": "Good. The reason I'm calling is that we'd like to offer you the position you were interviewed for last Thursday."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, that's great. I was really impressed with Fix-it."
+        },
+        {
+          "speaker": "A",
+          "text": "I'm glad to hear it. And we're prepared to offer you a starting salary of $55,000."
+        },
+        {
+          "speaker": "B",
+          "text": "I see. And vacation time?"
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, you get one day per month in your first year. That is you'll have twelve days in your first year. And then increase if you stay longer with the company."
+        },
+        {
+          "speaker": "B",
+          "text": "What would be my job title?"
+        },
+        {
+          "speaker": "A",
+          "text": "You'd be a junior specialist, and you'd be working under Monica Stansfield, the department manager."
+        },
+        {
+          "speaker": "B",
+          "text": "OK. Is the salary negotiable at all?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, this is typical for new staff."
+        },
+        {
+          "speaker": "B",
+          "text": "I see."
+        },
+        {
+          "speaker": "A",
+          "text": "Why don't you think about it? I'll need to hear back from you by Wednesday. Will that work?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure. No problem. I'll let you know Tuesday afternoon."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What are the speakers talking about?",
+          "choices": [
+            "A company.",
+            "An interview.",
+            "A job offer."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "Who is Monica Stansfield?",
+          "choices": [
+            "A junior specialist.",
+            "A department manager.",
+            "A sales assistant."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "When will the man hear from the woman?",
+          "choices": [
+            "On Tuesday.",
+            "On Wednesday.",
+            "On Thursday."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "17–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Hello, everybody. Today I'd like to share with you something about John Audubon. John was born on April 26th, 1785. He spent much of his childhood in France, where he spent many hours each day outdoors painting pictures. At the age of 18, he moved to the United States. Well, actually, John began his life in the US as a businessman. However, instead of taking care of his business, John was often off exploring nature. At first, John spent his time hunting for fun. Then he found that the animals around were very beautiful, and he particularly enjoyed observing the birds he saw. He began studying them, trying to learn the differences between the birds and noticing their different behaviors. Therefore, he painted the birds he observed a lot. In 1819, John realized that he didn't have enough money to pay his bills. He was very upset that he couldn't earn enough money to support his family, so he spent time improving his painting skills and began to sell his paintings. He discovered that he could earn some money while doing something he really enjoyed. We're lucky now to have so many paintings of American birds by John Audubon."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "What did John enjoy doing in his childhood?",
+          "choices": [
+            "Touring France.",
+            "Playing outdoors.",
+            "Painting pictures."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "What did John do after he moved to the US?",
+          "choices": [
+            "He did business.",
+            "He studied biology.",
+            "He worked on a farm."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "Why did John go hunting?",
+          "choices": [
+            "For food.",
+            "For pleasure.",
+            "For money."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "What is the subject of John's works?",
+          "choices": [
+            "American birds.",
+            "Natural scenery.",
+            "Family life."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21–23",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+      "score": 6,
+      "passage": "My Favourite Books\n\nJo Usmar is a writer for Cosmopolitan and co-author of the This Book Will series (系列) of lifestyle books. Here she picks her top reads.\n\nMatilda\n\nRoald Dahl\n\nI once wrote a paper on the influence of fairy tales on Roald Dahl's writing and it gave me a new appreciation for his strange and delightful worlds. Matilda's battles with her cruel parents and the bossy headmistress, Miss Trunchbull, are equally funny and frightening, but they're also aspirational.\n\nAfter Dark\n\nHaruki Murakami\n\nIt’s about two sisters — Eri, a model who either won’t or can’t stop sleeping, and Mari, a young student. In trying to connect to her sister, Mari starts changing her life and discovers a world of diverse “night people” who are hiding secrets.\n\nGone Girl\n\nGillian Flynn\n\nThere was a bit of me that didn't want to love this when everyone else on the planet did, but the horror story is brilliant. There's tension and anxiety from the beginning as Nick and Amy battle for your trust. It's a real whodunit and the frustration when you realise what's going on is horribly enjoyable.\n\nThe Stand\n\nStephen King\n\nThis is an excellent fantasy novel from one of the best storytellers around. After a serious flu outbreak wipes out 99.4% of the world's population, a battle unfolds between good and evil among those left. Randall Flagg is one of the scariest characters ever.",
+      "parts": [
+        {
+          "key": "Q21",
+          "number": "21",
+          "stem": "Who does \"I\" refer to in the text?",
+          "score": 2,
+          "choices": [
+            "Stephen King.",
+            "Gillian Flynn.",
+            "Jo Usmar.",
+            "Roald Dahl."
+          ]
+        },
+        {
+          "key": "Q22",
+          "number": "22",
+          "stem": "Which of the following tells about Mari and Eri?",
+          "score": 2,
+          "choices": [
+            "Cosmopolitan.",
+            "Matilda.",
+            "After Dark.",
+            "The Stand."
+          ]
+        },
+        {
+          "key": "Q23",
+          "number": "23",
+          "stem": "What kind of book is Gone Girl?",
+          "score": 2,
+          "choices": [
+            "A folk tale.",
+            "A biography.",
+            "A love story.",
+            "A horror story."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "no": "24–27",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+      "score": 8,
+      "passage": "“You can use me as a last resort (选择), and if nobody else volunteers, then I will do it.” This was an actual reply from a parent after I put out a request for volunteers for my kids’ lacrosse (长曲棍球) club.\n\nI guess that there's probably some demanding work schedule, or social anxiety around stepping up to help for an unknown sport. She may just need a little persuading. So I try again and tug at the heartstrings. I mention the single parent with four kids running the show and I talk about the dad coaching a team that his kids aren’t even on … At this point the unwilling parent speaks up, “Alright. Yes, I’ll do it.”\n\nI’m secretly relieved because I know there’s real power in sharing volunteer responsibilities among many. The unwilling parent organizes the meal schedule, sends out emails, and collects money for end-of-season gifts. Somewhere along the way, the same parent ends up becoming an invaluable member of the team. The coach is able to focus on the kids while the other parents are relieved to be off the hook for another season. Handing out sliced oranges to bloodthirsty kids can be as exciting as watching your own kid score a goal.\n\nStill, most of us volunteers breathe a sigh of relief when the season comes to a close. That relief is coupled with a deep understanding of why the same people keep coming back for more: Connecting to the community (社区) as you freely give your time, money, skills, or services provides a real joy. Volunteering just feels so good.\n\nIn that sense, I’m pretty sure volunteering is more of a selfish act than I’d freely like to admit. However, if others benefit in the process, and I get some reward too, does it really matter where my motivation lies?",
+      "parts": [
+        {
+          "key": "Q24",
+          "number": "24",
+          "stem": "What can we infer about the parent from her reply in paragraph 1?",
+          "score": 2,
+          "choices": [
+            "She knows little about the club.",
+            "She isn't good at sports.",
+            "She just doesn't want to volunteer.",
+            "She's unable to meet her schedule."
+          ]
+        },
+        {
+          "key": "Q25",
+          "number": "25",
+          "stem": "What does the underlined phrase “tug at the heartstrings” in paragraph 2 mean?",
+          "score": 2,
+          "choices": [
+            "Encourage teamwork.",
+            "Appeal to feelings.",
+            "Promote good deeds.",
+            "Provide advice."
+          ]
+        },
+        {
+          "key": "Q26",
+          "number": "26",
+          "stem": "What can we learn about the parent from paragraph 3?",
+          "score": 2,
+          "choices": [
+            "She gets interested in lacrosse.",
+            "She is proud of her kids.",
+            "She’ll work for another season.",
+            "She becomes a good helper."
+          ]
+        },
+        {
+          "key": "Q27",
+          "number": "27",
+          "stem": "Why does the author like doing volunteer work?",
+          "score": 2,
+          "choices": [
+            "It gives her a sense of duty.",
+            "It makes her very happy.",
+            "It enables her to work hard.",
+            "It brings her material rewards."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "no": "28–31",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+      "score": 8,
+      "passage": "Marian Bechtel sits at West Palm Beach’s Bar Louie counter by herself, quietly reading her e-book as she waits for her salad. What is she reading? None of your business! Lunch is Bechtel’s “me” time. And like more Americans, she’s not alone.\n\nA new report found 46 percent of meals are eaten alone in America. More than half (53 percent) have breakfast alone and nearly half (46 percent) have lunch by themselves. Only at dinnertime are we eating together anymore,74 percent, according to statistics from the report.\n\n“I prefer to go out and be out. Alone, but together, you know?” Bechtel said, looking up from her book. Bechtel, who works in downtown West Palm Beach, has lunch with coworkers sometimes, but like many of us, too often works through lunch at her desk. A lunchtime escape allows her to keep a boss from tapping her on the shoulder. She returns to work feeling energized. “Today, I just wanted some time to myself,” she said.\n\nJust two seats over, Andrew Mazoleny, a local videographer, is finishing his lunch at the bar. He likes that he can sit and check his phone in peace or chat up the barkeeper with whom he's on a first-name basis if he wants to have a little interaction (交流). “I reflect on how my day's gone and think about the rest of the week,” he said. “It's a chance for self-reflection. You return to work recharged and with a plan.”\n\nThat freedom to choose is one reason more people like to eat alone. There was a time when people may have felt awkward about asking for a table for one, but those days are over. Now, we have our smartphones to keep us company at the table. “It doesn't feel as alone as it may have before all the advances in technology,” said Laurie Demerit, whose company provided the statistics for the report.",
+      "parts": [
+        {
+          "key": "Q28",
+          "number": "28",
+          "stem": "What are the statistics in paragraph 2 about?",
+          "score": 2,
+          "choices": [
+            "Food variety.",
+            "Eating habits.",
+            "Table manners.",
+            "Restaurant service."
+          ]
+        },
+        {
+          "key": "Q29",
+          "number": "29",
+          "stem": "Why does Bechtel prefer to go out for lunch?",
+          "score": 2,
+          "choices": [
+            "To meet with her coworkers.",
+            "To catch up with her work.",
+            "To have some time on her own.",
+            "To collect data for her report."
+          ]
+        },
+        {
+          "key": "Q30",
+          "number": "30",
+          "stem": "What do we know about Mazoleny?",
+          "score": 2,
+          "choices": [
+            "He makes videos for the bar.",
+            "He’s fond of the food at the bar.",
+            "He interviews customers at the bar.",
+            "He’s familiar with the barkeeper."
+          ]
+        },
+        {
+          "key": "Q31",
+          "number": "31",
+          "stem": "What is the text mainly about?",
+          "score": 2,
+          "choices": [
+            "The trend of having meals alone.",
+            "The importance of self-reflection.",
+            "The stress from working overtime.",
+            "The advantage of wireless technology."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "no": "32–35",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+      "score": 8,
+      "passage": "Bacteria are an annoying problem for astronauts. The microorganisms (微生物) from our bodies grow uncontrollably on surfaces of the International Space Station, so astronauts spend hours cleaning them up each week. How is NASA overcoming this very tiny big problem? It’s turning to a bunch of high school kids. But not just any kids. It is depending on NASA HUNCH high school classrooms, like the one science teachers Gene Gordon and Donna Himmelberg lead at Fairport High School in Fairport, New York.\n\nHUNCH is designed to connect high school classrooms with NASA engineers. For the past two years, Gordon’s students have been studying ways to kill bacteria in zero gravity, and they think they’re close to a solution (解决方案). “We don’t give the students any breaks. They have to do it just like NASA engineers,” says Florence Gold, a project manager.\n\n“There are no tests,” Gordon says. “There is no graded homework. There almost are no grades, other than ‘Are you working towards your goal?’ Basically, it’s ‘I’ve got to produce this product and then, at the end of the year, present it to NASA.’ Engineers come and really do an in-person review, and… it’s not a very nice thing at times. It’s a hard business review of your product.”\n\nGordon says the HUNCH program has an impact (影响) on college admissions and practical life skills. “These kids are so absorbed in their studies that I just sit back. I don’t teach.” And that annoying bacteria? Gordon says his students are emailing daily with NASA engineers about the problem, readying a workable solution to test in space.",
+      "parts": [
+        {
+          "key": "Q32",
+          "number": "32",
+          "stem": "What do we know about the bacteria in the International Space Station?",
+          "score": 2,
+          "choices": [
+            "They are hard to get rid of.",
+            "They lead to air pollution.",
+            "They appear in different forms.",
+            "They damage the instruments."
+          ]
+        },
+        {
+          "key": "Q33",
+          "number": "33",
+          "stem": "What is the purpose of the HUNCH program?",
+          "score": 2,
+          "choices": [
+            "To strengthen teacher-student relationships.",
+            "To sharpen students’ communication skills.",
+            "To allow students to experience zero gravity.",
+            "To link space technology with school education."
+          ]
+        },
+        {
+          "key": "Q34",
+          "number": "34",
+          "stem": "What do the NASA engineers do for the students in the program?",
+          "score": 2,
+          "choices": [
+            "Check their product.",
+            "Guide project designs.",
+            "Adjust work schedules.",
+            "Grade their homework."
+          ]
+        },
+        {
+          "key": "Q35",
+          "number": "35",
+          "stem": "What is the best title for the text?",
+          "score": 2,
+          "choices": [
+            "NASA: The Home of Astronauts",
+            "Space: The Final Homework Frontier",
+            "Nature: An Outdoor Classroom",
+            "HUNCH: A College Admission Reform"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "no": "36–40",
+      "section": "阅读第二节",
+      "task": "七选五",
+      "stem": "阅读下面短文，从短文后的选项中选出可以填入空白处的最佳选项。选项中有两项为多余选项。\nA. This can affect your work.\nB. So how should you motivate yourself?\nC. However, this should not discourage you.\nD. So why should we try to set specific goals?\nE. They can change according to circumstances.\nF. Motivation is what you need most to do a good job.\nG. Without motivation, you can neither set a goal nor reach it.",
+      "score": 10,
+      "passage": "Imagine a child standing on a diving board four feet high and asking himself the question: “Should I jump?” This is what motivation or the lack of it can do. Motivation and goal setting are the two sides of the same coin. [[Q36]] Like the child on the diving board, you will stay undecided.\n\n[[Q37]] More than that, how should you stay motivated to achieve the goal? First, you need to evaluate yourself, your values, your strengths, your weaknesses, your achievements, your desires, etc. Only then should you set your goals.\n\nYou also need to judge the quality and depth of your motivation. This is quite important, because it is directly related to your commitment. There are times when your heart is not in your work. [[Q38]] So, slow down and think what you really want to do at that moment. Clarity (清晰) of thoughts can help you move forward.\n\nAnother way of setting realistic goals is to analyze your short and long term objectives, keeping in mind your beliefs, values and strengths. Remember that goals are flexible. [[Q39]] They also need to be measurable. You must keep these points in mind while setting your goals.\n\nYour personal circumstances are equally important. For example, you may want to be a pilot but can’t become one because your eyesight is not good enough. [[Q40]] You should reassess your goals, and motivate yourself to set a fresh goal.\n\nYou will surely need to overcome some difficulties, some planned, but most unplanned. You cannot overcome them without ample motivation. Make sure that you plan for these difficulties at the time of setting your goals.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "no": "41–60",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从每题所给的 A、B、C、D 四个选项中选出可以填入空白处的最佳选项。",
+      "score": 30.0,
+      "passage": "It’s about 250 miles from the hills of west-central Iowa to Ehlers’ home in Minnesota. During the long trip home, following a weekend of hunting, Ehlers [[Q41]] about the small dog he had seen [[Q42]] alongside the road. He had [[Q43]] to coax (哄) the dog to him but, frightened, it had [[Q44]].\n\nBack home, Ehlers was troubled by that [[Q45]] dog. So, four days later, he called his friend Greg, and the two drove [[Q46]]. After a long and careful [[Q47]], Greg saw, across a field, the dog moving [[Q48]] away. Ehlers eventually succeeded in coaxing the animal to him. Nervousness and fear were replaced with [[Q49]]. It just started licking (舔) Ehlers’ face.\n\nA local farmer told them the dog sounded like one [[Q50]] as lost in the local paper. The ad had a [[Q51]] number for a town in southern Michigan. Ehlers [[Q52]] the number of Jeff and Lisa to tell them he had [[Q53]] their dog.\n\nJeff had [[Q54]] in Iowa before Thanksgiving with his dog, Rosie, but the gun shots had scared the dog off. Jeff searched [[Q55]] for Rosie in the next four days.\n\nEhlers returned to Minnesota, and then drove 100 miles to Minneapolis to put Rosie on a flight to Michigan. “It’s good to know there’s still someone out there who [[Q56]] enough to go to that kind of [[Q57]],” says Lisa of Ehlers’ rescue [[Q58]].\n\n“I figured whoever lost the dog was probably just as [[Q59]] to it as I am to my dogs,” says Ehlers. “If it had been my dog, I’d hope that somebody would be [[Q60]] to go that extra mile.”",
+      "parts": [
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "read",
+            "forgot",
+            "thought",
+            "heard"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "fighting",
+            "trembling",
+            "eating",
+            "sleeping"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "tried",
+            "agreed",
+            "promised",
+            "regretted"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "calmed down",
+            "stood up",
+            "rolled over",
+            "run off"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "injured",
+            "stolen",
+            "lost",
+            "rescued"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "home",
+            "past",
+            "back",
+            "on"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "preparation",
+            "explanation",
+            "test",
+            "search"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "cautiously",
+            "casually",
+            "skillfully",
+            "angrily"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "surprise",
+            "joy",
+            "hesitation",
+            "anxiety"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "predicted",
+            "advertised",
+            "believed",
+            "recorded"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "house",
+            "phone",
+            "street",
+            "car"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "called",
+            "copied",
+            "counted",
+            "remembered"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "fed",
+            "adopted",
+            "found",
+            "cured"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "hunted",
+            "skied",
+            "lived",
+            "worked"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "on purpose",
+            "on time",
+            "in turn",
+            "in vain"
+          ]
+        },
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "cares",
+            "sees",
+            "suffers",
+            "learns"
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "place",
+            "trouble",
+            "waste",
+            "extreme"
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "service",
+            "plan",
+            "effort",
+            "team"
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "equal",
+            "allergic",
+            "grateful",
+            "close"
+          ]
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "suitable",
+            "proud",
+            "wise",
+            "willing"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "no": "61–70",
+      "section": "语法填空",
+      "task": "语法填空",
+      "stem": "阅读下面短文，在空白处填入 1 个适当的单词或括号内单词的正确形式。",
+      "score": 15.0,
+      "passage": "A 90-year-old has been awarded “Woman Of The Year” for [[Q61]] Britain's oldest full-time employee — still working 40 hours a week. Now Irene Astbury works from 9am to 5pm daily at the pet shop in Macclesfield, [[Q62]] she opened with her late husband Les. Her years of hard work have [[Q63]] been acknowledged after a customer nominated (提名) her to be Cheshire's Woman Of The Year.\n\nPicking up her “Lifetime Achievement” award, proud Irene [[Q64]] she had no plans [[Q65]] from her 36-year-old business. Irene said, “I don't see any reason to give up work. I love coming here and seeing my family and all the friends I [[Q66]] over the years. I work not because I have to, [[Q67]] because I want to.”\n\nGranddaughter Gayle Parks,31 — who works alongside her in the family business — said it remained unknown as to who nominated Irene for the award. She said, “We don't have any idea who put grandma forward. When we got a call [[Q68]] she was short-listed, we thought it was [[Q69]] joke. But then we got an official letter and we were blown away. We are so proud of her. It's [[Q70]].”",
+      "parts": [
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "be",
+          "score": 1.5
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "final",
+          "score": 1.5
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "declare",
+          "score": 1.5
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "retire",
+          "score": 1.5
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "make",
+          "score": 1.5
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "say",
+          "score": 1.5
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "wonder",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "no": "第四部分第一节",
+      "section": "短文改错",
+      "task": "综合运用",
+      "stem": "假定英语课上老师要求同桌之间交换修改作文，请你修改你同桌写的以下作文。文中共有10处语言错误，每句中最多有两处。每处错误仅涉及一个单词的增加、删除或修改。\n增加：在缺词处加一个漏字符号（^），并在其下面写出该加的词。\n删除：把多余的词用斜线（＼）划掉。\n修改：在错的词下划一横线，并在该词下面写出修改后的词。\n注意：\n1. 每处错误及其修改均仅限一词。\n2. 只允许修改10处，多者（从第11处起）不计分。",
+      "score": 10,
+      "passage": "Since I was a kid, I’ve considered different job I would like to do. First, I wanted to be a fireman, whose uniform looked so coolly. Then, when I was in the five grade, I wanted to be a teacher because I liked my English teacher too much. When I studied chemistry high school, I reconsidered my goal or decided to be a doctor. They were two reasons for the decision. One was that I was amazing at the fact that a sick person could feel much more better after seeing a doctor. And the other is that I wanted to help people in need.",
+      "parts": [
+        {
+          "key": "Edit",
+          "number": "1",
+          "stem": "在原文中完成十处订正。",
+          "score": 10
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "no": "第四部分第二节",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "假定你是校排球队队长李华。请写封邮件告知你的队友 Chris 球队近期将参加比赛，内容包括：\n1. 比赛信息；\n2. 赛前准备；\n3. 表达期待。\n\n注意\n1. 词数 100 左右；\n2. 可以适当增加细节，以使行文连贯。",
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

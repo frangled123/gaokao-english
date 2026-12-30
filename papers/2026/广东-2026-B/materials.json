@@ -1,0 +1,178 @@
+{
+  "year": 2026,
+  "paper": "广东 2026 B",
+  "category": "分场",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "按场次与适用地区对照，见分场及卷型另核表",
+  "items": 10,
+  "listeningStatus": "可读 2 组听力原文，朗读材料见题面",
+  "listeningGroups": 2,
+  "groups": [
+    {
+      "order": 1,
+      "no": "Part A",
+      "section": "英语听说 · 模仿朗读",
+      "task": "口语",
+      "stem": "Watch the video clip and read after the speaker in the video.",
+      "score": 20,
+      "passage": "The universe is not as supernatural or mysterious as it seems. In about three hundred B.C., a philosopher was fascinated by eclipses. He studied the heavens carefully. He realized the eclipse was actually the shadow of the Earth passing over the Moon. He was able to work out what was really going on above his head and draw diagrams that showed the true relationship of the Sun, the Earth and the Moon. It turns out that the universe is a machine governed by principles or laws, laws that can be understood by the human mind.",
+      "parts": [
+        {
+          "key": "A1",
+          "number": "A1",
+          "stem": "模仿朗读所给短文。",
+          "score": 20
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "Part B",
+      "section": "英语听说 · 角色扮演",
+      "task": "听力",
+      "stem": "Listen to the conversation. Ask the speaker three questions in English, then answer five questions in English.\n角色：你是 Tom。\n任务：（1） 与外国朋友 Mary 谈论演奏二胡的话题；（2） 根据谈话内容回答另一朋友的提问。\n参考词汇：the erhu 二胡",
+      "score": 16,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hi, Mary! I watched your erhu performance at the school concert last night. It was wonderful."
+        },
+        {
+          "speaker": "B",
+          "text": "Thanks. I'm glad you like it."
+        },
+        {
+          "speaker": "A",
+          "text": "I never knew that a foreigner could play the erhu so well. I was impressed."
+        },
+        {
+          "speaker": "B",
+          "text": "It's very kind of you to say so."
+        },
+        {
+          "speaker": "A",
+          "text": "Your music sounded a bit different."
+        },
+        {
+          "speaker": "B",
+          "text": "Indeed, I added some modern elements to my erhu music."
+        },
+        {
+          "speaker": "A",
+          "text": "I see. That's what makes your erhu performance so special."
+        },
+        {
+          "speaker": "B",
+          "text": "I guess so. I'm often invited to perform in universities. This year, about 5,000 students watched my erhu performances. Maybe they love the erhu as much as I do now."
+        },
+        {
+          "speaker": "B",
+          "text": "It's the unique sound of the erhu. I first heard the sound in the movie and fell in love with it. Later, I got to know that it came from the erhu, a musical instrument from China. Then I decided to learn to play the erhu. The learning process was not easy. The first challenge was to find a professional teacher, since there were not many in my country."
+        },
+        {
+          "speaker": "B",
+          "text": "I learned by myself since I couldn't find an erhu teacher. I watched videos and followed the erhu artists in those videos. I practiced very hard. Then I began to give erhu performances in my home country. My early performances were important because they helped me build up confidence. Two years ago, I got a chance to perform at the music festival in China. That trip was unforgettable."
+        },
+        {
+          "speaker": "B",
+          "text": "Because it gave me an opportunity to communicate face to face with the Chinese erhu master. He taught me some important skills in erhu playing and shared his understanding of the erhu music. I learned a lot from him. After I returned to my home country, I invited the erhu master over to perform at my concert. The concert was a great success."
+        },
+        {
+          "speaker": "N",
+          "text": "What did Mary add to her erhu music?"
+        },
+        {
+          "speaker": "N",
+          "text": "How many students watch Mary's erhu performances this year?"
+        },
+        {
+          "speaker": "N",
+          "text": "What was the first challenge in Mary's learning process?"
+        },
+        {
+          "speaker": "N",
+          "text": "Why were Mary's early performances important?"
+        },
+        {
+          "speaker": "N",
+          "text": "What did Mary do after she returned to her home country?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "BQ1",
+          "number": "BQ1",
+          "stem": "提问　什么让你爱上了二胡？",
+          "score": 2
+        },
+        {
+          "key": "BQ2",
+          "number": "BQ2",
+          "stem": "提问　你是怎么应对这个挑战的？",
+          "score": 2
+        },
+        {
+          "key": "BQ3",
+          "number": "BQ3",
+          "stem": "提问　为什么那次中国之行很难忘？",
+          "score": 2
+        },
+        {
+          "key": "BA1",
+          "number": "BA1",
+          "stem": "听第一个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA2",
+          "number": "BA2",
+          "stem": "听第二个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA3",
+          "number": "BA3",
+          "stem": "听第三个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA4",
+          "number": "BA4",
+          "stem": "听第四个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA5",
+          "number": "BA5",
+          "stem": "听第五个口播问题，用英语作答。",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "Part C",
+      "section": "英语听说 · 故事复述",
+      "task": "听力",
+      "stem": "Listen to the monologue twice, then retell the story in your own words.\n梗概：Mary 雨天驾车上班，遇路人拦车，她伸出援手，结果助己助人。\n关键词：late（晚了） waving（招手） hesitated（犹豫） warning（警告） decision（决定）",
+      "score": 24,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "A Right Decision. One morning, Mary got up late. Thinking that she might be late for work, she hurried into her car. It was raining so hard that she had to drive very slowly. As Mary was driving, she noticed a man waving hard at her by the roadside. It seemed that the man needed some help. She knew she should do something, but she would definitely be late for work if she stopped to lend a hand. Mary hesitated, but when she drove closer to the man and saw his anxious face in the heavy rain, she stopped her car. She lowered the car window and asked what she could do to help. The man said, “Don't go any further. Rocks are falling onto the road ahead. A wide rock just hit my car.” At that moment, a big rock crashed onto the ground a few steps away. Mary realized that the man was actually warning her of danger. She thanked him and joined him to warn off other coming cars. Together, they managed to stop several cars before the rescue team arrived. Looking back, Mary was happy that her decision to help the man turned out to have helped herself and many others."
+        }
+      ],
+      "parts": [
+        {
+          "key": "C1",
+          "number": "C1",
+          "stem": "用自己的话以英语口头复述故事。",
+          "score": 24
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

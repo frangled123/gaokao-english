@@ -1,0 +1,134 @@
+{
+  "year": 2025,
+  "paper": "北京 2025 届第 1 次英语听说 第 5、6 场（2024-12-14，考后整理）",
+  "category": "北京听说附卷",
+  "status": "部分题组",
+  "missing": "听后选择 1–14、未核实考场录音",
+  "evidence": "按场次核对的考后书面材料。没有可确认的考场原声，未采用教学录音转写。",
+  "items": 9,
+  "listeningStatus": "可读 1 组听力原文，朗读材料见题面，以本页已列材料为准",
+  "listeningGroups": 1,
+  "groups": [
+    {
+      "order": 10,
+      "no": "15–18及转述",
+      "section": "第二大题 · 听后记录并转述",
+      "task": "听力",
+      "stem": "先听短文两遍，根据所听内容和提示将表中缺少的关键信息补全，每空只填一个词。再听一遍，用英语转述短文内容。\n{{table}}",
+      "table": [
+        [
+          {
+            "text": "How to Ask Good Questions",
+            "colspan": 2
+          }
+        ],
+        [
+          {
+            "text": "Be (a) ______ to ask",
+            "rowspan": 2
+          },
+          "View good questions as a tool for communication."
+        ],
+        [
+          "Ask questions through (b) ______ or..."
+        ],
+        [
+          {
+            "text": "Make preparations",
+            "rowspan": 2
+          },
+          "Consider what you hope to (c) ______ before raising a question."
+        ],
+        [
+          "Do some research in advance."
+        ],
+        [
+          {
+            "text": "Ask your questions in a (d) ______ way",
+            "rowspan": 2
+          },
+          "Avoid questions that may make people confused or uncomfortable."
+        ],
+        [
+          "Ask the right person."
+        ]
+      ],
+      "score": 15.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Hello, everyone! I'm Sam Smith. Asking questions is essential to communication. But many people don't always ask the right kind of questions. Here are some tips for you: First, be willing to ask. You should view good questions as a tool for communication. Good questions can help you better understand the world. If you feel embarrassed to ask questions in front of others, ask questions through email or wait for a time when you can do it privately. Second, make preparations. Consider what you hope to gain before raising a question. This will help you decide what information you want to get. Then, do some research in advance to know about the topic as much as possible. Third, ask your questions in a wise way. It's important to raise appropriate questions. Avoid questions that may make people confused or uncomfortable. Also, remember to ask the right person who has a direct connection to the subject you're asking about."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "(a) Be … to ask",
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "(b) Ask questions through …",
+          "score": 1.5
+        },
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "(c) Consider what you hope to … before raising a question",
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "(d) Ask your questions in a … way",
+          "score": 1.5
+        },
+        {
+          "key": "RT",
+          "number": "5",
+          "stem": "从下面的提示开始口头转述。\nSam Smith gives some tips on how to ask good questions. According to Sam, ...",
+          "score": 9
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "短文朗读及回答1–3",
+      "section": "第三大题 · 短文朗读和回答问题",
+      "task": "口语",
+      "stem": "准备时阅读短文和三个问题。先朗读短文，再根据短文内容依次用英语口头回答问题。",
+      "score": 14,
+      "passage": "Have you heard of pocket parks? They're small urban parks designed to serve a community. Their small size makes them fit easily into tight or irregularly shaped urban spaces.\n\nThe first pocket park in the world appeared in New York City in 1967. During the process of designing, the comfort of its visitors was the top priority. Light, moveable chairs and tables were put in the park, which gave people options in choosing where and how to sit and relax.\n\nPocket parks provide several benefits for the local population. They help improve people's fitness and health by providing a place to relax outside. Pocket parks also make a community more sociable, since people can engage with their neighbours more frequently there. Moreover, pocket parks throughout a city may help reduce noise and even air pollution.",
+      "parts": [
+        {
+          "key": "RD",
+          "number": "1",
+          "stem": "朗读短文。",
+          "score": 8
+        },
+        {
+          "key": "OR1",
+          "number": "OR1",
+          "stem": "What are pocket parks?",
+          "score": 2
+        },
+        {
+          "key": "OR2",
+          "number": "OR2",
+          "stem": "What was the top priority in designing the first pocket park?",
+          "score": 2
+        },
+        {
+          "key": "OR3",
+          "number": "OR3",
+          "stem": "Please list two benefits of pocket parks.",
+          "score": 2
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

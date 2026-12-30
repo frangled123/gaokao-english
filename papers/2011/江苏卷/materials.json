@@ -1,0 +1,1312 @@
+{
+  "year": 2011,
+  "paper": "江苏卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "考试院 Word 内原图，英语试题及参考答案",
+  "items": 81,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Jack, how do you like the play?"
+        },
+        {
+          "speaker": "A",
+          "text": "It's a simple story with a happy ending, but luckily they had a very strong actor and he managed to carry the whole play."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What does the man like about the play?",
+          "choices": [
+            "The story.",
+            "The ending.",
+            "The actor."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Have we missed it? The man said it's only 5 blocks away, opposite the bank."
+        },
+        {
+          "speaker": "B",
+          "text": "Wait a minute. The Chinese restaurant, the national bank... There it is, the Radisson Hotel."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "Which place are the speakers trying to find?",
+          "choices": [
+            "A hotel.",
+            "A bank.",
+            "A restaurant."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Let's meet at twenty to five."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, could we make it twenty past five?"
+        },
+        {
+          "speaker": "A",
+          "text": "That's a bit late for me. I could manage ten past."
+        },
+        {
+          "speaker": "B",
+          "text": "OK. See you then."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "At what time will the two speakers meet?",
+          "choices": [
+            "5:20.",
+            "5:10.",
+            "4:40."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What time are we leaving for the outing?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'll phone you tomorrow—I should have everything sorted out by then."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What will the man do?",
+          "choices": [
+            "Change the plan.",
+            "Wait for a phone call.",
+            "Sort things out."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Thanks for all you've done for me. Hey, listen, would you like to go to see a film sometime?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yeah, that'd be great. I'd love it."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What does the woman want to do?",
+          "choices": [
+            "See a film with the man.",
+            "Offer the man some help.",
+            "Listen to some great music."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 2,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hey, where is everybody?"
+        },
+        {
+          "speaker": "A",
+          "text": "They took Ben to the park. Where have you been?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sorry I'm late. I picked up the cake and it took me longer than I expected. When will the party start?"
+        },
+        {
+          "speaker": "A",
+          "text": "Ben invited 8 children from school and they'll arrive at about two in the afternoon."
+        },
+        {
+          "speaker": "B",
+          "text": "Okay then, I'll put the candles on the cake and leave it in the kitchen, and then I'll come and help set the table."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Where is Ben?",
+          "choices": [
+            "In the kitchen.",
+            "At school.",
+            "In the park."
+          ],
+          "score": 1
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What will the children do in the afternoon?",
+          "choices": [
+            "Help set the table.",
+            "Have a party.",
+            "Do their homework."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 2,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "So Macy, how was your holiday?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, we loved it. Tom liked Germany best, but France was my favorite."
+        },
+        {
+          "speaker": "A",
+          "text": "So did Rachel finally go with you?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, she wasn't able to. She was called away for a business trip to China."
+        },
+        {
+          "speaker": "A",
+          "text": "That's a pity. So where exactly did you go and visit?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, we traveled all over, Italy, Spain and Holland. We even bathed in a Swiss lake."
+        },
+        {
+          "speaker": "A",
+          "text": "You did? Really?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What are the two speakers talking about?",
+          "choices": [
+            "A family holiday.",
+            "A business trip.",
+            "A travel plan."
+          ],
+          "score": 1
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "Where did Rachel go?",
+          "choices": [
+            "Spain.",
+            "Italy.",
+            "China."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–12",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Bob, I'm sure you know about second-hand smoke."
+        },
+        {
+          "speaker": "A",
+          "text": "Of course, I do."
+        },
+        {
+          "speaker": "B",
+          "text": "But have you heard about third-hand smoke?"
+        },
+        {
+          "speaker": "A",
+          "text": "Third-hand smoke? I'm afraid not. What is it then?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, it's here in today's paper. “Parents may think they are protecting children from second-hand smoke when they smoke outside their home or only when the children are not there. But now researchers are warning about what they call'third-hand smoke.' When you smoke, dangerous matter from cigarettes gets into your hair and clothing. As babies are the weakest, when you come to a baby, you pass it to the baby and increase the chances of disease in the baby.”"
+        },
+        {
+          "speaker": "A",
+          "text": "Is that so? In that case I have to say that I should never get close to a baby."
+        },
+        {
+          "speaker": "B",
+          "text": "That's right. Actually all smoking parents should do the same. Or, better give it up completely."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "How did the woman get to know about third-hand smoke?",
+          "choices": [
+            "From young smokers.",
+            "From a newspaper article.",
+            "From some smoking parents."
+          ],
+          "score": 1
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "Why does the man say that he should keep away from babies?",
+          "choices": [
+            "He has just become a father.",
+            "He wears dirty clothes.",
+            "He is a smoker."
+          ],
+          "score": 1
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What does the woman suggest smoking parents should do?",
+          "choices": [
+            "Stop smoking altogether.",
+            "Smoke only outside their houses.",
+            "Reduce dangerous matter in cigarettes."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13–16",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hello, welcome to our program Today's City. I'm Larry. We're going to Louisville, Kentucky, where our guest Michelle Ray comes from. She is proud of her “middle-sized city with a small-town feel and big-city dreams.” Now Michelle, tell us about your city."
+        },
+        {
+          "speaker": "B",
+          "text": "Thank you Larry. Here's my city. Louisville is my city. The first place I take a visitor from out of town is to the Highlands for shopping and nightlife. When I have delicious Asian food, I always go to the Zen Garden, which provides wonderful, all vegetable dishes."
+        },
+        {
+          "speaker": "A",
+          "text": "Wow, that's interesting. Many people go for healthy food now."
+        },
+        {
+          "speaker": "B",
+          "text": "You can say that again! If I want to go camping and fishing, I go to the Red River area. For complete quiet, I can hide away in my house with a good book from one of our public libraries."
+        },
+        {
+          "speaker": "A",
+          "text": "That all sounds very exciting! I'm sure some of our listeners will include Louisville in their travel plan for their next holiday. Thank you, Michelle."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "Where does Michelle Ray come from?",
+          "choices": [
+            "A middle-sized city.",
+            "A small town.",
+            "A big city."
+          ],
+          "score": 1
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "Which place would Michelle Ray take her visitors to for shopping?",
+          "choices": [
+            "The Zen Garden.",
+            "The Highlands.",
+            "The Red River area."
+          ],
+          "score": 1
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What does Michelle Ray do for complete quiet?",
+          "choices": [
+            "Go camping.",
+            "Study in a library.",
+            "Read at home."
+          ],
+          "score": 1
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What are the speakers talking about in general?",
+          "choices": [
+            "Late-night shopping.",
+            "Asian food.",
+            "Louisville."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "17–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "We are glad to have Dr. Garfield to talk to us today about dreams. Let me start by asking the first question: Does everyone dream?"
+        },
+        {
+          "speaker": "B",
+          "text": "It appears that everyone does. Mostly when people say that they never dream, what they really mean is that they don't remember their dreams or they don't think their dreams are important. The reason behind is that they might have been made fun of as a child when they first reported their dreams or it was so frightening that they just turned off dreaming completely. The other day, someone named Davis came to me and said that he used to be a great dreamer but suddenly he stopped having dreams. I asked him what had happened. It turned out that his brother died of a heart attack and he never expected that such a terrible thing would happen to a young person. Generally, when there was some frightening event, and to dream about it was too terrible, people prefer not to dream about it. Actually, the worst thing you can do is stop dreaming, because it means that the bad experience was too painful to even appear in dreams. As long as you're dreaming about it and even if the dreams are frightening, your mind is working on it. My personal opinion about what dreams do is that they help us deal with our problems. We see certain patterns take place in dreams when a person is hurt deep inside, when a person is seriously ill, or when a person has been really sad. If people turn off their dreams totally, it means they don't allow themselves to even think about it."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "Why do some people say they never have dreams according to Dr. Garfield?",
+          "choices": [
+            "They forget about their dreams.",
+            "They don't want to tell the truth.",
+            "They have no bad experiences."
+          ],
+          "score": 1
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "Why did Davis stop having dreams?",
+          "choices": [
+            "He got a serious heart attack.",
+            "He was too sad about his brother's death.",
+            "He was frightened by a terrible dream."
+          ],
+          "score": 1
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "What is Dr. Garfield's opinion about dreaming?",
+          "choices": [
+            "It is very useful.",
+            "It makes things worse.",
+            "It prevents the mind from working."
+          ],
+          "score": 1
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "Why do some people turn off their dreams completely?",
+          "choices": [
+            "To sleep better.",
+            "To recover from illnesses.",
+            "To stay away from their problems."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— I hear you ________ in a pub. What’s it like?\n— Well, it’s very hard work and I’m always tired, but I don’t mind.",
+      "score": 1,
+      "choices": [
+        "are working",
+        "will work",
+        "were working",
+        "will be working"
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The fact that so many people still smoke in public places ________ that we may need a nationwide campaign to raise awareness of the risks of smoking.",
+      "score": 1,
+      "choices": [
+        "suggest",
+        "suggests",
+        "suggested",
+        "suggesting"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Tommy is planning to buy a car.\n— I know. By next month, he ________ enough for a used one.",
+      "score": 1,
+      "choices": [
+        "saves",
+        "saved",
+        "will save",
+        "will have saved"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Between the two parts of the concert is an interval, ________ the audience can buy ice-cream.",
+      "score": 1,
+      "choices": [
+        "when",
+        "where",
+        "that",
+        "which"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "In that school, English is compulsory for all students, but French and Russian are ________.",
+      "score": 1,
+      "choices": [
+        "special",
+        "regional",
+        "optional",
+        "original"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "It was never clear ________ the man hadn’t reported the accident sooner.",
+      "score": 1,
+      "choices": [
+        "that",
+        "how",
+        "when",
+        "why"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Teachers have to constantly update their knowledge in order to maintain their professional ________.",
+      "score": 1,
+      "choices": [
+        "consequence",
+        "independence",
+        "competence",
+        "intelligence"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Are you still mad at her?\n— Not really, but I can’t ________ that her remarks hurt me.",
+      "score": 1,
+      "choices": [
+        "deny",
+        "refuse",
+        "reject",
+        "decline"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Linda didn’t invite us to the party.\n— ________? I don’t care.",
+      "score": 1,
+      "choices": [
+        "For what",
+        "So what",
+        "What’s on",
+        "What’s up"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— You look upset. What’s the matter?\n— I had my proposal ________ again.",
+      "score": 1,
+      "choices": [
+        "turned over",
+        "turned on",
+        "turned off",
+        "turned down"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Recently a survey ________ prices of the same goods in two different supermarkets has caused heated debate among citizens.",
+      "score": 1,
+      "choices": [
+        "compared",
+        "comparing",
+        "compares",
+        "being compared"
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "We’d better discuss everything ________ before we work out the plan.",
+      "score": 1,
+      "choices": [
+        "in detail",
+        "in general",
+        "on purpose",
+        "on time"
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "It sounds like something is wrong with the car’s engine. ________, we’d better take it to the garage immediately.",
+      "score": 1,
+      "choices": [
+        "Otherwise",
+        "If not",
+        "But for that",
+        "If so"
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— I left my handbag on the train, but luckily someone gave it to a railway official.\n— How unbelievable to get it back! I mean, someone ________ it.",
+      "score": 1,
+      "choices": [
+        "will have stolen",
+        "might have stolen",
+        "should have stolen",
+        "must have stolen"
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— You could always put the decision off a little bit longer.\n— ________ If I leave it much longer I might miss my chance.",
+      "score": 1,
+      "choices": [
+        "That’s reasonable advice.",
+        "Isn’t it a good idea?",
+        "Do you think so?",
+        "I can’t agree more."
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 20,
+      "passage": "A boy was walking home from school when he saw a large, tempting (诱人的) apple on one of the branches of an apple tree hanging out over a tall fence. The boy wasn’t much of a fruit-eater, [[Q36]] a bar of chocolate if given the choice, [[Q37]], as they say, the forbidden fruit can be tempting. Seeing the apple, the boy wanted it. The more he looked at it, the [[Q38]] he felt and the more he wanted that apple.\nHe stood on tiptoe (脚尖), [[Q39]] as high as he could, but even at his tallest [[Q40]] he was unable to touch it. He began to [[Q41]] up and down, as high as he could, at the [[Q42]] of each jump stretching his arms to get the apple. Still it remained out of [[Q43]].\nNot giving up, he thought, if only he had something to [[Q44]] on. His school bag wouldn’t give enough height and he didn’t want to [[Q45]] the things inside, like his lunch box, pencil case, and Gameboy. Looking [[Q46]], he hoped he might find an old box, a rock, or, [[Q47]] luck, even a ladder, but it was a tidy neighbourhood and there was nothing he could use.\nHe had tried everything he could think to do. [[Q48]] seeing any other choices, he gave up and started to walk [[Q49]]. At first he felt angry and disappointed thinking about how hungry he had become from his [[Q50]], and how he really wanted that apple. The more he [[Q51]] like this, the more unhappy he became.\n[[Q52]], the boy of our story was a pretty smart guy, even if he couldn’t always get what he wanted. He started to say to himself, “This isn’t [[Q53]]. I don’t have the apple and I’m feeling miserable as well. There’s [[Q54]] more I can do to get the apple—that is unchangeable—but we are supposed to be able to [[Q55]] our feelings. If that’s the case, what can I do to feel better?”",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "preferring",
+            "offering",
+            "receiving",
+            "allowing"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "so",
+            "then",
+            "but",
+            "or"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "sadder",
+            "angrier",
+            "hungrier",
+            "tastier"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "expanding",
+            "stretching",
+            "swinging",
+            "pulling"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "strength",
+            "length",
+            "range",
+            "height"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "jump",
+            "look",
+            "walk",
+            "glance"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "tip",
+            "stage",
+            "top",
+            "level"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "hope",
+            "hand",
+            "sight",
+            "reach"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "put",
+            "stand",
+            "get",
+            "hold"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "break",
+            "shake",
+            "take",
+            "strike"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "up",
+            "forward",
+            "down",
+            "around"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "for",
+            "with",
+            "on",
+            "of"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "After",
+            "Through",
+            "Without",
+            "Upon"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "back",
+            "away",
+            "up",
+            "down"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "wishes",
+            "beliefs",
+            "efforts",
+            "goals"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "thought",
+            "imagined",
+            "tried",
+            "claimed"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "Therefore",
+            "However",
+            "Moreover",
+            "Otherwise"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "skilful",
+            "cheerful",
+            "harmful",
+            "helpful"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "something",
+            "anything",
+            "everything",
+            "nothing"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "change",
+            "express",
+            "forget",
+            "describe"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "56–59",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "We know the famous ones—the Thomas Edisons and the Alexander Graham Bells—but what about the less famous inventors? What about the people who invented the traffic light and the windshield wiper (雨刮器)? Shouldn’t we know who they are?\nJoan McLean thinks so. In fact, McLean, a professor of physics at Mountain University in Range, feels so strongly about this matter that she’s developed a course on the topic. In addition to learning “who” invented “what”, however, McLean also likes her students to learn the answers to the “why” and “how” questions. According to McLean, “When students learn the answers to these questions, they are better prepared to recognize opportunities for inventing and more motivated to give inventing a try.”\nHer students agree. One young man with a patent for an unbreakable umbrella is walking proof of McLean’s statement. “If I had not heard the story of the windshield wiper’s invention,” said Tommy Lee, a senior physics major, “I never would have dreamed of turning my bad experience during a rainstorm into something so constructive.” Lee is currently negotiating to sell his patent to an umbrella producer.\nSo, just what is the story behind the windshield wiper? Well, Mary Anderson came up with the idea in 1902 after a visit to New York City. The day was cold and stormy, but Anderson still wanted to see the sights, so she jumped aboard a streetcar. Noticing that the driver was struggling to see through the snow covering the windshield, she found herself wondering why there couldn’t be a built-in device for cleaning the window. Still wondering about this when she returned home to Birmingham, Alabama, Anderson started drafting out solutions. One of her ideas, a lever (操作杆) on the inside of a vehicle that would control an arm on the outside, became the first windshield wiper.\nToday we benefit from countless inventions and innovations. It’s hard to imagine driving without Garrett A. Morgan’s traffic light. It’s equally impossible to picture a world without Katherine J. Blodgett’s innovation that makes glass invisible. Can you picture life without clear windows and eyeglasses?",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "By mentioning “traffic light” and “windshield wiper”, the author indicates that countless inventions are ________.",
+          "score": 2,
+          "choices": [
+            "beneficial, because their inventors are famous",
+            "beneficial, though their inventors are less famous",
+            "not useful, because their inventors are less famous",
+            "not useful, though their inventors are famous"
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "Professor Joan McLean’s course aims to ________.",
+          "score": 2,
+          "choices": [
+            "add colour and variety to students’ campus life",
+            "inform students of the windshield wiper’s invention",
+            "carry out the requirements by Mountain University",
+            "prepare students to try their own inventions"
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "Tommy Lee’s invention of the unbreakable umbrella was ________.",
+          "score": 2,
+          "choices": [
+            "not eventually accepted by the umbrella producer",
+            "inspired by the story behind the windshield wiper",
+            "due to his dream of being caught in a rainstorm",
+            "not related to Professor Joan McLean’s lectures"
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "Which of the following can best serve as the title of this passage?",
+          "score": 2,
+          "choices": [
+            "How to Help Students to Sell Their Inventions to Producers?",
+            "How to Design a Built-in Device for Cleaning the Window?",
+            "Shouldn’t We Know Who Invented the Windshield Wiper?",
+            "Shouldn’t We Develop Invention Courses in Universities?"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "60–62",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项中，选出最佳选项。\n{{table}}",
+      "table": [
+        [
+          "{{media:001}}"
+        ]
+      ],
+      "score": 6,
+      "passage": "Attractions\nDo you:\n- Love the National Park, value it and hope to safeguard its future?\n- Wish to see the beautiful landscape of the Park protected?\n- Like to enjoy peaceful, informal recreation within the Park?\nAims\nThe Friends organization aims are to help protect and improve the Pembrokeshire Coast National Park for all to enjoy. We are a voluntary organization and registered charity without financial links to the National Park Authority.\nActivities\nWe encourage everyone to enjoy the National Park through regular talks and visits to interesting places in the Park with expert guides.\nWe keep an eye on planning applications, Park Authority policies and threats to the National Park such as massive leisure complexes. We work with like-minded organizations such as the Campaign for National Parks to make our voice more effective.\nWe help children to understand the National Park by sponsoring publications such as an adventure booklet and projects in local schools.\nBenefits\n- Guided visits to places of interest which may not always be available to the general public.\n- All members receive our regular News and Views.\n- Talks by experts in their fields on current issues.\n- A discount is available on Friends items for sale.\n- Satisfaction of participation in work parties, for those willing and able to be involved.\nIf interested, please complete the Application Form at www.fpnp.org.uk.",
+      "parts": [
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "Which of the following is discouraged by the Friends organization?",
+          "score": 2,
+          "choices": [
+            "To build massive complexes for public amusement.",
+            "To prevent possible damages to the National Park.",
+            "To help protect and improve the Park for all to enjoy.",
+            "To sponsor publications and projects in local schools."
+          ]
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "One of the benefits for members of Friends is to ________.",
+          "score": 2,
+          "choices": [
+            "have Friends’ goods free of charge",
+            "visit any place not open to the public",
+            "take part in work parties if they want to",
+            "give talks in their fields on current issues"
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "The purpose of this poster is to invite more people to ________.",
+          "score": 2,
+          "choices": [
+            "raise money for the Friends organization",
+            "join the Friends organization and be members of it",
+            "work as managers for Pembrokeshire National Park",
+            "enjoy the landscape of Pembrokeshire National Park"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "63–65",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项中，选出最佳选项。\n{{media:002}}",
+      "score": 6,
+      "passage": "According to the US government, wind farms off the Pacific coast could produce 900 gigawatts of electricity every year. Unfortunately, the water there is far too deep for even the tallest windmills (see picture) to touch bottom. An experiment under way off the coast of Norway, however, could help put them anywhere.\nThe project, called Hywind, is the world’s first large-scale deepwater wind turbine (涡轮发电机). Although it uses a fairly standard 152-ton, 2.3-megawatt turbine, Hywind represents totally new technology. The turbine will be fixed 213 feet above the water on a floating spar (see picture), a technology Hywind’s creator, the Norwegian company StatoilHydro, has developed recently. The steel spar, which is filled with stones and goes 328 feet below the sea surface, will be tied to the ocean floor by three cables (缆索); these will keep the spar stable and prevent the turbine from moving up and down in the waves. Hywind’s stability (稳定性) in the cold and rough sea would prove that even the deepest corners of the ocean are suitable for wind power. If all goes according to plan, the turbine will start producing electricity six miles off the coast of southwestern Norway as early as September.\nTo produce electricity on a large scale, a commercial wind farm will have to use bigger turbines than Hywind does, but it’s difficult enough to balance such a large turbine so high on a floating spar in the middle of the ocean. To make that turbine heavier, the whole spar’s centre of gravity must be moved much closer to the ocean’s surface. To do that, the company plans to design a new kind of wind turbine, one whose gearbox (变速箱) sits at sea level rather than behind the blades (see picture).\nHywind is a test run, but the benefits for perfecting floating wind-farm technology could be extremely large. Out at sea, the wind is often stronger and steadier than close to shore, where all existing offshore windmills are planted. Deep-sea farms are invisible from land, which helps overcome the windmill-as-eyesore objection. If the technology catches on, it will open up vast areas of the planet’s surface to one of the best low-carbon power sources available.",
+      "parts": [
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "The Hywind project uses totally new technology to ensure the stability of ________.",
+          "score": 2,
+          "choices": [
+            "the cables which tie the spar to the ocean floor",
+            "the spar which is floating in deep-sea water",
+            "the blades driven by strong and steady sea wind",
+            "the stones filled in the spar below the sea surface"
+          ]
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "To balance a bigger turbine high on a floating spar, a new type of turbine is to be designed with its gearbox sitting ________.",
+          "score": 2,
+          "choices": [
+            "on the sea floor",
+            "on the spar top",
+            "at sea level",
+            "behind the blades"
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "Wide applications of deepwater wind power technology can ________.",
+          "score": 2,
+          "choices": [
+            "solve the technical problems of deepwater windmills",
+            "make financial profits by producing more turbines",
+            "settle the arguments about environmental problems",
+            "explore low-carbon power resources available at sea"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "66–70",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 10,
+      "passage": "Shay and his father had walked past a park where some boys Shay knew were playing baseball. Shay asked, “Do you think they’ll let me play?” Shay’s father knew that most of the boys would not want someone like Shay on their team, but the father also understood that if his son, mentally and physically disabled, were allowed to play, it would give him a much-needed sense of belonging and some confidence.\nShay’s father approached one of the boys on the field and asked if Shay could play, not expecting much. The boy looked around and said, “We’re losing by six runs (分) and the game is in the eighth inning (局). I guess he can be on our team and we’ll try to put him in to bat in the final inning.”\nShay struggled over to the team’s bench and put on a team shirt with a broad smile and his father had a small tear in his eye and warmth in his heart. The boys saw the father’s joy at his son being accepted.\nIn the bottom of the eighth inning, Shay’s team scored a few runs but was still behind by three. In the top of the final inning, Shay put on a glove and played in the field. Even though no hits came his way, he was obviously joyful just to be in the game and on the field. In the bottom of the final inning, Shay’s team scored again. Now, Shay was scheduled to be next at bat. Would they let Shay bat and give away their chance to win the game?\nSurprisingly, Shay was given the bat. Everyone knew that a hit was almost impossible. The first pitch (投) came and Shay missed. The pitcher again took a few steps forward to throw the ball softly towards Shay. As the pitch came in, Shay swung at the ball and hit a slow ground ball right back to the pitcher.\nThe pitcher could have easily thrown the ball to the first baseman and Shay would have been out and that would have been the end of the game. Instead, the pitcher threw the ball right over the head of the first baseman, beyond the reach of all teammates. The audience and the players from both teams started screaming, “Shay, run to first!” Never in his life had Shay ever run that far but made it to first base, wide-eyed and shocked.\nEveryone shouted, “Run to second!” Catching his breath, Shay awkwardly ran towards second. By the time Shay rounded towards second base, the smallest guy on their team, who had a chance to be the hero for his team for the first time, could have thrown the ball to the second baseman, but he understood the pitcher’s intentions and he too intentionally threw the ball high and far over the third baseman’s head.\nAll were screaming, “Shay, Shay, Shay, all the way Shay.” Shay reached third base when one opposing player ran to help him and shouted, “Shay, run to third.” As Shay rounded third, all were on their feet, crying, “Shay, run home!” Shay ran to home, stepped on the home base and was cheered as the hero who won the game for his team.\nThat day, the boys from both teams helped bring a piece of true love and humanity into this world. Shay didn’t make it to another summer and died that winter, having never forgotten being the hero and making his father so happy and coming home and seeing his mother tearfully hug her little hero of the day!",
+      "parts": [
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "Not expecting much, Shay’s father still asked the boy if Shay could play, mainly because the father ________.",
+          "score": 2,
+          "choices": [
+            "noticed some of the boys on the field were hesitating",
+            "guessed his presence would affect the boys’ decision",
+            "learned some of the boys on the field knew Shay well",
+            "understood Shay did need a feeling of being accepted"
+          ]
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "In the bottom of the final inning Shay was given the bat because the boys ________.",
+          "score": 2,
+          "choices": [
+            "believed they were sure to win the game",
+            "would like to help Shay enjoy the game",
+            "found Shay was so eager to be a winner",
+            "felt forced to give Shay another chance"
+          ]
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "The smallest boy threw the ball high and far over the third baseman’s head, probably because that boy ________.",
+          "score": 2,
+          "choices": [
+            "was obviously aware of the pitcher’s purpose",
+            "looked forward to winning the game for his team",
+            "failed to throw the ball to the second baseman",
+            "saw that Shay already reached second base"
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "Which of the following has nothing to do with Shay’s becoming the hero for his team?",
+          "score": 2,
+          "choices": [
+            "The pitcher did not throw the ball to the first baseman.",
+            "The audience and the players from both teams cheered for him.",
+            "The opposing players failed to stop his running to home.",
+            "One of the opposing players ran to help him."
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "What do you think is the theme of the story?",
+          "score": 2,
+          "choices": [
+            "True human nature could be realized in the way we treat each other.",
+            "Everyone has his own strength even if mentally or physically disabled.",
+            "Everyone can develop his team spirit in sports and please his parents.",
+            "The results of the game should not be the only concern of the players."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "71–80",
+      "section": "任务型阅读",
+      "task": "阅读理解",
+      "stem": "请认真阅读下面短文，并根据所读内容在图中每个空格里填入一个最恰当的单词。每个空格只填一个单词。\n图内标记 (a) 至 (j) 与各小问一一对应。\n{{table}}",
+      "table": [
+        [
+          "{{media:003}}"
+        ]
+      ],
+      "score": 10,
+      "passage": "When Should a Leader Apologize and When Not?\nWhy Difficult?\nWhen we wrong someone we know, even not intentionally, we are generally expected to apologize so as to improve the situation. But when we’re acting as leaders, the circumstances are different. The act of apologizing is carried out not merely at the level of the individual but also at the level of the institution. It is a performance in which every expression matters and every word becomes part of the public record. Refusing to apologize can be smart, or it can be stupid. So, readiness to apologize can be seen as a sign of strong character or as a sign of weakness. A successful apology can turn hate into personal and organizational harmony — while an apology that is too little, too late, or too obviously strategic can bring on individual and institutional ruin. What, then, is to be done? How can leaders decide if and when to apologize publicly?\nWhy Now?\nThe question of whether leaders should apologize publicly has never been more urgent. During the last decade or so, the United States in particular has developed an apology culture — apologies of all kinds and for all sorts of wrongdoings are made far more frequently than before. More newspaper writers have written about the growing importance of public apologies. More articles, cartoons, advice columns, and radio and television programs have similarly dealt with the subject of private apologies.\nWhy Bother?\nWhy do we apologize? Why do we ever put ourselves in situations likely to be difficult, embarrassing, and even risky? Leaders who apologize publicly could be an easy target. They are expected to appear strong and capable. And whenever they make public statements of any kind, their individual and institutional reputations are in danger. Clearly, then, leaders should not apologize often or lightly. For a leader to express apology, there needs to be a good, strong reason. Leaders will publicly apologize if and when they think the costs of doing so are lower than the costs of not doing so.\nWhy Refuse?\nWhy is it that leaders so often refuse to apologize, even when a public apology seems to be in order? Their reasons can be individual or institutional. Because leaders are public figures, their apologies are likely to be personally uncomfortable and even professionally risky. Leaders may also be afraid that the admission of a mistake will damage or destroy the organization for which they are responsible. There can be good reasons for hanging tough in tough situations, as we shall see, but it is a high-risk strategy.",
+      "parts": [
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "图中 (a)",
+          "score": 1
+        },
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "图中 (b)",
+          "score": 1
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "图中 (c)",
+          "score": 1
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "图中 (d)",
+          "score": 1
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "图中 (e)",
+          "score": 1
+        },
+        {
+          "key": "Q76",
+          "number": "76",
+          "stem": "图中 (f)",
+          "score": 1
+        },
+        {
+          "key": "Q77",
+          "number": "77",
+          "stem": "图中 (g)",
+          "score": 1
+        },
+        {
+          "key": "Q78",
+          "number": "78",
+          "stem": "图中 (h)",
+          "score": 1
+        },
+        {
+          "key": "Q79",
+          "number": "79",
+          "stem": "图中 (i)",
+          "score": 1
+        },
+        {
+          "key": "Q80",
+          "number": "80",
+          "stem": "图中 (j)",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "81",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "下面这幅照片展现了女儿为回家的妈妈拿包的情景。请根据你对这幅照片的理解用英语写一篇短文。\n{{media:004}}\n你的短文应包含以下内容：\n1. 描述照片内容，如情景、人物、动作，等等；\n2. 结合自身实际，谈谈你的感想；\n3. 举例说明你能为家长减负做些什么。\n注意：\n1. 可参照图中文字及下面文章开头所给提示，作必要的发挥想象。\n2. 词数 150 左右。开头已经写好，不计入总词数。\n3. 作文中不得提及考生所在学校和本人姓名。\nThe burden of students has been a hot topic for years, but the load of parents has received little attention, especially from their own children.\n________",
+      "score": 25,
+      "parts": [
+        {
+          "key": "Q81",
+          "number": "81",
+          "stem": "按要求完成写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "001": {
+      "web": "figures/001.png",
+      "print": "figures/001.png"
+    },
+    "002": {
+      "web": "figures/002.png",
+      "print": "figures/002.png"
+    },
+    "003": {
+      "web": "figures/003.svg",
+      "print": "figures/003.pdf"
+    },
+    "004": {
+      "web": "figures/004.png",
+      "print": "figures/004.png"
+    }
+  },
+  "figureHashes": {
+    "figures/001.png": "b052b6d61c72013dd8d69f326febe3bba9d7d051dde3e99ef9b52d827d57f928",
+    "figures/002.png": "b725784f130d0b63e8f67ad3d22471447569c68d55820f6f3728bcb27c9f0e0e",
+    "figures/003.svg": "1275d7144ff928208b703c509955f08c5e61e303b77a8569f869a57cbe13591e",
+    "figures/003.pdf": "01f5dc71567c3eadf9a75d3f3d7ef3aff7e845ff527a37eeebbdd75d72866c6d",
+    "figures/004.png": "7ea7bf8a82c633aea53eeb1b46fae715d13a72bf60ace895ad17271d47a58de8"
+  }
+}

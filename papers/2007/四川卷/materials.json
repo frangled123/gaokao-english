@@ -1,0 +1,1522 @@
+{
+  "year": 2007,
+  "paper": "四川卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "同期媒体分题原图，1–86 题",
+  "items": 86,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "John, is Mark coming for tea tomorrow?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, I told you yesterday, Tracy."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, did you? Sorry, I must have forgotten."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "Who is coming for tea?",
+          "choices": [
+            "John.",
+            "Mark.",
+            "Tracy."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "What's the hurry? We'd like you to stay for dinner."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, thank you, but Helen and I have to meet my parents at the railway station."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What will the man do next?",
+          "choices": [
+            "Leave right away.",
+            "Stay for dinner.",
+            "Catch a train."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hi, Tom. We had to start the meeting without you."
+        },
+        {
+          "speaker": "A",
+          "text": "I know. My flight was delayed because of the heavy rain."
+        },
+        {
+          "speaker": "B",
+          "text": "But you are just in time for the discussion."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What does the man come for?",
+          "choices": [
+            "A lecture.",
+            "A meeting.",
+            "A party."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How much are these shoes?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, they are 35 dollars a pair."
+        },
+        {
+          "speaker": "A",
+          "text": "Do you have Size 9?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm afraid they are sold out."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What size does the man want?",
+          "choices": [
+            "9.",
+            "35.",
+            "39."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hi, I'm thinking of taking a trip during the Christmas holidays."
+        },
+        {
+          "speaker": "B",
+          "text": "Where would you like to go?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, maybe somewhere warm and sunny."
+        },
+        {
+          "speaker": "B",
+          "text": "How about a tour to Southeast Asia?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What are the speakers talking about?",
+          "choices": [
+            "Life in Southeast Asia.",
+            "Weather conditions.",
+            "A holiday tour."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Ladies and Gentlemen, let's welcome Jane Carter. Jane, you are so young. How can you sing so well?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, Mr. Green. I like singing very much. And I've been doing this for a while, above all I have Mr. James as my teacher."
+        },
+        {
+          "speaker": "A",
+          "text": "No wonder. I believe you'll do a wonderful job tonight. Now ladies and gentlemen, Jane Carter."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "What is the man doing?",
+          "choices": [
+            "Giving a speech.",
+            "Chairing a meeting.",
+            "Introducing a person."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "Why does the woman sing so well?",
+          "choices": [
+            "She has a great teacher.",
+            "She teaches singing.",
+            "She is young."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Happy birthday, Jimmy. Are you ready for the next present?"
+        },
+        {
+          "speaker": "A",
+          "text": "You mean there's more besides the watch?"
+        },
+        {
+          "speaker": "B",
+          "text": "Come with us. It's in the car. Now, here we are. You've been talking about this for months."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, it's a new computer. It's just what I want. I'm so happy about it. Thank you so much, Mum and Dad."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What is the second gift for Jimmy?",
+          "choices": [
+            "A car.",
+            "A watch.",
+            "A computer."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "Why does Jimmy feel happy?",
+          "choices": [
+            "He lives with his parents.",
+            "He's got what he dreamt of.",
+            "He's received lots of presents."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–12",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Excuse me, sir?"
+        },
+        {
+          "speaker": "A",
+          "text": "Can I help you?"
+        },
+        {
+          "speaker": "B",
+          "text": "My name is Jane Smith. I'm a designer, looking for a job."
+        },
+        {
+          "speaker": "A",
+          "text": "See my secretary. She'll set you up with a test."
+        },
+        {
+          "speaker": "B",
+          "text": "When?"
+        },
+        {
+          "speaker": "A",
+          "text": "Next month."
+        },
+        {
+          "speaker": "B",
+          "text": "I can't wait that long."
+        },
+        {
+          "speaker": "A",
+          "text": "Excuse me?"
+        },
+        {
+          "speaker": "B",
+          "text": "I can't wait a month. I need something sooner."
+        },
+        {
+          "speaker": "A",
+          "text": "I'm sorry."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What is the relationship between the speakers?",
+          "choices": [
+            "They are friends.",
+            "They are strangers to each other.",
+            "They are husband and wife."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "Why does the woman come to talk with the man?",
+          "choices": [
+            "To get a job.",
+            "To take a test.",
+            "To see the secretary."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What does the man mean by saying sorry?",
+          "choices": [
+            "He can't hear the woman clearly.",
+            "He doesn't need a designer.",
+            "He can't help the woman."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13–16",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hi, Lily, how's your new flat?"
+        },
+        {
+          "speaker": "B",
+          "text": "It's great. I really like it."
+        },
+        {
+          "speaker": "A",
+          "text": "How big is it?"
+        },
+        {
+          "speaker": "B",
+          "text": "It's one big room, but it has a bathroom and a small kitchen, too."
+        },
+        {
+          "speaker": "A",
+          "text": "How far is it from the office?"
+        },
+        {
+          "speaker": "B",
+          "text": "It's only about 10 minutes."
+        },
+        {
+          "speaker": "A",
+          "text": "10 minutes by bus or by car?"
+        },
+        {
+          "speaker": "B",
+          "text": "On foot. I walked to work this morning. I was 10 minutes early."
+        },
+        {
+          "speaker": "A",
+          "text": "You are lucky. I was 10 minutes late."
+        },
+        {
+          "speaker": "B",
+          "text": "What happened?"
+        },
+        {
+          "speaker": "A",
+          "text": "All the buses came late."
+        },
+        {
+          "speaker": "B",
+          "text": "What did Susan say?"
+        },
+        {
+          "speaker": "A",
+          "text": "She was late too."
+        },
+        {
+          "speaker": "B",
+          "text": "What happened to her?"
+        },
+        {
+          "speaker": "A",
+          "text": "She took the train, and it was late too."
+        },
+        {
+          "speaker": "B",
+          "text": "Well then you're really lucky after all. But what are you going to do tomorrow?"
+        },
+        {
+          "speaker": "A",
+          "text": "I'll start 15 minutes earlier."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What do we know about the woman?",
+          "choices": [
+            "She lives close to the office.",
+            "She is new to the company.",
+            "She likes the big kitchen."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "How does the man go to work?",
+          "choices": [
+            "On foot.",
+            "By bus.",
+            "By car."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "Why was Susan late for work?",
+          "choices": [
+            "She missed the bus.",
+            "Her train was late.",
+            "Her car broke down."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What will the man do the next day?",
+          "choices": [
+            "Go to work by train.",
+            "Visit Lily in her flat.",
+            "Leave home earlier."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "17–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Good afternoon, everybody and welcome to this class on English words. I hope that all of you can hear me. If not, please let me know. I am Prof. John Morris. I'll be your teacher for the next 13 weeks. As you can probably tell, this is one of the most popular and crowded classes. Indeed, every time this course is offered, this room is very full. Why is that? Well, in order to use the English language, it's very important to have at least a basic understanding of how words are formed. Just to mention one figure, and there are many. There are about one million words in English. If you are an English learner, you might wonder how you can possibly remember all of these words. Well, for one thing you don't have to. No native speaker exists who knows all of the words in the English language. Besides there are shortcuts. Shortcuts? Yes, for example, if you know how words are formed by using parts of words from other languages, such as Greek and French, you'll understand a good number of English words when you first come across them. Let me put it this way. Knowing the rules will help you to master a large number of words. This is probably the No. 1 reason why this class is so popular."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "Where can you most probably hear this talk?",
+          "choices": [
+            "In a class of the English language.",
+            "In a class of the Greek language.",
+            "In a class of the French language."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "How long does the class last?",
+          "choices": [
+            "11 weeks.",
+            "13 weeks.",
+            "15 weeks."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "What is “the short-cut” to learning words according to the speaker?",
+          "choices": [
+            "Taking more courses.",
+            "Reading basic words aloud.",
+            "Learning how words are formed."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "Why is the class popular?",
+          "choices": [
+            "It is not offered each term.",
+            "It's taught by Professor Morris.",
+            "It helps to master some useful rules."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。\n例：It is generally considered unwise to give a child ______ he or she wants.\nA. however　B. whatever　C. whichever　D. whenever\n答案是 B。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q21",
+          "number": "21",
+          "stem": "—Thank you for joining in our conversation tonight.\n—______.",
+          "score": 1,
+          "choices": [
+            "It’s my duty",
+            "It’s all right",
+            "It’s my pleasure",
+            "It’s nice to say so"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q22",
+          "number": "22",
+          "stem": "How about taking ______ short break? I want to make ______ call.",
+          "score": 1,
+          "choices": [
+            "the; a",
+            "a; the",
+            "the; the",
+            "a; a"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q23",
+          "number": "23",
+          "stem": "When you get the paper back, pay special attention to what ______.",
+          "score": 1,
+          "choices": [
+            "have marked",
+            "have been marked",
+            "had marked",
+            "had been marked"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q24",
+          "number": "24",
+          "stem": "—What does the sign over there read?\n—“No person ______ smoke or carry a lighted cigarette, cigar or pipe in this area.”",
+          "score": 1,
+          "choices": [
+            "will",
+            "may",
+            "shall",
+            "must"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q25",
+          "number": "25",
+          "stem": "Some students often listen to music ______ classes to refresh themselves.",
+          "score": 1,
+          "choices": [
+            "between",
+            "among",
+            "over",
+            "during"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q26",
+          "number": "26",
+          "stem": "Peter received a letter just now ______ his grandma would come to see him soon.",
+          "score": 1,
+          "choices": [
+            "said",
+            "says",
+            "saying",
+            "to say"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q27",
+          "number": "27",
+          "stem": "It is reported that two schools, ______ are being built in my hometown, will open next year.",
+          "score": 1,
+          "choices": [
+            "they both",
+            "which both",
+            "both of them",
+            "both of which"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q28",
+          "number": "28",
+          "stem": "Mum ______ to us, “Be quiet! Your little sister’s sleeping.”",
+          "score": 1,
+          "choices": [
+            "whispered",
+            "shouted",
+            "explained",
+            "replied"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q29",
+          "number": "29",
+          "stem": "I’d like to study law at university ______ my cousin prefers geography.",
+          "score": 1,
+          "choices": [
+            "though",
+            "as",
+            "while",
+            "for"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q30",
+          "number": "30",
+          "stem": "—Did you see a man in black pass by just now?\n—No, sir. I ______ a newspaper.",
+          "score": 1,
+          "choices": [
+            "read",
+            "was reading",
+            "would read",
+            "am reading"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q31",
+          "number": "31",
+          "stem": "Of the two coats, I’d choose the ______ one to spare some money for a book.",
+          "score": 1,
+          "choices": [
+            "cheapest",
+            "cheaper",
+            "more expensive",
+            "most expensive"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q32",
+          "number": "32",
+          "stem": "Little joy can equal ______ of a surprising ending when you read stories.",
+          "score": 1,
+          "choices": [
+            "that",
+            "those",
+            "any",
+            "some"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q33",
+          "number": "33",
+          "stem": "It was so dark in the cinema that I could hardly ______ my friend.",
+          "score": 1,
+          "choices": [
+            "turn out",
+            "bring out",
+            "call out",
+            "pick out"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q34",
+          "number": "34",
+          "stem": "—Dad! Tom’s broken a glass!\n—______. Accidents will happen.",
+          "score": 1,
+          "choices": [
+            "No way",
+            "Doesn’t matter",
+            "No trouble at all",
+            "Don’t mention it"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q35",
+          "number": "35",
+          "stem": "The flowers his friend gave him will die unless ______ every day.",
+          "score": 1,
+          "choices": [
+            "watered",
+            "watering",
+            "water",
+            "to water"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36–55",
+      "section": "第二部分 英语知识运用 第二节 完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，掌握其大意，然后从各题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 30.0,
+      "passage": "It’s fourteen years since I left the Philippines to live with my family in the USA. A month ago, while on summer vacation back in my motherland, I learned a lesson from mosquito（蚊子） bites. Right before [[Q36]] Kennedy Airport in New York, my grandma [[Q37]] me of the behavior of the native mosquitoes around the [[Q38]] like me. She said, “There’s an old saying—the [[Q39]] you stay away from the motherland, the sweeter your blood [[Q40]] to the mosquitoes.” Not [[Q41]] it, I replied, “Grandma, that’s just an old wives’ tale!”\nWell, less than a week [[Q42]] my arrival in Manila, I was already carpeted with a [[Q43]] of mosquito bites. I took many measures to keep myself from being [[Q44]], but they all proved useless.\nLate one [[Q45]] in my cousin’s home, I couldn’t bear the [[Q46]] of the bites. Hoping to find some comfort, I [[Q47]] my cousin, who was sleeping peacefully in the bed next to mine. Unhappy for being [[Q48]], she said, “There is nothing you can do. Go back to sleep.” With a few turns, she slept again. Enviously（妒嫉地） [[Q49]] her sleep, I hoped a big mosquito would [[Q50]] on her face. However, the mosquitoes would just lightly dance around her forehead and fly away quickly, never biting her. Amazed（惊奇的）, I ran to others’ [[Q51]], only to find they were all sleeping [[Q52]] as the same thing occurred again and again.\nFrom those bites, I came to [[Q53]] my grandma’s silly tale. From then on, I’ve always tried to keep a(n) [[Q54]] mind about those strange old wives’ tales [[Q55]] they do have some truth to them.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "leaving",
+            "passing",
+            "visiting",
+            "finding"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "persuaded",
+            "reminded",
+            "warned",
+            "informed"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "students",
+            "foreigners",
+            "passengers",
+            "visitors"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "earlier",
+            "longer",
+            "sooner",
+            "later"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "grows",
+            "goes",
+            "flows",
+            "remains"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "expecting",
+            "understanding",
+            "recognizing",
+            "believing"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "after",
+            "before",
+            "when",
+            "as"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "shade",
+            "pile",
+            "cloud",
+            "blanket"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "touched",
+            "bitten",
+            "defeated",
+            "discovered"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "morning",
+            "afternoon",
+            "evening",
+            "night"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "noise",
+            "hit",
+            "pain",
+            "effect"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "woke up",
+            "shouted at",
+            "looked for",
+            "dropped on"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "blamed",
+            "interrupted",
+            "moved",
+            "frightened"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "having",
+            "watching",
+            "making",
+            "helping"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "land",
+            "fly",
+            "fall",
+            "wait"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "houses",
+            "flats",
+            "rooms",
+            "homes"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "joyfully",
+            "anxiously",
+            "soundlessly",
+            "worriedly"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "tell",
+            "know",
+            "remember",
+            "accept"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "open",
+            "active",
+            "clear",
+            "honest"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "and",
+            "so",
+            "because",
+            "until"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "56–58",
+      "section": "第三部分 阅读理解 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 6,
+      "passage": "I believe that my country, Poland, is a perfect example for a place where food is particularly important. When we were little children, we began to understand how much a loaf of bread meant to our parents—to some it might sound silly but for me the custom of kissing bread before you started cutting it was simply amazing. It’s not so common nowadays to treat food that way, since you hardly ever bake your own bread. Besides, everyone would call you crazy if you tried to kiss every bread roll before you ate them! But though we no longer make our food from scratch（起点）, some customs have been kept—that’s why I feel so sorry every time I have to throw any food away—even though I no longer live with my parents and nobody would blame me for this anymore!\nMany people of our nation are still working as farmers, eating what they grow and harvest and therefore enjoying everything more. It’s widely known that you value more anything that needs your effort in the first place. In most homes in Poland, especially those of farmers, the whole family would try and have their meals together—extremely difficult now, but so rewarding（值得）! You can share other members’ troubles and successes, give your children some attention, or just sit down for a moment instead of rushing through life aimlessly. Furthermore, your body, and stomach in particular will be very grateful（感激） for such a time!\nIn Poland, a wedding, Christmas or even a birthday is celebrated with a great meal. Women in the house get together and cook, sometimes for a few days before the event, and the extremely good or unusual food will be remembered and widely talked about.\nYou cannot over-value the importance of food in the country. What’s more, almost everyone in Poland will be as interested in the topic as I am.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "When the writer was a child, he / she ______.",
+          "score": 2,
+          "choices": [
+            "found people were crazy about bread",
+            "began to realize the importance of food",
+            "thought that cutting bread was amazing",
+            "learned people hardly baked their own bread"
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "The writer feels very sorry when he/she has to throw away any food because ______.",
+          "score": 2,
+          "choices": [
+            "he/she makes food from scratch",
+            "his/her parents would blame him/her",
+            "some customs still have effect on him/her",
+            "many people are still working hard as farmers"
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "From the text, we can learn that, in Poland, ______.",
+          "score": 2,
+          "choices": [
+            "most meals can be interesting topics for a long time",
+            "the whole family often have meals together nowadays",
+            "it’s common for women to get together to cook for a few days",
+            "family members can know more about each other by having meals together"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "59–62",
+      "section": "第三部分 阅读理解 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 8,
+      "passage": "Jim suffered heart problems. In conversation he expressed little joy and it seemed that his life was drawing to a close.\nWhen his heart problems led to operation, Jim went through it successfully, and a full recovery was expected. Within days, however, his heart was not beating properly. Jim was rushed back to operation, but nothing was found to explain the cause of his illness. He died on the operating table on the day before his 48th birthday.\nDr. Bruce Smoller, a psychologist（心理学家）, had had many conversations with him, and the more he learned, the stranger he realized Jim’s case was. When Jim was a child, his father, a teacher, suffered a heart attack and stayed home to recover. One morning Jim asked his father to look over his homework, promising to come home from school at noon to pick it up. His father agreed, but when Jim returned his father had died. Jim’s father was 48.\n“I think all his life Jim believed he killed his father,” Dr. Smoller says. “He felt that if he had not asked him to look at his homework, his father would have lived. Jim had been troubled by the idea. The operation was the trial（判决） he had expected for forty years.” Smoller believes that Jim willed himself not to live to the age of 48.\nJim’s case shows the powerful role that attitude（态度） plays in physical health, and that childhood experiences produce far-reaching effect on the health of grown-ups. Although most cases are less direct than Jim’s, studies show that childhood events, besides genes, may well cause such midlife diseases as cancer, heart disease and mental illness.",
+      "parts": [
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "Jim was sent back to operation because ______.",
+          "score": 2,
+          "choices": [
+            "his heart didn’t work well",
+            "he expected a full recovery",
+            "his life was drawing to a close",
+            "the first one wasn’t well performed"
+          ]
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "What made Dr. Smoller feel strange about Jim’s case?",
+          "score": 2,
+          "choices": [
+            "Jim died at a young age.",
+            "Jim died on the operating table.",
+            "Both Jim and his father died of the same disease.",
+            "Jim’s death is closely connected with his father’s."
+          ]
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "From Smoller’s words, we can infer that ______.",
+          "score": 2,
+          "choices": [
+            "Jim’s father cared little about his study",
+            "Smoller agreed that Jim did kill his father",
+            "Jim thought he would be punished some day",
+            "Smoller believed Jim wouldn’t live to the age of 48"
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "Which of the following could have strong effect on one’s physical health according to the text?\na. One’s genes.\nb. One’s life in childhood.\nc. One’s physical education.\nd. The date of one’s birthday.\ne. The opinions one has about something.",
+          "score": 2,
+          "choices": [
+            "a, b, d",
+            "a, b, e",
+            "a, c, e",
+            "b, c, d"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "63–66",
+      "section": "第三部分 阅读理解 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 8,
+      "passage": "It’s great fun to explore（探索） new places—it feels like an adventure, even when you know you’re not the first to have been there. But make sure not to get lost or waste time going round in circles.\n• Do the map reading if you’re being driven somewhere. It’ll be easier if you keep turning the map so it follows the direction you’re traveling in. Keep looking ahead so that you can give the driver lots of warning before having to make a turn, or you’ll have to move to the back seat.\n• Get a group of friends together and go exploring. You’ll need a good map, a compass（指南针）, a raincoat, a cell phone to call for help in case you get lost, and a bit of spare cash for emergencies（应急现金）. Tell someone where you’re going before you set out and let them know what time you expect to be back. The test is in not getting lost, not in seeing how fast you can go, so always stick together, waiting for slower friends to catch up.\n• See if your school or a club organizes orienteering activities, in which you need a map and a compass to find your way. This can be done as a sport, with teams trying to find the way from A to B (and B to C, etc.) in the fastest time, or simply as a spare-time activity. Either way, it’s not only good fun, but a great way to keep fit.",
+      "parts": [
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "Sitting beside the driver, you should ______.",
+          "score": 2,
+          "choices": [
+            "direct the driver when necessary",
+            "look ahead to see where there’s a turn",
+            "move to the back seat if feeling uncomfortable",
+            "keep looking at the map to find a place to go to"
+          ]
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "Why do you need to tell someone your exploration plan before setting out?",
+          "score": 2,
+          "choices": [
+            "To get information when in danger.",
+            "To be saved in case of an accident.",
+            "To share the fun with him/her in exploration.",
+            "To tell him/her what’s going on with the group members."
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "Orienteering activities can ______.",
+          "score": 2,
+          "choices": [
+            "make people work fast",
+            "help people stay healthy",
+            "help people organize other activities",
+            "make people get prepared for sports"
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "The text mainly talks about ______?",
+          "score": 2,
+          "choices": [
+            "the fun of exploration",
+            "what to bring for exploration",
+            "the way to use the map in exploration",
+            "how to prevent getting lost in exploration"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "67–70",
+      "section": "第三部分 阅读理解 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。〔〕表示划线范围。",
+      "score": 8,
+      "passage": "Sorry to say, our brains naturally start slowing down at the cruelly young age of 30. It used to be thought that this couldn’t be helped, but new studies show that people of any age can train their brains to work faster. “Your brain is a learning machine,” says University of California scientist Dr. Michael Merzenich. Given the right tools, we can train our brains to act like they did when we were younger. All that’s required is the practice designed just for the purpose: a few exercises for the mind.\nMerzenich has developed a computer-based training method to speed up the process（过程） in which the brain deals with information (positscience.com). Since much of the data we receive comes through speech, the Brain Fitness Program works with language and hearing to better speed and accuracy（准确性）.\nOver the course of training, the program starts asking you to distinguish（辨别） sounds (between “dog” and “bog”, for example) at an increasingly faster speed. It’s a bit like a tennis instructor, says Merzenich, hitting balls at you faster and faster to keep you challenged（受到挑战）. You may start out slow, but before long you’re pretty quick.\nThe biggest finding in brain research in the last ten years is that 〔the brain at any age is highly plastic〕. If you ask your brain to learn, it will learn. And it may even speed up while in the process.\nTo keep your brain young and plastic you can do one of a million new activities that challenge and excite you: playing table tennis or bridge, doing crossword puzzles, learning a language.... “When it comes to preventing ageing, you really do ‘use it or lose it’,” says Barbara Sahakian, professor at Cambridge University.",
+      "parts": [
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "Dr. Merzenich’s training method mainly depends on ______.",
+          "score": 2,
+          "choices": [
+            "speech training",
+            "computer languages",
+            "the activities one joins in",
+            "the information being dealt with"
+          ]
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "By saying “the brain at any age is highly plastic”, the writer probably means the brain can be ______.",
+          "score": 2,
+          "choices": [
+            "used",
+            "mastered",
+            "developed",
+            "researched"
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "What can we learn from the text?",
+          "score": 2,
+          "choices": [
+            "Practice makes a quick mind.",
+            "Brain research started ten years ago.",
+            "Dr. Merzenich is a scientist in computer.",
+            "People believed nothing could stop the brain slowing down."
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "Which of the following agrees with the writer’s idea?",
+          "score": 2,
+          "choices": [
+            "The training methods work better for the old.",
+            "People should use the brain to stop it from ageing.",
+            "The training of the brain should start at an early age.",
+            "It’s necessary to take part in as many activities as possible."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "71–75",
+      "section": "第三部分 阅读理解 E",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。〔〕表示划线范围。",
+      "score": 10,
+      "passage": "I entered high school having read hundreds of books. But I was not a good reader. Merely bookish, I lacked a point of view when I read. Rather, I read in order to get a point of view. I searched books for good expressions and sayings, pieces of information, ideas, themes—anything to enrich my thought and make me feel educated. When one of my teachers suggested to his sleepy tenth-grade English class that a person could not have a “complicated（复杂的） idea” until he had read at least two thousand books, I heard the words without recognizing either its irony（嘲讽） or its very complicated truth. I merely determined to make a list of all the books I had ever read. Strict with myself, I included only once a title I might have read several times. (How, after all, could one read a book more than once?) And I included only those books over a hundred pages in length. (Could anything shorter be a book?)\nThere was yet another high school list I made. One day I came across a newspaper article about an English professor at a nearby state college. The article had a list of the “hundred most important books of Western Civilization.” “More than anything else in my life,” the professor told the reporter 〔with finality〕, “these books have made me all that I am.” That was the kind of words I couldn’t ignore（忽视）. I kept the list for the several months it took me to read all of the titles. Most books, of course, I hardly understood. While reading Plato’s The Republic, for example, I needed to keep looking at the introduction of the book to remind myself what the text was about. However, with the special patience and superstition（迷信） of a schoolboy, I looked at every word of the text. And by the time I reached the last word, pleased, I persuaded myself that I had read The Republic, and seriously crossed Plato off my list.",
+      "parts": [
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "On hearing the teacher’s suggestion of reading, the writer thought ______.",
+          "score": 2,
+          "choices": [
+            "one must read as many books as possible",
+            "a student should not have a complicated idea",
+            "it was impossible for one to read two thousand books",
+            "students ought to make a list of the books they had read"
+          ]
+        },
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "While at high school, the writer ______.",
+          "score": 2,
+          "choices": [
+            "had plans for reading",
+            "learned to educate himself",
+            "only read books over 100 pages",
+            "read only one book several times"
+          ]
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "The underlined phrase “with finality” probably means ______.",
+          "score": 2,
+          "choices": [
+            "firmly",
+            "clearly",
+            "proudly",
+            "pleasantly"
+          ]
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "The writer’s purpose in mentioning The Republic is to ______.",
+          "score": 2,
+          "choices": [
+            "explain why it was included in the list",
+            "describe why he seriously crossed it off the list",
+            "show that he read the books blindly though they were hard to understand",
+            "prove that he understood most of it because he had looked at every word"
+          ]
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "The writer provides two book lists to ______.",
+          "score": 2,
+          "choices": [
+            "show how he developed his point of view",
+            "tell his reading experience at high school",
+            "introduce the two persons’ reading methods",
+            "explain that he read many books at high school"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "76–85",
+      "section": "第四部分 写作 第一节 短文改错",
+      "task": "综合运用",
+      "stem": "此题要求改正所给短文中的错误。对标有题号的每一行作出判断：如无错误，在该行右边横线上画一个勾（√）。如有错误（每行只有一个错误），则按下列情况改正：\n此行多一个词：把多余的词用斜线（＼）划掉，在该行右边横线上写出该词，并也用斜线划掉。\n此行缺一个词：在缺词处加一个漏字符号（^），在该行右边横线上写出该加的词。\n此行错一个词：在错的词下划一横线，在该行右边横线上写出改正后的词。\n注意：原行没有错的不要改。",
+      "score": 10,
+      "passage": "L1  An Australian farmer found the kangaroo caught\nL2  in the fence around his farms. He thought the poor\nL3  animal was injured, but the kind farmer took off his\nL4  jacket and put on the animal. Then he started trying\nL5  to cut the fence to free the animal. But as soon as\nL6  the kangaroo were free, it jumped up and ran away\nL7  with the jacket. The farmer was worried because of his\nL8  wallet was in the pocket. But, to my surprise, when\nL9  he gets home, he saw the animal waiting at the door,\nL10  still wore his jacket with the wallet in the pocket.",
+      "parts": [
+        {
+          "key": "Q76",
+          "number": "76",
+          "stem": "第 1 行",
+          "score": 1
+        },
+        {
+          "key": "Q77",
+          "number": "77",
+          "stem": "第 2 行",
+          "score": 1
+        },
+        {
+          "key": "Q78",
+          "number": "78",
+          "stem": "第 3 行",
+          "score": 1
+        },
+        {
+          "key": "Q79",
+          "number": "79",
+          "stem": "第 4 行",
+          "score": 1
+        },
+        {
+          "key": "Q80",
+          "number": "80",
+          "stem": "第 5 行",
+          "score": 1
+        },
+        {
+          "key": "Q81",
+          "number": "81",
+          "stem": "第 6 行",
+          "score": 1
+        },
+        {
+          "key": "Q82",
+          "number": "82",
+          "stem": "第 7 行",
+          "score": 1
+        },
+        {
+          "key": "Q83",
+          "number": "83",
+          "stem": "第 8 行",
+          "score": 1
+        },
+        {
+          "key": "Q84",
+          "number": "84",
+          "stem": "第 9 行",
+          "score": 1
+        },
+        {
+          "key": "Q85",
+          "number": "85",
+          "stem": "第 10 行",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "第四部分 第二节",
+      "section": "第四部分 写作 第二节 书面表达",
+      "task": "书面表达",
+      "stem": "假设你是李华，你的英国笔友 Henry 最近来信，询问你高考后的暑期安排。请你根据以下要点，用英语回一封信，说明你的计划，并简述理由。\n1．休息；2．读书；3．陪伴父母；4．参加社会活动。\n注意：\n1．词数 100 左右，信的开头和结尾已为你写好（不计入总词数）；\n2．可根据内容要点适当增加细节，使行文连贯；\n3．参考词汇：高考 — college entrance examination　社会活动 — social activities\nDear Henry,\nI’m glad to receive your letter.\n______\nBest wishes!\nLi Hua",
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "请按要求写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

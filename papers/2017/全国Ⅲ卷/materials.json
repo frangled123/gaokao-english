@@ -1,0 +1,1163 @@
+{
+  "year": 2017,
+  "paper": "全国Ⅲ卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "高考英语真题数据库、斐然英语全国合编稿",
+  "items": 72,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Let's go for a nice walk into the country this afternoon."
+        },
+        {
+          "speaker": "B",
+          "text": "I certainly could enjoy the exercise, but I've agreed to go with Alice to buy some clothes."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What will the woman do this afternoon?",
+          "choices": [
+            "Do some exercise.",
+            "Go shopping.",
+            "Wash her clothes."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hello, Mr. Smith, I'm afraid Dr. Brown won't be able to see you today. He's still waiting for a flight out of New York. He said he would meet you tomorrow afternoon. Is it okay?"
+        },
+        {
+          "speaker": "A",
+          "text": "Sounds good. Thank you for calling."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "Why does the woman call the man?",
+          "choices": [
+            "To cancel a flight.",
+            "To make an apology.",
+            "To put off a meeting."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "David, have you saved enough for the car?"
+        },
+        {
+          "speaker": "A",
+          "text": "I have 20,000 dollars now and the car costs 25,000. My parents said they would like to help, but I don't want to use their money."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "How much more does David need for the car?",
+          "choices": [
+            "＄5,000.",
+            "＄20,000.",
+            "＄25,000."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Dr. Block, I need to take a few days off because my father is coming over to visit, and I need to show him around the city."
+        },
+        {
+          "speaker": "A",
+          "text": "OK, Jane, but be sure to come back to work next week."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What is Jane doing?",
+          "choices": [
+            "Planning a tour.",
+            "Calling her father.",
+            "Asking for leave."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Amy, my head is spinning. It must be a touch of the sun."
+        },
+        {
+          "speaker": "B",
+          "text": "You'd better lie back still for a while. Take it easy for the rest of the day and stay in the shade. It's too hot today."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "How does the man feel?",
+          "choices": [
+            "Tired.",
+            "Dizzy.",
+            "Thirsty."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Mom, this is going to take forever. Animal World will be on in 20 minutes. It's my favorite program. You know I can't miss it."
+        },
+        {
+          "speaker": "B",
+          "text": "I know, honey. But we have to wait in line to pay for these things we need."
+        },
+        {
+          "speaker": "A",
+          "text": "You promised we'd be home in time."
+        },
+        {
+          "speaker": "B",
+          "text": "Be a little patient, Jack. We'll get out of here soon."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "What does Jack want to do?",
+          "choices": [
+            "Watch TV.",
+            "Play outside.",
+            "Go to the zoo."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "Where does the conversation probably take place?",
+          "choices": [
+            "At home.",
+            "In a cinema.",
+            "In a supermarket."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–10",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hi Samantha, do you have a minute?"
+        },
+        {
+          "speaker": "B",
+          "text": "Hi Richard, come in please."
+        },
+        {
+          "speaker": "A",
+          "text": "I've been trying to get hold of you all afternoon."
+        },
+        {
+          "speaker": "B",
+          "text": "I was at the weekly managers' meeting. How are things?"
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, splendid. I have some news."
+        },
+        {
+          "speaker": "B",
+          "text": "Good news?"
+        },
+        {
+          "speaker": "A",
+          "text": "Wonderful news — to me, anyway. I've been offered a job for three years as an assistant to Professor Hayes from Birmingham University. I'll join him in Mexico City. What do you think about that?"
+        },
+        {
+          "speaker": "B",
+          "text": "Wonderful, Richard! Just what you've always wanted, isn't it? Does it mean that you'll leave soon?"
+        },
+        {
+          "speaker": "A",
+          "text": "Next week. But before I go, I'd like to invite you out for dinner, just to thank you for all the help you gave me during my three-month research work here. Would tomorrow evening be a good time for you? We can go to the Shanghai Restaurant in Chinatown."
+        },
+        {
+          "speaker": "B",
+          "text": "Fine with me."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What does Richard do?",
+          "choices": [
+            "He's a newsman.",
+            "He's a manager.",
+            "He's a researcher."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "Where is Richard going next week?",
+          "choices": [
+            "Birmingham.",
+            "Mexico City.",
+            "Shanghai."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What will the speakers do tomorrow?",
+          "choices": [
+            "Eat out together.",
+            "Visit a university.",
+            "See Professor Hayes."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "11–13",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What's that book you just picked up, Mary?"
+        },
+        {
+          "speaker": "B",
+          "text": "The one Professor Lee uses in his course."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, I see. You'd better have it if you want to pass that course."
+        },
+        {
+          "speaker": "B",
+          "text": "But it costs 30 dollars. I simply can't afford it."
+        },
+        {
+          "speaker": "A",
+          "text": "Did you check the used book section here? Maybe they have it."
+        },
+        {
+          "speaker": "B",
+          "text": "No, they don't. I asked."
+        },
+        {
+          "speaker": "A",
+          "text": "Why don't you get it from the library?"
+        },
+        {
+          "speaker": "B",
+          "text": "I've been trying for months and it's always out. There are over 50 students in the course and every single one wants the book."
+        },
+        {
+          "speaker": "A",
+          "text": "Listen, you know my roommate Henry, don't you? He took the same course last year and I remember he owns a copy. I can borrow it from him for you."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, that'll be great! Thank you, Jim."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What is the probable relationship between the speakers?",
+          "choices": [
+            "School friends.",
+            "Teacher and student.",
+            "Librarian and library user."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "Why does Jim suggest Mary buy the book?",
+          "choices": [
+            "It's sold at a discount price.",
+            "It's important for her study.",
+            "It's written by Professor Lee."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What will Jim do for Mary?",
+          "choices": [
+            "Share his book with her.",
+            "Lend her some money.",
+            "Ask Henry for help."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "14–16",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hello?"
+        },
+        {
+          "speaker": "A",
+          "text": "Hello, Stella. This is Peter."
+        },
+        {
+          "speaker": "B",
+          "text": "Hi, Peter. Fancy hearing your voice! How are you?"
+        },
+        {
+          "speaker": "A",
+          "text": "Couldn't be better. I'm planning a trip to Memphis with my family this summer."
+        },
+        {
+          "speaker": "B",
+          "text": "Great! I'd love to host you here. When are you coming?"
+        },
+        {
+          "speaker": "A",
+          "text": "We'll leave Boston on June 20th, stay in St Louis, Missouri for a week, and then fly to your city. We'd probably stay for five days with you and come back, for it's a two-week vacation."
+        },
+        {
+          "speaker": "B",
+          "text": "Is there anything special you'd like to do here?"
+        },
+        {
+          "speaker": "A",
+          "text": "We'd love to explore Beale Street, the official home of the blues, where we'd listen to live music. We'd also like to visit Graceland, the popular museum in memory of Elvis Presley. But above all, we want to spend some time with you and your family."
+        },
+        {
+          "speaker": "B",
+          "text": "Of course. It's been ages since we met last time. Let's have a dinner party in my garden."
+        },
+        {
+          "speaker": "A",
+          "text": "Lovely! Oh, could you find for us a hotel near where you live? It doesn't have to be big, but I can't stand noise at bedtime."
+        },
+        {
+          "speaker": "B",
+          "text": "Sure."
+        },
+        {
+          "speaker": "A",
+          "text": "Thank you. See you soon."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "Where does Stella live?",
+          "choices": [
+            "In Memphis.",
+            "In Boston.",
+            "In St Louis."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What would Peter and his family like to do on Beale Street?",
+          "choices": [
+            "Visit a museum.",
+            "Listen to music.",
+            "Have dinner."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What kind of hotel does Peter prefer?",
+          "choices": [
+            "A big one.",
+            "A quiet one.",
+            "A modern one."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "17–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Hello, everyone! My name is John. I'm the teaching assistant for this lab session. Let me explain a little about it. As you may know already, it's a required meeting once a week. I expect you to do all the experiments and keep the results in your lab notebook. I'll collect the notebooks every two weeks. You'll be graded on lab notebooks and quizzes. But the most important information I want to give you now is about safety. First of all, you must wear shoes that cover your feet in the lab. Tennis shoes are okay. Also, don't wear loose clothes, long scarves, big necklaces or loose belts. They get caught in something or fall into liquid. Another thing to do for safety is cleaning up. Be sure to put the waste in the correct containers. We can't mix liquid with paper. This is extremely important. I don't want any fires in this room. You are responsible for washing out your own lab equipment and putting it away. If you don't do this, I will take away points from your grade. Nobody's going to clean up after you. Okay, any questions?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "How many lab sessions will the students have every week?",
+          "choices": [
+            "One.",
+            "Two.",
+            "Three."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "What are the students allowed to wear in the lab?",
+          "choices": [
+            "Long scarves.",
+            "Loose clothes.",
+            "Tennis shoes."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "Why should the students avoid mixing liquid with paper?",
+          "choices": [
+            "It may cause a fire.",
+            "It may create waste.",
+            "It may produce pollution."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "What does the speaker mainly talk about?",
+          "choices": [
+            "Grades the students will receive.",
+            "Rules the students should follow.",
+            "Experiments the students will do."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21–23",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 6,
+      "passage": "San Francisco Fire Engine Tours\nSan Francisco Winery Tour\nRunning: February 1st through April 30th\nThis delicious tour goes through the city on its way to Treasure Island where we will stop at the famous Winery SF. Here you can enjoy 4 pours of some of the best wine San Francisco has to offer. (Included in ticket price)\nDeparting from the Cannery: Tour times upon request.\nDuration (时长): 2 hours\nPrice: $90\nBack to the Fifties Tour\nRunning: August 16th through August 31st\nThis tour transports you back in time to one of San Francisco’s most fantastic periods, the 1950s! Enjoy fun history as we take you through San Francisco for a free taste of ice cream.\nDeparting from the Cannery: 5:00 pm and 7:30 pm\nDuration: 2 hours\nPrice: $90\nSpooky Halloween Tour\nRunning: October 10th through October 31st\nJoin us for a ride through the historical Presidio district. Authentic fire gear（服装）is provided for your warmth as our entertainers take you to some of the most thrilling parts of San Francisco.\nDeparting from the Cannery: 6:30 pm and 8:30 pm\nDuration: 1 hour and 30 minutes\nPrice: Available upon request\nHoliday Lights Tour\nRunning: December 6th through December 23rd\nThis attractive tour takes you to some of San Francisco’s most cheerful holiday scenes. Authentic fire gear is provided for your warmth as you get into the holiday spirit.\nDeparting from the Cannery: 7:00 pm and 9:00 pm\nDuration: 1 hour and 30 minutes\nAdvance reservations required.",
+      "parts": [
+        {
+          "key": "Q21",
+          "number": "21",
+          "stem": "Which of the tours is available in March?",
+          "score": 2,
+          "choices": [
+            "San Francisco Winery Tour.",
+            "Back to the Fifties Tour.",
+            "Spooky Halloween Tour.",
+            "Holiday Lights Tour."
+          ]
+        },
+        {
+          "key": "Q22",
+          "number": "22",
+          "stem": "What can tourists do on Back to the Fifties Tour?",
+          "score": 2,
+          "choices": [
+            "Go to Treasure Island.",
+            "Enjoy the holiday scenes.",
+            "Have free ice cream.",
+            "Visit the Presidio district."
+          ]
+        },
+        {
+          "key": "Q23",
+          "number": "23",
+          "stem": "What are tourists required to do to go on Holiday Lights Tour?",
+          "score": 2,
+          "choices": [
+            "Take some drinks.",
+            "Set off early in the morning.",
+            "Wear warm clothes.",
+            "Make reservations in advance."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "no": "24–27",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Minutes after the last movie ended yesterday at the Plaza Theater, employees were busy sweeping up popcorns and gathering coke cups. It was a scene that had been repeated many times in the theater’s 75-year history. This time, however, the cleanup was a little different. As one group of workers carried out the rubbish, another group began removing seats and other theater equipment in preparation for the building’s end.\nThe film classic The Last Picture Show was the last movie shown in the old theater. Though the movie is 30 years old, most of the 250 seats were filled with teary-eyed audience wanting to say good-bye to the old building. Theater owner Ed Bradford said he chose the movie because it seemed appropriate. The movie is set in a small town where the only movie theater is preparing to close down.\nBradford said that large modern theaters in the city made it impossible for the Plaza to compete. He added that the theater’s location (位置) was also a reason. “This used to be the center of town,” he said. “Now the area is mostly office buildings and warehouses.”\nLast week some city officials suggested the city might be interested in turning the old theater into a museum and public meeting place. However, these plans were abandoned because of financial problems. Bradford sold the building and land to a local development firm, which plans to build a shopping complex on the land where the theater is located.\nThe theater audience said good-bye as Bradford locked the doors for the last time. After 75 years the Plaza Theater has shown its last movie. The theater will be missed.",
+      "parts": [
+        {
+          "key": "Q24",
+          "number": "24",
+          "stem": "In what way was yesterday’s cleanup at the Plaza special?",
+          "score": 2,
+          "choices": [
+            "It made room for new equipment.",
+            "It signaled the closedown of the theater.",
+            "It was done with the help of the audience.",
+            "It marked the 75th anniversary of the theater."
+          ]
+        },
+        {
+          "key": "Q25",
+          "number": "25",
+          "stem": "Why was The Last Picture Show put on?",
+          "score": 2,
+          "choices": [
+            "It was an all-time classic.",
+            "It was about the history of the town.",
+            "The audience requested it.",
+            "The theater owner found it suitable."
+          ]
+        },
+        {
+          "key": "Q26",
+          "number": "26",
+          "stem": "What will probably happen to the building?",
+          "score": 2,
+          "choices": [
+            "It will be repaired.",
+            "It will be turned into a museum.",
+            "It will be knocked down.",
+            "It will be sold to the city government."
+          ]
+        },
+        {
+          "key": "Q27",
+          "number": "27",
+          "stem": "What can we infer about the audience?",
+          "score": 2,
+          "choices": [
+            "They are disappointed with Bradford.",
+            "They are sad to part with the old theater.",
+            "They are supportive of the city officials.",
+            "They are eager to have a shopping center."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "no": "28–31",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "After years of heated debate, gray wolves were reintroduced to Yellowstone National Park. Fourteen wolves were caught in Canada and transported to the park. By last year, the Yellowstone wolf population had grown to more than 170 wolves.\nGray wolves once were seen here and there in the Yellowstone area and much of the continental United States, but they were gradually displaced by human development. By the 1920s, wolves had practically disappeared from the Yellowstone area. They went farther north into the deep forests of Canada, where there were fewer humans around.\nThe disappearance of the wolves had many unexpected results. Deer and elk populations — major food sources (来源) for the wolf — grew rapidly. These animals consumed large amounts of vegetation (植被), which reduced plant diversity in the park. In the absence of wolves, coyote populations also grew quickly. The coyotes killed a large percentage of the park’s red foxes, and completely drove away the park’s beavers.\nAs early as 1966, biologists asked the government to consider reintroducing wolves to Yellowstone Park. They hoped that wolves would be able to control the elk and coyote problems. Many farmers opposed the plan because they feared that wolves would kill their farm animals or pets.\nThe government spent nearly 30 years coming up with a plan to reintroduce the wolves. The U.S. Fish and Wildlife Service carefully monitors and manages the wolf packs in Yellowstone. Today, the debate continues over how well the gray wolf is fitting in at Yellowstone. Elk, deer, and coyote populations are down, while beavers and red foxes have made a comeback. The Yellowstone wolf project has been a valuable experiment to help biologists decide whether to reintroduce wolves to other parts of the country as well.",
+      "parts": [
+        {
+          "key": "Q28",
+          "number": "28",
+          "stem": "What is the text mainly about?",
+          "score": 2,
+          "choices": [
+            "Wildlife research in the United States.",
+            "Plant diversity in the Yellowstone area.",
+            "The conflict between farmers and gray wolves.",
+            "The reintroduction of wolves to Yellowstone Park."
+          ]
+        },
+        {
+          "key": "Q29",
+          "number": "29",
+          "stem": "What does the underlined word “displaced” in paragraph 2 mean?",
+          "score": 2,
+          "choices": [
+            "Tested.",
+            "Separated.",
+            "Forced out.",
+            "Tracked down."
+          ]
+        },
+        {
+          "key": "Q30",
+          "number": "30",
+          "stem": "What did the disappearance of gray wolves bring about？",
+          "score": 2,
+          "choices": [
+            "Damage to local ecology.",
+            "A decline in the park’s income.",
+            "Preservation of vegetation.",
+            "An increase in the variety of animals."
+          ]
+        },
+        {
+          "key": "Q31",
+          "number": "31",
+          "stem": "What is the author’s attitude towards the Yellowstone wolf project？",
+          "score": 2,
+          "choices": [
+            "Doubtful.",
+            "Positive.",
+            "Disapproving.",
+            "Uncaring."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "no": "32–35",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "The Intelligent Transport team at Newcastle University have turned an electric car into a mobile laboratory named “Drive LAB” in order to understand the challenges faced by older drivers and to discover where the key stress points are.\nResearch shows that giving up driving is one of the key reasons for a fall in health and well-being among older people, leading to them becoming more isolated (隔绝) and inactive.\nLed by Professor Phil Blythe, the Newcastle team are developing in-vehicle technologies for older drivers which they hope could help them to continue driving into later life.\nThese include custom-made navigation (导航) tools, night vision systems and intelligent speed adaptations. Phil Blythe explains: “For many older people, particularly those living alone or in the country, driving is important for preserving their independence, giving them the freedom to get out and about without having to rely on others.”\n“But we all have to accept that as we get older our reactions slow down and this often results in people avoiding any potentially challenging driving conditions and losing confidence in their driving skills. The result is that people stop driving before they really need to.”\nDr Amy Guo, the leading researcher on the older driver study, explains, “The Drive LAB is helping us to understand what the key points and difficulties are for older drivers and how we might use technology to address these problems.\n“For example, most of us would expect older drivers always go slower than everyone else but surprisingly, we found that in 30mph zones they struggled to keep at a constant speed and so were more likely to break the speed limit and be at risk of getting fined. We’re looking at the benefits of systems which control their speed as a way of preventing that.\n“We hope that our work will help with technological solutions (解决方案) to ensure that older drivers stay safer behind the wheel.”",
+      "parts": [
+        {
+          "key": "Q32",
+          "number": "32",
+          "stem": "What is the purpose of the Drive LAB?",
+          "score": 2,
+          "choices": [
+            "To explore new means of transport.",
+            "To design new types of cars.",
+            "To find out older driver’s problems.",
+            "To teach people traffic rules."
+          ]
+        },
+        {
+          "key": "Q33",
+          "number": "33",
+          "stem": "Why is driving important for older people according to Phil Blythe?",
+          "score": 2,
+          "choices": [
+            "It keeps them independent.",
+            "It helps them save time.",
+            "It builds up their strength.",
+            "It cures their mental illnesses."
+          ]
+        },
+        {
+          "key": "Q34",
+          "number": "34",
+          "stem": "What do researchers hope to do for older drivers?",
+          "score": 2,
+          "choices": [
+            "Improve their driving skills.",
+            "Develop driver-assist technologies.",
+            "Provide tips on repairing their cars.",
+            "Organize regular physical checkups."
+          ]
+        },
+        {
+          "key": "Q35",
+          "number": "35",
+          "stem": "What is the best title for the text?",
+          "score": 2,
+          "choices": [
+            "A new Model Electric Car",
+            "A Solution to Traffic Problem",
+            "Driving Service for elders",
+            "Keeping Older Drivers on the Road"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "no": "36–40",
+      "section": "七选五",
+      "task": "七选五",
+      "stem": "根据短文内容，从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。\nA. Get a sleep specialist.\nB. Find the right motivation.\nC. A better plan for sleep can help.\nD. And consider setting a second alarm.\nE. If the steps you take are working, keep it up.\nF. Stick to your set bedtime and wake-up time, no matter the day.\nG. Reconsider the 15 minutes you spend in line at the café to get coffee.",
+      "score": 10,
+      "passage": "Lots of people find it hard to get up in the morning and put the blame on the alarm clock. In fact, the key to easy morning wake-up lies in resetting your body clock. [[Q36]] Here’s how to make one.\n• [[Q37]] In order to make a change, you need to decide why it’s important. Do you want to get up in time to have breakfast with your family, get in some exercise, or just be better prepared for your day? Once you are clear about your reason, tell your family or roommates about the change you want to make.\n• Rethink mornings. Now that you know why you want to wake up, consider re-arranging your morning activities. If you want time to have breakfast with your family, save some time the night before by setting out clothes, shoes, and bags. [[Q38]] That’s a quarter-hour more you could be sleeping if you bought a coffee maker with a timer.\n• Keep your sleep/wake schedule on weekends. If you’re tired out by Friday night, sleeping in on Saturday could sound wonderful. But compensating on the weekends actually feeds into your sleepiness the following week, a recent study found. [[Q39]]\n• Keep a record and evaluate it weekly. Keep track of your efforts and write down how you feel. After you’ve tried a new method for a week, take a look at your record. [[Q40]] If not, take another look at other methods you could try.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "no": "41–60",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 30.0,
+      "passage": "A Toronto man is offering a free round-the-world air ticket to the right woman. But [[Q41]] apply. You must be named Elizabeth Gallagher and have a Canadian [[Q42]].\nJordan Axani, 28, said he and his then girlfriend, Elizabeth Gallagher, booked heavily discounted round-the-world air tickets in May, but their [[Q43]] ended and he did not want her ticket to [[Q44]]. The ticket had a strict no-transfer（不可转让） [[Q45]], but since passport information was not required when [[Q46]], any Canadian Elizabeth Gallagher can [[Q47]] it.\n“I just want to see the ticket go to good use and for someone to [[Q48]] a lot of joy,” said Axani. He posted his [[Q49]] on a social networking website, and received thousands of e-mails, including thirty from actual Elizabeth Gallaghers with the [[Q50]] passports. “More [[Q51]], there are hundreds of Canadians who are interested in [[Q52]] their name to Elizabeth Gallagher,” Axani said. “It was absolutely out of [[Q53]], thousands of e-mails, people around the world [[Q54]] their stories of travel.”\nAxani wrote in his post that he is not [[Q55]] anything in return and that the woman who uses the [[Q56]] ticket can choose to either travel with him or [[Q57]] the ticket and travel on her own.\nThe [[Q58]] is scheduled to start on December 21 in New York City and continue on to Milan, Prague, Paris, Bangkok and New Delhi before [[Q59]] in Toronto on January 8. He said the [[Q60]] woman will be announced on the website and the trip will be shared online.",
+      "parts": [
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "benefits",
+            "deposits",
+            "restrictions",
+            "examinations"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "origin",
+            "passport",
+            "accent",
+            "friend"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "holiday",
+            "marriage",
+            "dream",
+            "relationship"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "go to waste",
+            "come to mind",
+            "go on sale",
+            "come into effect"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "policy",
+            "order",
+            "payment",
+            "schedule"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "applying",
+            "booking",
+            "checking",
+            "bargaining"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "use",
+            "borrow",
+            "choose",
+            "buy"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "sacrifice",
+            "express",
+            "experience",
+            "provide"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "answer",
+            "advice",
+            "offer",
+            "comment"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "same",
+            "right",
+            "new",
+            "real"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "interesting",
+            "annoying",
+            "satisfying",
+            "convincing"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "writing",
+            "giving",
+            "lending",
+            "changing"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "touch",
+            "question",
+            "date",
+            "control"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "admiring",
+            "advertising",
+            "sharing",
+            "doubting"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "leaving",
+            "looking for",
+            "losing",
+            "dealing with"
+          ]
+        },
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "single",
+            "strange",
+            "regular",
+            "extra"
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "return",
+            "take",
+            "reserve",
+            "hide"
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "interview",
+            "program",
+            "trip",
+            "meeting"
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "ending",
+            "calling",
+            "repeating",
+            "staying"
+          ]
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "honored",
+            "lovely",
+            "intelligent",
+            "lucky"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "no": "61–70",
+      "section": "语法填空",
+      "task": "语法填空",
+      "stem": "阅读下面短文，在空白处填入 1 个适当的单词或括号内单词的正确形式。",
+      "score": 15.0,
+      "passage": "She looks like any other schoolgirl, fresh-faced and full of life. Sarah Thomas is looking forward to the challenge of her new A-level course. But unlike her school friends, 16-year-old Sarah is not spending half-term [[Q61]]. Instead, she is earning £6,500 a day as [[Q62]] model in New York.\nSarah [[Q63]] that she could be Britain’s new supermodel, earning a million dollars in the next year. Her father Peter, 44, wants her to give up school to model full-time. But Sarah, [[Q64]] has taken part in shows along with top models, wants [[Q65]] that she has brains as well as beauty. She is determined to carry on with her [[Q66]].\nShe has turned down several [[Q67]] to star at shows in order to concentrate on her studies. After school she plans to take a year off to model full-time before going to university to get a degree [[Q68]] engineering or architecture.\nSarah says, “My dad thinks I should take the offer now. But at the moment, school [[Q69]] first. I don’t want to get too absorbed in modeling. It is [[Q70]] fun but the lifestyle is a little unreal. I don’t want to have nothing else to fall back on when I can’t model any more.”",
+      "parts": [
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "rest",
+          "score": 1.5
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "tell",
+          "score": 1.5
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "prove",
+          "score": 1.5
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "educate",
+          "score": 1.5
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "invitation",
+          "score": 1.5
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "come",
+          "score": 1.5
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "certain",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "no": "第四部分第一节",
+      "section": "短文改错",
+      "task": "综合运用",
+      "stem": "假定英语课上老师要求同桌之间交换修改作文，请你修改你同桌写的以下作文。文中共有 10 处语言错误，每句中最多有两处。每处错误仅涉及一个单词的增加、删除或修改。\n增加：在缺词处加一个漏字符号（^），并在其下面写出该加的词。\n删除：把多余的词用斜线（＼）划掉。\n修改：在错的词下画一横线，并在该词下面写出修改后的词。\n注意：\n1. 每处错误及其修改均仅限一词；\n2. 只允许修改 10 处，多者（从第 11 处起）不计分。",
+      "score": 10,
+      "passage": "When I look at this picture of myself, I realize of how fast time flies. I had grown not only physically, and also mentally in the past few years. About one month after this photo was took, I entered my second year of high school and become a new member of the school music club. Around me in picture are the things they were very important in my life at that time: car magazines and musical instruments. I enjoyed studying difference kinds of cars and planes, playing pop music, and collecting the late music albums. This picture often brings back to me many happy memories of your high school days.",
+      "parts": [
+        {
+          "key": "Edit",
+          "number": "1",
+          "stem": "按要求修改原文中的十处错误。",
+          "score": 10
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "no": "第四部分第二节",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "假定你是李华。你所在的校乒乓球队正在招收新队员。请给你的留学生朋友Eric写封邮件邀请他加入，内容包括：\n1. 球队活动；\n2. 报名方式及截止日期。\n注意：\n1. 词数100左右；\n2. 可以适当增加细节，以使行文连贯。",
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

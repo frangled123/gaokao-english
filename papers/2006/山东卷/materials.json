@@ -1,0 +1,1535 @@
+{
+  "year": 2006,
+  "paper": "山东卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "沪江英语、考试酷 107161",
+  "items": 86,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How much are the tickets?"
+        },
+        {
+          "speaker": "B",
+          "text": "They're 15 pounds each, but student tickets are half price."
+        },
+        {
+          "speaker": "A",
+          "text": "Could I have two student tickets please?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "How much will the man pay for the tickets?",
+          "choices": [
+            "£7.5.",
+            "£15.",
+            "£50."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Excuse me. I just want to check the boarding gate for BA16 to London. Is it Gate 22?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, it's just changed. Gate 25, down that way on the right."
+        },
+        {
+          "speaker": "A",
+          "text": "Thanks."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "Which is the right gate for the man's flight?",
+          "choices": [
+            "Gate 16.",
+            "Gate 22.",
+            "Gate 25."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Do you live very far from your school?"
+        },
+        {
+          "speaker": "A",
+          "text": "About 8 kilometers, but it doesn't seem that far. There isn't much traffic along this road. It's great to go by bike."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "How does the man feel about going to school by bike?",
+          "choices": [
+            "Happy.",
+            "Tired.",
+            "Worried."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Now, can we get the computers before Wednesday?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, it depends. If it's less than 10 kilometers, we can deliver them on Tuesday, but if it's farther away, it'll be on Thursday. Where is your office?"
+        },
+        {
+          "speaker": "B",
+          "text": "Just round the corner."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "When can the woman get the computers?",
+          "choices": [
+            "On Tuesday.",
+            "On Wednesday.",
+            "On Thursday."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "You can't wear that, John. It's black."
+        },
+        {
+          "speaker": "A",
+          "text": "What's wrong with a black shirt? Everybody has a black shirt."
+        },
+        {
+          "speaker": "B",
+          "text": "It doesn't look like you're going to a party."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What does the woman think of the shirt for the party?",
+          "choices": [
+            "The size is not large enough.",
+            "The material is not good.",
+            "The color is not suitable."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hello, may I speak to Mr. Brown?"
+        },
+        {
+          "speaker": "B",
+          "text": "I am sorry, he is out for lunch. Would you like to leave a message?"
+        },
+        {
+          "speaker": "A",
+          "text": "Err, what time do you expect him back?"
+        },
+        {
+          "speaker": "B",
+          "text": "Say, in half an hour."
+        },
+        {
+          "speaker": "A",
+          "text": "Thank you, I'll try back later."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "What can we learn about Mr. Brown?",
+          "choices": [
+            "He is in his office.",
+            "He is at a meeting.",
+            "He is out for a meal."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What will the man probably do next?",
+          "choices": [
+            "Call back.",
+            "Come again.",
+            "Leave a message."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Welcome to Youth Hotel, can I help you?"
+        },
+        {
+          "speaker": "A",
+          "text": "I'd like a room for the night."
+        },
+        {
+          "speaker": "B",
+          "text": "Would you like a single room, a double room or a room for three?"
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, a single room please. Can I pay by check?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure, fill in this form please."
+        },
+        {
+          "speaker": "A",
+          "text": "Need my student card number?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, just your address and telephone number."
+        },
+        {
+          "speaker": "A",
+          "text": "OK, here is the form."
+        },
+        {
+          "speaker": "B",
+          "text": "Very well. Here is your key to room 212."
+        },
+        {
+          "speaker": "A",
+          "text": "Thank you!"
+        },
+        {
+          "speaker": "B",
+          "text": "Have a good stay!"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What kind of room does the man want to take?",
+          "choices": [
+            "A single room.",
+            "A double room.",
+            "A room for three."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What does the man need to put in the form?",
+          "choices": [
+            "Telephone and student card numbers.",
+            "Student card number and address.",
+            "Address and telephone number."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–12",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hi, you must be that new secretary, welcome! I'm Tom Robinson from public relations."
+        },
+        {
+          "speaker": "B",
+          "text": "Hi, Mr. Robinson, Thanks. My name is Lisa Jones, working in sales now."
+        },
+        {
+          "speaker": "A",
+          "text": "Please call me Tom, Lisa."
+        },
+        {
+          "speaker": "B",
+          "text": "OK, Tom. Have you worked here long?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, over 20 years."
+        },
+        {
+          "speaker": "B",
+          "text": "Wow that is a long time. Do you enjoy working here?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, yes. I suppose I took the job because err well the money is good, and it's a good place to work in, but to be honest, what I really enjoy is the chance to go abroad, just visiting other countries. That's the best thing."
+        },
+        {
+          "speaker": "B",
+          "text": "That's nice, for me the best thing about working here is that I live close to the office, I can go home for lunch, and I don't have to worry about the traffic."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What is the relationship between the speakers?",
+          "choices": [
+            "Fellow clerks.",
+            "Boss and secretary.",
+            "Customer and salesperson."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What does the man like about his job?",
+          "choices": [
+            "Living close to the office.",
+            "Chances to go abroad.",
+            "Nice people to work with."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What do we know about the woman?",
+          "choices": [
+            "She likes traveling.",
+            "She is new to the company.",
+            "She works in public relations."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13–16",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Now Cathy, do you know when the visitors from India are coming?"
+        },
+        {
+          "speaker": "B",
+          "text": "We offered them three choices: the end of March, the middle of April and the beginning of May, and they chose the earliest one which is good actually with exams coming up in May."
+        },
+        {
+          "speaker": "A",
+          "text": "Right. And how many are coming? Did you say about 12?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, they said 12 at first, but changed to 10 this morning."
+        },
+        {
+          "speaker": "A",
+          "text": "Good, we have 8 weeks to prepare, here are my suggestions. On the first day, a welcome party, then they can visit the schools in the district on the second and third days."
+        },
+        {
+          "speaker": "B",
+          "text": "We've got to remember this group wants to look at how computers are being used in the classroom."
+        },
+        {
+          "speaker": "A",
+          "text": "Exactly, so I want to ask Mr. Goodman to give them a talk on this on the afternoon of the third day."
+        },
+        {
+          "speaker": "B",
+          "text": "That'll fit in very nicely."
+        },
+        {
+          "speaker": "A",
+          "text": "And on their last day, they want to do some sightseeing, we could take them on a tour of London but many of them may have been there already, and Scotland will be too far away."
+        },
+        {
+          "speaker": "B",
+          "text": "Why not take them for a walk along the coast, it should be interesting."
+        },
+        {
+          "speaker": "A",
+          "text": "Good idea! Cathy I'm sure they'll like it."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "When will the visitors come?",
+          "choices": [
+            "In March.",
+            "In April.",
+            "In May."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "How many visitors are coming?",
+          "choices": [
+            "8.",
+            "10.",
+            "12."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What will the visitors do on the second day?",
+          "choices": [
+            "Go to a party.",
+            "Visit schools.",
+            "Attend a lecture."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "Where will the visitors go on the final day?",
+          "choices": [
+            "To London.",
+            "To Scotland.",
+            "To the coast."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "17–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "There are many interesting stories about how a baby learns to say its first word. Now Mark, would you like to share your story with us?"
+        },
+        {
+          "speaker": "A",
+          "text": "OK, here's my story, I was about 18 months old I think and I had just started saying my first word. Every time a truck went by, I would shout a word that sounded like truck, but to everyone else, it sounded nothing like it. My parents tried to correct me, but failed. Then, about three months later, we traveled to New York, as we were waiting for our plane at the airport. I looked out of a huge window, at that very moment I saw the largest truck in the world, I had to tell someone about this. I turned to my father who was standing next to about a thousand people waiting for various flights and screamed “Truck! Truck!” My father tried hard to shut me up, but I was so excited, I kept screaming my special word. My poor mother decided she didn't know this baby and then ran into the ladies-room where she hid until I finally stopped. Well, I learned how to say truck correctly, and soon I was talking like a normal child. However, my parents will never forget the very first word I produced in my life."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "What is the first word the baby tried to say?",
+          "choices": [
+            "Truck.",
+            "OK.",
+            "Duck."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "How old was the baby when he learned to say that word correctly?",
+          "choices": [
+            "About 18 months.",
+            "About 21 months.",
+            "About 24 months."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "What did the father do when the baby screamed that word at the airport?",
+          "choices": [
+            "He corrected the baby.",
+            "He tried to stop the baby.",
+            "He hid himself somewhere."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "Why did the mother pretend not to know the baby?",
+          "choices": [
+            "She got angry with the father.",
+            "She was frightened by the noise.",
+            "She felt uneasy about the noisy baby."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。\n例：Mr. Smith owns ______ collection of coins than anyone else I have ever met.\nA. larger　B. a larger　C. the larger　D. a large\n答案是 B。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q21",
+          "number": "21",
+          "stem": "For him ______ stage is just ______ means of making a living.",
+          "score": 1,
+          "choices": [
+            "a; a",
+            "the; a",
+            "the; the",
+            "a; the"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q22",
+          "number": "22",
+          "stem": "—How did you find your visit to Qingdao, Joanna?\n—______.",
+          "score": 1,
+          "choices": [
+            "Oh, wonderful indeed",
+            "I went there alone",
+            "First by train and then by ship",
+            "A guide showed me the way"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q23",
+          "number": "23",
+          "stem": "Engines are to machines ______ hearts are to animals.",
+          "score": 1,
+          "choices": [
+            "as",
+            "that",
+            "what",
+            "which"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q24",
+          "number": "24",
+          "stem": "I’d appreciate ______ if you would like to teach me how to use the computer.",
+          "score": 1,
+          "choices": [
+            "that",
+            "it",
+            "this",
+            "you"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q25",
+          "number": "25",
+          "stem": "Someone who lacks staying power and perseverance is unlikely to ______ a good researcher.",
+          "score": 1,
+          "choices": [
+            "make",
+            "turn",
+            "get",
+            "grow"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q26",
+          "number": "26",
+          "stem": "We’re just trying to reach a point ______ both sides will sit down together and talk.",
+          "score": 1,
+          "choices": [
+            "where",
+            "that",
+            "when",
+            "which"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q27",
+          "number": "27",
+          "stem": "______ team wins on Saturday will go through to the national championships.",
+          "score": 1,
+          "choices": [
+            "No matter what",
+            "No matter which",
+            "Whatever",
+            "Whichever"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q28",
+          "number": "28",
+          "stem": "Although the causes of cancer ______, we do not yet have any practical way to prevent it.",
+          "score": 1,
+          "choices": [
+            "are being uncovered",
+            "have been uncovering",
+            "are uncovering",
+            "have uncovered"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q29",
+          "number": "29",
+          "stem": "Five people won the “China’s Green Figure” award, a title ______ to ordinary people for their contributions to environmental protection.",
+          "score": 1,
+          "choices": [
+            "being given",
+            "is given",
+            "given",
+            "was given"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q30",
+          "number": "30",
+          "stem": "—May I smoke here?\n—If you ______, choose a seat in the smoking section.",
+          "score": 1,
+          "choices": [
+            "should",
+            "could",
+            "may",
+            "must"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q31",
+          "number": "31",
+          "stem": "How can you expect to learn anything ______ you never listen?",
+          "score": 1,
+          "choices": [
+            "in case",
+            "even if",
+            "unless",
+            "when"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q32",
+          "number": "32",
+          "stem": "I just wonder ______ that makes him so excited.",
+          "score": 1,
+          "choices": [
+            "why it does",
+            "what he does",
+            "how it is",
+            "what it is"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q33",
+          "number": "33",
+          "stem": "Police are now searching for a woman who is reported to ______ since the flood hit the area last Friday.",
+          "score": 1,
+          "choices": [
+            "have been missing",
+            "have got lost",
+            "be missing",
+            "get lost"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q34",
+          "number": "34",
+          "stem": "After he retired from office, Rogers ______ painting for a while, but soon lost interest.",
+          "score": 1,
+          "choices": [
+            "took up",
+            "saved up",
+            "kept up",
+            "drew up"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q35",
+          "number": "35",
+          "stem": "A clean environment can help the city bid for the Olympics, which ______ will promote its economic development.",
+          "score": 1,
+          "choices": [
+            "in nature",
+            "in return",
+            "in turn",
+            "in fact"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36–55",
+      "section": "第二部分 英语知识运用 第二节 完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，掌握其大意，然后从各题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 30.0,
+      "passage": "One summer day my father sent me to buy wire for our farm. At 16, I liked [[Q36]] better than driving our truck, [[Q37]] this time I was not happy. My father had told me I’d have to ask for credit（赊账） at the store.\nSixteen is a [[Q38]] age, when a young man wants respect, not charity. It was 1976, and the ugly [[Q39]] of racial discrimination was [[Q40]] a fact of life. I’d seen my friends ask for credit and then stand, head down, while the store owner [[Q41]] whether they were “good for it.” I knew black youths just like me who were [[Q42]] like thieves by the store clerk each time they went into a grocery.\nMy family was [[Q43]]. We paid our debts. But before harvest, cash was short. Would the store owner [[Q44]] us?\nAt Davis’s store, Buck Davis stood behind the cash desk, talking to a farmer. I nodded [[Q45]] I passed him on my way to the hardware shelves. When I brought my [[Q46]] to the cash desk, I said [[Q47]], “I need to put this on credit.”\nThe farmer gave me an amused, distrustful [[Q48]]. But Buck’s face didn’t change. “Sure,” he said [[Q49]]. “Your daddy is [[Q50]] good for it.” He [[Q51]] to the other man. “This here is one of James Williams’s sons.”\nThe farmer nodded in a neighborly [[Q52]]. I was filled with pride. James Williams’s son. These three words had opened a door to an adult’s respect and trust.\nThat day I discovered that the good name my parents had [[Q53]] brought our whole family the respect of our neighbors. Everyone knew what to [[Q54]] from a Williams: a decent person who kept his word and respected himself [[Q55]] much to do wrong.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "something",
+            "nothing",
+            "anything",
+            "everything"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "and",
+            "so",
+            "but",
+            "for"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "prideful",
+            "wonderful",
+            "respectful",
+            "colorful"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "intention",
+            "shadow",
+            "habit",
+            "faith"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "thus",
+            "just",
+            "still",
+            "ever"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "guessed",
+            "suspected",
+            "questioned",
+            "figured"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "watched",
+            "caught",
+            "dismissed",
+            "accused"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "generous",
+            "honest",
+            "friendly",
+            "modest"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "blame",
+            "excuse",
+            "charge",
+            "trust"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "until",
+            "as",
+            "once",
+            "since"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "purchases",
+            "sales",
+            "orders",
+            "favorites"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "casually",
+            "confidently",
+            "cheerfully",
+            "carefully"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "look",
+            "stare",
+            "response",
+            "comment"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "patiently",
+            "eagerly",
+            "easily",
+            "proudly"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "generally",
+            "never",
+            "sometimes",
+            "always"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "pointed",
+            "replied",
+            "turned",
+            "introduced"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "sense",
+            "way",
+            "degree",
+            "mood"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "earned",
+            "deserved",
+            "given",
+            "used"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "receive",
+            "expect",
+            "collect",
+            "require"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "very",
+            "so",
+            "how",
+            "too"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "56–60",
+      "section": "第三部分 阅读理解 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。〔〕表示划线范围。",
+      "score": 10,
+      "passage": "Short and shy, Ben Saunders was the last kid in his class picked for any sports team. “Football, tennis, cricket—anything with a round ball. I was useless,” he says now with a laugh. But back then he was the object of jokes in school gym classes in England’s rural Devonshire.\nIt was a mountain bike he received for his 15th birthday that changed him. At first the teen went biking alone in a nearby forest. Then he began to cycle along with a runner friend. Gradually, Saunders set his mind on building up his body, increasing his speed, strength and endurance. At age 18, he ran his first marathon.\nThe following year, he met John Ridgway, who became famous in the 1960s for rowing an open boat across the Atlantic Ocean. Saunders was hired as an instructor at Ridgway’s School of Adventure in Scotland, where he learned about the older man’s cold-water exploits（成就）. 〔Intrigued〕, Saunders read all he could about Arctic explorers and North Pole expeditions, then decided that this would be his future.\nJourneys to the Pole aren’t the usual holidays for British country boys, and many people dismissed his dream as fantasy. “John Ridgway was one of the few who didn’t say, ‘You’re completely crazy,’” Saunders says.\nIn 2001, after becoming a skilled skier, Saunders started his first long-distance expedition toward the North Pole. He suffered frostbite, had a close encounter（遭遇） with a polar bear and pushed his body to the limit.\nSaunders has since become the youngest person to ski alone to the North Pole, and he’s skied more of the Arctic by himself than any other Briton. His old playmates would not believe the transformation.\nThis October, Saunders, 27, heads south to explore from the coast of Antarctica to the South Pole and back, an 1,800-mile journey that had never been completed on skis.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "The turning point in Saunders’ life came when ______.",
+          "score": 2,
+          "choices": [
+            "he started to play ball games",
+            "he got a mountain bike at age 15",
+            "he ran his first marathon at age 18",
+            "he started to receive Ridgway’s training"
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "We can learn from the text that Ridgway ______.",
+          "score": 2,
+          "choices": [
+            "dismissed Saunders’ dream as fantasy",
+            "built up his body together with Saunders",
+            "hired Saunders for his cold-water experience",
+            "won his fame for his voyage across the Atlantic"
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "What do we know about Saunders?",
+          "score": 2,
+          "choices": [
+            "He once worked at a school in Scotland.",
+            "He followed Ridgway to explore the North Pole.",
+            "He was chosen for the school sports team as a kid.",
+            "He was the first Briton to ski alone to the North Pole."
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "The underlined word “Intrigued” in the third paragraph probably means ______.",
+          "score": 2,
+          "choices": [
+            "Excited",
+            "Convinced",
+            "Delighted",
+            "Fascinated"
+          ]
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "It can be inferred that Saunders’ journey to the North Pole ______.",
+          "score": 2,
+          "choices": [
+            "was accompanied by his old playmates",
+            "set a record in the North Pole expedition",
+            "was supported by other Arctic explorers",
+            "made him well-known in the 1960s"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "61–64",
+      "section": "第三部分 阅读理解 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 8,
+      "passage": "November not only marks the publication of Toni Morrison’s eagerly anticipated（期待） eighth novel, Love, but it is also the tenth anniversary of her Nobel Prize for Literature. Morrison is the first black woman to receive a Nobel, and so honored before her in literature are only two black men: Wole Soyinka, the Nigerian playwright, poet and novelist, in 1986; and Derek Walcott, the Caribbean-born poet, in 1992. But Morrison is also the first and only American-born Nobel Prizewinner for literature since 1962, the year novelist John Steinbeck received the award.\nLike Song of Solomon, Love is a multigenerational story, revealing the personal and communal legacy（遗产） of an outstanding black family. As Morrison scholars will tell you, Love is the third volume of a literary master’s trilogy（三部曲） investigating the many complexities of love. This trilogy began with Beloved (1988), which deals with a black mother’s love under slavery and in freedom. Jazz (1993), the second volume, tells a story of romantic love in 1920s Harlem. This latest novel looks back from the 1970s to the 1940s and 50s.\nThe emotional center of Love is Bill Cosey, the former owner and host of the shabby Cosey’s Hotel and Resort in Silk, North Carolina, described in the novel as “the best and best-known vacation spot for colored folk on the East Coast.” We get to know Cosey through the memories of five women who survive and love him: his granddaughter, his widow, two former employees, and a homeless young girl.\nThe latest novel, Love, had been described in the promotional material from her publisher as “Morrison’s most accessible work since Song of Solomon.” This comparison to her third novel, published in 1977, was an effective selling point.",
+      "parts": [
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "What would be the best title for the text?",
+          "score": 2,
+          "choices": [
+            "Toni Morrison’s latest novels",
+            "Toni Morrison and her trilogy",
+            "Toni Morrison and her novel Love",
+            "Toni Morrison, the Nobel prizewinner"
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "What can we learn about John Steinbeck?",
+          "score": 2,
+          "choices": [
+            "He was a black writer.",
+            "He was born in America.",
+            "He received the Nobel Prize after Morrison.",
+            "He was the first American novelist to win a Nobel."
+          ]
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "The similarity between Love and Song of Solomon is that they both ______.",
+          "score": 2,
+          "choices": [
+            "belong to the same trilogy together with Beloved",
+            "concern families of more than one generation",
+            "deal with life of blacks under slavery",
+            "investigate life in 1920s Harlem"
+          ]
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "The novel Love mainly describes ______.",
+          "score": 2,
+          "choices": [
+            "the best-known vacation spot for blacks",
+            "the life of an outstanding black family under slavery",
+            "the miserable experience of the five women in Harlem",
+            "the memories of five women about Bill Cosey"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "65–67",
+      "section": "第三部分 阅读理解 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 6,
+      "passage": "FILM DESCRIPTIONS\nBack to the Future\nWith the help of a local inventor’s time machine, Marty travels back to the 1950s. There his 80s hipness stands out, and he inadvertently interferes with the fledgling romance of his parents-to-be. Can Marty keep them together? He’d better, or his own future will fade away. Featuring: Christopher Lloyd, Michael J. Fox. A Universal Pictures release, 1 hr. 55 min.\nBeethoven’s 2nd\nIn this sequel to the popular Beethoven, our canine hero falls for Missy, who soon has puppies. Missy’s greedy owner, Regina, who sees only money in the little purebreds, separates mom and pups from Beethoven. His owners rescue the puppies, but Regina still has Missy. Featuring: Charles Grodin, Bonnie Hunt. A Universal Pictures release, 1 hr. 26 min.\nCharlie and the Chocolate Factory\nDespite the popularity of his treats, candy maker Willy Wonka shuts himself inside his factory. But then Willy holds a contest, offering five lucky children the chance to see his company. Poor but pleasant Charlie Bucket finds a ticket, as do four less-deserving children. Featuring: Johnny Depp, Freddie Highmore. A Warner Bros. release, 1 hr. 56 min.\nCinderella Man\nBased on actual events, this film follows the life of Jim Braddock, a boxer in New York City during the Great Depression. After a series of losses, Braddock is forced into retirement. But he never gives up his boxing dream, and neither does his manager. Featuring: Russell Crowe, Renee Zellweger. A Universal Pictures release, 2 hr. 14 min.\nLiar Liar\nLawyer Fletcher Reede has never told the truth in his life. Then his son makes a birthday wish that his dad would stop lying for 24 hours. Suddenly, Fletcher’s mouth spouts everything he thinks. His compulsion brings disaster to the courtroom, where he must defend a client whose case was built on lies. Featuring: Jim Carrey, Justin Cooper. A Universal Pictures release, 1 hr. 25 min.",
+      "parts": [
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "Which of the following is probably the name of a dog?",
+          "score": 2,
+          "choices": [
+            "Marty.",
+            "Missy.",
+            "Fletcher.",
+            "Charlie."
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "Willy Wonka is ______.",
+          "score": 2,
+          "choices": [
+            "a boxer who suffers a series of losses",
+            "a lawyer who has never told the truth",
+            "a man who runs a chocolate factory",
+            "a man who invents a time machine"
+          ]
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "Which film is about the life of a real person?",
+          "score": 2,
+          "choices": [
+            "Beethoven’s 2nd",
+            "Charlie and the Chocolate Factory",
+            "Cinderella Man",
+            "Liar Liar"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "68–71",
+      "section": "第三部分 阅读理解 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 8,
+      "passage": "Increasingly, Americans are becoming their own doctors, by going online to diagnose their symptoms, order home health tests or medical devices, or even self-treat their illnesses with drugs from internet pharmacies（药店）. Some avoid doctors because of the high cost of medical care, especially if they lack health insurance. Or they may stay away because they find it embarrassing to discuss their weight, smoking, alcohol consumption or couch potato habits. Patients may also fear what they might learn about their health, or they distrust physicians because of negative experiences in the past. But playing doctor can also be a deadly game.\nEvery day, more than six million Americans turn to the Internet for medical answers—and most of them aren’t nearly sceptical enough of what they find. A 2002 survey by the Pew Internet & American Life Project found that 72 percent of those surveyed believe all or most of what they read on health websites. They shouldn’t. Look up “headache,” and the chances of finding reliable and complete information, free from a motivation for commercial gain, are only one in ten, reports an April 2005 Brown Medical School study. Of the 169 websites the researchers rated, only 16 scored as “high quality.” Recent studies found faulty facts about all sorts of other disorders, causing one research team to warn that a large amount of incomplete, inaccurate and even dangerous information exists on the Internet.\nThe problem is most people don’t know the safe way to surf the Web. “They use a search engine like Google, get 18 trillion choices and start clicking. But that’s risky, because almost anybody can put up a site that looks authoritative（权威的）, so it’s hard to know if what you’re reading is reasonable or not,” says Dr. Sarah Bass from the National Cancer Institute.",
+      "parts": [
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "According to the text, an increasing number of Americans ______.",
+          "score": 2,
+          "choices": [
+            "are suffering from mental disorders",
+            "turn to Internet pharmacies for help",
+            "like to play deadly games with doctors",
+            "are sceptical about surfing medical websites"
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "Some Americans stay away from doctors because they ______.",
+          "score": 2,
+          "choices": [
+            "find medical devices easy to operate",
+            "prefer to be diagnosed online by doctors",
+            "are afraid to face the truth of their health",
+            "are afraid to misuse their health insurance"
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "According to the study of Brown Medical School, ______.",
+          "score": 2,
+          "choices": [
+            "more than 6 million Americans distrust doctors",
+            "only 1/10 of medical websites aim to make a profit",
+            "about 1/10 of the websites surveyed are of high quality",
+            "72% of health websites offer incomplete and faulty facts"
+          ]
+        },
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "Which of the following is the author’s main argument?",
+          "score": 2,
+          "choices": [
+            "It’s cheap to self-treat your own illness.",
+            "It’s embarrassing to discuss your bad habits.",
+            "It’s reasonable to put up a medical website.",
+            "It’s dangerous to be your own doctor"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "72–75",
+      "section": "第三部分 阅读理解 E",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。〔〕表示划线范围。",
+      "score": 8,
+      "passage": "PITTSBURGH—For most people, snakes seem unpleasant or even threatening. But Howie Choset sees in their delicate movements a way to save lives.\nThe 37-year-old Carnegie Mellon University professor has spent years developing snake-like robots he hopes will eventually slide through fallen buildings in search of victims trapped after natural disasters or other emergencies.\nDan Kara is president of Robotics Trends, a Northboro, Mass.-based company that publishes an online industry magazine and runs robotics trade shows. He said there are other snake-like robots being developed, mainly at universities, but didn’t know of one that could climb pipes.\nThe Carnegie Mellon machines are designed to carry cameras and electronic sensors and can be controlled with a joystick（操纵杆）. They move smoothly with the help of small electric motors, or servos, commonly used by hobbyists in model airplanes.\nBuilt from lightweight materials, the robots are about the size of a human arm or smaller. They can sense which way is up, but are only as good as their human operators, Choset added.\nSam Stover, a search team manager with the Federal Emergency Management Agency based in Indiana, said snake-type robots would offer greater mobility than equipment currently available, such as cameras attached to extendable poles.\n“It just allows us to do something we’ve not been able to do before,” Stover said. “〔We needed them yesterday〕.”\nHe said sniffer dogs are still the best search tool for rescue workers, but that they can only be used effectively when workers have access to damaged buildings.\nStover, among the rescue workers who handled the aftermath（后果） of Hurricane Katrina, said snake robots would have helped rescuers search flooded houses in that disaster.\nChoset said the robots may not be ready for use for another five to ten years, depending on funding.",
+      "parts": [
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "Which institution is responsible for the development of Choset’s robots?",
+          "score": 2,
+          "choices": [
+            "Robotics Trends.",
+            "Pittsburgh City Council",
+            "Carnegie Mellon University.",
+            "Federal Emergency Management Agency."
+          ]
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "Choset believes that his invention ______.",
+          "score": 2,
+          "choices": [
+            "can be attached to an electronic arm",
+            "can be used by hobbyists in model airplanes",
+            "can find victims more quickly than a sniffer dog",
+            "can sense its way no better than its operators"
+          ]
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "By saying “We needed them yesterday” (paragraph 7), Stover means that snake-like robots ______.",
+          "score": 2,
+          "choices": [
+            "could help handle the aftermath of Hurricane Katrina",
+            "would have been put to use in past rescue work",
+            "helped rescuers search flooded houses yesterday",
+            "were in greater need yesterday than today"
+          ]
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "What is the text mainly about?",
+          "score": 2,
+          "choices": [
+            "Snake-like robots used in industries",
+            "Snake-like robots made to aid in rescues.",
+            "The development of snake-like robots.",
+            "The working principles of snake-like robots."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "76–85",
+      "section": "第四部分 写作 第一节 短文改错",
+      "task": "综合运用",
+      "stem": "此题要求改正所给短文中的错误。对标有题号的每一行作出判断：如无错误，在该行右边横线上画一个勾（√）。如有错误（每行只有一个错误），则按下列情况改正：\n此行多一个词：把多余的词用斜线（＼）划掉，在该行右边横线上写出该词，并也用斜线划掉。\n此行缺一个词：在缺词处加一个漏字符号（^），在该行右边横线上写出该加的词。\n此行错一个词：在错的词下划一横线，在该行右边横线上写出改正后的词。\n注意：原行没有错的不要改。",
+      "score": 10,
+      "passage": "Dear Ming,\nL1  It was very nice to hear from you for such a long time. I’m\nL2  glad to learn that you’ve been settled down in Boston and are\nL3  getting used to the local ways of life.\nL4  As you know, I’m still buried in books at school you are\nL5  so familiar with. What may surprise you are that I’m going to\nL6  the US this July in a summer camp! Surely I’m expecting lots\nL7  of sightseeing tours, parties and another exciting things. We must\nL8  definitely meet when I’m over. As is planning, I’m coming\nL9  to Boston around the 15th, and I wonder if you’ll free then so\nL10  we could chat about the good older days.\nHope to see you soon.\nYours,\nXiao Lei",
+      "parts": [
+        {
+          "key": "Q76",
+          "number": "76",
+          "stem": "第 1 行",
+          "score": 1
+        },
+        {
+          "key": "Q77",
+          "number": "77",
+          "stem": "第 2 行",
+          "score": 1
+        },
+        {
+          "key": "Q78",
+          "number": "78",
+          "stem": "第 3 行",
+          "score": 1
+        },
+        {
+          "key": "Q79",
+          "number": "79",
+          "stem": "第 4 行",
+          "score": 1
+        },
+        {
+          "key": "Q80",
+          "number": "80",
+          "stem": "第 5 行",
+          "score": 1
+        },
+        {
+          "key": "Q81",
+          "number": "81",
+          "stem": "第 6 行",
+          "score": 1
+        },
+        {
+          "key": "Q82",
+          "number": "82",
+          "stem": "第 7 行",
+          "score": 1
+        },
+        {
+          "key": "Q83",
+          "number": "83",
+          "stem": "第 8 行",
+          "score": 1
+        },
+        {
+          "key": "Q84",
+          "number": "84",
+          "stem": "第 9 行",
+          "score": 1
+        },
+        {
+          "key": "Q85",
+          "number": "85",
+          "stem": "第 10 行",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "第四部分 第二节",
+      "section": "第四部分 写作 第二节 书面表达",
+      "task": "书面表达",
+      "stem": "请用英语写一篇 100 词左右的短文，简要描述漫画内容，并结合生活实际，就漫画主题发表感想，题目自拟。\n参考词汇：公民道德 — civic virtue\n{{table}}",
+      "table": [
+        [
+          "{{media:001}}"
+        ]
+      ],
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "请按要求写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "001": {
+      "web": "figures/001.svg",
+      "print": "figures/001.pdf"
+    }
+  },
+  "figureHashes": {
+    "figures/001.svg": "2c48de821fdce09e0f0de51c37f88c564eab0e577e5be7249e9ac0a5a762ec9c",
+    "figures/001.pdf": "d9261b027ab194ec609b3f9a56dd0817565bc62957bbcfcd4be9c6dedb2557cd"
+  }
+}

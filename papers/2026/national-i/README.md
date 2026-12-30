@@ -2,6 +2,8 @@
 
 考试时间 120 分钟　·　满分 150 分　·　按原卷题号展示
 
+[试卷 TXT](paper.txt) · [听力 TXT](listening.txt)
+
 [返回总目录](../../../README.md) · [分角色听力原文](listening.md) · [题目数据](questions.json) · [卷别与来源](paper.json)
 
 [听力](#listening)　[阅读](#reading)　[语言运用](#language)　[写作](#writing)

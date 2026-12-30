@@ -1,0 +1,170 @@
+{
+  "year": 2012,
+  "paper": "广东 2012 E",
+  "category": "分场",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "按场次与适用地区对照，见分场及卷型另核表",
+  "items": 10,
+  "listeningStatus": "可读 2 组听力原文，朗读材料见题面",
+  "listeningGroups": 2,
+  "groups": [
+    {
+      "order": 1,
+      "no": "Part A",
+      "section": "英语听说 · 模仿朗读",
+      "task": "口语",
+      "stem": "Watch the video clip and read after the speaker in the video.",
+      "score": 20,
+      "passage": "The history of gold is the history of the world. Since earliest times gold has been adored and treasured by man. A symbol of enduring value, gold has been used as a currency for centuries. In 1847 one man found gold in the bed of a Californian river. And so began the Californian Gold Rush. Men came in their thousands and the city that we now know as San Francisco was born. Today most of the world's gold is found, not in rivers, but deep within the earth. Gold, now even more precious to men than ever.",
+      "parts": [
+        {
+          "key": "A1",
+          "number": "A1",
+          "stem": "模仿朗读所给短文。",
+          "score": 20
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "Part B",
+      "section": "英语听说 · 角色扮演",
+      "task": "听力",
+      "stem": "Listen to the conversation. Ask the speaker three questions in English, then answer five questions in English.\n角色：你是 Tom。\n任务：（1）与 Mary 谈论她高中毕业后的发展方向；（2）根据谈话内容回答同学的提问。",
+      "score": 16,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Good morning, Mary. You are graduating from high school this year, aren't you?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, Tom. I will take the test next month."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, why are you taking the test next month? Isn't the college entrance examination held in June?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, it is. But I'm thinking of applying for the art school of Qinghua University. The testing dates are different."
+        },
+        {
+          "speaker": "A",
+          "text": "I see. It seems that you have only one month. Are you busy preparing these days?"
+        },
+        {
+          "speaker": "B",
+          "text": "Of course I am. I can't yet decide which way to go. I want to go to the art school, but I also want to be a history major. I've got a very strong interest in history, too."
+        },
+        {
+          "speaker": "B",
+          "text": "Chinese painting. I've been learning Chinese painting since I was five years old. I like it very much. My teacher always says that I've got a great talent for it. He has been encouraging me to go to the art school and be an artist in the future."
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, I won three awards in the national painting contests for teenagers. My paintings were exhibited in a museum in New York in a cultural exchange program between China and US."
+        },
+        {
+          "speaker": "B",
+          "text": "My interest in history actually came from Chinese painting. Chinese painting itself includes the knowledge of ancient Chinese culture in history. History is like a mirror. People learn more about themselves and the future by studying history."
+        },
+        {
+          "speaker": "N",
+          "text": "When will Mary take the test for the art school?"
+        },
+        {
+          "speaker": "N",
+          "text": "How much time does Mary have for preparing for her art exam?"
+        },
+        {
+          "speaker": "N",
+          "text": "Who encourages Mary to apply for the art school?"
+        },
+        {
+          "speaker": "N",
+          "text": "Where were Mary's paintings exhibited in the cultural exchange program?"
+        },
+        {
+          "speaker": "N",
+          "text": "What does Mary think history is like?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "BQ1",
+          "number": "BQ1",
+          "stem": "提问　你想在艺术学院学习什么专业？",
+          "score": 2
+        },
+        {
+          "key": "BQ2",
+          "number": "BQ2",
+          "stem": "提问　你在这一领域得过奖吗？",
+          "score": 2
+        },
+        {
+          "key": "BQ3",
+          "number": "BQ3",
+          "stem": "提问　你是如何发展对历史的兴趣的？",
+          "score": 2
+        },
+        {
+          "key": "BA1",
+          "number": "BA1",
+          "stem": "听第一个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA2",
+          "number": "BA2",
+          "stem": "听第二个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA3",
+          "number": "BA3",
+          "stem": "听第三个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA4",
+          "number": "BA4",
+          "stem": "听第四个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA5",
+          "number": "BA5",
+          "stem": "听第五个口播问题，用英语作答。",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "Part C",
+      "section": "英语听说 · 故事复述",
+      "task": "听力",
+      "stem": "Listen to the monologue twice, then retell the story in your own words.\n梗概：Tom 以低价买下铁路弯道处的房子，以高价租给大公司做广告。\n关键词：house（房子） railway（铁路，铁道） bend（弯曲，弯） buy（购买） rent（租用，租金）",
+      "score": 24,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "One day Tom traveled by train to some place which had not been well developed. There was one part of the railway which bent sharply, and when the train came near to this part, it had to slow down. When the train slowed down, the passengers caught sight of an ordinary house, which was facing the railway bend. The house was quite ordinary in itself, but it attracted the passengers' attention because there were no other houses near by in the vast area. Tom was also impressed by the house. He got off the train at the nearest station and managed to find the owner of the house. The owner of the house told Tom that the noise of the train had caused a lot of trouble for him. He told Tom that he wanted to sell the house, but nobody would like to buy it. Three days later Tom bought the house for only 20,000 dollars, for no one else wanted to buy it. He then tried his best to persuade some big companies to rent the house. He told the companies that they could put their advertisements on it. Finally a big company decided to pay Tom 200,000 dollars for a three year rent."
+        }
+      ],
+      "parts": [
+        {
+          "key": "C1",
+          "number": "C1",
+          "stem": "用自己的话以英语口头复述故事。",
+          "score": 24
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

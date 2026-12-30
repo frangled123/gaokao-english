@@ -1,0 +1,1447 @@
+{
+  "year": 2015,
+  "paper": "湖北卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "同期媒体分题原图，1–81 题",
+  "items": 81,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "What a cool robot! Did you make it, Tom?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes. I'm glad you like it. It's for the competition next week."
+        },
+        {
+          "speaker": "B",
+          "text": "I won't be surprised if you win the first prize."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What does Tom plan to do next week?",
+          "choices": [
+            "To make a robot.",
+            "To enter a competition.",
+            "To surprise the woman."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Do you like fried chicken? Ours is the best in the country."
+        },
+        {
+          "speaker": "A",
+          "text": "I'm not sure. I guess I need another minute."
+        },
+        {
+          "speaker": "B",
+          "text": "OK. Take your time. You've got all the local dishes on the menu."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What is the woman?",
+          "choices": [
+            "A waitress.",
+            "A tour guide.",
+            "A saleswoman."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Excuse me, but I think this seat — 16C — is mine."
+        },
+        {
+          "speaker": "B",
+          "text": "That's strange. Mine is 16C, too. Here is my ticket."
+        },
+        {
+          "speaker": "A",
+          "text": "Sorry, ma'am. Your train is G90. This is G96."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What is the woman's problem?",
+          "choices": [
+            "She forgot her seat number.",
+            "She got on the wrong train.",
+            "She lost her train ticket."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hey, Jack. You really need to start to exercise."
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, I know. I'm putting on weight."
+        },
+        {
+          "speaker": "B",
+          "text": "Why did you quit gym anyway?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, my roommate has moved out, and I really hate to go to the gym alone."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "Why has the man stopped exercising?",
+          "choices": [
+            "He is busy moving house.",
+            "He lives far away from the gym.",
+            "He dislikes going to the gym alone."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How's your day going, Janet?"
+        },
+        {
+          "speaker": "B",
+          "text": "Quite busy. I'm preparing a research report. The deadline is tomorrow. But I haven't finished even half of it."
+        },
+        {
+          "speaker": "A",
+          "text": "Poor girl!"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "How is Janet probably feeling now?",
+          "choices": [
+            "Disappointed.",
+            "Confused.",
+            "Stressed."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hello, Victoria Hotel. Can I help you?"
+        },
+        {
+          "speaker": "B",
+          "text": "Hello. I'd like to make a reservation for July the 1st through the 4th. I'm... I'm checking out on the morning of the 4th."
+        },
+        {
+          "speaker": "A",
+          "text": "OK, single room or double room?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'd like a double room. What's the rate?"
+        },
+        {
+          "speaker": "A",
+          "text": "We have only two double rooms available. One is $180 and the other $200."
+        },
+        {
+          "speaker": "B",
+          "text": "Why are the prices different?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, they are both standard double rooms, but the $200 room faces the garden."
+        },
+        {
+          "speaker": "B",
+          "text": "OK, I see."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "How long is the woman going to stay at the hotel?",
+          "choices": [
+            "Two nights.",
+            "Three nights.",
+            "Four nights."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "Why are the prices for the two rooms different?",
+          "choices": [
+            "The rooms are different in size.",
+            "The rooms have different views.",
+            "The rooms are of different shapes."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hi, I'm Jane. Pleased to meet you!"
+        },
+        {
+          "speaker": "A",
+          "text": "Hi, Jane. I'm glad to be here for the interview."
+        },
+        {
+          "speaker": "B",
+          "text": "Did you have problems finding this place?"
+        },
+        {
+          "speaker": "A",
+          "text": "Not at all. But the traffic was not easy. And it took me hours to find a parking space."
+        },
+        {
+          "speaker": "B",
+          "text": "Traffic has always been difficult these days."
+        },
+        {
+          "speaker": "A",
+          "text": "It would have been so much easier if a train or a subway line went through here."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, you're definitely right. Well, why don't we start by telling me about your previous work experience?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "How did the man come to the place?",
+          "choices": [
+            "By car.",
+            "On foot.",
+            "By train."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "Why is the man here?",
+          "choices": [
+            "To have an interview.",
+            "To discuss traffic problems.",
+            "To share his work experience."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–12",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Look out of the window, David. There is ice on the lake. Actually, there is ice all over the lake."
+        },
+        {
+          "speaker": "A",
+          "text": "Yeah."
+        },
+        {
+          "speaker": "B",
+          "text": "And there are many people skating over there. Do you want to join them?"
+        },
+        {
+          "speaker": "A",
+          "text": "I'm not in the mood. When are we going back to the city?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not until January the 3rd. It's your dad's idea to spend Christmas at this country hotel."
+        },
+        {
+          "speaker": "A",
+          "text": "I want to stay in New York. Barbara has asked me to a party on New Year's Eve."
+        },
+        {
+          "speaker": "B",
+          "text": "Your dad works very hard at the bank. He needs a quiet Christmas. It will be nice for me, too. I won't have to cook."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, this is going to be the most boring Christmas that I've ever had!"
+        },
+        {
+          "speaker": "B",
+          "text": "Take it easy, boy!"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "Where are the speakers?",
+          "choices": [
+            "In a bank.",
+            "On a lake.",
+            "At a hotel."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "Why does David's father want to spend Christmas in the countryside?",
+          "choices": [
+            "He can enjoy the lake view.",
+            "He can be freed from housework.",
+            "He can have some peace and quiet."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "Why is David unhappy?",
+          "choices": [
+            "He can't attend the party.",
+            "He isn't allowed to skate.",
+            "He has to cook for his parents."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13–16",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Good evening, Steven. Thank you for being with us."
+        },
+        {
+          "speaker": "A",
+          "text": "Thank you for having me."
+        },
+        {
+          "speaker": "B",
+          "text": "So Steven, as a guitar player, how would you describe your music? Is it a kind of folk rock, or a mixture of pop and rock?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I just want it to be real rock, hard and solid."
+        },
+        {
+          "speaker": "B",
+          "text": "Has it changed since your first record?"
+        },
+        {
+          "speaker": "A",
+          "text": "No. I'm happy with what I can do."
+        },
+        {
+          "speaker": "B",
+          "text": "Where are your favorite places to play?"
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, I love Australia. People here are all smiles."
+        },
+        {
+          "speaker": "B",
+          "text": "So no one throws things onto the stage in Australia?"
+        },
+        {
+          "speaker": "A",
+          "text": "People throw things everywhere. You can't stop that."
+        },
+        {
+          "speaker": "B",
+          "text": "What do you think of the people who download your music from the Internet?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, the truth is people who download your music are people who are interested in your music. And if you're upset about that, then what's the point?"
+        },
+        {
+          "speaker": "B",
+          "text": "Thanks, Steven. Before we finish, can you offer any tips on becoming a better songwriter?"
+        },
+        {
+          "speaker": "A",
+          "text": "Stop listening to other people's songs. Be yourself."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "How does Steven describe his music?",
+          "choices": [
+            "It's hard rock.",
+            "It's folk music.",
+            "It's modern pop."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "Why does Steven love Australian audiences?",
+          "choices": [
+            "They never throw things at him.",
+            "They buy more of his records.",
+            "They are more friendly."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What's Steven's attitude towards people downloading his music?",
+          "choices": [
+            "He doesn't mind.",
+            "He feels upset.",
+            "He is puzzled."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What advice does Steven give to songwriters?",
+          "choices": [
+            "Listen to more music.",
+            "Stick to their own style.",
+            "Make use of the Internet."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "17–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Good evening. This is Dr. Kay. In our program today, we'll talk about tension headaches. Most headaches are tension headaches. These headaches tend to happen again and again, especially if you're under stress. They're not usually a sign of something serious, but they can last from 30 minutes to 7 days. Things such as stress, hunger, and even a change of weather can lead to a tension headache. Symptoms of it include a headache that is constant but not severe, and a pain at the back of your head and the neck. If you have a tension headache, you may also feel the pressure on both sides of your head. Most people treat their tension headaches with pain medicine. But be cautious. If you take the medicine more than three times a week, you may get a rebound headache, which is far more severe than tension headaches. Rebound headaches start whenever you stop taking the medicine. Home treatment may help you avoid tension headaches. Try to reduce stress. More importantly, try using a headache diary. Each time you get a headache, write down the date, the time, and what you were doing and feeling before your headache started. This may help you and your doctor find out the cause and then plan your treatment. That's all for today's program. Thank you."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "Which can best describe a tension headache?",
+          "choices": [
+            "It occurs repeatedly.",
+            "It lasts over a month.",
+            "It causes severe pain."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "Which is a symptom of tension headaches?",
+          "choices": [
+            "Loss of consciousness.",
+            "Increased blood pressure.",
+            "A pain at the back of the head."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "What is the cause of rebound headaches?",
+          "choices": [
+            "Stressful events.",
+            "Tension in the muscles.",
+            "Too much use of pain medicine."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "Why is a headache diary helpful for the treatment?",
+          "choices": [
+            "It helps one find the cause of his headaches.",
+            "It reminds one to take medicine on time.",
+            "It helps remove constant pain."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "When he was running after his brother, the boy lost his ________ and had a bad fall.",
+      "score": 1,
+      "choices": [
+        "balance",
+        "chance",
+        "memory",
+        "place"
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "He gave himself a new name to hide his ________ when he went to carry out the secret task.",
+      "score": 1,
+      "choices": [
+        "emotion",
+        "talent",
+        "identity",
+        "treasure"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "The team are working hard to ________ the problem so that they can find the best solution.",
+      "score": 1,
+      "choices": [
+        "face",
+        "prevent",
+        "raise",
+        "analyze"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "In order not to be heard, she pointed her finger upwards to ________ that someone was moving about upstairs.",
+      "score": 1,
+      "choices": [
+        "whisper",
+        "signal",
+        "declare",
+        "complain"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "There is no doubt that this candidate’s advantage ________ his ability to communicate with foreigners in English.",
+      "score": 1,
+      "choices": [
+        "leaves out",
+        "goes against",
+        "lies in",
+        "makes up"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "Don’t worry. I’m sure your missing glasses will ________ sooner or later.",
+      "score": 1,
+      "choices": [
+        "stand out",
+        "break up",
+        "get out",
+        "turn up"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "Even though the conference hall is near his apartment, he has to hurry a little if he wants to be ________.",
+      "score": 1,
+      "choices": [
+        "accurate",
+        "punctual",
+        "efficient",
+        "reasonable"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "I don’t think what he said is ________ to the topic we are discussing. He has missed the point.",
+      "score": 1,
+      "choices": [
+        "faithful",
+        "parallel",
+        "relevant",
+        "similar"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "The girl used to be shy, but is ________ getting active in group work and is more willing to express herself.",
+      "score": 1,
+      "choices": [
+        "gradually",
+        "usually",
+        "previously",
+        "merely"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "This meeting room is a non-smoking area. I would like to warn you ________ that if you smoked here you would be fined.",
+      "score": 1,
+      "choices": [
+        "in advance",
+        "in detail",
+        "in total",
+        "in general"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31–50",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 20,
+      "passage": "“Daily Star, sir,” called Jason, carrying some newspapers under his arm. The little boy had been running up and down the street, but there were still twenty [[Q31]] left. His voice was almost gone and his heart was [[Q32]]. The shops would soon close, and all the people would go home. He would have to go home too, carrying the papers [[Q33]] money. He had hoped to sell more papers tonight to make more money to buy a [[Q34]] for his mother and some seeds for his bird. That was why he had bought the papers with all his money. He [[Q35]] as he thought of his failure to sell all his papers.\n“You don’t know the [[Q36]] of selling papers. You must shout, ‘Hot news! Bomb bursting!’” another newsboy Chad told Jason. “[[Q37]] it’s not in the paper at all,” replied Jason. “Just run away quickly [[Q38]] they have time to see, and you’ll [[Q39]] out and get your money,” Chad said.\nIt was a new [[Q40]] to Jason. He thought of his bird with no [[Q41]] and the cake he wanted to buy for his mother, but was [[Q42]] that he would not tell a lie. Though he was [[Q43]] a poor newsboy, he had been [[Q44]] some good things.\nThe next afternoon Jason went to the office for his papers [[Q45]]. Several boys were crowding around Chad, who declared with a [[Q46]] smile that he sold six dozen the day before. He added that Jason [[Q47]] money because he would not tell a lie. The boys [[Q48]] at Jason. “You wouldn’t tell a lie yesterday, my boy?” A gentleman at the office came up and patted Jason’s shoulder [[Q49]]. “You’re just the boy I am looking for.” A week later Jason started his new [[Q50]]. He lost the sale of twenty papers because he would not tell a lie, but got a well-paid job because he told the truth.",
+      "parts": [
+        {
+          "key": "Q31",
+          "number": "31",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "shops",
+            "coins",
+            "people",
+            "papers"
+          ]
+        },
+        {
+          "key": "Q32",
+          "number": "32",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "open",
+            "heavy",
+            "pure",
+            "weak"
+          ]
+        },
+        {
+          "key": "Q33",
+          "number": "33",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "instead of",
+            "in return for",
+            "regardless of",
+            "in exchange for"
+          ]
+        },
+        {
+          "key": "Q34",
+          "number": "34",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "cup",
+            "card",
+            "comb",
+            "cake"
+          ]
+        },
+        {
+          "key": "Q35",
+          "number": "35",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "gave in",
+            "broke down",
+            "got away",
+            "showed up"
+          ]
+        },
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "difficulty",
+            "process",
+            "goal",
+            "secret"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "And",
+            "But",
+            "For",
+            "So"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "before",
+            "since",
+            "though",
+            "unless"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "call",
+            "drop",
+            "sell",
+            "reach"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "edition",
+            "idea",
+            "policy",
+            "task"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "bread",
+            "insects",
+            "seeds",
+            "water"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "concerned",
+            "amazed",
+            "excited",
+            "determined"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "still",
+            "already",
+            "just",
+            "also"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "taught",
+            "handed",
+            "awarded",
+            "allowed"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "at once",
+            "by chance",
+            "as usual",
+            "on purpose"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "proud",
+            "gentle",
+            "warm",
+            "polite"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "borrowed",
+            "lost",
+            "made",
+            "saved"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "laughed",
+            "shouted",
+            "nodded",
+            "stared"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "bravely",
+            "gratefully",
+            "fondly",
+            "modestly"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "duty",
+            "business",
+            "job",
+            "method"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 22,
+      "no": "51–54",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "“I see you’ve got a bit of water on your coat,” said the man at the petrol station. “Is it raining out there?” “No, it’s pretty nice,” I replied, checking my sleeve. “Oh, right. A pony (马驹) bit me earlier.”\nAs it happened, the bite was virtually painless: more the kind of small bite you might get from a naughty child. The pony responsible was queuing up for some ice cream in the car park near Haytor, and perhaps thought I’d jumped in ahead of him.\nThe reason why the ponies here are naughty is that Haytor is a tourist-heavy area and tourists are constantly feeding the ponies foods, despite signs asking them not to. By feeding the ponies, tourists increase the risk of them getting hit by a car, and make them harder to gather during the area’s annual pony drift (迁移).\nThe purpose of a pony drift is to gather them up so their health can be checked, the baby ones can be stopped from feeding on their mothers’ milk, and those who’ve gone beyond their limited area can be returned to their correct area. Some of them are also later sold, in order to limit the number of ponies according to the rules set by Natural England.\nThree weeks ago, I witnessed a small near-disaster a few miles west of here. While walking, I noticed a pony roll over on his back. “Hello!” I said to him, assuming he was just rolling for fun, but he was very still and, as I got closer, I saw him kicking his legs in the air and breathing heavily. I began to properly worry about him. Fortunately, I managed to get in touch with a Dartmoor’s Livestock Protection officer and send her a photo. The officer immediately sent a local farmer out to check on the pony. The pony had actually been trapped between two rocks. The farmer freed him, and he began to run happily around again.\nDartmoor has 1,000 or so ponies, who play a critical role in creating the diversity of species in this area. Many people are working hard to preserve these ponies, and trying to come up with plans to find a sustainable (可持续的) future for one of Dartmoor’s most financially-troubled elements.",
+      "parts": [
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "Why are tourists asked not to feed the ponies?",
+          "score": 2,
+          "choices": [
+            "To protect the tourists from being bitten.",
+            "To keep the ponies off the petrol station.",
+            "To avoid putting the ponies in danger.",
+            "To prevent the ponies from fighting."
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "One of the purposes of the annual pony drift is __________.",
+          "score": 2,
+          "choices": [
+            "to feed baby ponies on milk",
+            "to control the number of ponies",
+            "to expand the habitat for ponies",
+            "to sell the ponies at a good price"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "What was the author’s first reaction when he saw a pony roll on its back?",
+          "score": 2,
+          "choices": [
+            "He freed it from the trap.",
+            "He called a protection officer.",
+            "He worried about it very much.",
+            "He thought of it as being naughty."
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "What does the author imply about the preservation of Dartmoor’s ponies?",
+          "score": 2,
+          "choices": [
+            "It lacks people’s involvement.",
+            "It costs a large amount of money.",
+            "It will affect tourism in Dartmoor.",
+            "It has caused an imbalance of species."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 23,
+      "no": "55–58",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "What Theresa Loe is doing proves that a large farm isn’t a prerequisite for a modern grow-your-own lifestyle. On a mere 1/10 of an acre in Los Angeles, Loe and her family grow, can （装罐） and preserve much of the food they consume.\nLoe is a master food preserver, gardener and canning expert. She also operates a website, where she shares her tips and recipes, with the goal of demonstrating that everyone has the ability to control what’s on their plate.\nLoe initially went to school to become an engineer, but she quickly learned that her enthusiasm was mainly about growing and preparing her own food. “I got into cooking my own food and started growing my own herbs (香草) and foods for that fresh flavor,” she said. Engineer by day, Loe learned cooking at night school. She ultimately purchased a small piece of land with her husband and began growing their own foods.\n“I teach people how to live farm-fresh without a farm,” Loe said. Through her website Loe emphasizes that “anybody can do this anywhere.” Got an apartment with a balcony （阳台）? Plant some herbs. A window? Perfect spot for growing. Start with herbs, she recommends, because “they’re very forgiving.” Just a little of the herbs “can take your regular cooking to a whole new level,” she added. “I think it’s a great place to start.” Then? Try growing something from a seed, she said, like a tomato or some tea.\nCanning is a natural extension of the planting she does. With every planted food, Loe noted, there’s a moment when it’s bursting with its absolute peak flavor. “I try and keep it in a time capsule in a canning jar,” Loe said. “Canning for me is about knowing what’s in your food, knowing where it comes from.”\nIn addition to being more in touch with the food she’s eating, another joy comes from passing this knowledge and this desire for good food to her children: “Influencing them and telling them your opinion on not only being careful what we eat but understanding the bigger picture,” she said, “that if we don’t take care of the earth, no one will.”",
+      "parts": [
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "The underlined word “prerequisite” (Para. 1) is closest in meaning to “______”.",
+          "score": 2,
+          "choices": [
+            "recipe",
+            "substitute",
+            "requirement",
+            "challenge"
+          ]
+        },
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "Why does Loe suggest starting with herbs?",
+          "score": 2,
+          "choices": [
+            "They are used daily.",
+            "They are easy to grow.",
+            "They can grow very tall",
+            "They can be eaten uncooked."
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "According to Loe, what is the benefit of canning her planted foods?",
+          "score": 2,
+          "choices": [
+            "It can preserve their best flavor.",
+            "It can promote her online sales.",
+            "It can better her cooking skills.",
+            "It can improve their nutrition."
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "What is “the bigger picture” (Para. 6) that Loe wishes her children to understand?",
+          "score": 2,
+          "choices": [
+            "The knowledge about good food.",
+            "The way to live a grow-our-own life.",
+            "The joy of getting in touch with foods.",
+            "The responsibility to protect our earth."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "no": "59–62",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Hilversum is a medium-sized city between the major cities of Amsterdam and Utrecht in the Gooi area of North Holland, the Netherlands. Unlike most of the Netherlands, Hilversum is actually in a hilly area with the soil mostly consisting of sand. Once called the Garden of Amsterdam, it still attracts travelers to come over to cycle and walk through the surrounding forests. They visit it for a relaxing day off from the urban madness. For Dutch people, Hilversum is all about textile (纺织) and media industries, and modern architecture.\nIn history, Hilversum was largely an agricultural area. Daily life was marked by farming, sheep raising and wool production. A railway link to Amsterdam in 1874 attracted rich traders from Amsterdam to Hilversum. They built themselves large villas (别墅) in the wooded surroundings of the town. One of the families moving in was the Brenninkmeijers, currently the wealthiest family of the Netherlands. They moved in after big success in the textile industry and aided a substantial textile industry in Hilversum. But the textile boom lasted only several decades. The last factory closed in the 1960s.\nThe change to a media economy started in 1920, when the Nederlandse Seintoestellen Fabriek (NSF) established a radio factory in Hilversum. Most radio stations settled in the large villas in the leafy areas of the town. Television gave another push to the local economy. Hilversum became the media capital of the Netherlands, and Dutch television stars moved into the leafy neighborhoods surrounding the town.\nIn the early 1900s, modern architects W.M. Dudok and J. Duiker placed hundreds of remarkable buildings in Hilversum. These modern architectural masterpieces (杰作) are so many that Hilversum almost feels like an open air museum. Dudok alone shaped most of 20th century Hilversum and approximately 75 buildings still bear his unique characteristics. His masterpiece, Hilversum Town Hall, was built in 1928-1931. It has wide international fame and is included in many architecture textbooks. The building has a remarkable shape and looks like a combination of “blocks”. Actually, one may start his journey of modern architecture by walking or biking the W.M. Dudok Architectural Route in Hilversum.",
+      "parts": [
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "Hilversum is different from most of the Netherlands in that ______.",
+          "score": 2,
+          "choices": [
+            "it has a large population",
+            "it is cut off from big cities",
+            "it has many beautiful gardens",
+            "it is in a hilly area with sandy soil"
+          ]
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "What was the greatest contribution of the Brenninkmeijers to Hilversum?",
+          "score": 2,
+          "choices": [
+            "Building a railway link to Amsterdam.",
+            "Helping its textile industry to develop.",
+            "Constructing large villas for the poor.",
+            "Assisting its agricultural industry."
+          ]
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "The beginning of the media industry in Hilversum was marked by the establishment of ______.",
+          "score": 2,
+          "choices": [
+            "a radio factory",
+            "the media capital",
+            "a radio station",
+            "a TV station"
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "What is known about W.M. Dudok’s Hilversum Town Hall?",
+          "score": 2,
+          "choices": [
+            "It consists of approximately 75 buildings.",
+            "It looks like an open air museum in the city.",
+            "It is a classic example in architecture textbooks.",
+            "It has shaped most of 20th century Hilversum."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 25,
+      "no": "63–66",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "The oddness of life in space never quite goes away. Here are some examples.\nFirst consider something as simple as sleep. Its position presents its own challenges. The main question is whether you want your arms inside or outside the sleeping bag. If you leave your arms out, they float free in zero gravity, often giving a sleeping astronaut the look of a funny ballet （芭蕾） dancer. “I’m an inside guy,” Mike Hopkins says, who returned from a six-month tour on the International Space Station. “I like to be wrapped up.”\nOn the station, the ordinary becomes strange. The exercise bike for the American astronauts has no handlebars. It also has no seat. With no gravity, it’s just as easy to pedal violently. You can watch a movie while you pedal by floating a microcomputer anywhere you want. But station residents have to be careful about staying in one place too long. Without gravity to help circulate air, the carbon dioxide you exhale (呼气) has a tendency to form an invisible （隐形的） cloud around your head. You can end up with what astronauts call a carbon-dioxide headache.\nLeroy Chiao, 54, an American retired astronaut after four flights, describes what happens even before you float out of your seat. “Your inner ear thinks you’re falling. Meanwhile your eyes are telling you you’re standing straight. That can be annoying—that’s why some people feel sick.” Within a couple days — truly terrible days for some — astronauts’ brains learn to ignore the panicky signals from the inner ear, and space sickness disappears.\nSpace travel can be so delightful but at the same time invisibly dangerous. For instance, astronauts lose bone mass. That’s why exercise is considered so vital that National Aeronautics and Space Administration (NASA) puts it right on the workday schedule. The focus on fitness is as much about science and the future as it is about keeping any individual astronaut healthy. NASA is worried about two things: recovery time once astronauts return home, and, more importantly, how to maintain strength and fitness for the two and a half years or more that it would take to make a round-trip to Mars.",
+      "parts": [
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "What is the major challenge to astronauts when they sleep in space?",
+          "score": 2,
+          "choices": [
+            "Deciding on a proper sleep position.",
+            "Choosing a comfortable sleeping bag.",
+            "Seeking a way to fall asleep quickly.",
+            "Finding a right time to go to sleep."
+          ]
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "The astronauts will suffer from a carbon-dioxide headache when _______.",
+          "score": 2,
+          "choices": [
+            "they circle around on their bikes",
+            "they use microcomputers without a stop",
+            "they exercise in one place for a long time",
+            "they watch a movie while pedaling"
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "Some astronauts feel sick on the station during the first few days because _______.",
+          "score": 2,
+          "choices": [
+            "their senses stop working",
+            "they have to stand up straight",
+            "they float out of their seats unexpectedly",
+            "their brains receive contradictory messages"
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "One of the NASA’s major concerns about astronauts is _______.",
+          "score": 2,
+          "choices": [
+            "how much exercise they do on the station",
+            "how they can remain healthy for long in space",
+            "whether they can recover after returning home",
+            "whether they are able to go back to the station"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "no": "67–70",
+      "section": "阅读 E",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Science has a lot of uses. It can uncover laws of nature, cure diseases, make bombs, and help bridges to stand up. Indeed science is so good at what it does that there’s always a temptation (诱惑) to drag it into problems where it may not be helpful. David Brooks, author of The Social Animal: The Hidden Sources of Love, Character, and Achievement, appears to be the latest in a long line of writers who have failed to resist the temptation.\nBrooks gained fame for several books. His latest book The Social Animal, however, is more ambitious and serious than his earlier books. It is an attempt to deal with a set of weighty topics. The book focuses on big questions: What has science revealed about human nature? What are the sources of character? And why are some people happy and successful while others aren’t?\nTo answer these questions, Brooks surveys a wide range of disciplines （学科）. Considering this, you might expect the book to be a dry recitation of facts. But Brooks has structured his book in an unorthodox (非常规的), and perhaps unfortunate, way. Instead of introducing scientific theories, he tells a story, within which he tries to make his points, perhaps in order to keep the reader’s attention. So as Harold and Erica, the hero and heroine in his story, live through childhood, we hear about the science of child development and as they begin to date we hear about the theory of sexual attraction. Brooks carries this through to the death of one of his characters.\nOn the whole, Brooks’s story is acceptable if uninspired. As one would expect, his writing is mostly clear and, to be fair, some chapters stand out above the rest. I enjoyed, for instance, the chapter in which Harold discovers how to think on his own. While Harold and Erica are certainly not strong or memorable characters, the more serious problems with The Social Animal lie elsewhere. These problems partly involve Brooks’s attempt to translate his tale into science.",
+      "parts": [
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "The author mentions the functions of science at the beginning of the passage to _______.",
+          "score": 2,
+          "choices": [
+            "illustrate where science can be applied",
+            "demonstrate the value of Brooks’s new book",
+            "remind the reader of the importance of science",
+            "explain why many writers use science in their works"
+          ]
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "According to the author, which of the following could be a strength of the book?",
+          "score": 2,
+          "choices": [
+            "Its strong basis.",
+            "Its convincing points.",
+            "Its clear writing.",
+            "Its memorable characters."
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "What is the author’s general attitude towards the book?",
+          "score": 2,
+          "choices": [
+            "Contradictory.",
+            "Supportive.",
+            "Cautious.",
+            "Critical."
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "What is the author likely to write about after the last paragraph?",
+          "score": 2,
+          "choices": [
+            "Problems with the book.",
+            "Brooks’s life experience.",
+            "Death of the characters.",
+            "Brooks’s translation skills."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "71",
+      "section": "完成句子",
+      "task": "综合运用",
+      "stem": "阅读下列句子，根据汉语提示，用句末括号内的英语单词完成句子。",
+      "score": 2,
+      "passage": "If she had been aware that the mushrooms were poisonous, she ________ them for dinner. (pick)\n要是知道这些蘑菇有毒，她不会采来做晚餐了。",
+      "parts": [
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "填写所缺的英语部分。",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "72",
+      "section": "完成句子",
+      "task": "综合运用",
+      "stem": "阅读下列句子，根据汉语提示，用句末括号内的英语单词完成句子。",
+      "score": 2,
+      "passage": "________ the beef being cooked on the stove, the mother pictured the whole family having meals together. (look)\n看着炉子上炖着的牛肉，妈妈想象着一家人在一起吃饭的画面。",
+      "parts": [
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "填写所缺的英语部分。",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "73",
+      "section": "完成句子",
+      "task": "综合运用",
+      "stem": "阅读下列句子，根据汉语提示，用句末括号内的英语单词完成句子。",
+      "score": 2,
+      "passage": "The director, ________ a dorm-room in the Film Academy, has already made four films. (share)\n这位导演已经执导了四部电影，在电影学院求学时杰克（Jack）与他同住在一间寝室。",
+      "parts": [
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "填写所缺的英语部分。",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "74",
+      "section": "完成句子",
+      "task": "综合运用",
+      "stem": "阅读下列句子，根据汉语提示，用句末括号内的英语单词完成句子。",
+      "score": 2,
+      "passage": "Into the complete silence of the waiting class ________, “Good morning, children.” (come)\n在全班同学静静的等待中传来了老师甜甜的嗓音：“孩子们，早上好”。",
+      "parts": [
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "填写所缺的英语部分。",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "75",
+      "section": "完成句子",
+      "task": "综合运用",
+      "stem": "阅读下列句子，根据汉语提示，用句末括号内的英语单词完成句子。",
+      "score": 2,
+      "passage": "________ will not make any difference to our arrangements. (say)\n无论她说什么，都不会对我们的安排有影响。",
+      "parts": [
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "填写所缺的英语部分。",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "76",
+      "section": "完成句子",
+      "task": "综合运用",
+      "stem": "阅读下列句子，根据汉语提示，用句末括号内的英语单词完成句子。",
+      "score": 2,
+      "passage": "We must act as quickly as possible now. Just tell us ________ the task or not. (undertake)\n现在我们必须采取行动。你就告诉我们，你能否承担这项任务吧。",
+      "parts": [
+        {
+          "key": "Q76",
+          "number": "76",
+          "stem": "填写所缺的英语部分。",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "77",
+      "section": "完成句子",
+      "task": "综合运用",
+      "stem": "阅读下列句子，根据汉语提示，用句末括号内的英语单词完成句子。",
+      "score": 2,
+      "passage": "The professor was delighted to find that two thirds of the project ________ by the students independently. (finish)\n教授高兴地发现学生们已独立完成了该项目三分之二的工作。",
+      "parts": [
+        {
+          "key": "Q77",
+          "number": "77",
+          "stem": "填写所缺的英语部分。",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 34,
+      "no": "78",
+      "section": "完成句子",
+      "task": "综合运用",
+      "stem": "阅读下列句子，根据汉语提示，用句末括号内的英语单词完成句子。",
+      "score": 2,
+      "passage": "________ that they found the long lost sword of the Ming Dynasty. (be)\n就是在这个湖里，他们发现了失踪已久的明代宝剑。",
+      "parts": [
+        {
+          "key": "Q78",
+          "number": "78",
+          "stem": "填写所缺的英语部分。",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 35,
+      "no": "79",
+      "section": "完成句子",
+      "task": "综合运用",
+      "stem": "阅读下列句子，根据汉语提示，用句末括号内的英语单词完成句子。",
+      "score": 2,
+      "passage": "________ to only a few people here, his reputation abroad is very great. (know)\n虽然这里只有几个人知道他，但他在国外的名气却很大。",
+      "parts": [
+        {
+          "key": "Q79",
+          "number": "79",
+          "stem": "填写所缺的英语部分。",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 36,
+      "no": "80",
+      "section": "完成句子",
+      "task": "综合运用",
+      "stem": "阅读下列句子，根据汉语提示，用句末括号内的英语单词完成句子。",
+      "score": 2,
+      "passage": "Many bad habits can be especially difficult to cure because they are likely ________ at a very young age. (form)\n许多坏习惯特别难以纠正，因为它们可能是人们在年幼时就形成了的。",
+      "parts": [
+        {
+          "key": "Q80",
+          "number": "80",
+          "stem": "填写所缺的英语部分。",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 37,
+      "no": "第四部分第二节",
+      "section": "短文写作",
+      "task": "书面表达",
+      "stem": "请根据以下提示，并结合具体事例，用英语写一篇短文。\nQuestioning is a bridge to learning. When you begin to doubt something and search for an answer, you will learn.\n注意：\n1. 无须写标题；\n2. 除诗歌外，文体不限；\n3. 内容必须结合你生活中的具体事例；\n4. 文中不得透露个人姓名和学校名称；\n5. 词数不少于 120，如引用提示语则不计入总词数。",
+      "score": 30,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 30
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

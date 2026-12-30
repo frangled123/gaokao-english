@@ -1,0 +1,1123 @@
+{
+  "year": 2012,
+  "paper": "陕西卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "新浪教育 2012 年 6 月 8 日刊载的陕西英语试题报刊版，含内嵌答号",
+  "items": 77,
+  "listeningStatus": "不要求随卷听力",
+  "listeningGroups": 0,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "语音知识",
+      "task": "语音",
+      "stem": "从 A、B、C、D 四个选项中，找出画线部分与所给单词的画线部分读音相同的选项。方括号内为原题画线部分。",
+      "score": 1,
+      "passage": "re[g]ard",
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "请选择。",
+          "score": 1,
+          "choices": [
+            "desi[g]n",
+            "[g]entle",
+            "colle[g]e",
+            "for[g]et"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "语音知识",
+      "task": "语音",
+      "stem": "从 A、B、C、D 四个选项中，找出画线部分与所给单词的画线部分读音相同的选项。方括号内为原题画线部分。",
+      "score": 1,
+      "passage": "ref[u]se",
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "请选择。",
+          "score": 1,
+          "choices": [
+            "disc[u]ss",
+            "r[u]de",
+            "foc[u]s",
+            "exc[u]se"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "语音知识",
+      "task": "语音",
+      "stem": "从 A、B、C、D 四个选项中，找出画线部分与所给单词的画线部分读音相同的选项。方括号内为原题画线部分。",
+      "score": 1,
+      "passage": "[ch]arge",
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "请选择。",
+          "score": 1,
+          "choices": [
+            "tootha[ch]e",
+            "ma[ch]ine",
+            "sear[ch]",
+            "[Ch]ristian"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "语音知识",
+      "task": "语音",
+      "stem": "从 A、B、C、D 四个选项中，找出画线部分与所给单词的画线部分读音相同的选项。方括号内为原题画线部分。",
+      "score": 1,
+      "passage": "f[ie]ld",
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "请选择。",
+          "score": 1,
+          "choices": [
+            "qu[ie]t",
+            "p[ie]ce",
+            "fr[ie]nd",
+            "exper[ie]nce"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "语音知识",
+      "task": "语音",
+      "stem": "从 A、B、C、D 四个选项中，找出画线部分与所给单词的画线部分读音相同的选项。方括号内为原题画线部分。",
+      "score": 1,
+      "passage": "tap[es]",
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "请选择。",
+          "score": 1,
+          "choices": [
+            "potato[es]",
+            "speech[es]",
+            "cak[es]",
+            "bridg[es]"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–10",
+      "section": "补全对话",
+      "task": "七选五",
+      "stem": "根据对话内容，从对话后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。\nA. That’s great.\nB. I beg your pardon?\nC. Let me have a look.\nD. What’s the problem?\nE. I’m sorry to hear that.\nF. What can I do for you?\nG. I wonder if you could fix it earlier.",
+      "score": 5,
+      "passage": "Repairman: Good afternoon. [[Q06]]\nCustomer: Hello. My mobile phone isn’t working. Could you repair it, please?\nRepairman: [[Q07]]\nCustomer: It worked well yesterday, but I simply couldn’t turn it on this morning.\nRepairman: [[Q08]]\nCustomer: Here you are.\nRepairman: Well, I think we’ll be able to fix it. You can pick it up this Friday.\nCustomer: Oh, no. That’s too long. [[Q09]] I need it as soon as possible.\nRepairman: Let me see. How about Wednesday afternoon?\nCustomer: [[Q10]] What time?\nRepairman: After five o’clock.\nCustomer: Ok. Thank you.",
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "空位",
+          "score": 1
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "空位",
+          "score": 1
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "空位",
+          "score": 1
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "空位",
+          "score": 1
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "空位",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "11",
+      "section": "语法和词汇知识",
+      "task": "综合运用",
+      "stem": "An agreement seems to be impossible because the majority of the committee members are ________ it.",
+      "score": 1,
+      "choices": [
+        "against",
+        "for",
+        "to",
+        "with"
+      ]
+    },
+    {
+      "order": 8,
+      "no": "12",
+      "section": "语法和词汇知识",
+      "task": "综合运用",
+      "stem": "The basketball coach, as well as his team, ________ interviewed shortly after the match for their outstanding performance.",
+      "score": 1,
+      "choices": [
+        "were",
+        "was",
+        "is",
+        "are"
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13",
+      "section": "语法和词汇知识",
+      "task": "综合运用",
+      "stem": "No matter where he is, he makes ________ a rule to go for a walk before breakfast.",
+      "score": 1,
+      "choices": [
+        "him",
+        "this",
+        "that",
+        "it"
+      ]
+    },
+    {
+      "order": 10,
+      "no": "14",
+      "section": "语法和词汇知识",
+      "task": "综合运用",
+      "stem": "It is the third time that she has won the race, ________ has surprised us all.",
+      "score": 1,
+      "choices": [
+        "that",
+        "where",
+        "which",
+        "what"
+      ]
+    },
+    {
+      "order": 11,
+      "no": "15",
+      "section": "语法和词汇知识",
+      "task": "综合运用",
+      "stem": "________ in a long queue, we waited for the store to open to buy a New iPad.",
+      "score": 1,
+      "choices": [
+        "Standing",
+        "To stand",
+        "Stood",
+        "Stand"
+      ]
+    },
+    {
+      "order": 12,
+      "no": "16",
+      "section": "语法和词汇知识",
+      "task": "综合运用",
+      "stem": "— I’m sorry for being late. I should have phoned you earlier.\n— ________. I’ve just arrived.",
+      "score": 1,
+      "choices": [
+        "That’s no trouble",
+        "You are welcome",
+        "That’s all right",
+        "You can never tell"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "17",
+      "section": "语法和词汇知识",
+      "task": "综合运用",
+      "stem": "If my car ________ more reliable, I would have driven to Lhasa instead of flying last summer.",
+      "score": 1,
+      "choices": [
+        "was",
+        "had been",
+        "should be",
+        "would be"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "18",
+      "section": "语法和词汇知识",
+      "task": "综合运用",
+      "stem": "Hot ________ the night air was, we slept deeply because we were so tired after the long journey.",
+      "score": 1,
+      "choices": [
+        "although",
+        "as",
+        "while",
+        "however"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "19",
+      "section": "语法和词汇知识",
+      "task": "综合运用",
+      "stem": "He had to pause from time to time to wipe the sweat from his forehead, because the air-conditioning system ________.",
+      "score": 1,
+      "choices": [
+        "broke in",
+        "broke up",
+        "broke out",
+        "broke down"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "20",
+      "section": "语法和词汇知识",
+      "task": "综合运用",
+      "stem": "As many as five courses are provided, and you are free to choose ________ suits you best.",
+      "score": 1,
+      "choices": [
+        "whatever",
+        "whichever",
+        "whenever",
+        "wherever"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "21",
+      "section": "语法和词汇知识",
+      "task": "综合运用",
+      "stem": "— The trip shouldn’t take more than an hour.\n— ________. It is at least two hours.",
+      "score": 1,
+      "choices": [
+        "I guess so",
+        "That’s it",
+        "You must be joking",
+        "It depends"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "22",
+      "section": "语法和词汇知识",
+      "task": "综合运用",
+      "stem": "If he takes on this work, he will have no choice but ________ an even greater challenge.",
+      "score": 1,
+      "choices": [
+        "meets",
+        "meeting",
+        "meet",
+        "to meet"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "23",
+      "section": "语法和词汇知识",
+      "task": "综合运用",
+      "stem": "I ________ thank you too much for all your help to my son while we were away from home.",
+      "score": 1,
+      "choices": [
+        "won’t",
+        "can’t",
+        "can",
+        "will"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "24",
+      "section": "语法和词汇知识",
+      "task": "综合运用",
+      "stem": "— Can I call you back at two o’clock this afternoon?\n— I’m sorry, but by then I ________ to Beijing. How about five?",
+      "score": 1,
+      "choices": [
+        "fly",
+        "will fly",
+        "will be flying",
+        "am flying"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "25",
+      "section": "语法和词汇知识",
+      "task": "综合运用",
+      "stem": "All the photographs in this book, ________ stated otherwise, date from the 1950s.",
+      "score": 1,
+      "choices": [
+        "unless",
+        "until",
+        "once",
+        "if"
+      ]
+    },
+    {
+      "order": 22,
+      "no": "26–45",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 30.0,
+      "passage": "One sunny afternoon, a seven-year-old girl went for a walk. She crossed a large area of grassland into the woods [[Q26]] she realised that she was lost.\nSitting on a rock and [[Q27]] what to do, she began crying. After a while, she [[Q28]] to walk along a wide path lined with tall trees and thick bushes. [[Q29]] it was getting dark, she saw a small, dark wooden house. She opened the door and [[Q30]] stepped in. Suddenly, she heard a strange noise, and she ran out the door and back to the [[Q31]]. Cold and tired, she fell asleep near a [[Q32]].\nThe girl’s parents were out and her dog, Laddy, was at home. Laddy [[Q33]] that his mistress (女主人) was in danger. He jumped [[Q34]] a window, breaking the glass. He looked in the fields, but he couldn’t find his mistress anywhere. However, from the ground came a [[Q35]] scent (气味) as he lowered his head. He [[Q36]] the scent and walked across the grassland. Barking [[Q37]] into the air, the dog [[Q38]] through the woods until he found the [[Q39]]. But the girl was not there, so he headed back to the woods. Much to his [[Q40]], he saw his mistress’ blue shirt in the distance. He [[Q41]] over some bushes and saw the little stream, where the girl was [[Q42]].\nWhen she opened her eyes and [[Q43]] her dog standing beside her, the girl said, “you [[Q44]] me, Laddy,” and she kissed him several times. Seeing their daughter and dog coming back, the parents burst into tears of [[Q45]]. That night Laddy had a hero’s supper: a huge meal of steak.",
+      "parts": [
+        {
+          "key": "Q26",
+          "number": "26",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "before",
+            "since",
+            "while",
+            "as"
+          ]
+        },
+        {
+          "key": "Q27",
+          "number": "27",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "wondering",
+            "forgetting",
+            "remembering",
+            "regretting"
+          ]
+        },
+        {
+          "key": "Q28",
+          "number": "28",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "preferred",
+            "expected",
+            "failed",
+            "decided"
+          ]
+        },
+        {
+          "key": "Q29",
+          "number": "29",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "When",
+            "Until",
+            "If",
+            "Because"
+          ]
+        },
+        {
+          "key": "Q30",
+          "number": "30",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "carelessly",
+            "cautiously",
+            "hopelessly",
+            "unwillingly"
+          ]
+        },
+        {
+          "key": "Q31",
+          "number": "31",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "trees",
+            "bushes",
+            "woods",
+            "grasses"
+          ]
+        },
+        {
+          "key": "Q32",
+          "number": "32",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "stream",
+            "rock",
+            "tree",
+            "house"
+          ]
+        },
+        {
+          "key": "Q33",
+          "number": "33",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "found",
+            "sensed",
+            "heard",
+            "smelt"
+          ]
+        },
+        {
+          "key": "Q34",
+          "number": "34",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "at",
+            "through",
+            "in",
+            "onto"
+          ]
+        },
+        {
+          "key": "Q35",
+          "number": "35",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "terrible",
+            "strange",
+            "pleasant",
+            "familiar"
+          ]
+        },
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "missed",
+            "discovered",
+            "followed",
+            "ignored"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "calmly",
+            "loudly",
+            "merrily",
+            "gently"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "searched",
+            "wandered",
+            "looked",
+            "travelled"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "window",
+            "girl",
+            "house",
+            "hero"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "satisfaction",
+            "disappointment",
+            "embarrassment",
+            "delight"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "jumped",
+            "climbed",
+            "walked",
+            "flew"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "awake",
+            "abandoned",
+            "available",
+            "asleep"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "spotted",
+            "watched",
+            "observed",
+            "saw"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "disturbed",
+            "comforted",
+            "rescued",
+            "scared"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "pain",
+            "shock",
+            "sorrow",
+            "relief"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 23,
+      "no": "46–48",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文和图表，从每题的四个选项中，选出最佳选项。\n{{table}}",
+      "table": [
+        [
+          "{{media:001}}"
+        ]
+      ],
+      "score": 6,
+      "passage": "What brings a nation together? Of the four choices—shared values, language, history, and religion, it’s shared values. In our latest poll (民意调查), seven out of 16 countries chose values as the greatest factor (因素) bringing a nation together, and six preferred language. Both choices scored high in the poll, suggesting that our values and how we express them are closely linked. Still, history was not forgotten in some countries, particularly in Mexico and Russia. Even Canada and the United States chose national histories as the second-most important factor uniting their people. The biggest surprise? Not one country picked religion as its top choice.\nRespect your elders\nIn most countries, the oldest generation considered values more important to a nation than did those who are under 45 years old.\nDo you speak Canadian?\nLanguage scored lower in Canada than in all other countries polled, perhaps because the country speaks two official languages, French and English.\nChurch and state\nMost people polled do not connect their religious beliefs to their national pride. Religion ranked last in 13 countries — with France scoring it at 1%, the lowest of all.",
+      "parts": [
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "According to the poll, what was the most important factor in bringing a nation together?",
+          "score": 2,
+          "choices": [
+            "Language.",
+            "Values.",
+            "History.",
+            "Religion."
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "In which country did language score the lowest in their national pride?",
+          "score": 2,
+          "choices": [
+            "Canada.",
+            "Mexico.",
+            "France.",
+            "America."
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "According to the charts, shared values and language were considered equally important in _________.",
+          "score": 2,
+          "choices": [
+            "Australia",
+            "Brazil",
+            "China",
+            "India"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "no": "49–52",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Three Boys and a Dad\nBrad closed the door slowly as Sue left home to visit her mother. Expecting a whole day to relax, he was thinking whether to read the newspaper or watch his favourite TV talk show on his first day off in months. “This will be like a walk in the park,” he’d told his wife. “I’ll look after the kids, and you can go visit your mom.”\nThings started well, but just after eight o’clock, his three little “good kids”—Mike, Randy, and Alex—came down the stairs in their night clothes and shouted “breakfast, daddy.” When food had not appeared within thirty seconds, Randy began using his spoon on Alex’s head as if it were a drum. Alex started to shout loudly in time to the beat (节拍). Mike chanted “Where’s my toast, where’s my toast” in the background. Brad realised his newspaper would have to wait for a few seconds.\nLife became worse after breakfast. Mike wore Randy’s underwear on his head. Randy locked himself in the bathroom, while Alex shouted again because he was going to wet his pants. Nobody could find clean socks, although they were before their very eyes. Someone named “Not Me” had spilled a whole glass of orange juice into the basket of clean clothes. Brad knew the talk show had already started.\nBy ten o’clock, things were out of control. Alex was wondering why the fish in the jar refused his bread and butter. Mike was trying to show off his talent by decorating the kitchen wall with his colour pencils. Randy, thankfully, appeared to be reading quietly in the family room, but closer examination showed that he was eating apple jam straight from the bottle with his hands. Brad realised that the talk show was over and reading would be impossible.\nAt exactly 11:17, Brad called the daycare centre (日托所). “I suddenly have to go into work and my wife’s away. Can I bring the boys over in a few minutes?” The answer was obviously “yes” because Brad was smiling.",
+      "parts": [
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "When his wife left home, Brad expected to ________.",
+          "score": 2,
+          "choices": [
+            "go out for a walk in the park",
+            "watch TV talk show with his children",
+            "enjoy his first day off work",
+            "read the newspaper to his children"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "Which of the following did Randy do?",
+          "score": 2,
+          "choices": [
+            "Drawing on the wall.",
+            "Eating apple jam.",
+            "Feeding the fish.",
+            "Reading in a room."
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "Why did Brad ask the daycare centre for help?",
+          "score": 2,
+          "choices": [
+            "Because he wanted to clean up his house.",
+            "Because he suddenly had to go to his office.",
+            "Because he found it hard to manage his boys.",
+            "Because he had to take his wife back home."
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "This text is developed ________.",
+          "score": 2,
+          "choices": [
+            "by space",
+            "by comparison",
+            "by process",
+            "by time"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 25,
+      "no": "53–56",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Eating too much fatty food, exercising too little and smoking can raise your future risk of heart disease. But there is another factor that can cause your heart problems more immediately: the air you breathe.\nPrevious studies have linked high exposure (暴露) to environmental pollution to an increased risk of heart problems, but two analyses now show that poor air quality can lead to heart attack or stroke (中风) within as little as a few hours after exposure. In one review of the research, scientists found that people exposed to high levels of pollutants (污染物) were up to 5% more likely to suffer a heart attack within days of exposure than those with lower exposure. A separate study of stroke patients showed that even air that the U.S. Environmental Protection Agency (EPA) considers to be of “moderate” (良好) quality and relatively safe for our health can raise the risk of stroke as much as 34% within 12 to 14 hours of exposure.\nThe authors of both studies stress that these risks are relatively small for healthy people and certainly modest compared with other risk factors such as smoking and high blood pressure. However, it is important to be aware of these dangers because everyone is exposed to air pollution regardless of lifestyle choices. So stricter regulation by the EPA of pollutants may not only improve environmental air quality but could also become necessary to protect public health.",
+      "parts": [
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "The text mainly discusses the relationship between ________.",
+          "score": 2,
+          "choices": [
+            "heart problems and air quality",
+            "heart problems and exercising",
+            "heart problems and smoking",
+            "heart problems and fatty food"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "The underlined word “modest” in Paragraph 3 most probably means ________.",
+          "score": 2,
+          "choices": [
+            "relatively high",
+            "extremely low",
+            "relatively low",
+            "extremely high"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "What can we learn from the text?",
+          "score": 2,
+          "choices": [
+            "Eating fatty food has immediate effects on your heart.",
+            "The EPA conducted many studies on air quality.",
+            "Moderate air quality is more harmful than smoking.",
+            "Stricter regulations on pollutants should be made."
+          ]
+        },
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "The author’s purpose of writing the text is most likely to ________.",
+          "score": 2,
+          "choices": [
+            "inform",
+            "persuade",
+            "describe",
+            "entertain"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "no": "57–60",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Spring is coming, and it is time for those about to graduate to look for jobs. Competition is tough, so job seekers must carefully consider their personal choices. Whatever we are wearing, our family and friends may accept us, but the workplace may not.\nA high school newspaper editor said it is unfair for companies to discourage visible tattoos （纹身） nose rings, or certain dress styles. It is true you can’t judge a book by its cover, yet people do “cover” themselves in order to convey (传递) certain messages. What we wear, including tattoos and nose rings, is an expression of who we are. Just as people convey messages about themselves with their appearances, so do companies. Dress standards exist in the business world for a number of reasons, but the main concern is often about what customers accept.\nOthers may say how to dress is a matter of personal freedom, but for businesses it is more about whether to make or lose money. Most employers do care about the personal appearances of their employees (雇员), because those people represent the companies to their customers.\nAs a hiring manager I am paid to choose the people who would make the best impression on our customers. There are plenty of well-qualified candidates, so it is not wrong to reject someone who might disappoint my customers. Even though I am open-minded, I can’t expect all our customers are.\nThere is nobody to blame but yourself if your set of choices does not match that of your preferred employer. No company should have to change to satisfy a candidate simply because he or she is unwilling to respect its standards, as long as its standards are legal.",
+      "parts": [
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "Which of the following is the newspaper editor’s opinion according to Paragraph 2?",
+          "score": 2,
+          "choices": [
+            "People’s appearances carry messages about themselves.",
+            "Customers’ choices influence dress standards in companies.",
+            "Candidates with tattoos or nose rings should be fairly treated.",
+            "Strange dress styles should not be encouraged in the workplace."
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "What can be inferred from the text?",
+          "score": 2,
+          "choices": [
+            "Candidates have to wear what companies prefer for an interview.",
+            "What to wear is not a matter of personal choice for companies.",
+            "Companies sometimes have to change to respect their candidates.",
+            "Hiring managers make the best impression on their candidates."
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "Which of the following would be the best title for the text?",
+          "score": 2,
+          "choices": [
+            "Employees Matter",
+            "Personal Choices Matter",
+            "Appearances Matter",
+            "Hiring Managers Matter"
+          ]
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "The author’s attitude towards strange dress styles in the workplace may best be described as ________.",
+          "score": 2,
+          "choices": [
+            "enthusiastic",
+            "negative",
+            "positive",
+            "sympathetic"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "61–65",
+      "section": "段落主题匹配",
+      "task": "匹配",
+      "stem": "根据短文内容，从 A—F 选项中选出能概括每段主题的最佳选项。选项中有一项为多余项。\nA. Be well-organised.\nB. Close with a Q & A.\nC. Don’t be contradictory.\nD. Bring it to a specific end.\nE. Speak slowly and pause.\nF. Drop unnecessary words.",
+      "score": 10,
+      "passage": "Speaking to a group can be difficult, but listening to a bad speech is truly a tiresome task—especially when the speaker is confusing. Don’t want to confuse your audience? Follow these suggestions:\n(a) ________\nWhen it comes to understanding new information, the human brain needs a little time. First, we hear the words; then, we compare the new information to what we already know. If the two are different, we need to pause and think. But a breathless speaker never stops to let us think about what he or she is saying and risks confusing us. Slow it down. And breathe.\n(b) ________\nSometimes we all start a sentence one way and then switch directions, which is very difficult to follow. When you confuse your listeners with opposing information, you leave the audience wondering what part of the information is right and what part they should remember. Instead of relying on keeping correcting yourself, work to get the facts clear and straight.\n(c) ________\nJumping from point to point as it comes to your mind puts the onus (责任) on your listeners to make up for your lack of organisation. And it’s confusing for them to listen, reorganise, and figure out what you’re saying all at once. But going smoothly from one point to the next helps them understand information more easily. You can arrange things from beginning to end, small to large, top to bottom or by some other order. Just be sure to organise.\n(d) ________\nRepeated use of um, ah, like, you know and some other useless noises can drive an audience crazy. It makes the speaker sound uncertain and unprepared, and it can leave listeners so annoyed that they can’t pay attention. Recently I attended a speech that was marked by so many ums that audience members were rolling their eyes. Was anybody grasping the intended message? Um, probably not.\n(e) ________\nMany speakers finish up their speeches with question-and-answer (Q & A) sessions, but some let the Q & A go on without a clear end. The audience is often left confused about whether the meeting is over and when they can get up and leave. Do your listeners a favour by setting a time limit on questions, and close your speech with a specific signal—even if it’s something simple like, “If you have any more questions, you know where to reach me.”\nOr even more to the point, conclude your speech with “Thanks for your time.”",
+      "parts": [
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "第 (a) 段的主题",
+          "score": 2
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "第 (b) 段的主题",
+          "score": 2
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "第 (c) 段的主题",
+          "score": 2
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "第 (d) 段的主题",
+          "score": 2
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "第 (e) 段的主题",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "66",
+      "section": "单词拼写",
+      "task": "词汇运用",
+      "stem": "根据下列句子及所给汉语注释，在空缺处写出各单词的正确形式。每空只写一词。",
+      "score": 1,
+      "passage": "This T-shirt is made of high quality ________ (纯的) cotton.",
+      "parts": [
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "请按要求填写单词。",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "67",
+      "section": "单词拼写",
+      "task": "词汇运用",
+      "stem": "根据下列句子及所给汉语注释，在空缺处写出各单词的正确形式。每空只写一词。",
+      "score": 1,
+      "passage": "More and more Chinese people are able to ________ (付得起) to travel abroad.",
+      "parts": [
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "请按要求填写单词。",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "68",
+      "section": "单词拼写",
+      "task": "词汇运用",
+      "stem": "根据下列句子及所给汉语注释，在空缺处写出各单词的正确形式。每空只写一词。",
+      "score": 1,
+      "passage": "The first official results are not expected until ________ (星期二) at the earliest.",
+      "parts": [
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "请按要求填写单词。",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "69",
+      "section": "单词拼写",
+      "task": "词汇运用",
+      "stem": "根据下列句子及所给汉语注释，在空缺处写出各单词的正确形式。每空只写一词。",
+      "score": 1,
+      "passage": "He was wearing a very ________ (严肃的) expression and I knew something was wrong.",
+      "parts": [
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "请按要求填写单词。",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "70",
+      "section": "单词拼写",
+      "task": "词汇运用",
+      "stem": "根据下列句子及所给汉语注释，在空缺处写出各单词的正确形式。每空只写一词。",
+      "score": 1,
+      "passage": "Regular tests help the teacher to learn about the ________ (进步) of each student.",
+      "parts": [
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "请按要求填写单词。",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "71",
+      "section": "单词拼写",
+      "task": "词汇运用",
+      "stem": "根据下列句子及所给汉语注释，在空缺处写出各单词的正确形式。每空只写一词。",
+      "score": 1,
+      "passage": "The open exhibition will allow local ________ (艺术家) to show their talents.",
+      "parts": [
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "请按要求填写单词。",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 34,
+      "no": "72",
+      "section": "单词拼写",
+      "task": "词汇运用",
+      "stem": "根据下列句子及所给汉语注释，在空缺处写出各单词的正确形式。每空只写一词。",
+      "score": 1,
+      "passage": "He ________ (承诺) that he would come, but he hasn’t turned up yet.",
+      "parts": [
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "请按要求填写单词。",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 35,
+      "no": "73",
+      "section": "单词拼写",
+      "task": "词汇运用",
+      "stem": "根据下列句子及所给汉语注释，在空缺处写出各单词的正确形式。每空只写一词。",
+      "score": 1,
+      "passage": "The staff soon found the new manager easy to ________ (接近).",
+      "parts": [
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "请按要求填写单词。",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 36,
+      "no": "74",
+      "section": "单词拼写",
+      "task": "词汇运用",
+      "stem": "根据下列句子及所给汉语注释，在空缺处写出各单词的正确形式。每空只写一词。",
+      "score": 1,
+      "passage": "There is nothing there—you are just ________ (想象) things!",
+      "parts": [
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "请按要求填写单词。",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 37,
+      "no": "75",
+      "section": "单词拼写",
+      "task": "词汇运用",
+      "stem": "根据下列句子及所给汉语注释，在空缺处写出各单词的正确形式。每空只写一词。",
+      "score": 1,
+      "passage": "The little girl walked ________ (自信地) onto the stage, ready for her first speech.",
+      "parts": [
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "请按要求填写单词。",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 38,
+      "no": "第三部分第二节",
+      "section": "短文改错",
+      "task": "综合运用",
+      "stem": "假定英语课上老师要求同桌之间交换修改作文，请你修改你同桌写的以下作文。文中共有 10 处语言错误，每句中最多有两处。每处错误仅涉及一个单词的增加、删除或修改。\n增加：在缺词处加一个漏字符号（^），并在其下面写出该加的词。\n删除：把多余的词用斜线（＼）划掉。\n修改：在错的词下画一横线，并在该词下面写出修改后的词。\n注意：\n1. 每处错误及其修改均仅限一词；\n2. 只允许修改 10 处，多者（从第 11 处起）不计分。",
+      "score": 15,
+      "passage": "My father and I stayed at the South Lake Hotel for a week when we visit Beijing last month. It is in the downtown area, but it is easy to go to anywhere from the hotel by public transport.\nWe lived in a comfortably double-room with a big bath. What I liked best were the free high-speed Internet connection in the room. I checked my email messages every day. I also shared for my friends many photos taking in Beijing. The food was wonderful with reasonable prices, and we enjoyed several local dish.\nIt is such great hotel that I would recommend it to any friend of me who is going to Beijing.",
+      "parts": [
+        {
+          "key": "Edit",
+          "number": "1",
+          "stem": "按要求修改原文中的十处错误。",
+          "score": 15
+        }
+      ]
+    },
+    {
+      "order": 39,
+      "no": "第三部分第三节",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "假定你是李华。下面的图画描述了教师节那天你们班组织的一次活动，请根据写作要点并参考图画内容，为校刊“英语角”版面写一篇短文。\n{{table}}\n写作要点：\n1. 活动的策划；\n2. 教室的布置；\n3. 活动的内容；\n4. 你的感想。\n注意：\n1. 短文词数不少于 100；\n2. 开头部分已写好，不计入总词数；\n3. 可根据情况增减细节，详略得当；\n4. 不能使用真实姓名和学校名称。\nMs. Li, our English teacher, must have found it strange on Teachers’ Day: she did not receive a single greeting card from us students. She would have never thought a complete surprise was waiting for her.\n________",
+      "table": [
+        [
+          "{{media:002}}"
+        ]
+      ],
+      "score": 30,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 30
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "001": {
+      "web": "figures/001.svg",
+      "print": "figures/001.pdf"
+    },
+    "002": {
+      "web": "figures/002.png",
+      "print": "figures/002.png"
+    }
+  },
+  "figureHashes": {
+    "figures/001.svg": "38541b860465cfa5396aa57862a88b00a22b4bf5760feae77e3934cb30a8e6ad",
+    "figures/001.pdf": "3482ef71f6d063f3a70f55951bba9f8a3192b4d25f0dc37c099401cda3e2be19",
+    "figures/002.png": "1fb8a41a21e665d7a95a8670a7e53e1665f02170f97e479886da757d60773bca"
+  }
+}

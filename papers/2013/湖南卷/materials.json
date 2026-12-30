@@ -1,0 +1,1291 @@
+{
+  "year": 2013,
+  "paper": "湖南卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "人民网刊湖南 2013 年附标答试题原页",
+  "items": 85,
+  "listeningStatus": "可读 7 组听力原文",
+  "listeningGroups": 7,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1–2",
+      "section": "听力 · Section A · Conversation 1",
+      "task": "听力",
+      "stem": "Listen carefully and then choose the best answer for each question.",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What flights do you have from New York to London at around 9:00 tomorrow morning?"
+        },
+        {
+          "speaker": "B",
+          "text": "One moment please. OK, we've got a non-stop flight leaving Kennedy at 9:25."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, when should I get to the airport then?"
+        },
+        {
+          "speaker": "B",
+          "text": "Try to be there by 8:15."
+        },
+        {
+          "speaker": "A",
+          "text": "Alright. One single ticket, first class, please."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "Where is the man going?",
+          "choices": [
+            "Kennedy.",
+            "London.",
+            "New York."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "When should the man arrive at the airport?",
+          "choices": [
+            "By 8:15.",
+            "By 9:00.",
+            "By 9:25."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "3–4",
+      "section": "听力 · Section A · Conversation 2",
+      "task": "听力",
+      "stem": "Listen carefully and then choose the best answer for each question.",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hello."
+        },
+        {
+          "speaker": "A",
+          "text": "Hi, Jessie, where are you? Are you at home?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, I'm in a taxi. I just went shopping with my mum. I'll be there in about 10 minutes."
+        },
+        {
+          "speaker": "A",
+          "text": "OK, I'll wait for you. I'll read the menu first."
+        },
+        {
+          "speaker": "B",
+          "text": "Alright, see you."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What is the woman doing?",
+          "choices": [
+            "Taking a taxi.",
+            "Doing shopping.",
+            "Waiting for the man."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "Where are the two speakers going to meet?",
+          "choices": [
+            "At home.",
+            "In a shop.",
+            "In a restaurant."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "5–6",
+      "section": "听力 · Section A · Conversation 3",
+      "task": "听力",
+      "stem": "Listen carefully and then choose the best answer for each question.",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Where is the pan? I need to start preparing dinner."
+        },
+        {
+          "speaker": "A",
+          "text": "I put it in the usual spot. What are we having tonight?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm not sure, something healthy, like tomatoes or carrots."
+        },
+        {
+          "speaker": "A",
+          "text": "I'd like some French fries or fried chicken, dear."
+        },
+        {
+          "speaker": "B",
+          "text": "We'll do that tomorrow, but for today, let's make some noodles, OK?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, in that case, I'll have whatever you're having."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What is the woman looking for?",
+          "choices": [
+            "A pan.",
+            "Carrots.",
+            "Tomatoes."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "What will the speakers probably have tonight?",
+          "choices": [
+            "French fries.",
+            "Noodles.",
+            "Fried chicken."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "7–9",
+      "section": "听力 · Section A · Conversation 4",
+      "task": "听力",
+      "stem": "Listen carefully and then choose the best answer for each question.",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hi, Carol. Are you ready to start our project about keeping pets?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, John. What kind of pets should we focus on?"
+        },
+        {
+          "speaker": "A",
+          "text": "Tom and I are thinking of a cat or a dog. Which do you prefer?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I don't know much about either of them. What about fish?"
+        },
+        {
+          "speaker": "A",
+          "text": "That's a good idea. I'll ask Tom to help you do the survey."
+        },
+        {
+          "speaker": "B",
+          "text": "Sure, what else should we discuss, John?"
+        },
+        {
+          "speaker": "A",
+          "text": "I think we should make some cards so we don't forget what we're saying during the presentation."
+        },
+        {
+          "speaker": "B",
+          "text": "Sounds great, but I hate speaking in public. So I prefer not to do the introduction."
+        },
+        {
+          "speaker": "A",
+          "text": "I don't mind at all, I'll do that."
+        },
+        {
+          "speaker": "B",
+          "text": "I'm sure Mary can handle the summarizing."
+        },
+        {
+          "speaker": "A",
+          "text": "That's settled."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What will the project focus on?",
+          "choices": [
+            "A dog.",
+            "A fish.",
+            "A cat."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What can we know about John?",
+          "choices": [
+            "He has conducted the survey.",
+            "He is making cards now.",
+            "He will do the introduction."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "Who can handle the summarizing?",
+          "choices": [
+            "Carol.",
+            "Tom.",
+            "Mary."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "10–12",
+      "section": "听力 · Section A · Conversation 5",
+      "task": "听力",
+      "stem": "Listen carefully and then choose the best answer for each question.",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Have you decided to go on vacation?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, I'm going to spend two weeks in South Africa."
+        },
+        {
+          "speaker": "A",
+          "text": "Wow, that's great! Two weeks on the beach."
+        },
+        {
+          "speaker": "B",
+          "text": "Actually, I'm not going to the beaches. They are too crowded this time of year. So I'm going camping in the jungle instead."
+        },
+        {
+          "speaker": "A",
+          "text": "That sounds different. Err... what do you need to bring?"
+        },
+        {
+          "speaker": "B",
+          "text": "Just some clothes, the tour company provides everything, like maps, hats and tents."
+        },
+        {
+          "speaker": "A",
+          "text": "What about food?"
+        },
+        {
+          "speaker": "B",
+          "text": "I think the guide will prepare our meals."
+        },
+        {
+          "speaker": "A",
+          "text": "Sounds like it'll be a great vacation."
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, I'm really looking forward to it."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What can we know about the woman's vacation?",
+          "choices": [
+            "She will stay on the beaches.",
+            "She will go camping in the jungle.",
+            "She will spend 3 weeks in South Africa."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "Which does the woman need to bring?",
+          "choices": [
+            "A map.",
+            "A tent.",
+            "Some clothes."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "Who will prepare the meals?",
+          "choices": [
+            "The man.",
+            "The guide.",
+            "The woman."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "13–15",
+      "section": "听力 · Section A · Conversation 6",
+      "task": "听力",
+      "stem": "Listen carefully and then choose the best answer for each question.",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hi, Jane?"
+        },
+        {
+          "speaker": "B",
+          "text": "How are you, Mr. Morton?"
+        },
+        {
+          "speaker": "A",
+          "text": "Fine, it's nice to see you. So, are you enjoying the party?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, it's great. The music, the food, everything."
+        },
+        {
+          "speaker": "A",
+          "text": "How time flies! I can't believe all you kids are graduating. And this might be the last time I see some of you for a long time."
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, and I'll never forget your interesting lectures and your sense of humor."
+        },
+        {
+          "speaker": "A",
+          "text": "Thanks! Do you have any plans for the summer before you go to college?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I've applied for a job in a supermarket as a salesgirl. Do you happen to know anyone else with plans for the vacation?"
+        },
+        {
+          "speaker": "A",
+          "text": "Lisa is applying for a part-time job in a restaurant and Tim is going to be a volunteer in a museum."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, excuse me, Tim seems to be leaving. I've got to talk to him."
+        },
+        {
+          "speaker": "A",
+          "text": "Bye."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What are the two speakers doing?",
+          "choices": [
+            "Discussing a lecture.",
+            "Visiting a museum.",
+            "Attending a party."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "Which job has Jane applied for?",
+          "choices": [
+            "Salesgirl.",
+            "Waitress.",
+            "Volunteer."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What is the probable relationship between the two speakers?",
+          "choices": [
+            "Teacher and student.",
+            "Father and daughter.",
+            "Classmates."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "16–20",
+      "section": "听力 · Section B",
+      "task": "听力",
+      "stem": "Listen carefully and then fill in the numbered blanks with the information you have heard. Fill in each blank with NO MORE THAN THREE WORDS.\n{{table}}",
+      "table": [
+        [
+          {
+            "text": "How to Speak English (a) ______",
+            "colspan": 1
+          }
+        ],
+        [
+          "I. Speak often"
+        ],
+        [
+          "The more often you speak, the (b) ______ it becomes."
+        ],
+        [
+          "II. Relax & (c) ______ the message"
+        ],
+        [
+          "• Don't focus on the grammar rules only."
+        ],
+        [
+          "• Talk about something (d) ______."
+        ],
+        [
+          "III. Practise what you want to say"
+        ],
+        [
+          "Speak to (e) ______ a few times."
+        ]
+      ],
+      "score": 7.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Good morning, today I'd like to talk about how to become a confident speaker. Confidence, as we all know, is a very important element in learning to speak English. How can you sound more confident when you speak English? First, speak often. The more often you speak, the easier it becomes. Try to think of people you can talk to in English or places where English is spoken a lot. You need to put yourself in a position where you need to speak. Second, relax and think about the message. It's easy to get nervous if you only focus on the grammar rules when you're speaking. The key to relaxing when you're speaking is to talk about something that you find interesting. Third, practice what you want to say. If you are nervous, try to practice what you want to say to yourself a few times. It can make you more confident. OK, that's all for today. Goodbye."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "(a) How to Speak English",
+          "score": 1.5
+        },
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "(b) The more often you speak, the …",
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "(c) the message",
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "(d) Talk about something …",
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "(e) Speak to …",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "21",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Happiness and success often come to those ________ are good at recognizing their own strengths.",
+      "score": 1,
+      "choices": [
+        "whom",
+        "who",
+        "what",
+        "which"
+      ]
+    },
+    {
+      "order": 9,
+      "no": "22",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "“What do you want to be?” asked Mrs. Crawford. “Oh, I ________ president,” said the boy, with a smile.",
+      "score": 1,
+      "choices": [
+        "have been",
+        "am",
+        "was",
+        "will be"
+      ]
+    },
+    {
+      "order": 10,
+      "no": "23",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "You must learn to consult your feelings and your reason ________ you reach any decision.",
+      "score": 1,
+      "choices": [
+        "although",
+        "before",
+        "because",
+        "unless"
+      ]
+    },
+    {
+      "order": 11,
+      "no": "24",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Around two o’clock every night, Sue will start talking in her dream. It somewhat ________ us.",
+      "score": 1,
+      "choices": [
+        "bothers",
+        "had bothered",
+        "would bother",
+        "bothered"
+      ]
+    },
+    {
+      "order": 12,
+      "no": "25",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The sun began to rise in the sky, ________ the mountain in golden light.",
+      "score": 1,
+      "choices": [
+        "bathed",
+        "bathing",
+        "to have bathed",
+        "have bathed"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "26",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "If nothing ________, the oceans will turn into fish deserts.",
+      "score": 1,
+      "choices": [
+        "does",
+        "had been done",
+        "will do",
+        "is done"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "27",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Have you heard about the recent election?\n— Sure, it ________ the only thing on the news for the last three days.",
+      "score": 1,
+      "choices": [
+        "would be",
+        "is",
+        "has been",
+        "will be"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "28",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Do not let any failures discourage you, for you can never tell ________ close you may be to victory.",
+      "score": 1,
+      "choices": [
+        "how",
+        "that",
+        "which",
+        "where"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "29",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "You cannot accept an opinion ________ to you unless it is based on facts.",
+      "score": 1,
+      "choices": [
+        "offering",
+        "to offer",
+        "having offered",
+        "offered"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "30",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Every day ________ a proverb aloud several times until you have it memorized.",
+      "score": 1,
+      "choices": [
+        "read",
+        "reading",
+        "to read",
+        "reads"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "31",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "________ warm at night, I would fill the woodstove, then set my alarm clock for midnight so I could refill it.",
+      "score": 1,
+      "choices": [
+        "Staying",
+        "Stayed",
+        "To stay",
+        "Stay"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "32",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "He ________ sleep, although he tried to, when he got on such a hunt for an idea until he had caught it.",
+      "score": 1,
+      "choices": [
+        "wouldn’t",
+        "shouldn’t",
+        "couldn’t",
+        "mustn’t"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "33",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The university estimates that living expenses for international students ________ around ＄8,450 a year, which ________ a burden for some of them.",
+      "score": 1,
+      "choices": [
+        "are; is",
+        "are; are",
+        "is; are",
+        "is; is"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "34",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— I don’t understand why you didn’t go to the lecture yesterday afternoon.\n— I’m so sorry. But I ________ my homework.",
+      "score": 1,
+      "choices": [
+        "had done",
+        "was doing",
+        "would do",
+        "am doing"
+      ]
+    },
+    {
+      "order": 22,
+      "no": "35",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Not once ________ to Michael that he could one day become a top student in his class.",
+      "score": 1,
+      "choices": [
+        "occurred it",
+        "it did occur",
+        "it occurred",
+        "did it occur"
+      ]
+    },
+    {
+      "order": 23,
+      "no": "36–47",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "Directions: For each blank in the following passage there are four words or phrases marked A, B, C and D. Fill in each blank with the word or phrase that best fits the context.",
+      "score": 18.0,
+      "passage": "When I was 8 years old, I once decided to run away from home. With my suitcase [[Q36]] and some sandwiches in a bag, I started for the front door and said to Mom, “I’m leaving.”\n“If you want to [[Q37]], that’s all right,” she said. “But you came into this home without anything and you can leave the same way.” I [[Q38]] my suitcase and sandwiches on the floor heavily and started for the door again.\n“Wait a minute,” Mom said. “I want your [[Q39]] back. You didn’t wear anything when you arrived.” This really angered me. I tore my clothes off—shoes, socks, underwear and all—and [[Q40]], “Can I go now?” “Yes,” Mom answered, “but once you close that door, don’t expect to come back.”\nI was so [[Q41]] that I slammed (砰地关上) the door and stepped out on the front porch. [[Q42]] I realized that I was outside, with nothing on. Then I noticed that down the street, two neighbor girls were walking toward our house. I ran to [[Q43]] behind a big tree in our yard at once. After a while, I was [[Q44]] the girls had passed by. I dashed to the front door and banged on it loudly.\n“Who’s there?” I heard.\n“It’s Billy! Let me in!”\nThe voice behind the [[Q45]] answered, “Billy doesn’t live here anymore. He ran away from home.” Glancing behind me to see if anyone else was coming, I begged, “Aw, c’mon, Mom! I’m [[Q46]] your son. Let me in!”\nThe door inched open and Mom’s smiling face appeared. “Did you change your [[Q47]] about running away?” she asked.\n“What’s for supper?” I answered.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "packed",
+            "returned",
+            "cleaned",
+            "repaired"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "drop out",
+            "go by",
+            "move around",
+            "run away"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "pressed",
+            "shook",
+            "threw",
+            "pulled"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "bag",
+            "clothes",
+            "sandwiches",
+            "suitcase"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "explained",
+            "suggested",
+            "continued",
+            "shouted"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "angry",
+            "sorry",
+            "frightened",
+            "ashamed"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "Certainly",
+            "Naturally",
+            "Suddenly",
+            "Possibly"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "play",
+            "hide",
+            "rest",
+            "wave"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "sure",
+            "proud",
+            "eager",
+            "curious"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "house",
+            "tree",
+            "door",
+            "yard"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "also",
+            "still",
+            "even",
+            "already"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "conclusion",
+            "promise",
+            "concern",
+            "decision"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "no": "48–55",
+      "section": "短文填空",
+      "task": "语法填空",
+      "stem": "Directions: Complete the following passage by filling in each blank with one word that best fits the context.",
+      "score": 12.0,
+      "passage": "When kids in parts of the world want to play, they often make soccer balls out of trash tied together with string. “[[Q48]] the areas used for playing fields are often rough and rocky, millions of real balls go flat (变瘪) [[Q49]] 24 hours,” says Tim Jahnigen, a California businessman. Determined to solve this problem, [[Q50]] created an indestructible ball called the One World Futbol.\nThe ball is made of [[Q51]] special material, ethylene-vinyl acetate foam. It’s lightweight, it’s flexible, and— [[Q52]] important—it holds its shape.\nThe One World Futbol needs no pump [[Q53]] won’t wear out, even on rough surfaces. When tested, [[Q54]] withstood (经受住) being crushed by a car, and even being chewed on by a lion.\nAlthough it costs more to produce [[Q55]] a typical soccer ball, Jahnigen estimates the One World Futbol can last 30 years. So far, it’s been given to kids in 143 countries.",
+      "parts": [
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "无提示词",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 25,
+      "no": "56–60",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "Directions: Read the following passage. Each passage is followed by several questions or unfinished statements. For each of them there are four choices marked A, B, C and D. Choose the one that fits best according to the information given in the passage.",
+      "score": 10,
+      "passage": "Planning a visit to the UK? Here we help with ways to cut your costs.\nAVOID BIG EVENTS Big sporting events, concerts and exhibitions can increase the cost of accommodation and make it harder to find a room. A standard double room at the Thistle Brighton on the final Friday of the Brighton Comedy Festival (19 Oct.) cost £169.15 at Booking.com. A week later, the same room cost £118.15.\nIf you can be flexible and want to know dates to avoid—or you’re looking for a big event to pass your time—check out sites such as Whatsonwhen.com, which allow you to search for events in the UK by city, date and category.\nSTAY AWAY FROM THE STATION If traveling to your destination by train, you may want to find a good base close to the station, but you could end up paying more for the sake of convenience at the start of your holiday.\nDon’t be too choosy about the part of town you stay in. Booking two months in advance, the cheapest room at Travelodge’s Central Euston hotel in London for Saturday 22 September was £95.95. A room just a tube journey away at its Covent Garden hotel was £75.75. And at Farringdon, a double room cost just £62.95.\nLOOK AFTER YOURSELF Really central hotels in cities such as London, Edinburgh and Cardiff can cost a fortune, especially at weekends and during big events. As an alternative consider checking into a self-catering flat with its own kitchen. Often these flats are hidden away on the top floors of city centre buildings. A great example is the historic O’Neill Flat on Edinburgh’s Royal Mile, available for £420 for five days in late September, with room for four adults.\nGET ON A BIKE London’s ‘Boris bikes’ have attracted the most attention, but other cities also have similar programmes that let you rent a bicycle and explore at your own pace, saving you on public transport or car parking costs.\nAmong the smaller cities with their own programmes are Newcastle (casual members pay around £1.50 for two hours) and Cardiff (free for up to 30 minutes, or £5 per day).",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "The Brighton Comedy Festival is mentioned mainly to show big events may ______.",
+          "score": 2,
+          "choices": [
+            "help travelers pass time",
+            "attract lots of travelers to the UK",
+            "allow travelers to make flexible plans",
+            "cause travelers to pay more for accommodation"
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "“Farringdon” in Paragraph 5 is most probably __________.",
+          "score": 2,
+          "choices": [
+            "a hotel away from the train station",
+            "the tube line to Covent Garden",
+            "an ideal holiday destination",
+            "the name of a travel agency"
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "The passage shows that the O’Neill Flat _______.",
+          "score": 2,
+          "choices": [
+            "lies on the ground floor",
+            "is located in central London",
+            "provides cooking facilities for tourists",
+            "costs over £100 on average per day in late September"
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "Cardiff’s program allows a free bike for a maximum period of _______.",
+          "score": 2,
+          "choices": [
+            "half an hour",
+            "one hour",
+            "one hour and a half",
+            "two hours"
+          ]
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "The main purpose of the passage is __________.",
+          "score": 2,
+          "choices": [
+            "to tell visitors how to book in advance",
+            "to supply visitors with hotel information",
+            "to show visitors the importance of self-help",
+            "to offer visitors some money-saving tips"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "no": "61–65",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "Directions: Read the following passage. Each passage is followed by several questions or unfinished statements. For each of them there are four choices marked A, B, C and D. Choose the one that fits best according to the information given in the passage.",
+      "score": 10,
+      "passage": "In my living room, there is a plaque (匾) that advises me to “Bloom (开花) where you are planted.” It reminds me of Dorothy. I got to know Dorothy in the early 1980s, when I was teaching Early Childhood Development through a program with Union College in Barbourville, Kentucky. The job responsibilities required occasional visits to the classroom of each teacher in the program. Dorothy stands out in my memory as one who “bloomed” in her remote area.\nDorothy taught in a school in Harlan County, Kentucky, Appalachian Mountain area. To get to her school from the town of Harlan, I followed a road winding around the mountain. In the eight-mile journey, I crossed the same railroad track five times, giving the possibility of getting caught by the same train five times. Rather than feeling excited by this drive through the mountains, I found it depressing. The poverty level was shocking and the small shabby houses gave me the greatest feeling of hopelessness.\nFrom the moment of my arrival at the little school, all gloom (忧郁) disappeared. Upon arriving at Dorothy’s classroom, I was greeted with smiling faces and treated like a queen. The children had been prepared to show me their latest projects. Dorothy told me with a big smile that they were serving poke greens salad and cornbread for “dinner” (lunch). In case you don’t know, poke greens are a weed-type plant that grows wild, especially on poor ground.\nDorothy never ran out of reports of exciting activities of her students. Her enthusiasm never cooled down. When it came time to sit for the testing and interviewing required to receive her Child Development Associate Certification, Dorothy was ready. She came to the assessment and passed in all areas. Afterward, she invited me to the one-and-only steak house in the area to celebrate her victory, as if she had received her Ph. D. degree. After the meal, she placed a little box containing an old pen in my hand. She said it was a family heirloom (传家宝), but to me it is a treasured symbol of appreciation and pride that cannot be matched with things.",
+      "parts": [
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "“Early Childhood Development” in Paragraph 1 refers to __________.",
+          "score": 2,
+          "choices": [
+            "a program directed by Dorothy",
+            "a course given by the author",
+            "an activity held by the students",
+            "an organization sponsored by Union college"
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "In the journey, the author was most disappointed at seeing __________.",
+          "score": 2,
+          "choices": [
+            "the long track",
+            "the poor houses",
+            "the same train",
+            "the winding road"
+          ]
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "Upon arriving at the classroom, the author was cheered up by __________.",
+          "score": 2,
+          "choices": [
+            "a warm welcome",
+            "the sight of poke greens",
+            "Dorothy’s latest projects",
+            "a big dinner made for her"
+          ]
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "What can we know about Dorothy from the last paragraph?",
+          "score": 2,
+          "choices": [
+            "She was invited to a celebration at a restaurant.",
+            "She got a pen as a gift from the author.",
+            "She passed the required assessment.",
+            "She received her Ph.D. degree."
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "What does the author mainly intend to tell us?",
+          "score": 2,
+          "choices": [
+            "Whatever you do, you must do it carefully.",
+            "Whoever you are, you deserve equal treatment.",
+            "However poor you are, you have the right to education.",
+            "Wherever you are, you can accomplish your achievement."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "66–70",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "Directions: Read the following passage. Each passage is followed by several questions or unfinished statements. For each of them there are four choices marked A, B, C and D. Choose the one that fits best according to the information given in the passage.",
+      "score": 10,
+      "passage": "It’s such a happy-looking library, painted yellow, decorated with palm-tree stickers and sheltered from the Florida sun by its own roof. About the size of a microwave oven, it’s pedestrian-friendly, too, waiting for book lovers next to a sidewalk in Palm Beach Country Estates, along the northern boundary of Palm Beach Gardens.\nIt’s a library built with love.\nA year ago, shortly after Janey Henriksen saw a Brian Williams report about the Little Free Library organization, a Wisconsin-based nonprofit that aims to promote literacy and build a sense of community in a neighborhood by making books freely available, she announced to her family of four, “That’s what we’re going to do for our spring break!”\nSon Austin, now a 10th-grader, didn’t see the point of building a library that resembles a mailbox. But Janey insisted, and husband Peter unwillingly got to work. The 51-year-old owner of a ship supply company modified a small wooden house that he’d built years earlier for daughter Abbie’s toy horses, and made a door of glass.\nAfter adding the library’s final touches (装点), the family hung a signboard on the front, instructing users to “take a book, return a book,” and making the Henriksen library, now one of several hundred like it nationwide and among more than 2,500 in the world, the only Little Free Library in Palm Beach County.\nThey stocked it with 20 or so books they’d already read, a mix of science fiction, reference titles, novels and kids’ favorites. “I told them, keep in mind that you might not see it again,” said Janey, a stay-at-home mom.\nSince then, the collection keeps replenishing (补充) itself, thanks to ongoing donations from borrowers. The library now gets an average of five visits a day.\nThe project’s best payoff, says Peter, are the thank-you notes left behind. “We had no idea in the beginning that it would be so popular.”",
+      "parts": [
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "In what way is the library “pedestrian-friendly”?",
+          "score": 2,
+          "choices": [
+            "It owns a yellow roof.",
+            "It stands near a sidewalk.",
+            "It protects book lovers from the sun.",
+            "It uses palm-tree stickers as decorations."
+          ]
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "Janey got the idea to build a library from __________.",
+          "score": 2,
+          "choices": [
+            "a visit to Brian Williams",
+            "a spring break with her family",
+            "a book sent by one of her neighbors",
+            "a report on a Wisconsin-based organization"
+          ]
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "The library was built __________.",
+          "score": 2,
+          "choices": [
+            "by a ship supply company",
+            "on the basis of toy horses",
+            "like a mailbox",
+            "with glass"
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "What can we infer about the signboard?",
+          "score": 2,
+          "choices": [
+            "It was made by a user of the library.",
+            "It marked a final touch to the library.",
+            "It aimed at making the library last long.",
+            "It indicated the library was a family property."
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "The passage tells us that the users __________.",
+          "score": 2,
+          "choices": [
+            "donate books to the library",
+            "get paid to collect books for the library",
+            "receive thank-you notes for using the library",
+            "visit the library over 5 times on average daily"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "71–80",
+      "section": "任务型阅读",
+      "task": "阅读理解",
+      "stem": "Directions: Read the following passage. Fill in the numbered blanks by using the information from the passage. Write NO MORE THAN THREE WORDS for each answer.\n注意：每空不超过 3 个单词。图中 (a) 至 (j) 依次与各小问对应。\n{{table}}",
+      "table": [
+        [
+          "{{media:001}}"
+        ]
+      ],
+      "score": 10,
+      "passage": "While there is no widely accepted definition of MOOCs, their key features are open access: they are currently free to participants, no entry qualifications are required, they support an unlimited number of participants and as yet, very few include any form of accreditation (认证).\nCurrently offered by some famous universities, MOOCs are attractive to people who do not have the financial resources to meet the growing costs of university education, or who do not have formal qualifications. They also allow participants to study at their own pace.\nThe potential for MOOCs to deliver education is obviously vast—they could be considered as a huge step forwards in widening participation. They also have the potential to provide a unique window on universities that offer popular and valuable courses, they may attract some participants to register for formal fee-paying programmes at the same or other universities and are likely to promote new ways of on-line education.\nHowever, it is still very early days for MOOCs. The quality of the education provision is highly variable, with many courses offering only recordings of lectures, and delivery is particularly difficult in some special fields that require practical classes, research projects or extensive library access. Besides, wider engagement with participants requires very considerable resource. Even limited feedback or examination becomes a major task if there are several thousand students in the class.\nConsidering the challenges, some people argue MOOCs will soon evaporate (蒸发). But they certainly provide good opportunity for widening higher education, are a means of raising awareness of universities to audiences of tens or hundreds of thousands, and are well worthy of serious consideration.",
+      "parts": [
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "图中 (a)",
+          "score": 1
+        },
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "图中 (b)",
+          "score": 1
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "图中 (c)",
+          "score": 1
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "图中 (d)",
+          "score": 1
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "图中 (e)",
+          "score": 1
+        },
+        {
+          "key": "Q76",
+          "number": "76",
+          "stem": "图中 (f)",
+          "score": 1
+        },
+        {
+          "key": "Q77",
+          "number": "77",
+          "stem": "图中 (g)",
+          "score": 1
+        },
+        {
+          "key": "Q78",
+          "number": "78",
+          "stem": "图中 (h)",
+          "score": 1
+        },
+        {
+          "key": "Q79",
+          "number": "79",
+          "stem": "图中 (i)",
+          "score": 1
+        },
+        {
+          "key": "Q80",
+          "number": "80",
+          "stem": "图中 (j)",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "81–84",
+      "section": "阅读表达",
+      "task": "阅读理解",
+      "stem": "Directions: Read the following passage. Answer the questions according to the information given in the passage.",
+      "score": 10,
+      "passage": "“Let’s Talk”: The Free Advice Project\nA few weeks ago, I took a walk around Washington Square Park. I met all the usual people: street performers, the Pigeon Guy, a group of guitarists singing in harmony. But off to the side, sitting on a bench was a woman doing something vastly different—giving free advice.\nA week or two later, I set up an interview with her and we discussed her project at length.\nLisa Podell, 32, started the Free Advice Project this past May. It began as an experiment; she sat in Washington Square Park for a day with a sign that read “Free Advice” as a simple way to reach out to people. Podell was astonished at the strong response.\nPodell admits that she was doubtful at first, but now she describes the project as mutually (相互地) beneficial. People learn from her—but she also learns from them. She says that the majority of those who come to her are dealing with some pretty heavy issues, and they expect her not only to listen, but also to provide real answers.\nHaving worked as a full time teacher and now as an adolescent advisor, Podell believes that talking things out is important in the decision-making process. Sometimes, people walk around all day, keeping their problems in their own head and thinking about them in the same way. Podell simply tries to provide people with perspective.\nI asked if there is a future plan for the Free Advice Project. Podell said she would like to promote it to each public space in New York, which would be carried out by various volunteers across the city.\nIt was truly inspiring to meet someone with such a big heart, especially in New York—where it is sometimes very hard to find anybody to listen.",
+      "parts": [
+        {
+          "key": "Q81",
+          "number": "81",
+          "stem": "In what way was Podell different from other people in the park? (No more than 6 words)",
+          "score": 2
+        },
+        {
+          "key": "Q82",
+          "number": "82",
+          "stem": "What do people in need expect Podell to do? (No more than 10 words)",
+          "score": 3
+        },
+        {
+          "key": "Q83",
+          "number": "83",
+          "stem": "According to Podell, what should people do when making decisions? (No more than 6 words)",
+          "score": 2
+        },
+        {
+          "key": "Q84",
+          "number": "84",
+          "stem": "How would Podell promote her project in New York? (No more than 15 words)",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "Part IV Section C",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "请以下列词语为关键词写一篇英语短文。\nmatch     winner     loser     result\n内容：1. 自己或他人的一次经历；2. 你的感受。\n注意：1. 必须使用所给 4 个关键词；2. 词数不少于 120 个；3. 不能使用真实姓名和学校名称。",
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "001": {
+      "web": "figures/001.svg",
+      "print": "figures/001.pdf"
+    }
+  },
+  "figureHashes": {
+    "figures/001.svg": "85fc0b6c4b04319affd1c9b5084d24011039b3918149bab2836902ae6386c2da",
+    "figures/001.pdf": "e727b8bd69627d9686bcd51578c9af55d3248384302609c20ee9239d30d1173a"
+  }
+}

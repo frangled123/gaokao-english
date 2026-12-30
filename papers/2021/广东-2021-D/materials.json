@@ -1,0 +1,178 @@
+{
+  "year": 2021,
+  "paper": "广东 2021 D",
+  "category": "分场",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "按场次与适用地区对照，见分场及卷型另核表",
+  "items": 10,
+  "listeningStatus": "可读 2 组听力原文，朗读材料见题面",
+  "listeningGroups": 2,
+  "groups": [
+    {
+      "order": 1,
+      "no": "Part A",
+      "section": "英语听说 · 模仿朗读",
+      "task": "口语",
+      "stem": "Watch the video clip and read after the speaker in the video.",
+      "score": 20,
+      "passage": "The living room and bedroom of Eon Felton's new home are large and comfortable. The building has a new kind of green construction that is becoming popular in Europe. It is made of recycled shipping containers. The shipping containers bring goods back and forth between Asia and Europe. But the trade is mostly one way because it's too expensive to send empty containers back thousands of kilometers. In the past, the empty containers became junk and a problem for the ports. Now the containers are used as a quick and cheap way to build homes, schools and offices.",
+      "parts": [
+        {
+          "key": "A1",
+          "number": "A1",
+          "stem": "模仿朗读所给短文。",
+          "score": 20
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "Part B",
+      "section": "英语听说 · 角色扮演",
+      "task": "听力",
+      "stem": "Listen to the conversation. Ask the speaker three questions in English, then answer five questions in English.\n角色：你是 Tom。\n任务：（1）与同学 Mary 谈论学校图书馆变化的话题；（2）根据谈话内容回答另一同学的提问。\n生词：stack 书架",
+      "score": 16,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hello, Mary. Would you like to play table tennis this afternoon?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm afraid not. I'm going to the library to work on our group project."
+        },
+        {
+          "speaker": "A",
+          "text": "My goodness. I almost forget this one."
+        },
+        {
+          "speaker": "B",
+          "text": "It's due next Monday. My part is very difficult. I don't know what to do."
+        },
+        {
+          "speaker": "A",
+          "text": "Me neither. What about having a group meeting to discuss it?"
+        },
+        {
+          "speaker": "B",
+          "text": "That's a good idea. Shall I say Friday afternoon?"
+        },
+        {
+          "speaker": "A",
+          "text": "I'm fine with it."
+        },
+        {
+          "speaker": "B",
+          "text": "By the way, do you know there are some lovely changes in our school library? We can have our group meeting in our school library now."
+        },
+        {
+          "speaker": "B",
+          "text": "In the group learning spaces. The lecture hall on the 3rd floor has been turned into group learning spaces for students to study in groups. Each learning space is actually a small booth. It is provided with a desk, some chairs, a computer, and a whiteboard. These learning spaces are very popular now, so booking is required."
+        },
+        {
+          "speaker": "B",
+          "text": "Students need to first check the availability on the library website and then file an online application. When you receive an email from the library, they need to reply and confirm the booking. There's another interesting change in the library. The books are put on stacks of different colours by subject. Now there are different colour zones for books, red, yellow, green, and so on."
+        },
+        {
+          "speaker": "B",
+          "text": "Red zone. I happened to borrow several books on Chinese literature yesterday. It's much easier to find books now. Students just need to follow the colour and get to the right stacks quickly. By the way, there's a new cafe on the ground floor, next to the entrance. We won't need to worry about being hungry while studying in the library."
+        },
+        {
+          "speaker": "N",
+          "text": "Where is Mary going this afternoon?"
+        },
+        {
+          "speaker": "N",
+          "text": "When is the group project due?"
+        },
+        {
+          "speaker": "N",
+          "text": "What is a group learning space provided with?"
+        },
+        {
+          "speaker": "N",
+          "text": "What do students need to do when they receive the email from the library?"
+        },
+        {
+          "speaker": "N",
+          "text": "On which floor is the new cafe?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "BQ1",
+          "number": "BQ1",
+          "stem": "提问　我们可以在图书馆哪个地方开小组会议？",
+          "score": 2
+        },
+        {
+          "key": "BQ2",
+          "number": "BQ2",
+          "stem": "提问　怎么预定小组学习空间？",
+          "score": 2
+        },
+        {
+          "key": "BQ3",
+          "number": "BQ3",
+          "stem": "提问　中国文学的书在哪个颜色区域？",
+          "score": 2
+        },
+        {
+          "key": "BA1",
+          "number": "BA1",
+          "stem": "听第一个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA2",
+          "number": "BA2",
+          "stem": "听第二个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA3",
+          "number": "BA3",
+          "stem": "听第三个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA4",
+          "number": "BA4",
+          "stem": "听第四个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA5",
+          "number": "BA5",
+          "stem": "听第五个口播问题，用英语作答。",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "Part C",
+      "section": "英语听说 · 故事复述",
+      "task": "听力",
+      "stem": "Listen to the monologue twice, then retell the story in your own words.\n梗概：Tom 违反店规将整袋销售的蔬菜分开售卖，意外成为当日销售明星。\n关键词：package（包，袋） store policy（店规） manager（经理） popular（受欢迎的） sales star（销售明星）",
+      "score": 24,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Smaller Packages. Tom had a new job in a local grocery store. On his first day, an old woman walked up to Tom and asked whether she could buy a half package of carrots. Tom hesitated because it was against store policy. But the old woman explained that she lived alone, and one full package was too much for her. Tom decided to help her. He opened the package and sold half to her. The manager saw this and came to Tom. He told Tom that he must follow the policy. He warned that he would fire Tom if he caught Tom doing that again. Just at that time, another customer came and asked Tom whether she could buy the other half. She said a half package of carrots was exactly what she wanted. The manager heard this and then thought about it. He told Tom it might be a good idea to put the carrots and other vegetables into smaller packages. Tom did as the manager instructed. The smaller packages were popular among customers. The manager was very pleased to see many more vegetables sold than before. And Tom became the sales star of the day."
+        }
+      ],
+      "parts": [
+        {
+          "key": "C1",
+          "number": "C1",
+          "stem": "用自己的话以英语口头复述故事。",
+          "score": 24
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

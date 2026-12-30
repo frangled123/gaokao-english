@@ -1,0 +1,1143 @@
+{
+  "year": 2016,
+  "paper": "全国Ⅱ卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "高考英语真题数据库、斐然英语全国合编稿",
+  "items": 72,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Lucy, would you like to have lunch with me tomorrow?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, I'd really love to, but I have an appointment with my dentist at 11:30. Thanks for inviting me."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What will Lucy do at 11:30 tomorrow?",
+          "choices": [
+            "Go out for lunch.",
+            "See her dentist.",
+            "Visit a friend."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Peter, how is the weather now? Is it still raining?"
+        },
+        {
+          "speaker": "A",
+          "text": "No, but there's still lots of clouds. The weatherman said the sun wouldn't come out until next week."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What is the weather like now?",
+          "choices": [
+            "It's sunny.",
+            "It's rainy.",
+            "It's cloudy."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I'm sorry I was late for class today, Dr. Simpson."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I'll let it go this time. But you saw it disturbed the rest of the class."
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, I realized that. I won't let it happen again."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "Why does the man talk to Dr. Simpson?",
+          "choices": [
+            "To make an apology.",
+            "To ask for help.",
+            "To discuss his studies."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hi, Mike. Listen, I'm coming back this afternoon, and I'll take a bus from the railway station. So, you don't need to come and pick me up."
+        },
+        {
+          "speaker": "A",
+          "text": "OK, take care, and see you soon."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "How will the woman get back from the railway station?",
+          "choices": [
+            "By train.",
+            "By car.",
+            "By bus."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Jenny, there's an opening for an assistant manager in our company. You should give it a try."
+        },
+        {
+          "speaker": "B",
+          "text": "Thank you George, but I've decided to travel a bit before finding another job."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What does Jenny decide to do first?",
+          "choices": [
+            "Look for a job.",
+            "Go on a trip.",
+            "Get an assistant."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "By the way, do you know what time it is?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, it's a quarter to two."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, I've got to go."
+        },
+        {
+          "speaker": "B",
+          "text": "See Linda in the library?"
+        },
+        {
+          "speaker": "A",
+          "text": "No. Actually I'm going to meet with Professor Smith at ten past two. You may continue our project discussion with Michael."
+        },
+        {
+          "speaker": "B",
+          "text": "All right."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "What time is it now?",
+          "choices": [
+            "1:45.",
+            "2:10.",
+            "2:15."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What will the man do?",
+          "choices": [
+            "Work on a project.",
+            "See Linda in the library.",
+            "Meet with Professor Smith."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–10",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Harry, guess what? I've just received an email from Pamela. She and Peter are coming down to see us this weekend."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, that's good news! We haven't seen them for ages."
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah. The last time we met them was at our wedding three years ago."
+        },
+        {
+          "speaker": "A",
+          "text": "Did Pamela mention how long they'll stay?"
+        },
+        {
+          "speaker": "B",
+          "text": "About one week."
+        },
+        {
+          "speaker": "A",
+          "text": "Great! I can't wait to show them around our new house."
+        },
+        {
+          "speaker": "B",
+          "text": "Me too. We haven't had any guests since we moved in here. If the weather is fine, we can have a barbecue in the garden."
+        },
+        {
+          "speaker": "A",
+          "text": "Good idea. I'll go to the market tomorrow to buy all the things we'll need."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What are the speakers talking about?",
+          "choices": [
+            "Having guests this weekend.",
+            "Going out for sightseeing.",
+            "Moving into a new house."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What is the relationship between the speakers?",
+          "choices": [
+            "Neighbors.",
+            "Husband and wife.",
+            "Host and visitor."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What will the man do tomorrow?",
+          "choices": [
+            "Work in his garden.",
+            "Have a barbecue.",
+            "Do some shopping."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "11–13",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hello, everyone. Welcome to our program. Today, we are fortunate to have a special guest with us. Some of you may have heard of him before. He's an artist. His works have received many prizes and have been shown in over one hundred exhibitions across the country — Los Angeles, New York, Philadelphia, to name just a few. His name is Chris Cucksy. So Chris, tell us a bit about yourself."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I was born in Springfield, Missouri, and grew up in Kansas. I didn't come from a family with wealth or position, but I did manage to get a master's degree in fine arts."
+        },
+        {
+          "speaker": "B",
+          "text": "When did you first start to make art? And what was the turning point in your life that made you an artist?"
+        },
+        {
+          "speaker": "A",
+          "text": "I always liked drawing as early as I can remember, so right from then, I knew what I was going to be: an artist."
+        },
+        {
+          "speaker": "B",
+          "text": "What is it that always inspires you to create?"
+        },
+        {
+          "speaker": "A",
+          "text": "Nature is the biggest inspiration. I'm always inspired by things of beauty and harmony."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "Where was the man born?",
+          "choices": [
+            "In Philadelphia.",
+            "In Springfield.",
+            "In Kansas."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What did the man like doing when he was a child?",
+          "choices": [
+            "Drawing.",
+            "Traveling.",
+            "Reading."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What inspires the man most in his work?",
+          "choices": [
+            "Education.",
+            "Family love.",
+            "Nature."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "14–17",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You must be pretty excited about your trip to Europe, Dorothy. When are you leaving?"
+        },
+        {
+          "speaker": "B",
+          "text": "In just two weeks, and I am excited. I've been looking forward to this training program for a long time. But there are still a few things I need to do before I go."
+        },
+        {
+          "speaker": "A",
+          "text": "Like what?"
+        },
+        {
+          "speaker": "B",
+          "text": "Like renewing my passport and figuring out what to do with my apartment while I'm gone."
+        },
+        {
+          "speaker": "A",
+          "text": "You are not going to give it up, are you?"
+        },
+        {
+          "speaker": "B",
+          "text": "No way! I'll never find another apartment like it around here. But I don't like the idea of paying three months for an empty apartment, either. So, I'm looking for someone to take it while I'm away."
+        },
+        {
+          "speaker": "A",
+          "text": "Um, let me think. Oh, I know just a person. An old colleague of mine, Jim Thomas. He is coming here to do some research this summer, from June to August."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, that's exactly when I'll be away!"
+        },
+        {
+          "speaker": "A",
+          "text": "Tell you what: I'll be calling Jim late this week anyway, so I'll mention it to him."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, thanks, Bill."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "Why is Dorothy going to Europe?",
+          "choices": [
+            "To attend a training program.",
+            "To carry out some research.",
+            "To take a vacation."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "How long will Dorothy stay in Europe?",
+          "choices": [
+            "A few days.",
+            "Two weeks.",
+            "Three months."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What does Dorothy think of her apartment?",
+          "choices": [
+            "It's expensive.",
+            "It's satisfactory.",
+            "It's inconvenient."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "What does Bill offer to do for Dorothy?",
+          "choices": [
+            "Recommend her apartment to Jim.",
+            "Find a new apartment for her.",
+            "Take care of her apartment."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "18–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "I hope I've given you a clear idea of the schedule for your London weekend. And, before I finish, let me just give you some advice which should make your stay more enjoyable. Firstly, please do remember to put on some comfortable shoes. London is a big place, and whatever you do, you'll find yourself doing quite a lot of walking. So, comfortable shoes are really necessary. And secondly, let me ask you to please look after your money. Keep it safe at all times, and then you will not have any unpleasant accident, which could ruin your whole weekend. You'll find a copy of your weekend's schedule in your room. Take a look at it, and make sure you're clear about everything. Well, that's all from me for now. Go and leave your luggage in your rooms. I'll be seeing you here again in fifteen minutes. Goodbye for now!"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "What are the tourists advised to do when touring London?",
+          "choices": [
+            "Take their tour schedule.",
+            "Watch out for the traffic.",
+            "Wear comfortable shoes."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "What will the tourists do in fifteen minutes?",
+          "choices": [
+            "Meet the speaker.",
+            "Go to their rooms.",
+            "Change some money."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "Where probably is the speaker?",
+          "choices": [
+            "In a park.",
+            "In a hotel.",
+            "In a shopping centre."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21–24",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "What’s On?\nElectric Underground\n7:30pm－1:00am   Free at the Cyclops Theatre\nDo you know who’s playing in your area? We’re bringing you an exciting evening of live rock and pop music from the best local bands. Are you interested in becoming a musician and getting a recording contract (合同)? If so, come early to the talk at 7:30pm by Jules Skye, a successful record producer. He’s going to talk about how you can find the right person to produce your music.\nGee Whizz\n8:30pm－10:30pm   Comedy at Kaleidoscope\nCome and see Gee Whizz perform. He’s the funniest stand-up comedian on the comedy scene. This joyful show will please everyone, from the youngest to the oldest. Gee Whizz really knows how to make you laugh! Our bar is open from 7:00pm for drinks and snacks (快餐).\nSimon’s Workshop\n5:00pm－7:30pm    Wednesdays at Victoria Stage\nThis is a good chance for anyone who wants to learn how to do comedy. The workshop looks at every kind of comedy, and practices many different ways of making people laugh. Simon is a comedian and actor who has 10 years’ experience of teaching comedy. His workshops are exciting and fun. An evening with Simon will give you the confidence to be funny.\nCharlotte Stone\n8:00pm－11:00pm     Pizza World\nFine food with beautiful jazz music; this is a great evening out. Charlotte Stone will perform songs from her new best-selling CD, with James Pickering on the piano. The menu is Italian, with excellent meat and fresh fish, pizzas and pasta (面食). Book early to get a table. Our bar is open all day, and serves cocktails, coffee, beer, and white wine.",
+      "parts": [
+        {
+          "key": "Q21",
+          "number": "21",
+          "stem": "Who can help you if you want to have your music produced?",
+          "score": 2,
+          "choices": [
+            "Jules Skye.",
+            "Gee Whizz.",
+            "Charlotte Stone.",
+            "James Pickering."
+          ]
+        },
+        {
+          "key": "Q22",
+          "number": "22",
+          "stem": "At which place can people of different ages enjoy a good laugh?",
+          "score": 2,
+          "choices": [
+            "The Cyclops Theatre.",
+            "Kaleidoscope.",
+            "Victoria Stage.",
+            "Pizza World."
+          ]
+        },
+        {
+          "key": "Q23",
+          "number": "23",
+          "stem": "What do we know about Simon’s Workshop?",
+          "score": 2,
+          "choices": [
+            "It requires membership status.",
+            "It lasts three hours each time.",
+            "It is run by a comedy club.",
+            "It is held every Wednesday."
+          ]
+        },
+        {
+          "key": "Q24",
+          "number": "24",
+          "stem": "When will Charlotte Stone perform her songs?",
+          "score": 2,
+          "choices": [
+            "5:00pm－7:30pm.",
+            "7:30pm－1:00am.",
+            "8:00pm－11:00pm.",
+            "8:30pm－10:30pm."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "no": "25–28",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Five years ago, when I taught art at a school in Seattle, I used Tinkertoys as a test at the beginning of a term to find out something about my students. I put a small set of Tinkertoys in front of each student, and said: “Make something out of the Tinkertoys. You have 45 minutes today — and 45 minutes each day for the rest of the week.”\nA few students hesitated to start. They waited to see what the rest of the class would do. Several others checked the instructions and made something according to one of the model plans provided. Another group built something out of their own imaginations.\nOnce I had a boy who worked experimentally with Tinkertoys in his free time. His constructions filled a shelf in the art classroom and a good part of his bedroom at home. I was delighted at the presence of such a student. Here was an exceptionally creative mind at work. His presence meant that I had an unexpected teaching assistant in class whose creativity would infect (感染) other students.\nEncouraging this kind of thinking has a downside. I ran the risk of losing those students who had a different style of thinking. Without fail one would declare, “But I’m just not creative.”\n“Do you dream at night when you’re asleep?”\n“Oh, sure.”\n“So tell me one of your most interesting dreams.” The student would tell something wildly imaginative. Flying in the sky or in a time machine or growing three heads. “That’s pretty creative. Who does that for you?”\n“Nobody. I do it.”\n“Really — at night, when you’re asleep?”\n“Sure.”\n“Try doing it in the daytime, in class, okay?”",
+      "parts": [
+        {
+          "key": "Q25",
+          "number": "25",
+          "stem": "The teacher used Tinkertoys in class in order to ________?",
+          "score": 2,
+          "choices": [
+            "know more about the students",
+            "make the lessons more exciting",
+            "raise the students’ interest in art",
+            "teach the students about toy design"
+          ]
+        },
+        {
+          "key": "Q26",
+          "number": "26",
+          "stem": "What do we know about the boy mentioned in Paragraph 3?",
+          "score": 2,
+          "choices": [
+            "He liked to help his teacher.",
+            "He preferred to study alone.",
+            "He was active in class.",
+            "He was imaginative."
+          ]
+        },
+        {
+          "key": "Q27",
+          "number": "27",
+          "stem": "What does the underlined word “downside” in Paragraph 4 probably mean?",
+          "score": 2,
+          "choices": [
+            "Mistake.",
+            "Drawback.",
+            "Difficulty.",
+            "Burden."
+          ]
+        },
+        {
+          "key": "Q28",
+          "number": "28",
+          "stem": "Why did the teacher ask the students to talk about their dreams?",
+          "score": 2,
+          "choices": [
+            "To help them to see their creativity.",
+            "To find out about their sleeping habits.",
+            "To help them to improve their memory.",
+            "To find out about their ways of thinking."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "no": "29–32",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Reading can be a social activity. Think of the people who belong to book groups. They choose books to read and then meet to discuss them. Now, the website BookCrossing.com turns the page on the traditional idea of a book group.\nMembers go on the site and register the books they own and would like to share. BookCrossing provides an identification number to stick inside the book. Then the person leaves it in a public place, hoping that the book will have an adventure, traveling far and wide with each new reader who finds it.\nBruce Pederson, the managing director of BookCrossing, says, “The two things that change your life are the people you meet and books you read. BookCrossing combines both.”\nMembers leave books on park benches and buses, in train stations and coffee shops. Whoever finds their book will go to the site and record where they found it.\nPeople who find a book can also leave a journal entry describing what they thought of it. E-mails are then sent to the BookCrossing to keep them updated about where their books have been found. Bruce Pederson says the idea is for people not to be selfish by keeping a book to gather dust on a shelf at home.\nBookCrossing is part of a trend among people who want to get back to the “real” and not the virtual (虚拟). The site now has more than one million members in more than one hundred thirty-five countries.",
+      "parts": [
+        {
+          "key": "Q29",
+          "number": "29",
+          "stem": "Why does the author mention book groups in the first paragraph?",
+          "score": 2,
+          "choices": [
+            "To explain what they are.",
+            "To introduce BookCrossing.",
+            "To stress the importance of reading.",
+            "To encourage readers to share their ideas."
+          ]
+        },
+        {
+          "key": "Q30",
+          "number": "30",
+          "stem": "What does the underlined word “it” in Paragraph 2 refer to?",
+          "score": 2,
+          "choices": [
+            "The book.",
+            "An adventure.",
+            "A public place.",
+            "The identification number."
+          ]
+        },
+        {
+          "key": "Q31",
+          "number": "31",
+          "stem": "What will a BookCrosser do with a book after reading it?",
+          "score": 2,
+          "choices": [
+            "Meet other readers to discuss it.",
+            "Keep it safe in his bookcase.",
+            "Pass it on to another reader.",
+            "Mail it back to its owner."
+          ]
+        },
+        {
+          "key": "Q32",
+          "number": "32",
+          "stem": "What is the best title for the text?",
+          "score": 2,
+          "choices": [
+            "Online Reading: A Virtual Tour",
+            "Electronic Books: A new Trend",
+            "A Book Group Brings Tradition Back",
+            "A Website Links People through Books"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "no": "33–35",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 6,
+      "passage": "A new collection of photos brings an unsuccessful Antarctic voyage back to life.\nFrank Hurley’s pictures would be outstanding — undoubtedly first-rate photo-journalism — if they had been made last week. In fact, they were shot from 1914 through 1916, most of them after a disastrous shipwreck (海难), by a cameraman who had no reasonable expectation of survival. Many of the images were stored in an ice chest, under freezing water, in the damaged wooden ship.\nThe ship was the Endurance, a small, tight, Norwegian-built three-master that was intended to take Sir Ernest Shackleton and a small crew of seamen and scientists, 27 men in all, to the southernmost shore of Antarctica’s Weddell Sea. From that point Shackleton wanted to force a passage by dog sled (雪橇) across the continent. The journey was intended to achieve more than what Captain Robert Falcon Scott had done. Captain Scott had reached the South Pole early in 1912 but had died with his four companions on the march back.\nAs writer Caroline Alexander makes clear in her forceful and well-researched story The Endurance, adventuring was even then a thoroughly commercial effort. Scott’s last journey, completed as he lay in a tent dying of cold and hunger, caught the world’s imagination, and a film made in his honor drew crowds. Shackleton, a onetime British merchant-navy officer who had got to within 100 miles of the South Pole in 1908, started a business before his 1914 voyage to make money from movie and still photography. Frank Hurley, a confident and gifted Australian photographer who knew the Antarctic, was hired to make the images, most of which have never before been published.",
+      "parts": [
+        {
+          "key": "Q33",
+          "number": "33",
+          "stem": "What do we know about the photos taken by Hurley?",
+          "score": 2,
+          "choices": [
+            "They were made last week.",
+            "They showed undersea sceneries.",
+            "They were found by a cameraman.",
+            "They recorded a disastrous adventure."
+          ]
+        },
+        {
+          "key": "Q34",
+          "number": "34",
+          "stem": "Who reached the South Pole first according to the text?",
+          "score": 2,
+          "choices": [
+            "Frank Hurley.",
+            "Ernest Shackleton.",
+            "Robert Falcon Scott.",
+            "Caroline Alexander."
+          ]
+        },
+        {
+          "key": "Q35",
+          "number": "35",
+          "stem": "What does Alexander think was the purpose of the 1914 voyage?",
+          "score": 2,
+          "choices": [
+            "Artistic creation.",
+            "Scientific research.",
+            "Money making.",
+            "Treasure hunting."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "no": "36–40",
+      "section": "七选五",
+      "task": "七选五",
+      "stem": "根据短文内容，从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。\nA. Know why you garden\nB. Find a good place for your own garden\nC. It’s our experience of the garden that matters\nD. It’s delightful to see so many beautiful flowers\nE. Still others may simply enjoy being outdoors and close to plants\nF. You can produce that kind of magical quality in your own garden, too\nG. For each of those gardens, write down the strongest memory you have",
+      "score": 10,
+      "passage": "A garden that’s just right for you\nHave you ever visited a garden that seemed just right for you, where the atmosphere of the garden appeared to total more than the sum (总和) of its parts? [[Q36]]. But it doesn’t happen by accident. It starts with looking inside yourself and understanding who you are with respect to the natural world and how you approach the gardening process.\n• [[Q37]]\nSome people may think that a garden is no more than plants, flowers, patterns and masses of color. Others are concerned about using gardening methods that require less water and fewer fertilizers (肥料). [[Q38]]. However, there are a number of other reasons that might explain why you want to garden. One of them comes from our earliest years.\n• Recall(回忆) your childhood memories\nOur model of what a garden should be often goes back to childhood. Grandma’s rose garden and Dad’s vegetable garden might be good or bad, but that’s not what’s important. [[Q39]] — how being in those gardens made us feel. If you’d like to build a powerful bond with your garden, start by taking some time to recall the gardens of your youth. [[Q40]]. Then go outside and work out a plan to translate your childhood memories into your grown-up garden. Have fun.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "no": "41–60",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 30.0,
+      "passage": "Hundreds of people have formed impressions of you through that little device (装置) on your desk. And they’ve never actually [[Q41]] you. Everything they know about you [[Q42]] through this device, sometimes from hundreds of miles away. [[Q43]] they feel they can know you [[Q44]] from the sound of your voice. That’s how powerful the [[Q45]] is.\nPowerful, yes, but not always [[Q46]]. For years I dealt with my travel agent only by phone. Rani, my faceless agent whom I’d never met [[Q47]], got me rock-bottom prices on airfares, cars, and hotels. But her cold voice really [[Q48]] me. I sometimes wished to [[Q49]] another agent.\nOne morning, I had to [[Q50]] an immediate flight home for a family emergency. I ran into Rani’s office [[Q51]]. The woman sitting at the desk, [[Q52]] my madness, sympathetically jumped up. She gave me a [[Q53]] smile, nodded while listening patiently, and then printed out the [[Q54]] immediately. “What a wonderful lady!” I thought.\nRushing out [[Q55]], I called out over my shoulder, “By the way, what’s your name?” “I’m Rani,” she said. I turned around and saw a [[Q56]] woman with a big smile on her face waving to wish me a safe trip. I was [[Q57]]! Why had I thought she was cold? Rani was, well, so [[Q58]].\nSitting back in the car on the way to the airport, I figured it all out. Rani’s [[Q59]] — her warm smile, her nods, her ‘I’m here for you’ [[Q60]] — were all silent signals that didn’t travel through wires.",
+      "parts": [
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "accepted",
+            "noticed",
+            "heard",
+            "met"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "came",
+            "moved",
+            "ran",
+            "developed"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "Thus",
+            "Yet",
+            "Then",
+            "Indeed"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "rather",
+            "also",
+            "just",
+            "already"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "telephone",
+            "voice",
+            "connection",
+            "impression"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "direct",
+            "useful",
+            "easy",
+            "accurate"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "in person",
+            "by myself",
+            "in public",
+            "on purpose"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "annoyed",
+            "interested",
+            "discouraged",
+            "confused"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "promote",
+            "train",
+            "find",
+            "know"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "arrange",
+            "postpone",
+            "confirm",
+            "book"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "for the first time",
+            "at any time",
+            "from time to time",
+            "in good time"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "expecting",
+            "seeing",
+            "testing",
+            "avoiding"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "shy",
+            "comforting",
+            "familiar",
+            "forced"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "bill",
+            "form",
+            "ticket",
+            "list"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "hopefully",
+            "disappointedly",
+            "gratefully",
+            "regretfully"
+          ]
+        },
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "careful",
+            "serious",
+            "nervous",
+            "pleasant"
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "amused",
+            "worried",
+            "helpless",
+            "speechless"
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "calm",
+            "nice",
+            "proud",
+            "clever"
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "forgiveness",
+            "eagerness",
+            "friendliness",
+            "skillfulness"
+          ]
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "explanation",
+            "attitude",
+            "concept",
+            "behavior"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "no": "61–70",
+      "section": "语法填空",
+      "task": "语法填空",
+      "stem": "阅读下面短文，在空白处填入 1 个适当的单词或括号内单词的正确形式。",
+      "score": 15.0,
+      "passage": "If you feel stressed by responsibilities at work, you should take a step back and identify (识别) those of [[Q61]] and less importance. Then, handle the most important tasks first so you’ll feel a real sense of [[Q62]]. Leaving the less important things until tomorrow [[Q63]] often acceptable.\nMost of us are more focused [[Q64]] our tasks in the morning than we are later in the day. So, get an early start and try to be as productive [[Q65]] possible before lunch. This will give you the confidence you need to get you through the afternoon and go home feeling accomplished.\nRecent [[Q66]] show that we are far more productive at work if we take short breaks [[Q67]]. Give your body and brain a rest by stepping outside for [[Q68]] while, exercising, or doing something you enjoy.\nIf you find something you love doing outside of the office, you’ll be less likely [[Q69]] your work home. It could be anything — gardening, cooking, music, sports — but whatever it is, [[Q70]] sure it’s a relief from daily stress rather than another thing to worry about.",
+      "parts": [
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "great",
+          "score": 1.5
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "achieve",
+          "score": 1.5
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "be",
+          "score": 1.5
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "study",
+          "score": 1.5
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "regular",
+          "score": 1.5
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "bring",
+          "score": 1.5
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "make",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "no": "第四部分第一节",
+      "section": "短文改错",
+      "task": "综合运用",
+      "stem": "假定英语课上老师要求同桌之间交换修改作文，请你修改你同桌写的以下作文。文中共有 10 处语言错误，每句中最多有两处。每处错误仅涉及一个单词的增加、删除或修改。\n增加：在缺词处加一个漏字符号（^），并在其下面写出该加的词。\n删除：把多余的词用斜线（＼）划掉。\n修改：在错的词下画一横线，并在该词下面写出修改后的词。\n注意：\n1. 每处错误及其修改均仅限一词；\n2. 只允许修改 10 处，多者（从第 11 处起）不计分。",
+      "score": 10,
+      "passage": "The summer holiday is coming. My classmates and I are talking about how to do during the holiday. We can chose between staying at home and take a trip. If we stay at home, it is comfortable but there is no need to spend money. But in that case, we will learn little about world. If we go on a trip abroad, we can broaden your view and gain knowledges we cannot get from books. Some classmates suggest we can go to places of interest nearby. I thought that it is a good idea. It does not cost many, yet we can still learn a lot.",
+      "parts": [
+        {
+          "key": "Edit",
+          "number": "1",
+          "stem": "按要求修改原文中的十处错误。",
+          "score": 10
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "no": "第四部分第二节",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "假定你是李华，你校摄影俱乐部（photography club）将举办国际中学生摄影展。请给你的英国朋友Peter写封信，请他提供作品。信的内容包括：\n1．主题：环境保护；\n2．展览时间；\n3．投稿邮箱：intlphotoshow@gmschool.com.\n注意：\n1．词数100左右；\n2．可以适当增加细节，以使行文连贯。",
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

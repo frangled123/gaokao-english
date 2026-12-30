@@ -1,0 +1,511 @@
+{
+  "year": 2021,
+  "paper": "山东 2021 第2次",
+  "category": "分场",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "按场次与适用地区对照，见分场及卷型另核表",
+  "items": 20,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "How's school today, Dave?"
+        },
+        {
+          "speaker": "A",
+          "text": "Great. I got an A on my chemistry exam, a B on essay writing, and our teacher said we'd go camping tomorrow."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What is Dave going to do tomorrow?",
+          "choices": [
+            "Write an essay.",
+            "Take a test.",
+            "Go camping."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hello Olivia, I haven't seen you for some time. What are you reading?"
+        },
+        {
+          "speaker": "B",
+          "text": "Just checking the job page of the local newspaper."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What is Olivia doing?",
+          "choices": [
+            "She's reading job ads.",
+            "She's editing a paper.",
+            "She's watching the news."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I've found that many people like to study English on the Internet. How about you?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, as a matter of fact, I just started taking some courses. It is a good way to improve English."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What are the speakers talking about?",
+          "choices": [
+            "Teaching methods.",
+            "Online learning.",
+            "English culture."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I heard that some airlines had changed their flight restrictions. And I need to find out what they are."
+        },
+        {
+          "speaker": "A",
+          "text": "There are websites that list the general restrictions. You may have a look there."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What does the man suggest the woman do?",
+          "choices": [
+            "Check the websites.",
+            "Change to a new airline.",
+            "Book a ticket in advance."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Jason, how long have you been with this company?"
+        },
+        {
+          "speaker": "A",
+          "text": "Five months this week."
+        },
+        {
+          "speaker": "B",
+          "text": "I would say that's enough time to learn that we have rules here. Why didn't you report before you made the decision?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "Why is the woman unhappy with Jason?",
+          "choices": [
+            "He broke a company rule.",
+            "He was absent from work.",
+            "He lost an important report."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How about driving to the beach this weekend?"
+        },
+        {
+          "speaker": "B",
+          "text": "There are too many people there. I prefer a picnic in the woods or by the lake."
+        },
+        {
+          "speaker": "A",
+          "text": "Then let's go to the lake. It's just an hour's drive from here. We can bike around the lake and swim after the picnic lunch."
+        },
+        {
+          "speaker": "B",
+          "text": "You're always so sporty. Bring your bike if you like. But I will bring a good book with me."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Where are the speakers going to have a picnic?",
+          "choices": [
+            "On the beach.",
+            "In the woods.",
+            "By the lake."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What will the woman probably do after the picnic?",
+          "choices": [
+            "Do some reading.",
+            "Go swimming.",
+            "Ride a bike."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Mr. Smith, I was wondering if I could change my major from biology to political science or psychology."
+        },
+        {
+          "speaker": "A",
+          "text": "Which year are you in?"
+        },
+        {
+          "speaker": "B",
+          "text": "Second term, year two."
+        },
+        {
+          "speaker": "A",
+          "text": "Okay. But these majors are very different. You probably will have to take more classes and prepare for more exams. And you would be graduating a year later."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh no! I hate graduating later than all my friends. I'd better stick to my present major then."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What is the woman's major now?",
+          "choices": [
+            "Political science.",
+            "Biology.",
+            "Psychology."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What makes the woman change her mind?",
+          "choices": [
+            "Extra classes.",
+            "Difficult exams.",
+            "Delays in graduation."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–12",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hey Mark, I'm putting you on a new project. You have to go to California."
+        },
+        {
+          "speaker": "A",
+          "text": "What should I do there?"
+        },
+        {
+          "speaker": "B",
+          "text": "You have to collect and review the sales data from all the branch stores. If you find something missing, work with their sales managers to get the information you need to complete the analysis."
+        },
+        {
+          "speaker": "A",
+          "text": "Sounds like a lot of work."
+        },
+        {
+          "speaker": "B",
+          "text": "It's a pretty big project, so take someone with you. I think you can finish in a week if the two of you are working on it."
+        },
+        {
+          "speaker": "A",
+          "text": "When should we start off?"
+        },
+        {
+          "speaker": "B",
+          "text": "You needn't hurry so much. I'll give you two days for preparations and packing up."
+        },
+        {
+          "speaker": "A",
+          "text": "Who should I get in touch with when I get there?"
+        },
+        {
+          "speaker": "B",
+          "text": "Lisa. I'll email you the necessary information."
+        },
+        {
+          "speaker": "A",
+          "text": "Who do you suggest should go with me?"
+        },
+        {
+          "speaker": "B",
+          "text": "Either Jack or Peter."
+        },
+        {
+          "speaker": "A",
+          "text": "Let's say Peter. He's just finished his project, and he is more experienced."
+        },
+        {
+          "speaker": "B",
+          "text": "Great. Keep me updated."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "Why will Mark go to California?",
+          "choices": [
+            "To train a new manager.",
+            "To open a branch store.",
+            "To do a sales analysis."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "How long will Mark's work probably take in California?",
+          "choices": [
+            "Two days.",
+            "One week.",
+            "Two weeks."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "Who might go to California with Mark?",
+          "choices": [
+            "Peter.",
+            "Jack.",
+            "Lisa."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13–16",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Good evening. Welcome to Around The Globe with Susan Davidson. Our guest today is Charlie Hamilton, a photographer who spent a month and a half in the Amazon. He's going to share with us the challenges and responsibilities of his work. Charlie, the Amazon people have rarely seen people from outside, and you look so different. How do you approach them?"
+        },
+        {
+          "speaker": "A",
+          "text": "That's true, but if you spend enough time, you get to know them. Actually, we can laugh about the same things even if we can't talk."
+        },
+        {
+          "speaker": "B",
+          "text": "One of your pictures I really like shows the villagers and you together by a river, laughing. They're seeing no barrier at all."
+        },
+        {
+          "speaker": "A",
+          "text": "Indeed. That was only a couple of days after I went there, but everyone was just relaxed with me. We're all having fun. In fact, what I like most is everyone's laughing. Nowadays, we tend to show the unhappy side of people's life in the Amazon. The trees are being cut down, and these people are sad. But what I want to show is they still have fun."
+        },
+        {
+          "speaker": "B",
+          "text": "That's a really special point of view. Thank you for letting us get closer to our fellow beings around the globe."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What is Susan doing?",
+          "choices": [
+            "She's teaching geography.",
+            "She's introducing an art form.",
+            "She's conducting an interview."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What is Charlie?",
+          "choices": [
+            "A writer.",
+            "A researcher.",
+            "A photographer."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "How did the Amazon people react to Charlie's visit?",
+          "choices": [
+            "Defensively.",
+            "Favorably.",
+            "Angrily."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What does Charlie want to show through his works?",
+          "choices": [
+            "The natural beauty of the Amazon.",
+            "The damage done to the rainforests.",
+            "The happy side of the local life."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "17–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Hi everyone. It is raining now. We have to give up our plans for a boat trip along the River Thames and a walk along the South Bank. But the good news is we still have a huge selection of world-class museums. And many of them are free for visitors. You know, the UK's capital isn't a bad place to spend a rainy day. So our rainy tour of London's museums today starts in the science and national history museums of west London and finishes at the National Gallery. We'll start our museum tour in the heart of London, South Kensington. South Kensington is well known for its old buildings, fantastic restaurants, and many designer shops. But the real reason visitors flood here is for the chance to experience three of the city's best museums: Victoria and Albert Museum, the National History Museum, and the Science Museum. All of them happen to be within walking distance from one another, so you won't get wet. Today, it happens to be the last Thursday of the month, so we can enjoy free guided tours, talks, and events at the National History Museum. Remember, we have to leave there at 1:00 p.m. Finally, we'll arrive at the National Gallery. It's an 1800's building, home to over 2000 works of art by famous painters like Leonardo da Vinci, Claude Monet, and Vincent van Gogh."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "Why is the plan for the visitors changed?",
+          "choices": [
+            "Lack of time.",
+            "Bad weather.",
+            "Budget cuts."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "What does the speaker say about the museums at South Kensington?",
+          "choices": [
+            "They are free on Thursdays.",
+            "They are close to each other.",
+            "They are open on different days."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "When will the speaker probably leave the National History Museum?",
+          "choices": [
+            "At 1 pm.",
+            "At 3 pm.",
+            "At 6 pm."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "What is the last stop of the tour?",
+          "choices": [
+            "The National Gallery.",
+            "The Science Museum.",
+            "Victoria and Albert Museum."
+          ],
+          "score": 1.5
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

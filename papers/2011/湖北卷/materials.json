@@ -1,0 +1,1495 @@
+{
+  "year": 2011,
+  "paper": "湖北卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "试卷类型 A 的同期文档与答案图，另核沪江、解析稿",
+  "items": 81,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Why, you're all wet."
+        },
+        {
+          "speaker": "A",
+          "text": "I didn't bring my umbrella with me. The weather forecast said it would be sunny."
+        },
+        {
+          "speaker": "B",
+          "text": "But you could see the big black clouds this morning."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What's the weather like at the moment?",
+          "choices": [
+            "Rainy.",
+            "Sunny.",
+            "Cloudy."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What do you think of your new roommate?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, she's a bit untidy. Apart from that, she's really sweet."
+        },
+        {
+          "speaker": "A",
+          "text": "You should have some patience then."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What's the woman's roommate like?",
+          "choices": [
+            "She's patient.",
+            "She's nice.",
+            "She's tidy."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I haven't seen John these days."
+        },
+        {
+          "speaker": "A",
+          "text": "He's moved out. He's now living in a quieter place."
+        },
+        {
+          "speaker": "B",
+          "text": "Is it far from the school?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, but he said it's worth the trouble."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "Why has John moved out?",
+          "choices": [
+            "To be near the school.",
+            "To live in a quiet place.",
+            "To avoid the trouble."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Sir, did you see the \"NO PARKING\" sign?"
+        },
+        {
+          "speaker": "A",
+          "text": "I won't be here long. My wife will finish the movie in five minutes."
+        },
+        {
+          "speaker": "B",
+          "text": "Sorry, sir. Not even for one minute! You'll get fined if you don't go."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What's the man's problem?",
+          "choices": [
+            "He can't see the sign clearly.",
+            "He has no ticket for the movie.",
+            "He's parked in the wrong place."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Does Jane still play the violin?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. She's practising it every day."
+        },
+        {
+          "speaker": "A",
+          "text": "You should be happy then."
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah. It's Bob I'm worried about. He really wants to buy drums. But to think we spent all that money on the guitar and he has hardly used it."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "Which musical instrument does Bob have?",
+          "choices": [
+            "Drums.",
+            "A guitar.",
+            "A violin."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Excuse me. What's happened? Will the plane take off tonight?"
+        },
+        {
+          "speaker": "A",
+          "text": "Sorry, Madam. The airport is closed. Planes won't take off until tomorrow morning."
+        },
+        {
+          "speaker": "B",
+          "text": "What? Then where can we stay for the night?"
+        },
+        {
+          "speaker": "A",
+          "text": "We've arranged rooms for you in the airport hotel. Two passengers will share a room."
+        },
+        {
+          "speaker": "B",
+          "text": "Em, that's too bad."
+        },
+        {
+          "speaker": "A",
+          "text": "Any problem, Madam?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I have a bad habit. I can't sleep without lights on."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, really? Just now a lady told me she had the same habit."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "What can we learn from the conversation?",
+          "choices": [
+            "The woman has missed her flight.",
+            "The plane will take off tonight.",
+            "The airport is closed."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What does the woman want?",
+          "choices": [
+            "A room for herself alone.",
+            "A hotel close to the airport.",
+            "A room with bright light."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "My camera has broken down. I'm thinking of buying a new one."
+        },
+        {
+          "speaker": "A",
+          "text": "Try MA-205. You won't regret it."
+        },
+        {
+          "speaker": "B",
+          "text": "I know this model is of good quality and design but it's too expensive."
+        },
+        {
+          "speaker": "A",
+          "text": "You can buy a cheaper one on the Internet."
+        },
+        {
+          "speaker": "B",
+          "text": "On the Internet? How?"
+        },
+        {
+          "speaker": "A",
+          "text": "Use a search engine and search for cheap MA-205."
+        },
+        {
+          "speaker": "B",
+          "text": "A search engine? Em, what's that?"
+        },
+        {
+          "speaker": "A",
+          "text": "You're really living in the Stone Age. All right, tell me your budget and I'll see whether I can get one for you."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What can we learn about the woman?",
+          "choices": [
+            "She isn't familiar with the Internet.",
+            "She can't afford a camera.",
+            "She doesn't like MA-205."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What is the man probably going to do next?",
+          "choices": [
+            "Reduce the budget.",
+            "Change the model.",
+            "Order a camera."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–12",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I want to have my hair done. Do you have any suggestions?"
+        },
+        {
+          "speaker": "A",
+          "text": "You can take a look at this magazine. It has some of the newest styles."
+        },
+        {
+          "speaker": "B",
+          "text": "Er, I like this style. It's pretty. Do you think it suits me?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, do you really want to keep your hair that long? I think you will look better with short hair."
+        },
+        {
+          "speaker": "B",
+          "text": "I'll leave that up to you. I'm ready for a change."
+        },
+        {
+          "speaker": "A",
+          "text": "Do you want to change the color of your hair? It will be shinier in wine red and it will light up your face."
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, I believe so. But would that do much harm to my hair?"
+        },
+        {
+          "speaker": "A",
+          "text": "Not really. We have some of the best hair care products."
+        },
+        {
+          "speaker": "B",
+          "text": "Em, maybe another day. By the way, how much do you charge?"
+        },
+        {
+          "speaker": "A",
+          "text": "Eighty dollars in total."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What does the man show the woman?",
+          "choices": [
+            "A magazine.",
+            "Hair care products.",
+            "A bottle of red wine."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "How will the woman's hair look?",
+          "choices": [
+            "Long.",
+            "Short.",
+            "Shoulder-length."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "Why doesn't the woman want to change the color of her hair?",
+          "choices": [
+            "She thinks it's too expensive.",
+            "She's afraid it might damage her hair.",
+            "She doesn't like the suggested color."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13–16",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you OK, Lily? You don't look very happy."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, David. I had an argument with Mum again. I'm not getting enough pocket money."
+        },
+        {
+          "speaker": "A",
+          "text": "How much do you get?"
+        },
+        {
+          "speaker": "B",
+          "text": "Five pounds a week."
+        },
+        {
+          "speaker": "A",
+          "text": "That sounds reasonable to me."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I'm 14 and if you are going to town shopping, you can never have enough money. Everything is so expensive."
+        },
+        {
+          "speaker": "A",
+          "text": "But is it a fair amount of money compared to what your friends get?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, we all get the same. But I have to buy all my music things as well as things for school and have hardly anything left to spend on clothes."
+        },
+        {
+          "speaker": "A",
+          "text": "Right. Do you have to help around the house?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not really."
+        },
+        {
+          "speaker": "A",
+          "text": "So you don't have to do anything for this pocket money."
+        },
+        {
+          "speaker": "B",
+          "text": "Mum said if I did that I would never have time to do my school work."
+        },
+        {
+          "speaker": "A",
+          "text": "Has she said you can have more pocket money when you are 15?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, Mum just says she'll decide when I'm ready to have more. And I've just got to wait."
+        },
+        {
+          "speaker": "A",
+          "text": "Maybe you should sit down with her and say \"How can I prove that I am old enough to get more?\""
+        },
+        {
+          "speaker": "B",
+          "text": "So, I should talk to her again."
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, but don't argue with her. Just discuss it calmly."
+        },
+        {
+          "speaker": "B",
+          "text": "OK, thanks."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "How much pocket money does Lily get a month?",
+          "choices": [
+            "About 20 pounds.",
+            "About 15 pounds.",
+            "About 5 pounds."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "Why does Lily want more pocket money?",
+          "choices": [
+            "To get as much as her friends.",
+            "To pay for music lessons.",
+            "To buy some clothes."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "When can Lily have more pocket money?",
+          "choices": [
+            "When she proves good at her school work.",
+            "When she no longer argues with her mum.",
+            "When she is mature in her mum's eyes."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What does David suggest Lily do?",
+          "choices": [
+            "Have a discussion with her mum.",
+            "Help her mum with housework.",
+            "Sit down and wait calmly."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "17–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Welcome aboard. Welcome to Anderson Tour to Stonehenge and Bath. Well, we've got everyone here. My name is Laura and I'll be your tour guide. Our driver today is Gary. If you have any questions, don't hesitate to ask us. That's what we are here for."
+        },
+        {
+          "speaker": "N",
+          "text": "First, just a few words about safety. The coach is equipped with seat belts. In Britain it's required to fasten the belt. And for the comfort of others, we ask you there should be no food or drink on the coach."
+        },
+        {
+          "speaker": "N",
+          "text": "Now, tour arrangements today. We'll first visit Stonehenge, a world famous historic site. The journey takes about two hours depending on traffic. You'll have about one hour to explore the area, and your tour manager will advise you what time to be back on the coach."
+        },
+        {
+          "speaker": "N",
+          "text": "We then leave Stonehenge and go on to Bath, a beautiful city standing on the River Avon among hills of England's Western Country. After you get there, the coach will drop you in the city centre. The tour manager will walk you into the well-known Roman Baths built by the Romans in the 3rd century AD. And from this point on, you will have free time to explore the city and grab some lunch."
+        },
+        {
+          "speaker": "N",
+          "text": "15:30 is the departure time from Bath for your return journey back to London."
+        },
+        {
+          "speaker": "N",
+          "text": "Hope you enjoy the trip."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "Where is the speaker?",
+          "choices": [
+            "On a plane.",
+            "In a bus.",
+            "At a tourist site."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "Why is food or drink not allowed on the journey?",
+          "choices": [
+            "To avoid annoying others.",
+            "To show respect for the guide.",
+            "To guarantee passengers' safety."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "How long can the tourists stay at the first destination?",
+          "choices": [
+            "15 to 30 minutes.",
+            "About an hour.",
+            "About two hours."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "What is the second destination famous for?",
+          "choices": [
+            "Stonehenge.",
+            "The River Avon.",
+            "The Roman Baths."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "\"Tommy, run! Be quick! The house is on fire!\" the mother shouted, with ________ clearly in her voice.",
+      "score": 1,
+      "choices": [
+        "anger",
+        "rudeness",
+        "regret",
+        "panic"
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "Giving up my job to go back to full-time education was a big ________, but now I know it was the best decision I ever made.",
+      "score": 1,
+      "choices": [
+        "project",
+        "commitment",
+        "competition",
+        "ambition"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "The old engineer’s eyes still shone bright in the wrinkled brown face and his step as he came across the room was ________, though slow.",
+      "score": 1,
+      "choices": [
+        "shaky",
+        "heavy",
+        "casual",
+        "steady"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "An unhappy childhood may have some negative effects on a person’s character; however, they are not always ________.",
+      "score": 1,
+      "choices": [
+        "practical",
+        "avoidable",
+        "permanent",
+        "beneficial"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "The state-run company is required to make its accounts as ________ as possible for its staff to monitor the use of money.",
+      "score": 1,
+      "choices": [
+        "transparent",
+        "reasonable",
+        "secure",
+        "formal"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "Knowledge and learning are important if we want to be successful, but they may also ________ our thinking.",
+      "score": 1,
+      "choices": [
+        "direct",
+        "limit",
+        "change",
+        "improve"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "The minister said, \"We are ready for discussions with any legal parties, but we’ll never ________  with criminals.\"",
+      "score": 1,
+      "choices": [
+        "negotiate",
+        "quarrel",
+        "argue",
+        "consult"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "Clinical evidence began to ________, suggesting that the new drugs had a wider range of useful activities than had been predicted from experiments in animals.",
+      "score": 1,
+      "choices": [
+        "operate",
+        "strengthen",
+        "approve",
+        "accumulate"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "The government has taken measures to ________ the high prices of daily goods to keep the market stable.",
+      "score": 1,
+      "choices": [
+        "take down",
+        "bring down",
+        "hand down",
+        "tear down"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "When asked about their opinions about the schoolmaster, many teachers would prefer to see him step aside ________ younger men.",
+      "score": 1,
+      "choices": [
+        "in terms of",
+        "in need of",
+        "in favor of",
+        "in praise of"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31–50",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 30.0,
+      "passage": "The young woman entered the pool where an injured dolphin (海豚) was swimming. Despite her fear, she felt strong wearing her new leg.\nIn her second grade, Maja [[Q31]] her cousin, Jasmina. After Jasmina’s death, Maja swore she would honor the little girl by [[Q32]] with a dolphin, an animal that both girls [[Q33]]. “Jasmina never got the chance to do it,” says Maja, now 32, “so I [[Q34]] that someday I’d do it for her.”\nIn high school, Maja was [[Q35]] about sports. She even planned to become an athlete. [[Q36]], in 1993, during the civil war in her home country, a bomb [[Q37]] her left leg.\nAfter two years’ [[Q38]] in the U.S., Maja received her first artificial (人造的) leg, but [[Q39]] it didn’t fit well, walking for Maja was very painful. [[Q40]], she managed to graduate from a local high school. Then after receiving a [[Q41]] from Saint Francis University, she got a job at an insurance firm and [[Q42]] started her own company.\nTo relax, Maja [[Q43]] often watch the dolphins play at an aquarium (水族馆) near her home. A young dolphin, Winter, who had lost its tail, caught her [[Q44]]. One day, Maja happened to see trainers [[Q45]] Winter with a high-tech tail. When they were done, Winter swam freely in the water. Maja was [[Q46]]. She managed to find the inventors of Winter’s tail. Within ten days, she had a new leg which freed her of the [[Q47]] that had troubled her for almost 16 years.\nNow Maja was ready to keep her [[Q48]]. She went to the aquarium, lowered herself into the pool and held out a hand to Winter, who approached [[Q49]], then swam away. After a few minutes, the dolphin let Maja [[Q50]] its back. Finally, the two began to swim around the pool together.",
+      "parts": [
+        {
+          "key": "Q31",
+          "number": "31",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "lost",
+            "visited",
+            "rescued",
+            "left"
+          ]
+        },
+        {
+          "key": "Q32",
+          "number": "32",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "talking",
+            "living",
+            "swimming",
+            "surfing"
+          ]
+        },
+        {
+          "key": "Q33",
+          "number": "33",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "adored",
+            "adopted",
+            "possessed",
+            "purchased"
+          ]
+        },
+        {
+          "key": "Q34",
+          "number": "34",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "pretended",
+            "decided",
+            "preferred",
+            "agreed"
+          ]
+        },
+        {
+          "key": "Q35",
+          "number": "35",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "positive",
+            "enthusiastic",
+            "particular",
+            "curious"
+          ]
+        },
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "Undoubtedly",
+            "Surprisingly",
+            "Strangely",
+            "Unfortunately"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "took away",
+            "took over",
+            "cut down",
+            "cut out"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "study",
+            "operation",
+            "treatment",
+            "experiment"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "until",
+            "because",
+            "although",
+            "if"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "Otherwise",
+            "Therefore",
+            "Besides",
+            "However"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "scholarship",
+            "degree",
+            "prize",
+            "notice"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "gradually",
+            "actually",
+            "eventually",
+            "naturally"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "might",
+            "should",
+            "could",
+            "would"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "eye",
+            "leg",
+            "nose",
+            "hand"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "decorating",
+            "guiding",
+            "marking",
+            "fitting"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "inspired",
+            "puzzled",
+            "shocked",
+            "amused"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "worry",
+            "sadness",
+            "pain",
+            "fear"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "appointment",
+            "promise",
+            "record",
+            "habit"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "blindly",
+            "angrily",
+            "gratefully",
+            "cautiously"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "strike",
+            "cover",
+            "touch",
+            "wipe"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 22,
+      "no": "51–54",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Honesty, my mum always used to tell me, is the best policy. Of course, this didn’t include her when she told me that if I didn’t eat all my vegetables Father Christmas would find out and wouldn’t give me any presents.\nBut when it comes to medicine, I had assumed it was important to always be honest with my patients. After all, the doctor-patient relationship is based on trust, and therefore honesty is essential. Or so I thought.\nI had just started working in geriatrics (老年病科). Mr. McMahon was brought in when his belly was found very swollen. I took a medical history from his daughter who’d accompanied him in the ambulance. She’d been his main carer for years. I stood looking at him as she gave a detailed history. “Has he lost any weight recently?” I asked. “Well, it’s funny you should mention that, but yes,” she said slowly. There was silence for a few moments. “Why? What are you worried about?” she asked. I hesitated. She was obviously very involved in his care and it was only fair that I told her the truth. “Well, we need to prove it’s not cancer,” I said and talked briefly about some of the tests I was going to order.\nHalf an hour later, a nurse called me: “Mr. McMahon’s daughter broke down—she said you told her he had cancer.” My heart sank. By the time I arrived at the ward, my consultant was already there, explaining that we still had to run lots of tests and that it was by no means confirmed that he had cancer. I stood silently at the end of the bed. My consultant was obviously angry with me and as we left Mr. McMahon, she turned to me. “Why on earth did you do that?” she asked in disbelief. I looked at her and bit my lip. “She asked me what I was worried about and I told her,” I said, hanging my head. “And give her more to worry about?” replied my consultant. “You don’t say the word ‘cancer’ until it’s confirmed. Even if you suspect it, think very carefully before you tell people.”\nAs it turned out, it wasn’t cancer. But I did learn that when someone is stressed and worried about their loved one they’re sometimes selective in what they hear—and as a doctor it’s important to be mindful of this. In being truthful, I’d made the situation worse.",
+      "parts": [
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "The purpose of the first two paragraphs is to show that the author ________.",
+          "score": 2,
+          "choices": [
+            "misunderstood the doctor-patient relationship",
+            "was anxious to receive Christmas gifts",
+            "regarded honesty as the best policy",
+            "had an unhealthy eating habit"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "The author’s consultant was angry with him because ________.",
+          "score": 2,
+          "choices": [
+            "he told the daughter what he suspected",
+            "he delayed running the necessary tests",
+            "he failed to confirm the patient’s disease",
+            "he forgot what the consultant had advised"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "The author hung his head (the underlined part in Para. 4) because he was feeling ________.",
+          "score": 2,
+          "choices": [
+            "guilty",
+            "hurt",
+            "disappointed",
+            "helpless"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "What lesson has the author learnt from his experience?",
+          "score": 2,
+          "choices": [
+            "Learning from parents is necessary.",
+            "Jumping to a conclusion is dangerous.",
+            "Telling the truth may not always be the best solution.",
+            "Selecting pleasant words may not be the perfect policy."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 23,
+      "no": "55–58",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Howling is a behaviour commonly observed among a wolf pack. As pack animals, wolves work together to hunt and rely on howling as an important means of communication among each other. There are different explanations of a wolf’s howl and it appears that there may be more to discover.\nOne theory is that wolves howl to bond better together. It’s almost as if howling together helps the pack stay together. Perhaps something similar to people feeling a sense of involvement with each other when singing a song together. But this theory may be wrong, explains Fred H. Harrington, a professor who studies wolf behaviour.\nIndeed, there have been times when wolves have been seen one moment howling in a chorus, and the next, quarreling among each other. It appears that usually the lowest-ranking members of the pack may actually be “punished” for joining in the chorus at times. So is howling a way to strengthen a social bond or just a way to reconfirm status among its members?—Why do wolves howl for sure?\nWhat is clear, however, is that howling is often used among packmates to locate each other. Hunting grounds are distant and it happens that wolves may separate from one another at times. When this happens, howling appears to be an excellent means of gathering.\nHowling, interestingly, is a contagious behaviour. When one wolf starts to howl, very likely others will follow. This is often seen to occur in the morning, as if wolves were doing some sort of “roll call” where wolves all howl together to report their presence.",
+      "parts": [
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "What is the possible similarity between wolves’ howling together and humans’ singing in chorus?",
+          "score": 2,
+          "choices": [
+            "The act of calling each other.",
+            "The sense of accomplishment.",
+            "The act of hunting for something.",
+            "The sense of belonging to a group."
+          ]
+        },
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "Why does Harrington think the “social bond” theory may be wrong?",
+          "score": 2,
+          "choices": [
+            "Wolves separate from each other after howling.",
+            "Wolves tend to protect their hunting grounds.",
+            "Wolves sometimes have quarrels after howling together.",
+            "Wolves of low rank are encouraged to join in the chorus."
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "Researchers are sure that wolves often howl to ________.",
+          "score": 2,
+          "choices": [
+            "show their ranks",
+            "find their companions",
+            "report the missing ones",
+            "express their loneliness"
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "“Howling… is a contagious behaviour” (in the last paragraph) means ________.",
+          "score": 2,
+          "choices": [
+            "howling is a signal for hunting",
+            "howling is a way of communication",
+            "howling often occurs in the morning",
+            "howling spreads from one to another"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "no": "59–62",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "In today’s throw-away society, dealing with the city’s growing mountain of waste is an increasing challenge for the city council (市议会).\nRecently, Edinburgh is faced with the problem of disposing of (处理) about 250,000 million tons of waste a year. Despite different ways to dispose of much of it in a green manner—largely through encouraging recycling—its aging facilities such as the Powderhall landfill do not have the ability to deal with it.\nThe European Union (EU) has issued a new policy, regulating how such mountains of waste are to be disposed of. The five councils (Edinburgh, East Lothian, West Lothian, Midlothian and Borders) face fines around £18 million a year from 2013 if they don’t increase recycling levels and rely less on landfill. With this in mind, the councils got together with the idea of building a large incinerator plant (垃圾焚烧厂) to burn half of the waste produced in their districts. But this plan fell apart after the change of target levels by a new UK government waste policy which required that no more than 25% of the city’s waste should be disposed of in this way by 2025.\nAfter the plan was abandoned, a private company which already transported millions of tons of the city’s waste by train to a landfill site near Dunbar, offered an alternative solution when it suggested opening a huge waste site near Portobello.\nSince Powderhall is supposed to close in 2015, it seemed necessary for the members of the Edinburgh Council to accept the suggestion. But soon they turned it down—after 700 local objections reached them—because it would have meant hundreds of lorries a day making loud noise through heavily populated areas.\nThat still leaves the council with a problem. By 2013, only 50% of 1995 levels of waste will be allowed to be sent to landfill. Even if recycling targets are met, there will still be a large amount of rubbish to be burnt up. Due to this, Edinburgh and Midlothian councils have now decided to work together to build an incinerator plant as time to find a solution is fast running out.",
+      "parts": [
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "The main way of handling waste in a green manner in Edinburgh is ________.",
+          "score": 2,
+          "choices": [
+            "recycling",
+            "restoring",
+            "burying",
+            "burning"
+          ]
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "The five councils worked out a plan to build an incinerator plant to ________.",
+          "score": 2,
+          "choices": [
+            "reduce the cost of burying waste",
+            "meet the EU requirements",
+            "speed up waste recycling",
+            "replace landfill sites"
+          ]
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "The city council of Edinburgh rejected the suggestion to open a huge landfill site near Portobello because ________.",
+          "score": 2,
+          "choices": [
+            "it came from a private company",
+            "the council was not interested in it",
+            "it was not supported by EU",
+            "the local people were against it"
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "What is the final decision of Edinburgh and Midlothian councils?",
+          "score": 2,
+          "choices": [
+            "To open a new landfill nearby.",
+            "To close the Powderhall landfill in 2015.",
+            "To set up a plant for burning waste.",
+            "To persuade people to reduce their waste."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 25,
+      "no": "63–66",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Feeling blue about the world? “Cheer up,” says science writer Matt Ridley. “The world has never been a better place to live in, and it will keep on getting better both for humans and for nature.”\nRidley calls himself a rational optimist—rational, because he’s carefully weighed the evidence; optimistic, because that evidence shows human progress to be both unavoidable and good. And this is what he’s set out to prove from a unique point of view in his most recent book, The Rational Optimist. He views mankind as a grand enterprise that, on the whole, has done little but progress for 100,000 years. He backs his findings with hard facts gathered through years of research.\nHere’s how he explains his views.\n1) Shopping fuels invention\nIt is reported that there are more than ten billion different products for sale in London alone. Even allowing for the many people who still live in poverty, our own generation has access to more nutritious food, more convenient transport, bigger houses, better cars, and, of course, more pounds and dollars than any who lived before us. This will continue as long as we use these things to make other things. The more we specialize and exchange, the better off we’ll be.\n2) Brilliant advances\nOne reason we are richer, healthier, taller, cleverer, longer-lived and freer than ever before is that the four most basic human needs—food, clothing, fuel and shelter—have grown a lot cheaper. Take one example. In 1800 a candle providing one hour’s light cost six hours’ work. In the 1880s the same light from an oil lamp took 15 minutes’ work to pay for. In 1950 it was eight seconds. Today it’s half second.\n3) Let’s not kill ourselves for climate change\nMitigating (减轻) climate change could prove just as damaging to human welfare as climate change itself. A child that dies from indoor smoke in a village, where the use of fossil-fuel (化石燃料) electricity is forbidden by well-meaning members of green political movements trying to save the world, is just as great a tragedy as a child that dies in a flood caused by climate change. If climate change proves to be mild, but cutting carbon causes real pain, we may well find that we have stopped a nose-bleed by putting a tourniquet (止血带) around our necks.",
+      "parts": [
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "What is the theme of Ridley’s most recent book?",
+          "score": 2,
+          "choices": [
+            "Weakness of human nature.",
+            "Concern about climate change.",
+            "Importance of practical thinking.",
+            "Optimism about human progress."
+          ]
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "How does Ridley look at shopping?",
+          "score": 2,
+          "choices": [
+            "It encourages the creation of things.",
+            "It results in shortage of goods.",
+            "It demands more fossil fuels.",
+            "It causes a poverty problem."
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "The candle and lamp example is used to show that ________.",
+          "score": 2,
+          "choices": [
+            "oil lamps give off more light than candles",
+            "shortening working time brings about a happier life",
+            "advanced technology helps to produce better candles",
+            "increased production rate leads to lower cost of goods"
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "What does the last sentence of the passage imply?",
+          "score": 2,
+          "choices": [
+            "Cutting carbon is necessary in spite of the huge cost.",
+            "Overreaction to climate change may be dangerous.",
+            "People’s health is closely related to climate change.",
+            "Careless medical treatment may cause great pain."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "no": "67–70",
+      "section": "阅读 E",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Which are you more likely to have with you at any given moment—your cellphone or your wallet? Soon you may be able to throw your wallet away and pay for things with a quick wave of your smart phone over an electronic scanner.\nIn January, Starbucks announced that customers could start using their phones to buy coffee in 6,800 of its stores. This is the first pay-by-phone practice in the U.S., but we’re likely to see more wireless payment alternatives as something called near field communication (NFC) gets into America’s consumer electronics. Last December, some new smart phones which contain an NFC chip were introduced to the public.\nAlready in use in parts of Asia and Europe, NFC allows shoppers to wave their phones a few inches above a payment terminal—a contact-free system built for speed and convenience. But before NFC becomes widely adopted in the U.S., a few problems need to be worked out, like who will get to collect the profitable transaction (交易) fees. Although some credit card providers have been experimenting with wave-and-pay systems that use NFC-enabled credit cards, cellphone service providers may try to muscle their way into the point-of-sale (POS) market. Three big cellphone service providers have formed a joint venture (合资企业) that will go into operation over the next 15 months. Its goal is “to lead the U.S. payments industry from cards to mobile phones”.\nThe other big NFC issue, apart from how payments will be processed, is security. For instance, what’s to stop a thief from digitally pickpocketing you? “We’re still not at the point where an attacker can just brush against you in a crowd and steal all the money out of your phone,” says Jimmy Shah, a mobile-security researcher. “Users may also be able to set transaction limits, perhaps requiring a password to be entered for larger purchases.”\nStill uneasy about this digital-wallet business? Keep in mind that if you lose your smart phone, it can be located on a map and remotely disabled. Plus, your phone can be password protected. Your wallet isn’t.",
+      "parts": [
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "What is predicted to happen in the U.S.?",
+          "score": 2,
+          "choices": [
+            "The expansion of cellphone companies.",
+            "The boom of pay-by-phone business.",
+            "The disappearance of credit cards.",
+            "The increase of Starbucks sales."
+          ]
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "The NFC technology can be used to ________.",
+          "score": 2,
+          "choices": [
+            "ensure the safety of shoppers",
+            "collect transaction fees easily",
+            "make purchase faster and simpler",
+            "improve the quality of cellphones"
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "Three cellphone service providers form a joint venture to ________.",
+          "score": 2,
+          "choices": [
+            "strengthen their relationship",
+            "get a share in the payments industry",
+            "sell more cellphones",
+            "test the NFC technology"
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "According to the passage, what can users do if they lose their smart phones?",
+          "score": 2,
+          "choices": [
+            "Stop the functioning of their phones.",
+            "Set up a password.",
+            "Get all the money out of their phones.",
+            "Cancel large purchases."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "71",
+      "section": "完成句子",
+      "task": "综合运用",
+      "stem": "阅读下列句子，根据括号内的汉语提示，用句末括号内的英语单词完成句子。",
+      "score": 1.5,
+      "passage": "Not until two days after the earthquake ________（她发现） her mother alive. (find)",
+      "parts": [
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "填写所缺的英语部分。",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "72",
+      "section": "完成句子",
+      "task": "综合运用",
+      "stem": "阅读下列句子，根据括号内的汉语提示，用句末括号内的英语单词完成句子。",
+      "score": 1.5,
+      "passage": "________（没有必要） call me when you arrive. Just come up to my house. I’ll be at home all day. (there)",
+      "parts": [
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "填写所缺的英语部分。",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "73",
+      "section": "完成句子",
+      "task": "综合运用",
+      "stem": "阅读下列句子，根据括号内的汉语提示，用句末括号内的英语单词完成句子。",
+      "score": 1.5,
+      "passage": "It was cold and damp; the man pulled up his collar and put his hands to his ________（冻僵了的脸）. (freeze)",
+      "parts": [
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "填写所缺的英语部分。",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "74",
+      "section": "完成句子",
+      "task": "综合运用",
+      "stem": "阅读下列句子，根据括号内的汉语提示，用句末括号内的英语单词完成句子。",
+      "score": 1.5,
+      "passage": "________（把钥匙握在手上）, he looked for them everywhere. (hold)",
+      "parts": [
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "填写所缺的英语部分。",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "75",
+      "section": "完成句子",
+      "task": "综合运用",
+      "stem": "阅读下列句子，根据括号内的汉语提示，用句末括号内的英语单词完成句子。",
+      "score": 1.5,
+      "passage": "If ________（我没有喝） alcohol last night, I could have driven my car home. (drink)",
+      "parts": [
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "填写所缺的英语部分。",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "76",
+      "section": "完成句子",
+      "task": "综合运用",
+      "stem": "阅读下列句子，根据括号内的汉语提示，用句末括号内的英语单词完成句子。",
+      "score": 1.5,
+      "passage": "________（令球迷欣喜的） was that the young player performed extremely well in the table tennis tournament. (delight)",
+      "parts": [
+        {
+          "key": "Q76",
+          "number": "76",
+          "stem": "填写所缺的英语部分。",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "77",
+      "section": "完成句子",
+      "task": "综合运用",
+      "stem": "阅读下列句子，根据括号内的汉语提示，用句末括号内的英语单词完成句子。",
+      "score": 1.5,
+      "passage": "A number of paintings in this castle are believed ________（被毁掉） in a fire in 2009 (destroy)",
+      "parts": [
+        {
+          "key": "Q77",
+          "number": "77",
+          "stem": "填写所缺的英语部分。",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 34,
+      "no": "78",
+      "section": "完成句子",
+      "task": "综合运用",
+      "stem": "阅读下列句子，根据括号内的汉语提示，用句末括号内的英语单词完成句子。",
+      "score": 1.5,
+      "passage": "________（他突然想到） that he had an important conference to attend the next morning. (occur)",
+      "parts": [
+        {
+          "key": "Q78",
+          "number": "78",
+          "stem": "填写所缺的英语部分。",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 35,
+      "no": "79",
+      "section": "完成句子",
+      "task": "综合运用",
+      "stem": "阅读下列句子，根据括号内的汉语提示，用句末括号内的英语单词完成句子。",
+      "score": 1.5,
+      "passage": "Be careful! The machine starts ________（你一按） the button. (moment)",
+      "parts": [
+        {
+          "key": "Q79",
+          "number": "79",
+          "stem": "填写所缺的英语部分。",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 36,
+      "no": "80",
+      "section": "完成句子",
+      "task": "综合运用",
+      "stem": "阅读下列句子，根据括号内的汉语提示，用句末括号内的英语单词完成句子。",
+      "score": 1.5,
+      "passage": "________（比较这两把牙刷） and you’ll find the purple one is softer. (compare)",
+      "parts": [
+        {
+          "key": "Q80",
+          "number": "80",
+          "stem": "填写所缺的英语部分。",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 37,
+      "no": "第四部分第二节",
+      "section": "短文写作",
+      "task": "书面表达",
+      "stem": "请根据以下提示，结合你校园生活中的一个事例，就与人合作这一话题，用英语写一篇短文。\nWorking in groups at school is an opportunity to learn more about teamwork. Teamwork shows us how other people’s roles fit the purpose of the group, and it teaches us to be patient and how to respond to different people.\n注意：\n1. 无须写标题，不得照抄英语提示语；\n2. 除诗歌外，文体不限；\n3. 内容必须结合校园生活中的一个事例；\n4. 文中不得透露个人姓名和学校名称；\n5. 词数为 100 左右。",
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

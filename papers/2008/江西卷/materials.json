@@ -1,0 +1,1390 @@
+{
+  "year": 2008,
+  "paper": "江西卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "同期媒体分题原图，1–86 题",
+  "items": 86,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I think it's going to rain."
+        },
+        {
+          "speaker": "B",
+          "text": "I guess so. The skies are dark and cloudy."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What is the weather like?",
+          "choices": [
+            "It's raining.",
+            "It's cloudy.",
+            "It's sunny."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Lucy is going back to China next month, Alice."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, really?"
+        },
+        {
+          "speaker": "A",
+          "text": "And she will not take Richard this time."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "Who will go to China next month?",
+          "choices": [
+            "Lucy.",
+            "Alice.",
+            "Richard."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I hate to say it. But Jacky isn't doing well in the film."
+        },
+        {
+          "speaker": "A",
+          "text": "Well. I think he's only playing a different type of role. My sister thinks he is still the best."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What are the speakers talking about?",
+          "choices": [
+            "The man's sister.",
+            "A film.",
+            "An actor."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Professor Miners, could I talk to you about my paper?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure. Come to my office between two to three. It's Room 340."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "Where will the speakers meet?",
+          "choices": [
+            "In Room 340.",
+            "In Room 314.",
+            "In Room 223."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "OK. Time to go home."
+        },
+        {
+          "speaker": "A",
+          "text": "I can't. I haven't finished the report about the newly opened restaurant."
+        },
+        {
+          "speaker": "B",
+          "text": "Well. If you carry on working like that, you'll make yourself ill."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "Where does the conversation most probably take place?",
+          "choices": [
+            "In a restaurant.",
+            "In an office.",
+            "At home."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–8",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I haven't seen you for a long time. Where have you been?"
+        },
+        {
+          "speaker": "B",
+          "text": "I went to New York to visit my sister and stayed there for two months. Actually, I really went to meet my new nephew."
+        },
+        {
+          "speaker": "A",
+          "text": "That's great! How old is he?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well. He was five months old when I got there. And he could possibly be the most beautiful baby I have ever seen."
+        },
+        {
+          "speaker": "A",
+          "text": "What did you do in your sister's home?"
+        },
+        {
+          "speaker": "B",
+          "text": "I held the baby and played with him a lot, which was nice. But what I enjoyed most was feeding him."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Why did the woman go to New York?",
+          "choices": [
+            "To spend some time with the baby.",
+            "To look after her sister.",
+            "To find a new job."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "How old was the baby when the woman left New York?",
+          "choices": [
+            "Two months.",
+            "Five months.",
+            "Seven months."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What did the woman like doing most with the baby?",
+          "choices": [
+            "Holding him.",
+            "Playing with him.",
+            "Feeding him."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "9–11",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Air pollution is so bad in this city. I think the government should stop people from driving cars on certain days."
+        },
+        {
+          "speaker": "B",
+          "text": "You have a point. Air pollution is a problem. But not letting people drive on certain days is a bad idea. People have to go to work by car."
+        },
+        {
+          "speaker": "A",
+          "text": "I'm afraid I don't agree with you there. Reducing air pollution is really important. People are so used to driving that they don't think of other ways to do things. If we stop them from driving on certain days, maybe they could think of new ways to get around."
+        },
+        {
+          "speaker": "B",
+          "text": "I see your point. But I still think it wouldn't be possible to stop people from driving."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What are the speakers talking about?",
+          "choices": [
+            "A way to improve air quality.",
+            "A problem with traffic rules.",
+            "A suggestion for city planning."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What does the man suggest?",
+          "choices": [
+            "Limiting the use of cars.",
+            "Encouraging people to walk.",
+            "Warning drivers of air pollution."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What does the woman think about the man's idea?",
+          "choices": [
+            "It's interesting.",
+            "It's worth trying.",
+            "It's impractical."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "12–14",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Let's go and have lunch together."
+        },
+        {
+          "speaker": "B",
+          "text": "OK!"
+        },
+        {
+          "speaker": "A",
+          "text": "By the way, I'm thinking of going to New Zealand around Christmas for three weeks. It's such a beautiful country. I've never been there before."
+        },
+        {
+          "speaker": "B",
+          "text": "Have you booked a flight?"
+        },
+        {
+          "speaker": "A",
+          "text": "Not yet. I'm planning to book my flight in two weeks' time."
+        },
+        {
+          "speaker": "B",
+          "text": "Book your flight right now."
+        },
+        {
+          "speaker": "A",
+          "text": "Why?"
+        },
+        {
+          "speaker": "B",
+          "text": "Because the longer you leave it, the more expensive it will be. As a matter of fact, the prices may double at Christmas time. New Zealanders usually go home for Christmas."
+        },
+        {
+          "speaker": "A",
+          "text": "Then I'm going to book my flight tomorrow morning."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "How long will the man probably stay in New Zealand?",
+          "choices": [
+            "One week.",
+            "Two weeks.",
+            "Three weeks."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What advice does the woman give to the man?",
+          "choices": [
+            "Go to New Zealand after Christmas.",
+            "Book his flight as soon as possible.",
+            "Save more money for his trip."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What can we learn about flights to New Zealand at Christmas time?",
+          "choices": [
+            "They require early booking.",
+            "They can be twice as expensive.",
+            "They are on special offer."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "15–17",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hello!"
+        },
+        {
+          "speaker": "B",
+          "text": "Hello, Mike! This is Jane."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh. Hello, Jane!"
+        },
+        {
+          "speaker": "B",
+          "text": "Listen, Mike! I've got a real problem."
+        },
+        {
+          "speaker": "A",
+          "text": "What is it?"
+        },
+        {
+          "speaker": "B",
+          "text": "The car's broken down."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, not again."
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah. I checked the oil and I checked almost everything. It's just not starting at all."
+        },
+        {
+          "speaker": "A",
+          "text": "You have to get rid of it, you know."
+        },
+        {
+          "speaker": "B",
+          "text": "I know, I know. But look, the thing is, I've got to pick Tom up at the airport. Can I...?"
+        },
+        {
+          "speaker": "A",
+          "text": "Use my car? Yes, of course."
+        },
+        {
+          "speaker": "B",
+          "text": "That'll be great! It's very kind of you."
+        },
+        {
+          "speaker": "A",
+          "text": "Come around when you like. I don't need it till tonight."
+        },
+        {
+          "speaker": "B",
+          "text": "OK! I'll be around in about an hour. Thanks a lot!"
+        },
+        {
+          "speaker": "A",
+          "text": "It's all right. See you then!"
+        },
+        {
+          "speaker": "B",
+          "text": "See you!"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "Why did Jane call Mike?",
+          "choices": [
+            "To ask him to meet her.",
+            "To tell him about Tom.",
+            "To borrow his car."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "Where will Jane be in about one hour?",
+          "choices": [
+            "At Mike's place.",
+            "At the airport.",
+            "At a garage."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "What can we infer from the conversation?",
+          "choices": [
+            "Jane has just learned to drive.",
+            "Jane's car is in bad condition.",
+            "Mike will go to the airport."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "18–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "OK! When we met last week, we talked about different kinds of short stories and some well-known short story writers. I remember that many of you said you liked the American writer Ernest Hemingway, right? I hope you all followed my advice and finished reading his story “A Day's Wait”, because as I said, we're going to study it together in today's lesson. Now since you're supposed to have read this story, let's have some discussion. Please look at the four questions on the blackboard. First, when and where does the story take place? Second, what does the boy wait for in the story and what kind of person does he show himself to be? Third, what kind of person is the boy's father? Fourth, what is the writer's main purpose of writing this story? I'd like you to work in groups of four or five and present your answers in ten minutes. Is everything clear?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "What did the speaker ask the students to do the week before?",
+          "choices": [
+            "Write a short story.",
+            "Prepare for the lesson.",
+            "Learn more about the writer."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "Why does the speaker ask the questions?",
+          "choices": [
+            "To check the students' understanding of the story.",
+            "To draw the students' attention to reading skills.",
+            "To let the students discuss father-son relationships."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "What will the students do in 10 minutes?",
+          "choices": [
+            "Ask more questions.",
+            "Discuss in groups.",
+            "Give their answers."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— I think you’d better type this letter again before Mr. Smith sees it.\n— Oh, dear! ________",
+      "score": 1,
+      "choices": [
+        "Who cares?",
+        "No problem",
+        "I don’t mind at all",
+        "Is it as bad as that?"
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "My English teacher’s humor was ________ make every student burst into laughter.",
+      "score": 1,
+      "choices": [
+        "so as to",
+        "such as to",
+        "such that",
+        "so that"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Isn’t it amazing how the human body heals ________ after an injury?",
+      "score": 1,
+      "choices": [
+        "himself",
+        "him",
+        "itself",
+        "it"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "I hear they’ve promoted Tom, but he didn’t mention ________ when we talked on the phone.",
+      "score": 1,
+      "choices": [
+        "to promote",
+        "having been promoted",
+        "having promoted",
+        "to be promoted"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "I ________ it as a basic principle of the company that suppliers of raw materials should be given a fair price for their products.",
+      "score": 1,
+      "choices": [
+        "make",
+        "look",
+        "take",
+        "think"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "What a pity. Considering his ability and experience, he ________ better.",
+      "score": 1,
+      "choices": [
+        "need have done",
+        "must have done",
+        "can have done",
+        "might have done"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Shall we go out for a walk?\n— Sorry. This is not the right ________ to invite me. I am too tired to walk.",
+      "score": 1,
+      "choices": [
+        "moment",
+        "situation",
+        "place",
+        "chance"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "We finished the run in less than half the time ________.",
+      "score": 1,
+      "choices": [
+        "allowing",
+        "to allow",
+        "allowed",
+        "allows"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "If a person has not had enough sleep, his actions will give him ________ during the day.",
+      "score": 1,
+      "choices": [
+        "away",
+        "up",
+        "in",
+        "back"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— I am so sorry to have come late for the meeting.\n— It is not your fault. With ________ rush-hour traffic and ________ heavy rain, it is no wonder you were late.",
+      "score": 1,
+      "choices": [
+        "a; a",
+        "the; the",
+        "/; /",
+        "/; a"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "It was announced that only when the fire was under control ________ to return to their homes.",
+      "score": 1,
+      "choices": [
+        "the residents would be permitted",
+        "had the residents been permitted",
+        "would the residents be permitted",
+        "the residents had been permitted"
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Do you think we should accept that offer?\n— Yes, we should, for we ________ such bad luck up till now, and time ________ out.",
+      "score": 1,
+      "choices": [
+        "have had; is running",
+        "had; is running",
+        "have; has been run",
+        "have had; has been run"
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Jack is late again. It is ________ of him to keep others waiting.",
+      "score": 1,
+      "choices": [
+        "normal",
+        "ordinary",
+        "common",
+        "typical"
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Animals suffered at the hands of Man ________ they were destroyed by people to make way for agricultural land to provide food for more people.",
+      "score": 1,
+      "choices": [
+        "in which",
+        "for which",
+        "so that",
+        "in that"
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Later in this chapter cases will be introduced to readers ________ consumer complaints have resulted in changes in the law.",
+      "score": 1,
+      "choices": [
+        "where",
+        "when",
+        "who",
+        "which"
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 30.0,
+      "passage": "The three youths leaned over the metal rails along the sea-wall and watched a few fishermen pull in their nets. About thirty metres away, a boat pulled alongside the slippery steps leading [[Q36]] to the sea.\n“Hey, look!” exclaimed Rahim. “Those two men are [[Q37]] heavy rocks. I thought we no longer do muscle labour in this technological [[Q38]].”\n“You don’t [[Q39]] a crane (起重机) to unload less than a dozen rocks, do you?” smiled Joshua.\n“But those men don’t [[Q40]] to have muscles at all,” said Michael, rather surprised. Joshua smiled.\n“They are [[Q41]] labourers who know how to spread the weight of the rocks they [[Q42]]. See how the man positions the rock just at the slope of his [[Q43]]. Some of the rock’s weight is set [[Q44]] his head, some on the right hand and some on the left hand. His body isn’t bent. His legs are well [[Q45]].”\n“You’re right, Josh. He may have a small build, [[Q46]] he certainly well knows his job. Dear me! And to think we have been studying [[Q47]]!” Rahim thought about all that was happening. Suddenly, he said, “Technology won’t [[Q48]] the human being completely, it appears.”\n“I don’t think it will,” [[Q49]] Joshua. “You can harvest a crop of potatoes or wheat with one of those large, multi-purpose tractors, but you [[Q50]] use that equipment to harvest tea leaves and tomatoes, will you?”\n“You can get a computer to [[Q51]] multiple-choice assessments, but you cannot get the computer to produce or assess essays, can you?” asked Michael.\n“Well, the washing machine leaves my shirt collar quite as [[Q52]] as ever — that’s domestic technology for you!” said Rahim.\n“One day, perhaps, there won’t be anybody [[Q53]] who can carry a large rock the way those men do. It’s not going to be a very [[Q54]] world, I’m afraid,” sighed Michael.\n“You’re too much of a pessimist (悲观主义者), Mike,” said Joshua. “[[Q55]] will always be other things that will make the world exciting.”",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "through",
+            "across",
+            "down",
+            "up"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "loading",
+            "unloading",
+            "covering",
+            "uncovering"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "way",
+            "revolution",
+            "process",
+            "era"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "ask",
+            "expect",
+            "attempt",
+            "hope"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "happen",
+            "fail",
+            "have",
+            "seem"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "ambitious",
+            "experienced",
+            "potential",
+            "energetic"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "take",
+            "fetch",
+            "carry",
+            "bring"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "shoulder",
+            "back",
+            "chest",
+            "arms"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "on",
+            "against",
+            "toward",
+            "under"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "supported",
+            "grasped",
+            "placed",
+            "strengthened"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "but",
+            "however",
+            "so",
+            "therefore"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "chemistry",
+            "physics",
+            "biology",
+            "psychology"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "control",
+            "affect",
+            "remove",
+            "replace"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "agreed",
+            "proposed",
+            "refused",
+            "denied"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "can’t",
+            "mustn’t",
+            "won’t",
+            "needn’t"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "point out",
+            "take out",
+            "hand out",
+            "print out"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "dirty",
+            "clean",
+            "old",
+            "new"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "caught",
+            "arranged",
+            "left",
+            "convinced"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "exciting",
+            "mysterious",
+            "technological",
+            "modern"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "That",
+            "This",
+            "They",
+            "There"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "56–59",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Despite the fact that it has never been seen, almost everyone is familiar with the legendary unicorn (独角兽). Descriptions of unicorns have been found dating from ancient times. The great philosopher Aristotle theorized that there were two types of unicorn — the so-called Indian Ass and the Oryx, a kind of antelope. Unicorns are often used in the logo of a noble family, town council or university as their special sign. Even Scotland is represented by a unicorn.\nAccording to the legend, anyone attempting to catch a unicorn had to be extremely cautious as it has a reputation for being very fierce. A clever trick suggested by unicorn-trappers, in order to catch this magnificent beast without being hurt by its horn, was for the hunter to stand in front of a tree and then to move quickly behind it as the unicorn charged. Hopefully, the creature could then be captured when its horn was stuck in the tree.\nWhen hollowed out and used as a drinking-cup, the unicorn’s horn was said to have the power to offer protection against poison. It was believed that nobody could be harmed by drinking the contents of a unicorn’s horn. Right up until the French Revolution in 1789, the French court was said to have used cups made of “unicorn” horn in order to protect the king. In addition, the horn was said to have medicinal value, so much so that it could be sold for more than ten times the price of the same weight of gold. What, then, was “unicorn” horn? We know at times the rhino (犀牛) was confused with this legendary creature. A drinking-cup supposedly made of “unicorn” horn was discovered to be made of the horn of a rhino.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "Which of the following is TRUE of the unicorn?",
+          "score": 2,
+          "choices": [
+            "It was not historically recorded",
+            "Its horn was first used in France",
+            "It was similar to the Indian Ass and the Oryx",
+            "It could be the symbol of a university"
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "To catch a unicorn, the unicorn-trappers had to try all of the following EXCEPT ____.",
+          "score": 2,
+          "choices": [
+            "tempting the unicorn to attack",
+            "making use of the tree as a protection",
+            "hiding quickly behind the unicorn",
+            "having the unicorn horn stuck in the tree"
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "The last paragraph is mainly about ____.",
+          "score": 2,
+          "choices": [
+            "the properties of the unicorn horn",
+            "the users of the unicorn horn",
+            "the price of the unicorn horn",
+            "the comparison between the unicorn horn and the rhino horn"
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "In the last paragraph, the word “unicorn” is in quotation marks (引号) because _____.",
+          "score": 2,
+          "choices": [
+            "the cup is designed only for a royal family",
+            "the unicorn does not exist in reality",
+            "the unicorn is the rarest animal in the world",
+            "the medicinal value of the horn is appreciated"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "60–63",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Opening week specials at Munchies Food Hall\nAt the corner of Green and Brown Streets in the city\nMonday, 7th of January until Sunday, 13th of January 2008\nFeast until you’re full! Come down to Munchies this week to enjoy the special dishes on offer at all of our food outlets. Order from the following:\n• Succulent chicken rice     • Spicy satay beef\n• Delicious noodle dishes     • Plump pork chops\n• Seafood specialities     • Crunchy vegetables\n• Sweet tropical fruit\nHalal food is available at the stall Malay Food Heaven.\n10% discount on all orders above $20.00.\nWin Prizes and Gifts!\n• Spend $20.00 or more and win instant prizes from our lucky draw box.\n• Collect a free party balloon and whistle for every young diner.\n• Enjoy a free meal if you are the first customer of the day at any of our stalls.\n• Win a holiday to Western Australia. A free raffle ticket is given with every receipt. Just fill in your information and place your entry in the box provided.\nWinner to be announced in The Straits Times on the 15th of January.\nJoin in the Fun!\nBetween 7.00 pm and 8.00 pm each evening until the 10th of January, your favorite Channel 3 television actors and singers will entertain you:\n• May Lee     • Jackie Chen\n• Kim Yap     • Kamal\nAutograph sessions will follow each performance! And who will be our extra special mystery star?\nCome down on Saturday at noon to find out!",
+      "parts": [
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "Munchies Food Hall does NOT sell ____.",
+          "score": 2,
+          "choices": [
+            "lamb",
+            "beef",
+            "pork",
+            "chicken"
+          ]
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "The prices at Munchies are ____.",
+          "score": 2,
+          "choices": [
+            "lower than usual",
+            "bargain prices for the opening",
+            "lower for two people",
+            "lower if you spend ＄21.00"
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "Everyone who eats at Munchies will receive a ____.",
+          "score": 2,
+          "choices": [
+            "free raffle ticket",
+            "lucky draw coupon",
+            "free meal",
+            "balloon and whistle"
+          ]
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "I will find out who has won the trip to Western Australia when I __.",
+          "score": 2,
+          "choices": [
+            "watch Channel 3 television",
+            "come down to Munchies at noon",
+            "read The Straits Times on the 15th of January",
+            "attend the lucky draw at Munchies Food Hall"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "64–67",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Topping the class academically was certainly an advantage. Studying was a breeze for Nigel. The reward was certainly incomparable to the little effort that he had to put in. It began when he was selected to help the teachers in the computer laboratories.\nThe peak of his school career came not when he topped the school but when he was selected for the nationwide competition. Unlike everyone else, Nigel wanted to join the contest because he liked playing with the Lego sets and making something out of them. Nigel spent the next two months rebuilding his robot. It was during the time that Nigel found out about the prizes for the competition as well as another competitor, Alicia, from a neighboring school. His early intentions were forgotten. Getting the thousand-dollar prize was more important than anything else. Nigel decided to befriend Alicia. Unaware of his intentions, she told him all about the robot that she had been building for the competition. He even helped her to put the finishing touches to her robot. He was glad with the way things had progressed. His robot looked even better than Alicia’s and it was able to bounce a ball with its arms, something Alicia had failed to do.\nOn the day of the competition, he saw Alicia. Everything dawned on her the minute she saw him among the competitors. She stared at him, puzzled at first, then angry and finally a look of helplessness came over her.\nThe flashbulbs of the camera exploded in Nigel’s face. The robot had performed actions so unique and different that the specialists’ judgments were the same. Nigel was so pleased with himself that he did not even notice the girl standing a few feet away from him. Without her, he would never have won the competition.",
+      "parts": [
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "What reward did Nigel receive for doing well in his school work?",
+          "score": 2,
+          "choices": [
+            "He was offered a part-time job",
+            "He was honored with a scholarship",
+            "He helped his teacher construct a robot",
+            "He helped in the computer laboratories"
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "Nigel’s original intention of joining the contest was to ___.",
+          "score": 2,
+          "choices": [
+            "be the top student of the school",
+            "bring great honor to his school",
+            "construct a robot with the Lego sets",
+            "win the thousand-dollar prize"
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "Why did Nigel help Alicia finish her robot?",
+          "score": 2,
+          "choices": [
+            "He tried to make friends with her",
+            "He was fond of building robots",
+            "He intended to help her",
+            "He didn’t want her to suspect him"
+          ]
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "What is the author’s attitude towards Nigel’s actions?",
+          "score": 2,
+          "choices": [
+            "He is mildly critical",
+            "He is strongly critical",
+            "He is in favor of them",
+            "His attitude is not clear"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "68–71",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Intellectual property (IP) is a product of the mind that has commercial value. The concept dates back to 1623 when the first patent law to protect IP rights was passed. IP rights protect the artist from having his/her creative ideas copied by another. For example, if somebody generated an idea for a novel, that idea is protected by IP rights. If someone else wishes to represent the idea or develop it further, he/she must consult the original artists, who will normally be rewarded financially for its use. Back in the 17th century, IP rights were primarily carried out to protect newly developed manufacturing processes against stealing, but today, intellectual property rights are also enjoyed by those who create music, art and literature.\nIn recent years, IP rights have been the focus of a great deal of discussion because of a technology which looks set to weaken them altogether: the Internet. Many years ago, if you wanted a recording of a song, you would have to purchase it from a music store; if a novel, from a book store. In those days, IP rights were easily protected since it was very difficult to obtain intellectual property without paying for it. However, a lot of IP, including songs, films, books and artwork, can be downloaded today free of charge using the Internet. This practice has now taken the world by storm, dramatically affecting the way in which we view IP rights.",
+      "parts": [
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "According to the writer, in the beginning, IP rights were mainly of use to ______.",
+          "score": 2,
+          "choices": [
+            "those creating music, art and literature",
+            "novelists",
+            "engineers and inventors",
+            "those not receiving financial reward for their work"
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "What do we know about the Internet according to the passage?",
+          "score": 2,
+          "choices": [
+            "It makes IP rights harder to protect.",
+            "It sells songs and films.",
+            "It does not affect the way we understand IP rights.",
+            "It prevents the production of artwork."
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "According to paragraph 2, what has “taken the world by storm”?",
+          "score": 2,
+          "choices": [
+            "Intellectual property rights.",
+            "The Internet.",
+            "Free downloading.",
+            "The large number of songs, films and books."
+          ]
+        },
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "A possible title for this passage could be ______.",
+          "score": 2,
+          "choices": [
+            "A History of IP Rights",
+            "Ways to Protect Your IP Rights.",
+            "The Present and the Future of IP",
+            "IP Rights and Our Attitudes"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "72–75",
+      "section": "阅读 E",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Most people, when they travel to space, would like to stay in orbit for a few days or more. And this stands to reason, if you’re paying $20,000 for your trip to orbit! So in order for tourism to reach its full potential there’s going to be a need for orbital accommodation — or space hotels. What would a space hotel actually be like to visit? Hotels in orbit will offer the services you expect from a hotel — private rooms, meals, bars. But they’ll also offer two unique experiences: impressive views — of Earth and space — and the endless entertainment of living in zero gravity — including sports and other activities that make use of this.\nThe hotels themselves will vary greatly — from being quite simple in the early days to huge luxury structures at a later date. It’s actually surprising that as late as 1997, very few designs for space hotels were published. This is mainly because those who might be expected to design them haven’t expected launch costs to come down far enough to make them possible.\nLots of people who’ve been to space have described vividly what it’s like to live in zero gravity. There are obviously all sorts of possibilities for dancing, gymnastics, and zero-G sports. Luckily, you don’t need to sleep much living in zero gravity, so you’ll have plenty of time for relaxing by hanging out in a bar with a window looking down at the turning Earth below.\nOf course all good things have come to an end, unfortunately. And so after a few days you’ll find yourself heading back though you’ll be much more expert at exercising in zero gravity than you were when you arrived. You’ll be thinking how soon you can save up enough to get back up again — or maybe you should change jobs to get to work in an orbiting hotel!",
+      "parts": [
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "When traveling in space, most people would like to stay in orbit for a few days because _______.",
+          "score": 2,
+          "choices": [
+            "It is expensive to travel in space",
+            "they would find the possible life in other star systems",
+            "they could enjoy the luxury of space hotels",
+            "they want to realise the full potential of tourism"
+          ]
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "Which of the following is a unique experience that space hotels will offer?",
+          "score": 2,
+          "choices": [
+            "The gravitational pull.",
+            "The special views.",
+            "The relaxation in a bar.",
+            "The space walk."
+          ]
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "Which of the following is NOT discussed in the passage?",
+          "score": 2,
+          "choices": [
+            "When was the space traveling made possible?",
+            "What are the unique experiences that space hotels will offer?",
+            "Why were there not many published designs for space hotels?",
+            "How can the travelers enjoy themselves in space hotels?"
+          ]
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "This passage is mainly about ________.",
+          "score": 2,
+          "choices": [
+            "traveling in space",
+            "the ways of living in space hotels",
+            "zero gravity and space hotels",
+            "the description of space hotels"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "76–85",
+      "section": "对话填空",
+      "task": "语法填空",
+      "stem": "阅读下面对话，掌握其大意，并根据所给字母的提示，在每个空格中写出一个英语单词的完整、正确形式，使对话通顺。",
+      "score": 10,
+      "passage": "K=Kathy\nM=Mum\nM: Kathy, have you decided what you’re going to do in the vacation?\nK: I need to [[Q76]] some money. I’d try to find a job looking after children. What do you think, Mum?\nM: It’s not an easy job and you don’t have any particular [[Q77]] about childcare. Some children could be noisy and badly [[Q78]]. Do you have any other ideas?\nK: Not [[Q79]]. I don’t think much of the jobs I’ve seen [[Q80]] in the newspaper.\n(A week later)\nM: Kathy, are you still looking for a childcare job?\nK: No, Mum. I [[Q81]] to tell you earlier. I’ve been offered a job in the office of the local computer factory and it’s well paid. I’ve decided to take it and will [[Q82]] on Monday.\nM: Good! Tell me more [[Q83]] about the job.\nK: I will work as a [[Q84]], typing letters, answering phone calls and so on.\nM: Some people may find it busy and [[Q85]], and you need to be patient and careful.\nK: Thank you, Mum. I’ll try my best.",
+      "parts": [
+        {
+          "key": "Q76",
+          "number": "76",
+          "stem": "首字母 e",
+          "score": 1
+        },
+        {
+          "key": "Q77",
+          "number": "77",
+          "stem": "首字母 k",
+          "score": 1
+        },
+        {
+          "key": "Q78",
+          "number": "78",
+          "stem": "首字母 b",
+          "score": 1
+        },
+        {
+          "key": "Q79",
+          "number": "79",
+          "stem": "首字母 r",
+          "score": 1
+        },
+        {
+          "key": "Q80",
+          "number": "80",
+          "stem": "首字母 a",
+          "score": 1
+        },
+        {
+          "key": "Q81",
+          "number": "81",
+          "stem": "首字母 m",
+          "score": 1
+        },
+        {
+          "key": "Q82",
+          "number": "82",
+          "stem": "首字母 s",
+          "score": 1
+        },
+        {
+          "key": "Q83",
+          "number": "83",
+          "stem": "首字母 d",
+          "score": 1
+        },
+        {
+          "key": "Q84",
+          "number": "84",
+          "stem": "首字母 s",
+          "score": 1
+        },
+        {
+          "key": "Q85",
+          "number": "85",
+          "stem": "首字母 b",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "第四部分第二节",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "学校计划举行英语作文竞赛，主题为“We Need Advice from Older Generations”。请根据下列要求写一篇作文。\n你遇到了困难或问题，不知该怎么办。你去请教一位长辈，后来问题得到了解决。要求写清楚下面三点：\n1. 当时面临的困难或问题是什么？\n2. 你获得的指教是什么？\n3. 结果如何？\n注意：\n1. 作文总词数为 100 左右。\n2. 不得在作文中出现所在学校的校名和本人姓名，否则本节判为零分。",
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

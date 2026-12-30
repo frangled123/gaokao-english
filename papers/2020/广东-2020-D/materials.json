@@ -1,0 +1,186 @@
+{
+  "year": 2020,
+  "paper": "广东 2020 D",
+  "category": "分场",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "按场次与适用地区对照，见分场及卷型另核表",
+  "items": 10,
+  "listeningStatus": "可读 2 组听力原文，朗读材料见题面",
+  "listeningGroups": 2,
+  "groups": [
+    {
+      "order": 1,
+      "no": "Part A",
+      "section": "英语听说 · 模仿朗读",
+      "task": "口语",
+      "stem": "Watch the video clip and read after the speaker in the video.",
+      "score": 20,
+      "passage": "The oceans cover 70% of the surface of our planet, and yet they are still the least explored. Hidden beneath the waves, there are creatures beyond our imagination. From creating the weather to producing oxygen, the seas keep our world healthy. With revolutionary technology, we can enter new worlds and shine the light on behaviors in ways that were impossible just a generation ago. We've also recognized an uncomfortable fact. They're changing at a faster rate than ever before in human history. In the Arctic, here in the past 30 years, the ice in summer has been reduced by 40%.",
+      "parts": [
+        {
+          "key": "A1",
+          "number": "A1",
+          "stem": "模仿朗读所给短文。",
+          "score": 20
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "Part B",
+      "section": "英语听说 · 角色扮演",
+      "task": "听力",
+      "stem": "Listen to the conversation. Ask the speaker three questions in English, then answer five questions in English.\n角色：你是 Tom。\n任务：（1）与同学 Mary 谈论大学开放日的话题；（2）根据谈话内容回答另一同学的提问。",
+      "score": 16,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hi, Mary. You look happy."
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah. I got the highest score in my biology test."
+        },
+        {
+          "speaker": "A",
+          "text": "Congratulations! How come you are so good at it?"
+        },
+        {
+          "speaker": "B",
+          "text": "Hard working, I think. I've been working really hard because I need to be good at biology if I want to go to my dream college."
+        },
+        {
+          "speaker": "A",
+          "text": "Dream college? Which one?"
+        },
+        {
+          "speaker": "B",
+          "text": "The medicine university in our city. I always want to be a doctor, you know."
+        },
+        {
+          "speaker": "A",
+          "text": "I see. It's a good university. Have you ever been there?"
+        },
+        {
+          "speaker": "B",
+          "text": "You bet. Last month, I went there on its open day and fell in love with it."
+        },
+        {
+          "speaker": "A",
+          "text": "The open day at the university? Sounds exciting!"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure. It was fun and an eye-opening experience."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. I visited the laboratories, the professors' offices and the university library. The laboratories are all bigger than our classrooms. There are many instruments that I don't know the names of. The library is quite big. The librarian told me that it covers about 5,000 square meters and it has 5 million books in it."
+        },
+        {
+          "speaker": "B",
+          "text": "Lots of things to do. Students and teachers often meet for research clubs and open lectures. All college students love these activities. They especially love to stay in the Internet café in the southern corner of the library, because they can enjoy coffee while working on their computers."
+        },
+        {
+          "speaker": "B",
+          "text": "Pretty good. The best part is that I went to meet some professors in their offices. I have thought they would be very serious and have no sense of humor. Actually, they were so nice and patient. I asked them a lot of questions and they answered all of them."
+        },
+        {
+          "speaker": "N",
+          "text": "How was Mary's biology test?"
+        },
+        {
+          "speaker": "N",
+          "text": "What does Mary want to be?"
+        },
+        {
+          "speaker": "N",
+          "text": "What did the librarian tell Mary?"
+        },
+        {
+          "speaker": "N",
+          "text": "Why do students love to stay in the Internet cafe?"
+        },
+        {
+          "speaker": "N",
+          "text": "What did Mary think of the professors she met on the open day?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "BQ1",
+          "number": "BQ1",
+          "stem": "提问　你参观了这所大学的很多地方吗？",
+          "score": 2
+        },
+        {
+          "key": "BQ2",
+          "number": "BQ2",
+          "stem": "提问　除了看书，学生们在图书馆还能做什么？",
+          "score": 2
+        },
+        {
+          "key": "BQ3",
+          "number": "BQ3",
+          "stem": "提问　你在开放日参观的感觉如何？",
+          "score": 2
+        },
+        {
+          "key": "BA1",
+          "number": "BA1",
+          "stem": "听第一个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA2",
+          "number": "BA2",
+          "stem": "听第二个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA3",
+          "number": "BA3",
+          "stem": "听第三个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA4",
+          "number": "BA4",
+          "stem": "听第四个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA5",
+          "number": "BA5",
+          "stem": "听第五个口播问题，用英语作答。",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "Part C",
+      "section": "英语听说 · 故事复述",
+      "task": "听力",
+      "stem": "Listen to the monologue twice, then retell the story in your own words.\n梗概：Tom 急中生智，同时完成了收拾行李和课堂演讲两个任务。\n关键词：busy（忙碌的） pack（收拾行李） speech（演讲） showed（展示） at one time（同时）",
+      "score": 24,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Two tasks at one time. Tom is a student of a boarding school. He goes home by school bus every Friday afternoon. He usually gets his bag packed before Friday, as the school bus leaves soon after the Friday afternoon class. But last week, he was too busy to do so. When Tom was about to pack before the class started, he suddenly remembered that he hadn't prepared a How To Do Something speech for the afternoon class. Little time was left for him to do the packing and prepare the speech. Then he thought of a way to finish both tasks at the same time. He quickly threw everything he needed into his bag and took it to the class. When it was his turn to give the speech, Tom carried his bag to the front of the class. He put it on the table and let the whole class see what a mess it was in the bag. Then Tom said this was not a way to pack a bag. In a lively manner, Tom showed his classmates how to pack clothing and books neatly. When his speech was finished, his bag was well packed. He successfully completed two tasks at one time."
+        }
+      ],
+      "parts": [
+        {
+          "key": "C1",
+          "number": "C1",
+          "stem": "用自己的话以英语口头复述故事。",
+          "score": 24
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

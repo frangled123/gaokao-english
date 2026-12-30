@@ -1,0 +1,531 @@
+{
+  "year": 2020,
+  "paper": "2020 全国Ⅰ 问路",
+  "category": "分场",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "按场次与适用地区对照，见分场及卷型另核表",
+  "items": 20,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Excuse me. How can I get to the nearest supermarket?"
+        },
+        {
+          "speaker": "B",
+          "text": "It's on Pennings Road. Go past the post office and it's on your left."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "Where does the conversation probably take place?",
+          "choices": [
+            "In a supermarket.",
+            "In the post office.",
+            "In the street."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I don't know how you did it, Carl, but the TV works beautifully now. You should get a medal for your work."
+        },
+        {
+          "speaker": "A",
+          "text": "It wasn't hard at all. It was much easier than preparing for the test."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What did Carl do?",
+          "choices": [
+            "He designed a medal.",
+            "He fixed a TV set.",
+            "He took a test."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Good morning, Madam. What can I do for you?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, the sleeves of this jacket are too long. Can you make them shorter?"
+        },
+        {
+          "speaker": "A",
+          "text": "Let me take a look. OK, I can do it for twenty dollars."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What does the man do?",
+          "choices": [
+            "He's a tailor.",
+            "He's a waiter.",
+            "He's a shop assistant."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Excuse me. Could you tell me what time Flight AF35 gets in?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, it's due in at 18:20, but the announcement said just now that it has a 30-minute delay because of the bad weather."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "When will the flight arrive?",
+          "choices": [
+            "At 18:20.",
+            "At 18:35.",
+            "At 18:50."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Miss Miller, could you tell me how I can improve this article? I got a B plus."
+        },
+        {
+          "speaker": "B",
+          "text": "It's quite good actually. The language use is good and the main points are covered. There's just too much repetition. You could have said everything within two pages."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "How can the man improve his article?",
+          "choices": [
+            "By deleting unnecessary words.",
+            "By adding a couple of points.",
+            "By correcting grammar mistakes."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "So, Bill. What do you usually do on the weekend?"
+        },
+        {
+          "speaker": "A",
+          "text": "I often go to the movies with friends on Friday night. How about you, Sarah?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I love seeing musical plays on Broadway with my friends. Have you been to many?"
+        },
+        {
+          "speaker": "A",
+          "text": "Not really. I saw one when I moved to New York and another when my parents came to visit, but none ever since."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "What does Bill often do on Friday night?",
+          "choices": [
+            "Visit his parents.",
+            "Go to the movies.",
+            "Walk along Broadway."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "Who watches musical plays most often?",
+          "choices": [
+            "Bill.",
+            "Sarah.",
+            "Bill's parents."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hello, Helen Smith speaking. Can I help you?"
+        },
+        {
+          "speaker": "A",
+          "text": "Hello, this is David. Could I speak to Mike, please?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm afraid he's not available at the moment. Would you leave a message?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes. I'm calling to cancel a meeting we scheduled for this afternoon."
+        },
+        {
+          "speaker": "B",
+          "text": "OK, let me take this down. Could I have your name again?"
+        },
+        {
+          "speaker": "A",
+          "text": "Certainly, it's David Stone."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "Why does David want to speak to Mike?",
+          "choices": [
+            "To invite him to a party.",
+            "To discuss a schedule.",
+            "To call off a meeting."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What do we know about the speakers?",
+          "choices": [
+            "They are colleagues.",
+            "They are close friends.",
+            "They've never met before."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–12",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Can I help you, sir?"
+        },
+        {
+          "speaker": "A",
+          "text": "I'd like to buy a camera."
+        },
+        {
+          "speaker": "B",
+          "text": "Right. We have ordinary cameras, movie cameras and video cameras. They are all digital."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I am thinking of a video camera."
+        },
+        {
+          "speaker": "B",
+          "text": "Let's see. How much do you want to spend, sir?"
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, I'm not really sure. What is the price?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, that depends on the model and anything else you want to have with it."
+        },
+        {
+          "speaker": "A",
+          "text": "I see."
+        },
+        {
+          "speaker": "B",
+          "text": "How about this one? It has one of the new memory sticks and a protective case for filming underwater so you can take it when you go diving."
+        },
+        {
+          "speaker": "A",
+          "text": "Does it have auto-focus?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, it doesn't."
+        },
+        {
+          "speaker": "A",
+          "text": "That's OK. The underwater filming is important for me actually. How much is this?"
+        },
+        {
+          "speaker": "B",
+          "text": "It costs 650 euros."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, that's a bit expensive for me. Have you got anything similar but less expensive?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, here's the sale of the week. It's excellent for the price, only 470 euros, and it includes..."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What kind of camera does the man want?",
+          "choices": [
+            "A TV camera.",
+            "A video camera.",
+            "A movie camera."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "Which function is the man most interested in?",
+          "choices": [
+            "Underwater filming.",
+            "A large memory.",
+            "Auto-focus."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "How much would the man pay for the second camera?",
+          "choices": [
+            "950 euros.",
+            "650 euros.",
+            "470 euros."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13–16",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "A big dog celebrates a big birthday this year. Clifford the \"Big Red Dog\" first appeared 50 years ago, along with Emily Elizabeth, the little girl who loves him. Today we have Norman Bridwell to talk with NPR's reporter on his dog's 50th birthday. So Norman, tell us how it all started?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, it was 1962, and I was a struggling, not very successful artist in New York. My wife suggested that I try my hand at painting for children's books. So I did 10 paintings and took them to publishers. I was turned down everywhere, except at one publisher, where a young woman told me I wasn't very good, so if I wanted to paint for a book, I'd need to write one on my own."
+        },
+        {
+          "speaker": "B",
+          "text": "So you did?"
+        },
+        {
+          "speaker": "A",
+          "text": "Um, the woman pointed to a painting I'd done, of a little girl with a big red dog, and she said, \"Maybe that's a story.\" And I went home, and over that weekend I wrote the story Clifford the Big Red Dog and was shocked when it was accepted for publication, because I'd never written anything before."
+        },
+        {
+          "speaker": "B",
+          "text": "I see. How wonderful!"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, it was. My wife was also in shock when she did realize it wasn't a dream. But it was just luck."
+        },
+        {
+          "speaker": "B",
+          "text": "But that luck turned into 90 Clifford books that have sold 126 million copies in 13 languages."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "Who is Clifford?",
+          "choices": [
+            "A little girl.",
+            "The man's pet.",
+            "A fictional character."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "Who suggested that Norman paint for children's books?",
+          "choices": [
+            "His wife.",
+            "Elizabeth.",
+            "A publisher."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What is Norman's story based on?",
+          "choices": [
+            "A book.",
+            "A painting.",
+            "A young woman."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What is it that shocked Norman?",
+          "choices": [
+            "His unexpected success.",
+            "His efforts made in vain.",
+            "His editor's disagreement."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "17–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Hello, everyone. Today, I'm going to talk about small talk — that is, short conversations people often have with strangers they meet. Such exchanges occur at bus stops, on buses, while waiting in line — almost anywhere that strangers gather close together. As a matter of fact, these short conversations are a good way for people to say hello and express friendliness. Such conversations usually cover a wide range of topics. The topics may include weather, customer service, movies, TV shows, local sports, or latest news. But you should always keep it in your mind that private questions about salaries, family life, religious beliefs and politics should be avoided during these conversations. Besides, it's better to ask open-ended questions. If you ask visitors, \"Do you like our city?\", they may say simply, \"Yes.\" On the other hand, if you ask, \"What do you think of our city?\", they will have more freedom in answering. This type of questions also shows that you are interested in them. If you appear interested in what people are saying, they feel more comfortable talking with you."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "Who would like to make small talk according to the speaker?",
+          "choices": [
+            "Relatives.",
+            "Strangers.",
+            "Visitors."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "Why do people have small talk?",
+          "choices": [
+            "To express opinions.",
+            "To avoid arguments.",
+            "To show friendliness."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "Which of the following is a frequent topic in small talk?",
+          "choices": [
+            "Politics.",
+            "Movies.",
+            "Salaries."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "What does the speaker recommend at the end of his lecture?",
+          "choices": [
+            "Asking open-ended questions.",
+            "Feeling free to change topics.",
+            "Making small talk interesting."
+          ],
+          "score": 1.5
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

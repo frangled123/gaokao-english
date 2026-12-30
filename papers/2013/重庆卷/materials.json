@@ -1,0 +1,1431 @@
+{
+  "year": 2013,
+  "paper": "重庆卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "人民网转载 2013 年重庆英语卷面及参考答案",
+  "items": 77,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you have any brothers or sisters?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, one brother and two sisters."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "How many sisters does the woman have?",
+          "choices": [
+            "One.",
+            "Two.",
+            "Three."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Let's go out and have dinner tonight."
+        },
+        {
+          "speaker": "B",
+          "text": "I'd love to, but I have to prepare for a meeting."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What is the woman going to do tonight?",
+          "choices": [
+            "Meet the man.",
+            "Go out for dinner.",
+            "Prepare for a meeting."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hi Tina, do you have a dictionary?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sorry, I don't have one, Lucy does."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "Who has a dictionary?",
+          "choices": [
+            "The man.",
+            "Lucy.",
+            "Tina."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What's the chemistry homework Mr. White gave us today?"
+        },
+        {
+          "speaker": "B",
+          "text": "Just a minute. I'll look it up in my notebook."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What are the two speakers most probably?",
+          "choices": [
+            "Students.",
+            "Workers.",
+            "Teachers."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hi, Mary. How was your first English class?"
+        },
+        {
+          "speaker": "B",
+          "text": "Very interesting, I like it very much."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What are the two speakers talking about?",
+          "choices": [
+            "A language.",
+            "An interest.",
+            "A class."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–8",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can I help you, Madam?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I'd like some information about trains to Boston from New York."
+        },
+        {
+          "speaker": "A",
+          "text": "Let me see. Well, there are two trains leaving in the morning and one in the afternoon."
+        },
+        {
+          "speaker": "B",
+          "text": "What time exactly?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, the morning trains leave at 9:30 and 11:30 and the afternoon one leaves at 4:20."
+        },
+        {
+          "speaker": "B",
+          "text": "How much?"
+        },
+        {
+          "speaker": "A",
+          "text": "60 dollars for the morning trains and 50 dollars for the afternoon train."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, a bit expensive. Any other trains going to Boston?"
+        },
+        {
+          "speaker": "A",
+          "text": "Emm... Yeah, there is a train from Chicago. It arrives here at midnight and continues on to Boston."
+        },
+        {
+          "speaker": "B",
+          "text": "How much is that?"
+        },
+        {
+          "speaker": "A",
+          "text": "30 dollars."
+        },
+        {
+          "speaker": "B",
+          "text": "Sounds better, I'll take one."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Which city is the woman going to?",
+          "choices": [
+            "Chicago.",
+            "Boston.",
+            "New York."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "How much will the woman pay for her ticket?",
+          "choices": [
+            "＄30.",
+            "＄50.",
+            "＄60."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "Where does the conversation most probably take place?",
+          "choices": [
+            "At an airport.",
+            "At a bus stop.",
+            "At a railway station."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "9–11",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Frank, have you got any hobby?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I don't think I have one. How about you?"
+        },
+        {
+          "speaker": "B",
+          "text": "I have several hobbies, reading, gardening...but collecting stamps is the one I like best."
+        },
+        {
+          "speaker": "A",
+          "text": "Interesting, how long have you been collecting stamps?"
+        },
+        {
+          "speaker": "B",
+          "text": "12 years so far, since I was 9."
+        },
+        {
+          "speaker": "A",
+          "text": "You must have a lot of stamps then."
+        },
+        {
+          "speaker": "B",
+          "text": "Sure, I have thousands of stamps from more than 20 countries."
+        },
+        {
+          "speaker": "A",
+          "text": "Wow, unbelievable! I also want to have a hobby, but I just don't have the time."
+        },
+        {
+          "speaker": "B",
+          "text": "What keeps you so busy?"
+        },
+        {
+          "speaker": "A",
+          "text": "I travel a lot on business."
+        },
+        {
+          "speaker": "B",
+          "text": "Then how do you kill time on your trips?"
+        },
+        {
+          "speaker": "A",
+          "text": "Sometimes I read a book."
+        },
+        {
+          "speaker": "B",
+          "text": "I have an idea. You can join a reading club."
+        },
+        {
+          "speaker": "A",
+          "text": "Reading club? What do you do there?"
+        },
+        {
+          "speaker": "B",
+          "text": "We read books and organize discussions."
+        },
+        {
+          "speaker": "A",
+          "text": "Sounds great! I am in."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "When did the woman begin to collect stamps?",
+          "choices": [
+            "At the age of 9.",
+            "At the age of 12.",
+            "At the age of 20."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What does the woman advise the man to do?",
+          "choices": [
+            "Join a reading club.",
+            "Travel to other countries.",
+            "Collect stamps."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What are the two speakers mainly talking about?",
+          "choices": [
+            "Stamps.",
+            "Hobbies.",
+            "Books."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "12–14",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hi, John."
+        },
+        {
+          "speaker": "A",
+          "text": "Hi, honey. Good news! All my work here will be finished by Thursday."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, that's wonderful. I miss you so much."
+        },
+        {
+          "speaker": "A",
+          "text": "Me too. I'll get home on Friday."
+        },
+        {
+          "speaker": "B",
+          "text": "I just can't wait to see you. And the kids will be very excited. What time exactly?"
+        },
+        {
+          "speaker": "A",
+          "text": "3:50 in the afternoon. Can you come and meet me at the airport?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, it's too bad. I'll be in the parent-teacher meeting at that time."
+        },
+        {
+          "speaker": "A",
+          "text": "Don't worry. Let me call my brother Jim and see if he'll be free."
+        },
+        {
+          "speaker": "B",
+          "text": "You don't have to. My sister Helen is here on vacation and she can pick you up."
+        },
+        {
+          "speaker": "A",
+          "text": "That will be fine."
+        },
+        {
+          "speaker": "B",
+          "text": "I'll be home around 5. And we can have a big family dinner together."
+        },
+        {
+          "speaker": "A",
+          "text": "Fantastic! See you Friday then."
+        },
+        {
+          "speaker": "B",
+          "text": "See you and have a nice trip."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What is the woman going to do on Friday?",
+          "choices": [
+            "Attend a meeting.",
+            "Go on vacation.",
+            "Make a phone call."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "Who is most probably going to meet the man at the airport?",
+          "choices": [
+            "The woman.",
+            "The man's brother.",
+            "The woman's sister."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What is the possible relationship between the two speakers?",
+          "choices": [
+            "Parent and teacher.",
+            "Brother and sister.",
+            "Husband and wife."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "15–17",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "May I have your attention please? Here is our plan for tomorrow. We'll have breakfast at 7:30 in the hotel. After that, we'll set out for the Natural Museum at 8:30. There, you can see a great exhibition of dinosaurs. After lunch at a famous French restaurant, we'll drive to the beach where you can swim or simply walk around. I'm sure you'll be impressed by the beautiful scenery. At about 3:30, we'll visit the Central Square, the oldest part of the city. The Square was built in 1815 with a history of about 200 years. It'll be a great place for you to experience the local culture. At the same time, you can do some shopping. We'll have supper in a Chinese restaurant and return to the hotel afterwards. Wish you all a great time tomorrow."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "At what time are they leaving for the Natural Museum?",
+          "choices": [
+            "7:30 a.m.",
+            "8:30 a.m.",
+            "3:30 p.m."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What will they possibly do right before supper?",
+          "choices": [
+            "Swim at the beach.",
+            "Do some shopping.",
+            "See an exhibition."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "What is the speaker mainly talking about?",
+          "choices": [
+            "An arrangement for a day.",
+            "An introduction to a place.",
+            "An experience of culture."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "18–20",
+      "section": "听力 · 第三节",
+      "task": "听力",
+      "stem": "请听下面一段独白，用所听到的独白中的词或数填空，每空限填一个词或一个数。\n{{table}}",
+      "table": [
+        [
+          {
+            "text": "Introduction to Competitors",
+            "colspan": 4
+          }
+        ],
+        [
+          "Name",
+          "Age",
+          "Occupation",
+          "Strengths"
+        ],
+        [
+          "Peter Smith",
+          "(a) ______",
+          "Engineer",
+          "Art and literature"
+        ],
+        [
+          "Tom Anderson",
+          "28",
+          "Salesman",
+          "(b) ______ and history"
+        ],
+        [
+          "Jack Brown",
+          "36",
+          "(c) ______",
+          "Language and culture"
+        ]
+      ],
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Good evening, ladies and gentlemen. Welcome to tonight's Top Brain. As usual, we've got 3 guests. Each of them has to answer 12 questions in order to win the huge prize. Our first guest is Peter Smith. He is 37 years old and works as a computer engineer. He is especially fond of art and literature. Tom Anderson, our second guest, is a salesman in an international trade company. He is 28 and has been to 23 countries. This makes him confident in geography and history. Our last guest, Jack Brown, is a 36-year-old taxi driver. As a driver, he has met people from all over the world. He can speak 5 languages and has a good knowledge of many different cultures. Can this help him stand out? OK, let's begin with our first guest Peter Smith."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "(a) Peter Smith, age",
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "(b) Tom Anderson, strengths",
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "(c) Jack Brown, occupation",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "I felt very tired when I got home, and I ________ straight to bed.",
+      "score": 1,
+      "choices": [
+        "go",
+        "went",
+        "had gone",
+        "have gone"
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Would you like a glass of wine?\n— ________. I don’t drink.",
+      "score": 1,
+      "choices": [
+        "No, thanks",
+        "Yes, please",
+        "I don’t like it",
+        "It’s my favorite"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "It’s not easy to change habits, ________ with awareness and self-control, it is possible.",
+      "score": 1,
+      "choices": [
+        "for",
+        "or",
+        "but",
+        "so"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "John invited about 40 people to his wedding, most of ________ are family members.",
+      "score": 1,
+      "choices": [
+        "them",
+        "that",
+        "which",
+        "whom"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "________ we have enough evidence, we can’t win the case.",
+      "score": 1,
+      "choices": [
+        "Once",
+        "As long as",
+        "Unless",
+        "Since"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— What are you doing this Saturday?\n— I’m not sure, but I ________ go to the Rolling Stones concert.",
+      "score": 1,
+      "choices": [
+        "must",
+        "would",
+        "should",
+        "might"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "It was with the help of the local guide ________ the mountain climber was rescued.",
+      "score": 1,
+      "choices": [
+        "who",
+        "that",
+        "when",
+        "how"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "________ struck me most in the movie was the father’s deep love for his son.",
+      "score": 1,
+      "choices": [
+        "That",
+        "It",
+        "What",
+        "Which"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— It rained cats and dogs this morning. I’m glad we took an umbrella.\n— Yeah, we would have got wet all over if we ________.",
+      "score": 1,
+      "choices": [
+        "hadn’t",
+        "haven’t",
+        "didn’t",
+        "don’t"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "When I was little, my mother used to sit by my bed, ________ me stories till I fell asleep.",
+      "score": 1,
+      "choices": [
+        "having told",
+        "telling",
+        "told",
+        "to tell"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Recycling is one way to protect the environment; reusing is ________.",
+      "score": 1,
+      "choices": [
+        "another",
+        "the other",
+        "one another",
+        "one"
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The parents were shocked by ________ news that their son needed ________ operation on his knee.",
+      "score": 1,
+      "choices": [
+        "a; /",
+        "the; /",
+        "the; an",
+        "a; an"
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "A Midsummer Night’s Dream ________ at the Theatre Royal on 19th June, and then tours throughout Scotland.",
+      "score": 1,
+      "choices": [
+        "opens",
+        "is opened",
+        "will open",
+        "will be opened"
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The engine just won’t start. Something seems ________ wrong with it.",
+      "score": 1,
+      "choices": [
+        "to go",
+        "to have gone",
+        "going",
+        "having gone"
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Forgotten something? I can keep an eye on your kids if you want to go and get it.\n— ________ Thank you all the same.",
+      "score": 1,
+      "choices": [
+        "It’s very kind of you.",
+        "Oh, how careless of me!",
+        "I might as well go and get it.",
+        "Well, I can do without it."
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36–48",
+      "section": "完形填空 A",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 19.5,
+      "passage": "When Joe was about to start school, all signs pointed to success. Yet things turned out to be quite [[Q36]]. The fourth grade even found him at the [[Q37]] of the class. Joe struggled day and night, but it did not [[Q38]] —until one stormy afternoon.\nOn that afternoon, [[Q39]] the math teacher started to introduce difficult concepts, dark clouds covered the sky, and the storm set in. Hard though she tried to make the kids [[Q40]], the thunder won the battle for their attention. No one [[Q41]] the concepts. Except for Joe. He understood them and answered all the questions correctly. The teacher patted him on the back, and told him to go around to the others and explain how he had managed it. [[Q42]] by his newfound success, Joe moved quickly throughout the room. Soon math time was followed by the time for [[Q43]]. All children naturally drew [[Q44]] pictures on such a day. Except for Joe.\nSince then, Joe started [[Q45]]. Though he never made it to the top, his math teacher was always [[Q46]] and curious about the change: Why had that stormy day changed Joe?\nOn the day Joe graduated, he presented the teacher with his most [[Q47]] possession—the picture of a bright yellow sun. On the picture Joe had written: This is the day I [[Q48]] my brightness.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "unfair",
+            "boring",
+            "disappointing",
+            "dangerous"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "center",
+            "top",
+            "beginning",
+            "bottom"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "happen",
+            "work",
+            "finish",
+            "last"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "until",
+            "since",
+            "because",
+            "as"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "concentrate",
+            "change",
+            "hide",
+            "sit"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "challenged",
+            "grasped",
+            "doubted",
+            "admitted"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "Relieved",
+            "Surprised",
+            "Encouraged",
+            "Puzzled"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "class",
+            "sports",
+            "art",
+            "tea"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "great",
+            "dark",
+            "different",
+            "strange"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "improving",
+            "painting",
+            "recovering",
+            "studying"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "worried",
+            "amazed",
+            "friendly",
+            "cautious"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "familiar",
+            "expensive",
+            "admirable",
+            "precious"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "woke up to",
+            "put up with",
+            "got on with",
+            "looked down upon"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "49–55",
+      "section": "完形填空 B",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 10.5,
+      "passage": "It is easy to overlook the role that your body plays in influencing your mood (情绪). When you are [[Q49]], you may find yourself blaming work pressures or an unknown future. However, it could just be that you’ve been sitting behind your desk too long.\nOne way to improve your mood is [[Q50]]. Psychologically, it provides you with a break from the stresses in your life. Also, in the process, you may aim for [[Q51]] goals, like a new personal running record or a better body shape. The achievement of a particular goal makes you feel good and contributes to your [[Q52]]. That is why exercise has been shown to [[Q53]] your self-respect.\nYou do not have to train yourself [[Q54]] to feel the psychological benefits of exercise. What really matters is [[Q55]], not intensity (强度) of your exercise. You can try walking for 30 minutes five times per week or simply gardening on weekends.",
+      "parts": [
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "ill",
+            "poor",
+            "unhappy",
+            "unsuccessful"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "play",
+            "communication",
+            "sleep",
+            "exercise"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "clear",
+            "present",
+            "common",
+            "early"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "ability",
+            "relationship",
+            "confidence",
+            "business"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "tear down",
+            "build up",
+            "set aside",
+            "give out"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "hard",
+            "everywhere",
+            "carefully",
+            "late"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "time",
+            "length",
+            "form",
+            "frequency"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "56–59",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "The morning had been a disaster. My tooth was aching, and I’d been in an argument with a friend. Her words still hurt: “The trouble with you is that you won’t put yourself in my place. Can’t you see things from my point of view?” I shook my head stubbornly—and felt the ache in my tooth. I’d thought I could hold out till my dentist came back from holiday, but the pain was really unbearable. I started calling the dentists in the phone book, but no one could see me immediately. Finally, at about lunchtime, I got lucky.\n“If you come by right now,” the receptionist said, “the dentist will fit you in.”\nI took my purse and keys and rushed to my car. But suddenly I began to doubt about the dentist. What kind of dentist would be so eager to treat someone at such short notice? Why wasn’t he as busy as the others?\nIn the dentist’s office, I sat down and looked around. I saw nothing but the bare walls and I became even more worried. The assistant noticed my nervousness and placed her warm hand over my ice-cold one.\nWhen I told my fears, she laughed and said, “Don’t worry. The dentist is very good.”\n“How long do I have to wait for him?” I asked impatiently.\n“Come on, he is coming. Just lie down and relax. And enjoy the artwork,” the assistant said.\n“The artwork?” I was puzzled.\nThe chair went back. Suddenly I smiled. There was a beautiful picture, right where I could enjoy it: on the ceiling. How considerate the dentist was! At that moment, I began to understand what my friend meant by her words.\nWhat a relief!",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "Which of the following best describes the author’s feeling that morning?",
+          "score": 2,
+          "choices": [
+            "Cheerful.",
+            "Nervous.",
+            "Satisfied.",
+            "Upset."
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "What made the author begin to doubt about the dentist?",
+          "score": 2,
+          "choices": [
+            "The dentist’s agreeing to treat her at very short notice.",
+            "The dentist’s being as busy as the other dentists.",
+            "The surroundings of the dentist’s office.",
+            "The laughing assistant of the dentist."
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "Why did the author suddenly smile?",
+          "score": 2,
+          "choices": [
+            "Because the dentist came at last.",
+            "Because she saw a picture on the ceiling.",
+            "Because she could relax in the chair.",
+            "Because the assistant kept comforting her."
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "What did the author learn from her experience most probably?",
+          "score": 2,
+          "choices": [
+            "Strike while the iron is hot.",
+            "Have a good word for one’s friend.",
+            "Put oneself in other’s shoes.",
+            "A friend in need is a friend indeed."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "60–63",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列网页，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。\n{{table}}",
+      "table": [
+        [
+          "{{media:002}}",
+          "{{media:003}}",
+          "{{media:004}}",
+          "{{media:001}}"
+        ],
+        [
+          "Federico Mayor Zaragoza",
+          "Nadine Gordimer",
+          "Dave Brubeck",
+          "For more figures"
+        ]
+      ],
+      "score": 8,
+      "passage": "One of the greatest gifts one generation can give to other generations is the wisdom it has gained from experience. This idea has inspired the award-winning photographer Andrew Zuckerman. He interviewed and took photos of fifty over-sixty-five-year-olds all over the world. His project explores various aspects of their lives. The photos and interviews are now available on our website.\nClick on the introductions to read the complete interviews.\nLet us now have a culture of peace.\n—Federico Mayor Zaragoza, Spain\nFederico Mayor Zaragoza obtained a doctorate in pharmacy (药学) from the Complutense University of Madrid in 1958. After many years spent in politics, he became Director-General of UNESCO in 1987. In 1999, he created the Foundation for a Culture of Peace, of which he is now the president. In addition to many scientific publications, he has published four collections of poems and several books of essays.\nWriting is a discovery.\n—Nadine Gordimer, South Africa\nDue to a weak heart, Nadine Gordimer attended school and university briefly. She read widely and began writing at an early age. She published her first short story at the age of fifteen, and has completed a large number of works, which have been translated into forty languages. In 1991, Gordimer won the Nobel Prize for Literature.\nJazz is about the only form of art today.\n—Dave Brubeck, USA\nDave Brubeck studied music at the University of the Pacific and graduated in 1942. After World War Two he was encouraged to play jazz. In 1951, he recorded his first album (专辑). Brubeck’s 1959 album has become a jazz standard. He received a Grammy Lifetime Achievement Award in 1996.\nFor more figures CLICK HERE.",
+      "parts": [
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "Why did Andrew Zuckerman choose the fifty elders for his project?",
+          "score": 2,
+          "choices": [
+            "Because their wisdom deserves to be passed on.",
+            "Because they are physically impressive.",
+            "Because their accomplishments inspired him.",
+            "Because they have similar experiences."
+          ]
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "According to the web page, Federico Mayor Zaragoza _____.",
+          "score": 2,
+          "choices": [
+            "has won many awards for his work in politics",
+            "has served as the president of a university",
+            "has devoted all his life to the field of science",
+            "has made achievements in different areas"
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "Who most probably said “My education has been the library and books” in the interview when reflecting on his/her experience?",
+          "score": 2,
+          "choices": [
+            "Andrew Zuckerman.",
+            "Federico Mayor Zaragoza.",
+            "Nadine Gordimer.",
+            "Dave Brubeck."
+          ]
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "What is the main purpose of this web page?",
+          "score": 2,
+          "choices": [
+            "To show Zuckerman’s awards.",
+            "To publicize Zuckerman’s project.",
+            "To spread the wisdom of the three people.",
+            "To celebrate the achievements of the three people."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "64–67",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Almost every machine with moving parts has wheels, yet no one knows exactly when the first wheel was invented or what it was used for. We do know, however, that they existed over 5,500 years ago in ancient Asia.\nThe oldest known transport wheel was discovered in 2002 in Slovenia. It is over 5,100 years old. Evidence suggests that wheels for transport didn’t become popular for a while, though. This could be because animals did a perfectly good job of carrying farming tools and humans around.\nBut it could also be because of a difficult situation. While wheels need to roll on smooth surfaces, roads with smooth surfaces weren’t going to be constructed until there was plenty of demand for them. Eventually, road surfaces did become smoother, but this difficult situation appeared again a few centuries later. There had been no important changes in wheel and vehicle design before the arrival of modern road design.\nIn the mid-1700s, a Frenchman came up with a new design of road—a base layer (层) of large stones covered with a thin layer of smaller stones. A Scotsman improved on this design in the 1820s and a strong, lasting road surface became a reality. At around the same time, metal hubs (the central part of a wheel) came into being, followed by the pneumatic tyre (充气轮胎) in 1846. Alloy wheels were invented in 1967, sixty years after the appearance of tarmacked roads (柏油路). As wheel design took off, vehicles got faster and faster.",
+      "parts": [
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "What might explain why transport wheels didn’t become popular for some time?",
+          "score": 2,
+          "choices": [
+            "Few knew how to use transport wheels.",
+            "Humans carried farming tools just as well.",
+            "Animals were a good means of transport.",
+            "The existence of transport wheels was not known."
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "What do we know about road design from the passage?",
+          "score": 2,
+          "choices": [
+            "It was easier than wheel design.",
+            "It improved after big changes in vehicle design.",
+            "It was promoted by fast-moving vehicles.",
+            "It provided conditions for wheel design to develop."
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "How is the last paragraph mainly developed?",
+          "score": 2,
+          "choices": [
+            "By giving examples.",
+            "By making comparisons.",
+            "By following time order.",
+            "By making classifications."
+          ]
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "What is the passage mainly about?",
+          "score": 2,
+          "choices": [
+            "The beginning of road design.",
+            "The development of transport wheels.",
+            "The history of public transport.",
+            "The invention of fast-moving vehicles."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "68–71",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Not all bodies of water are so evidently alive as the Atlantic Ocean, an S-shaped body of water covering 33 million square miles. The Atlantic has, in a sense, replaced the Mediterranean as the inland sea of Western civilization. Unlike real inland seas, which seem strangely still, the Atlantic is rich in oceanic liveliness. It is perhaps not surprising that its vitality has been much written about by ancient poets.\n“Storm at Sea”, a short poem written around 700, is generally regarded as one of mankind’s earliest artistic representations of the Atlantic.\nWhen the wind is from the west\nAll the waves that cannot rest\nTo the east must thunder on\nWhere the bright tree of the sun\nIs rooted in the ocean’s breast.\nAs the poem suggests, the Atlantic is never dead and dull. It is an ocean that moves, impressively and endlessly. It makes all kinds of noise—it is forever thundering, boiling, crashing, and whistling.\nIt is easy to imagine the Atlantic trying to draw breath—perhaps not so noticeably out in mid-ocean, but where it meets land, its waters bathing up and down a sandy beach. It mimics (模仿) nearly perfectly the steady breathing of a living creature. It is filled with symbiotic existences, too: unimaginable quantities of creatures, little and large alike, mix within its depths in a kind of oceanic harmony, giving to the waters a feeling of heartbeat, a kind of sub-ocean vitality. And it has a psychology. It has personalities: sometimes peaceful and pleasant, on rare occasions rough and wild; always it is strong and striking.",
+      "parts": [
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "Unlike real inland seas, the Atlantic Ocean is _____.",
+          "score": 2,
+          "choices": [
+            "always energetic",
+            "lacking in liveliness",
+            "shaped like a square",
+            "favored by ancient poets"
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "What is the purpose of using the poem “Storm at Sea” in the passage?",
+          "score": 2,
+          "choices": [
+            "To describe the movement of the waves.",
+            "To show the strength of the storm.",
+            "To represent the power of the ocean.",
+            "To prove the vastness of the sea."
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "What does the underlined word “symbiotic” mean?",
+          "score": 2,
+          "choices": [
+            "Living together.",
+            "Growing fast.",
+            "Moving harmoniously.",
+            "Breathing peacefully."
+          ]
+        },
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "In the last paragraph, the Atlantic is compared to _____.",
+          "score": 2,
+          "choices": [
+            "a beautiful and poetic place",
+            "a flesh and blood person",
+            "a wonderful world",
+            "a lovely animal"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "72–75",
+      "section": "阅读 E",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "It is widely known that any English conversation begins with The Weather. Such a fixation with the weather finds expression in Dr. Johnson’s famous comment that “When two English meet, their first talk is of weather.” Though Johnson’s observation is as accurate now as it was over two hundred years ago, most commentators fail to come up with a convincing explanation for this English weather-speak.\nBill Bryson, for example, concludes that, as the English weather is not at all exciting, the obsession with it can hardly be understood. He argues that “To an outsider, the most striking thing about the English weather is that there is not very much of it.” Simply, the reason is that the unusual and unpredictable weather is almost unknown in the British Isles.\nJeremy Paxman, however, disagrees with Bryson, arguing that the English weather is by nature attractive. Bryson is wrong, he says, because the English preference for the weather has nothing to do with the natural phenomena. “The interest is less in the phenomena themselves, but in uncertainty.” According to him, the weather in England is very changeable and uncertain and it attracts the English as well as the outsider.\nBryson and Paxman stand for common misconceptions about the weather-speak among the English. Both commentators, somehow, are missing the point. The English weather conversation is not really about the weather at all. English weather-speak is a system of signs, which is developed to help the speakers overcome the natural reserve and actually talk to each other. Everyone knows conversations starting with weather-speak are not requests for weather data. Rather, they are routine greetings, conversation starters or the blank “fillers”. In other words, English weather-speak is a means of social bonding.",
+      "parts": [
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "The author mentions Dr. Johnson’s comment to show that _____.",
+          "score": 2,
+          "choices": [
+            "most commentators agree with Dr. Johnson",
+            "Dr. Johnson is famous for his weather observation",
+            "the comment was accurate two hundred years ago",
+            "English conversations usually start with the weather"
+          ]
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "What does the underlined word “obsession” most probably refer to?",
+          "score": 2,
+          "choices": [
+            "A social trend.",
+            "An emotional state.",
+            "A historical concept.",
+            "An unknown phenomenon."
+          ]
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "According to the passage, Jeremy Paxman believes that _____.",
+          "score": 2,
+          "choices": [
+            "Bill Bryson has little knowledge of the weather",
+            "there is nothing special about the English weather",
+            "the English weather attracts people to the British Isles",
+            "English people talk about the weather for its uncertainty"
+          ]
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "What is the author’s main purpose of writing the passage?",
+          "score": 2,
+          "choices": [
+            "To explain what English weather-speak is about.",
+            "To analyse misconceptions about the English weather.",
+            "To find fault with both Bill Bryson and Jeremy Paxman.",
+            "To convince people that the English weather is changeable."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "写作一",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "请结合材料，按要求用英文写作。\n要求：\n（1）就此材料发表你的看法；\n（2）紧扣材料，有明确的观点；\n（3）词数不少于 60；\n（4）在答题卡上作答。",
+      "score": 15,
+      "passage": "A mother said, “My son is always on the phone, sleeping, out with his friends, or in his room. He never has time to talk to me.”",
+      "parts": [
+        {
+          "key": "Write1",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 15
+        }
+      ]
+    },
+    {
+      "order": 34,
+      "no": "写作二",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "调查显示，中国长江江豚（finless porpoise）受人类活动影响而濒临灭绝，目前总数不足 1000 只。假设你是李华，请用英文给 WWF（世界自然保护基金组织）写一封信，请他们关注这一状况并提供帮助。内容应包括：\n• 说明写信目的\n• 简述江豚现状\n• 希望 WWF 如何帮助（比如：资助江豚保护项目等）\n• 表示感谢并期待回复\n{{table}}\n注意：\n（1）词数不少于 80；\n（2）在答题卡上作答；\n（3）书信格式及开头均已给出（不计入总词数）。\nDear Sir or Madam,\nI’m a student from Chongqing, China.\n________\nYours sincerely,\nLi Hua",
+      "table": [
+        [
+          "{{media:005}}"
+        ]
+      ],
+      "score": 20,
+      "parts": [
+        {
+          "key": "Write2",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 20
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "001": {
+      "web": "figures/001.svg",
+      "print": "figures/001.pdf"
+    },
+    "002": {
+      "web": "figures/002.png",
+      "print": "figures/002.png"
+    },
+    "003": {
+      "web": "figures/003.png",
+      "print": "figures/003.png"
+    },
+    "004": {
+      "web": "figures/004.png",
+      "print": "figures/004.png"
+    },
+    "005": {
+      "web": "figures/005.png",
+      "print": "figures/005.png"
+    }
+  },
+  "figureHashes": {
+    "figures/001.svg": "d53b97c6e974d67f99a42f5834dbdfed2b6d3d6b8b6a3d7bf9fc39dafd53390c",
+    "figures/001.pdf": "e2f59e9d72db42bcb6c364dc4f5cf19b477062f245bcee964c6fbd3e6355e80a",
+    "figures/002.png": "3931af44d96cee128ecab45a53ea06a072527502fa9b940351045af2cf6c0105",
+    "figures/003.png": "4901e59b451e46362c166e71ce9ce6930798fe1435454776384329c1f6abb13f",
+    "figures/004.png": "a0afb9b70dc42d92be3e28b01c1142cdf8912801a1438ca7497ce73f0bbc4282",
+    "figures/005.png": "7a80f6442926c89c0369e47c9bbf4e0f97b6b9b9dc35d6f9ca9378d51355283e"
+  }
+}

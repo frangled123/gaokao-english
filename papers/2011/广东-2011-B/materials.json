@@ -1,0 +1,178 @@
+{
+  "year": 2011,
+  "paper": "广东 2011 B",
+  "category": "分场",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "按场次与适用地区对照，见分场及卷型另核表",
+  "items": 10,
+  "listeningStatus": "可读 2 组听力原文，朗读材料见题面",
+  "listeningGroups": 2,
+  "groups": [
+    {
+      "order": 1,
+      "no": "Part A",
+      "section": "英语听说 · 模仿朗读",
+      "task": "口语",
+      "stem": "Watch the video clip and read after the speaker in the video.",
+      "score": 20,
+      "passage": "Tortoises, as heavy as four grown men. In their huge bodies they can store enough fat to go for a year without eating or drinking anything. To survive here, it seems you need to be a monster. Or is it just that you need to be different? Their rich fat, their giant size made tortoises perfect for the ship's larder. In 200 years, over 200,000 were taken. On some islands tortoises were completely wiped out. But out of the tragedy came some good. As more people came to Galapagos, a clearer picture of the islands began to appear. Each got its own name.",
+      "parts": [
+        {
+          "key": "A1",
+          "number": "A1",
+          "stem": "模仿朗读所给短文。",
+          "score": 20
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "Part B",
+      "section": "英语听说 · 角色扮演",
+      "task": "听力",
+      "stem": "Listen to the conversation. Ask the speaker three questions in English, then answer five questions in English.\n任务：（1）采访 Dr Brown 有关外语学习的问题。 （2）根据谈话内容回答问题。",
+      "score": 16,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Dr. Brown, welcome to today's program."
+        },
+        {
+          "speaker": "A",
+          "text": "Thank you. It's a pleasure being here."
+        },
+        {
+          "speaker": "B",
+          "text": "We know that you are a language specialist, and you just published a book on how to learn a foreign language. And it's selling well, so tell us the title of your book?"
+        },
+        {
+          "speaker": "A",
+          "text": "It's called “Learning a language over Eggs and Toast”"
+        },
+        {
+          "speaker": "B",
+          "text": "That sounds very interesting, tell us what you discuss in your book."
+        },
+        {
+          "speaker": "A",
+          "text": "It is very important to set up a regular program like planning a few minutes every morning around the breakfast time."
+        },
+        {
+          "speaker": "B",
+          "text": "But I have been learning Spanish for four years, and I haven't become a good speaker of it."
+        },
+        {
+          "speaker": "A",
+          "text": "We can't become fluent speakers in a matter of a few minutes here and there. We should follow a regular course of study."
+        },
+        {
+          "speaker": "A",
+          "text": "My basic suggestion is to learn a foreign language by taking small steps. Some people think they can learn a foreign language in thirty days, and they become very discouraged when they can't. Learning 5 words a day and learning to use them actively is far better than learning 30 and forgetting them the next day. But people may have different learning styles."
+        },
+        {
+          "speaker": "A",
+          "text": "I mean different ways of learning. Some prefer to see models of the patterns they are expected to learn; others favor hearing instructions over reading them. All preferences are determined by factors such as character, culture and past experiences."
+        },
+        {
+          "speaker": "A",
+          "text": "I learned while doing things. Moving around as well as trying to learn helps me. I often recite aloud the words when I cook potatoes and onions for breakfast in the morning."
+        },
+        {
+          "speaker": "N",
+          "text": "What is Dr. Brown's book about?"
+        },
+        {
+          "speaker": "N",
+          "text": "How long has the woman been learning Spanish?"
+        },
+        {
+          "speaker": "N",
+          "text": "What is Dr. Brown's basic suggestion on learning a foreign language?"
+        },
+        {
+          "speaker": "N",
+          "text": "What factors determine one's learning styles?"
+        },
+        {
+          "speaker": "N",
+          "text": "What does Dr. Brown often do when he prepares his breakfast?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "BQ1",
+          "number": "BQ1",
+          "stem": "提问　你能再多说点吗？",
+          "score": 2
+        },
+        {
+          "key": "BQ2",
+          "number": "BQ2",
+          "stem": "提问　你说的学习风格是什么意思？",
+          "score": 2
+        },
+        {
+          "key": "BQ3",
+          "number": "BQ3",
+          "stem": "提问　你是如何学习外语的？",
+          "score": 2
+        },
+        {
+          "key": "BA1",
+          "number": "BA1",
+          "stem": "听第一个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA2",
+          "number": "BA2",
+          "stem": "听第二个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA3",
+          "number": "BA3",
+          "stem": "听第三个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA4",
+          "number": "BA4",
+          "stem": "听第四个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA5",
+          "number": "BA5",
+          "stem": "听第五个口播问题，用英语作答。",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "Part C",
+      "section": "英语听说 · 故事复述",
+      "task": "听力",
+      "stem": "Listen to the monologue twice, then retell the story in your own words.\n梗概：Tom 下班后被锁楼里，办公室电话不通，最后设法找到门卫出去了。\n关键词：locked in（被锁） phone（电话） doorkeeper（门卫） reception room（接待室） go home（回家）",
+      "score": 24,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Locked In. Last summer vacation, Tom took a part-time job in a company. His office was very small at the end of the second floor. One Friday evening, he finished his work and went out of his office. It's already six o'clock. He looked around and found everybody had gone home. The building was very quiet, and the main lights were all out. He ran down to see whether he could find somebody, but it was too late. The doors all locked, and he was locked in the building. Tom went back to his office to phone the doorkeeper, but the phone did not work. He tried another one, and that phone did not work, either. Tom realized the phones in the office had been locked for the weekend. He thought, “I had to be here for the weekend”. Suddenly he remembered that in the reception room there was a phone that was always on. So he rushed to the reception room. The door was locked, too. So he went into the room through the window, and phoned the doorkeeper. Half an hour later, the doorkeeper came, and Tom went home."
+        }
+      ],
+      "parts": [
+        {
+          "key": "C1",
+          "number": "C1",
+          "stem": "用自己的话以英语口头复述故事。",
+          "score": 24
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

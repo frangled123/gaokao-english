@@ -1,0 +1,178 @@
+{
+  "year": 2014,
+  "paper": "广东 2014 A",
+  "category": "分场",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "按场次与适用地区对照，见分场及卷型另核表",
+  "items": 10,
+  "listeningStatus": "可读 2 组听力原文，朗读材料见题面",
+  "listeningGroups": 2,
+  "groups": [
+    {
+      "order": 1,
+      "no": "Part A",
+      "section": "英语听说 · 模仿朗读",
+      "task": "口语",
+      "stem": "Watch the video clip and read after the speaker in the video.",
+      "score": 20,
+      "passage": "One of the most extraordinary civilisations the world has known disappeared. Millions of people died, some were savagely murdered. Why it happened is a mystery. This is the story of one man's search for the truth. The Maya lived in what is today southern Mexico and Central America. They were deeply spiritual, worshipping dozens of gods of the sun and the moon, the earth and wind, fire and rain. From the jungles and plains rose cities and towns, great centers of worship, of art and learning. The Maya's achievements were staggering. They developed their own writing, and mastered astronomy and mathematics.",
+      "parts": [
+        {
+          "key": "A1",
+          "number": "A1",
+          "stem": "模仿朗读所给短文。",
+          "score": 20
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "Part B",
+      "section": "英语听说 · 角色扮演",
+      "task": "听力",
+      "stem": "Listen to the conversation. Ask the speaker three questions in English, then answer five questions in English.\n角色：你是 Mary。\n任务：（1）与 Dr. Brown 谈论颜色对购买行为的影响；（2）根据谈话内容回答另一同学的提问。\n生词：survey 调查",
+      "score": 16,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Good morning, Dr. Brown."
+        },
+        {
+          "speaker": "A",
+          "text": "Good morning, Mary."
+        },
+        {
+          "speaker": "B",
+          "text": "Haven't seen you since last summer. What are you busy doing these days?"
+        },
+        {
+          "speaker": "A",
+          "text": "I have just written a book and got it published by the University Press."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, great. What is the book about?"
+        },
+        {
+          "speaker": "A",
+          "text": "It is about how colors affect us in the world of advertising. It is called Market Colors."
+        },
+        {
+          "speaker": "B",
+          "text": "That sounds interesting. You must have done a lot of research on people's feelings about colors."
+        },
+        {
+          "speaker": "A",
+          "text": "That's very true. I have spent 13 months on this book doing surveys and interviews. I've had many interesting findings about the relationship between colors and buying decisions."
+        },
+        {
+          "speaker": "A",
+          "text": "People have different feelings about colors and their feelings help them decide what to buy. For example, blue makes people feel peaceful, quiet. It doesn't create strong emotions. So it's a favorite for banks and insurance companies. And for selling products, it's often used to suggest something pure and fresh."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, you can sell almost anything with a red. It's a hot color, which suggests a feeling of energy and even excitement, it catches your attention. You often see red on magazine covers. But if you use it too much, it looks cheap and may make people tired."
+        },
+        {
+          "speaker": "A",
+          "text": "Surprisingly, green isn't used much in advertising except for garden products. Although it's friendly and cool, it can also be quite strong and many people associate it with unpleasant ideas."
+        },
+        {
+          "speaker": "N",
+          "text": "How did Dr. Brown do his research?"
+        },
+        {
+          "speaker": "N",
+          "text": "How much time did Dr. Brown spend on his book?"
+        },
+        {
+          "speaker": "N",
+          "text": "What does blue suggest in advertising?"
+        },
+        {
+          "speaker": "N",
+          "text": "Why can't we use red too much in advertising?"
+        },
+        {
+          "speaker": "N",
+          "text": "What color is suitable for garden products?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "BQ1",
+          "number": "BQ1",
+          "stem": "提问　颜色怎样影响我们的购买行为？",
+          "score": 2
+        },
+        {
+          "key": "BQ2",
+          "number": "BQ2",
+          "stem": "提问　什么颜色对顾客更具吸引力？",
+          "score": 2
+        },
+        {
+          "key": "BQ3",
+          "number": "BQ3",
+          "stem": "提问　绿色是广告中流行的颜色吗？",
+          "score": 2
+        },
+        {
+          "key": "BA1",
+          "number": "BA1",
+          "stem": "听第一个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA2",
+          "number": "BA2",
+          "stem": "听第二个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA3",
+          "number": "BA3",
+          "stem": "听第三个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA4",
+          "number": "BA4",
+          "stem": "听第四个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA5",
+          "number": "BA5",
+          "stem": "听第五个口播问题，用英语作答。",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "Part C",
+      "section": "英语听说 · 故事复述",
+      "task": "听力",
+      "stem": "Listen to the monologue twice, then retell the story in your own words.\n梗概：校车司机突然昏倒，Tom 快速反应踩刹车，救了全车人。\n关键词：unconscious（昏迷），brake（刹车），reaction（反应），hero（英雄），reward（奖励）",
+      "score": 24,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "A Lucky Brake. Tom liked everything about cars and often helped his father repair his old car. One morning, Tom was on the school bus with other children. They were chatting and laughing loudly as usual. But the bus driver was not feeling very well that day. While he was trying to stop the bus by the roadside, the driver suddenly became unconscious. It all happened without any warning. The bus was out of control and started running off the road. The children on the bus were terrified and began screaming. Tom was sitting in the back of the bus, but he rushed to the front within seconds. He tried his best to move the bus driver aside and stepped hard on the brakes. The bus finally stopped. Tom saved himself and all the other children from disaster. The quick reaction of Tom made the news all over the country. He appeared on TV as a hero. His school hung a medal of honor around his neck and the bus company gave him a toy bus as a reward. Tom's father was very proud of his son. He promised to teach him how to drive when Tom was older."
+        }
+      ],
+      "parts": [
+        {
+          "key": "C1",
+          "number": "C1",
+          "stem": "用自己的话以英语口头复述故事。",
+          "score": 24
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

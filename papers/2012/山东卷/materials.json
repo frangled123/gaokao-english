@@ -1,0 +1,1357 @@
+{
+  "year": 2012,
+  "paper": "山东卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "高考英语真题数据库、斐然英语地方合编稿",
+  "items": 81,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Excuse me, Madam."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes?"
+        },
+        {
+          "speaker": "A",
+          "text": "How long can I keep the book?"
+        },
+        {
+          "speaker": "B",
+          "text": "For one month. Please make sure you return the book before it's due."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "Where does this conversation probably take place?",
+          "choices": [
+            "In a bookstore.",
+            "In a classroom.",
+            "In a library."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hurry up, Jenny! It's already 7. We'll be late for the film."
+        },
+        {
+          "speaker": "B",
+          "text": "Don't worry, dear. We still have 20 minutes, and it takes us only 15 minutes to get there. We'll be there just in time."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "At what time will the film begin?",
+          "choices": [
+            "7:20.",
+            "7:15.",
+            "7:00."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I heard on the radio that it'll be sunny during the holiday weekend. Maybe we can take a trip to Boston."
+        },
+        {
+          "speaker": "B",
+          "text": "That sounds great! I'll call Jane to see if she'd like to join us."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What are the two speakers mainly talking about?",
+          "choices": [
+            "Their friend Jane.",
+            "A weekend trip.",
+            "A radio programme."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "It's nearly eight. If you want to catch the 9 o'clock train, you'd better go now."
+        },
+        {
+          "speaker": "A",
+          "text": "Don't worry. I'll drive to the station."
+        },
+        {
+          "speaker": "B",
+          "text": "In that case, let me go with you and you drop me off at the City Center. I'll go to the open market."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What will the woman probably do?",
+          "choices": [
+            "Catch a train.",
+            "See the man off.",
+            "Go shopping."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I'm sorry the cake is late. We'll do better next time, I promise."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I'm sorry too. You'll have to take it back. The birthday party is over and we don't need the cake any more."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "Why did the woman apologize?",
+          "choices": [
+            "She made a late delivery.",
+            "She went to the wrong place.",
+            "She couldn't take the cake back."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Oh, it's broken! Jack is not going to be happy when he sees this. It's his favorite CD. He'll tell Mum."
+        },
+        {
+          "speaker": "A",
+          "text": "Please, Kathy, can I borrow ten dollars? I'll buy him a new one, and I'll clean up your room."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Whose CD is broken?",
+          "choices": [
+            "Kathy's.",
+            "Mum's.",
+            "Jack's."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What does the boy promise to do for the girl?",
+          "choices": [
+            "Buy her a new CD.",
+            "Do some cleaning.",
+            "Give her 10 dollars."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "How did you like the dishes, Sir?"
+        },
+        {
+          "speaker": "A",
+          "text": "Delicious! Everything was excellent here, thank you!"
+        },
+        {
+          "speaker": "B",
+          "text": "Do you want some coffee? Tea, sir?"
+        },
+        {
+          "speaker": "A",
+          "text": "No thanks. I'm fine. I'll just have the bill, please. How much is your service charge?"
+        },
+        {
+          "speaker": "B",
+          "text": "15% and it's included in your bill. Thank you very much, sir. We look forward to seeing you again."
+        },
+        {
+          "speaker": "A",
+          "text": "Sure, good night."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What did the man think of the meal?",
+          "choices": [
+            "Just so-so.",
+            "Quite satisfactory.",
+            "A bit disappointing."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What was the 15% on the bill paid for?",
+          "choices": [
+            "The food.",
+            "The drinks.",
+            "The service."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–12",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Can I help you?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, my daughter bought this camera here for my wife's birthday, but it doesn't work, so I'd like to change it for another one."
+        },
+        {
+          "speaker": "B",
+          "text": "I see. Let me have a look... Well, we'll be happy to change it for you, but I am afraid we don't have another pink one."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, what will I do then?"
+        },
+        {
+          "speaker": "B",
+          "text": "Would you like to choose a different colour? We do have this camera in black and orange."
+        },
+        {
+          "speaker": "A",
+          "text": "My wife doesn't like either of those colours."
+        },
+        {
+          "speaker": "B",
+          "text": "If you want, we can order another camera just like this one. There wouldn't be any extra charge for it."
+        },
+        {
+          "speaker": "A",
+          "text": "That sounds fine. Would you please go ahead and do that?"
+        },
+        {
+          "speaker": "B",
+          "text": "We'd be very happy to. But it'll take at least a week, maybe ten days. We'll call you when it comes in."
+        },
+        {
+          "speaker": "A",
+          "text": "Thank you very much."
+        },
+        {
+          "speaker": "B",
+          "text": "You're welcome."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "Why is the man at the shop?",
+          "choices": [
+            "To order a camera for his wife.",
+            "To have a camera repaired.",
+            "To get a camera changed."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What colour does the man want?",
+          "choices": [
+            "Pink.",
+            "Black.",
+            "Orange."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What will the man do afterwards?",
+          "choices": [
+            "Make a phone call.",
+            "Wait until further notice.",
+            "Come again the next day."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13–16",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hi, Joe. Many people in our department are leaving for Thanksgiving. What are you going to do?"
+        },
+        {
+          "speaker": "A",
+          "text": "I think I'll just stay at home. I may see some friends and watch a few DVDs. And I probably would go to the Ottawa Car Show. What about you, Ariel? What's your plan?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm going to do some traveling with my family."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, where to?"
+        },
+        {
+          "speaker": "B",
+          "text": "Toronto. And on our way we're going to visit my aunt Betty in Kingston."
+        },
+        {
+          "speaker": "A",
+          "text": "That's exciting. How long do you plan to stay?"
+        },
+        {
+          "speaker": "B",
+          "text": "Two days. I have a get-together party with my college friends on the 10th in Toronto. Oh, I'm afraid I've got to go now. My husband is waiting for me and we'll have to pick up Daniel from school. Have a nice holiday, Joe!"
+        },
+        {
+          "speaker": "A",
+          "text": "Thank you. You too!"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What would Joe probably do during the Thanksgiving holiday?",
+          "choices": [
+            "Go to a play.",
+            "Stay at home.",
+            "Visit Kingston."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What is Ariel going to do in Toronto?",
+          "choices": [
+            "Attend a party.",
+            "Meet her aunt.",
+            "See a car show."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "Why is Ariel in a hurry to leave?",
+          "choices": [
+            "To call up Betty.",
+            "To buy some DVDs.",
+            "To pick up Daniel."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What might be the relationship between the speakers?",
+          "choices": [
+            "Classmates.",
+            "Fellow workers.",
+            "Guide and tourist."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "17–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Where can you look if you want to know how tall the tallest person in the world is, or who the oldest person in the world is? There's only one place where you'll find all this information and that's in The Guinness Book of Records. This morning, we have someone from the Guinness Company that produced that famous book, Thomas Manning. Welcome to the program, Thomas."
+        },
+        {
+          "speaker": "A",
+          "text": "Thanks, Sue, it's a pleasure to be here."
+        },
+        {
+          "speaker": "B",
+          "text": "Perhaps you could start by telling us where the idea for the book came from."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, it was first suggested in the early 1950s. Sir Hugh Beaver, the managing director of Guinness, was out shooting birds with some friends. A bird flew away so quickly that no one was able to shoot it. Sir Hugh wondered whether this bird was the fastest bird in Europe, and if it wasn't the fastest, he wondered what was."
+        },
+        {
+          "speaker": "B",
+          "text": "So, I suppose he went to the nearest library to look for the information and he couldn't find it?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, that's exactly what happened and this made Sir Hugh think there must be other people in the same situation who wanted this kind of information. He thought that, like himself, people would be interested in finding facts about records to satisfy their curiosity."
+        },
+        {
+          "speaker": "B",
+          "text": "So the idea for a book of records was born. And when did the first book come out?"
+        },
+        {
+          "speaker": "A",
+          "text": "A few years later, in 1955. So, to answer your first question, the tallest person in the world is 231.7 cm tall. And the oldest person is Jeanne L. Calment who was born in February, 1875."
+        },
+        {
+          "speaker": "B",
+          "text": "There are also some rather strange records, aren't there, Thomas?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, that's right. Did you know, Sue, that the shortest time it has taken..."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "Where does Thomas Manning work?",
+          "choices": [
+            "In the Guinness Company.",
+            "At a radio station.",
+            "In a museum."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "Where did the idea of a book of records come from?",
+          "choices": [
+            "A bird-shooting trip.",
+            "A visit to Europe.",
+            "A television talk show."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "When did Sir Hugh's first book of records appear?",
+          "choices": [
+            "In 1875.",
+            "In 1950.",
+            "In 1955."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "What are the two speakers going to talk about next?",
+          "choices": [
+            "More records of unusual facts.",
+            "The founder of the company.",
+            "The oldest person in the world."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "When you are done with the book, just give it to Lucy or Helen or ________.",
+      "score": 1,
+      "choices": [
+        "whoever",
+        "wherever",
+        "whatever",
+        "however"
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Sorry I’m late. I got stuck in traffic.\n— ________. You’re here now. Come in and sit down.",
+      "score": 1,
+      "choices": [
+        "You are welcome",
+        "That’s right",
+        "I have no idea",
+        "Never mind"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Maria has written two novels, both of ________ have been made into television series.",
+      "score": 1,
+      "choices": [
+        "them",
+        "that",
+        "which",
+        "what"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "My first ________ of him was that he was a kind and thoughtful young man.",
+      "score": 1,
+      "choices": [
+        "expression",
+        "attention",
+        "satisfaction",
+        "impression"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "It doesn’t matter ________ you pay by cash or credit card in this store.",
+      "score": 1,
+      "choices": [
+        "how",
+        "whether",
+        "what",
+        "why"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "George returned after the war, only ________ that his wife had left him.",
+      "score": 1,
+      "choices": [
+        "to be told",
+        "telling",
+        "being told",
+        "told"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "He smiled politely ________ Mary apologized for her drunken friends.",
+      "score": 1,
+      "choices": [
+        "as",
+        "if",
+        "unless",
+        "though"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "After Jack had sent some e-mails, he ________ working on his project.",
+      "score": 1,
+      "choices": [
+        "had started",
+        "has started",
+        "started",
+        "starts"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Being able to afford ________ drink would be ________ comfort in those tough times.",
+      "score": 1,
+      "choices": [
+        "the; the",
+        "a; a",
+        "a;不填",
+        "不填; a"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "If we ________ adequate preparations, the conference wouldn’t have been so successful.",
+      "score": 1,
+      "choices": [
+        "haven’t made",
+        "wouldn’t make",
+        "didn’t make",
+        "hadn’t made"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— I don’t know about you, but I’m sick and tired of this weather.\n— ________. I can’t stand all this rain.",
+      "score": 1,
+      "choices": [
+        "I don’t care",
+        "It’s hard to say",
+        "So am I",
+        "I hope so"
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "A number of high buildings have arisen ________ there was nothing a year ago but ruins.",
+      "score": 1,
+      "choices": [
+        "when",
+        "where",
+        "before",
+        "until"
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Be ________ — you can’t expect me to finish all this work in so little time.",
+      "score": 1,
+      "choices": [
+        "reasonable",
+        "confident",
+        "creative",
+        "grateful"
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The manager was concerned to hear that two of his trusted workers ________.",
+      "score": 1,
+      "choices": [
+        "will leave",
+        "are leaving",
+        "have left",
+        "were leaving"
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "After completing and signing it, please return the form to us in the envelope ________.",
+      "score": 1,
+      "choices": [
+        "providing",
+        "provided",
+        "having provided",
+        "provide"
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 20,
+      "passage": "Whenever we hear about “the homeless”, most of us think of the Developing World. But the [[Q36]] is that homelessness is everywhere. For example, how many of us would expect to see people living on the streets of a [[Q37]] country like Germany?\nKurt Muller and his wife Rita have spent eleven years making [[Q38]] for the homeless of Berlin, Germany’s capital. They first [[Q39]] one long hot summer when most Germans were [[Q40]] on holiday. Kurt and his wife stayed at home, made sandwiches, [[Q41]] a table in the street and gave food to the homeless.\nThe Mullers soon realised that food and clothing weren’t [[Q42]]. “What these people also need is warmth and [[Q43]],” says Rita. The Mullers didn’t [[Q44]] to give their phone number to the street people and told them to phone anytime. Rita [[Q45]] there was somebody at home to answer the phone and their home was always [[Q46]] to anyone who couldn’t face another night on the street.\nThe couple were soon [[Q47]] all their time and money, so Kurt visited food and clothing companies to [[Q48]] donations. Today, over thirty companies [[Q49]] donate food and other goods to the cause and volunteers help to [[Q50]] them to the homeless. The public also give clothes and money and a shoe producer [[Q51]] new shoes.\nKurt and Rita receive no [[Q52]] for their hard work. “We feel like parents,” says Rita, “and parents shouldn’t [[Q53]] money for helping their children. The love we get on the streets is our salary.” Though Rita admits she often gets [[Q54]], she says she will continue with her work because she likes the feeling of having made a [[Q55]] in the world.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "result",
+            "truth",
+            "reason",
+            "idea"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "traditional",
+            "developing",
+            "typical",
+            "wealthy"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "preparations",
+            "houses",
+            "meals",
+            "suggestions"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "began",
+            "met",
+            "called",
+            "left"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "asleep",
+            "alone",
+            "across",
+            "away"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "brought up",
+            "set up",
+            "put aside",
+            "gave away"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "enough",
+            "necessary",
+            "helpful",
+            "expensive"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "fame",
+            "freedom",
+            "courage",
+            "caring"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "hesitate",
+            "agree",
+            "pretend",
+            "intend"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "made sense",
+            "found out",
+            "made sure",
+            "worked out"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "open",
+            "crowded",
+            "noisy",
+            "near"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "costing",
+            "wasting",
+            "taking",
+            "spending"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "pay for",
+            "ask for",
+            "look into",
+            "carry out"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "completely",
+            "calmly",
+            "regularly",
+            "roughly"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "advertise",
+            "sell",
+            "deliver",
+            "lend"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "donates",
+            "produces",
+            "designs",
+            "collects"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "permission",
+            "payment",
+            "direction",
+            "support"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "borrow",
+            "raise",
+            "save",
+            "expect"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "surprised",
+            "excited",
+            "tired",
+            "amused"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "profit",
+            "difference",
+            "decision",
+            "rule"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "56–60",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 10,
+      "passage": "The Pacific island nation of Nauru used to be a beautiful place. Now it is an ecological disaster area. Nauru’s heartbreaking story could have one good consequence—other countries might learn from its mistakes.\nFor thousands of years, Polynesian people lived on the remote island of Nauru, far from western civilization. The first European to arrive was John Fearn in 1798. He was the British captain of the Hunter, a whaling ship. He called the island Pleasant Island.\nHowever, because it was very remote, Nauru had little communication with Europeans at first. Then whaling ships and other traders began to visit, bringing guns and alcohol. These elements destroyed the social balance of the twelve family groups on the island. A ten-year civil war started, which reduced the population from 1,400 to 900.\nNauru’s real troubles began in 1899 when a British mining company discovered phosphate (磷酸盐) on the island. In fact, it found that the island of Nauru was nearly all phosphate, which is a very important fertilizer for farming. The company began mining the phosphate.\nA phosphate mine is not a hole in the ground; it is a strip mine. When a company strip-mines, it removes the top layer of soil. Then it takes away the material it wants. Strip-mining totally destroys the land. Gradually, the lovely island of Nauru started to look like the moon.\nIn 1968, Nauru became one of the richest countries in the world. Every year the government received millions and millions of dollars for its phosphate.\nUnfortunately, the leaders invested the money unwisely and lost millions of dollars. In addition, they used millions more dollars for personal expenses. Soon people realized that they had a terrible problem—their phosphate was running out. Ninety percent of their island was destroyed and they had nothing. By 2000, Nauru was almost financially ruined. Experts say that it would take approximately $433,600,000 and more than 20 years to repair the island. This will probably never happen.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "What might be the author’s purpose in writing the text?",
+          "score": 2,
+          "choices": [
+            "To seek help for Nauru’s problems.",
+            "To give a warning to other countries.",
+            "To show the importance of money.",
+            "To tell a heartbreaking story of a war."
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "What was Nauru like before the Europeans came?",
+          "score": 2,
+          "choices": [
+            "Rich and powerful.",
+            "Modern and open.",
+            "Peaceful and attractive.",
+            "Greedy and aggressive."
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "The ecological disaster in Nauru resulted from ________.",
+          "score": 2,
+          "choices": [
+            "soil pollution",
+            "phosphate overmining",
+            "farming activity",
+            "whale hunting"
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "Which of the following was a cause of Nauru’s financial problem?",
+          "score": 2,
+          "choices": [
+            "Its leaders misused the money.",
+            "It spent too much repairing the island.",
+            "Its phosphate mining cost much money.",
+            "It lost millions of dollars in the civil war."
+          ]
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "What can we learn about Nauru from the last paragraph?",
+          "score": 2,
+          "choices": [
+            "The ecological damage is difficult to repair.",
+            "The leaders will take the experts’ words seriously.",
+            "The island was abandoned by the Nauruans.",
+            "The phosphate mines were destroyed."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "61–66",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 12,
+      "passage": "One of the greatest contributors to the first Oxford English Dictionary was also one of its most unusual. In 1879, Oxford University in England asked Prof. James Murray to serve as editor for what was to be the most ambitious dictionary in the history of the English language. It would include every English word possible and would give not only the definition but also the history of the word and quotations (引文) showing how it was used.\nThis was a huge task, so Murray had to find volunteers from Britain, the United States, and the British colonies to search every newspaper, magazine, and book ever written in English. Hundreds of volunteers responded, including William Chester Minor. Dr. Minor was an American surgeon who had served in the Civil War and was now living in England. He gave his address as “Broadmoor, Crowthorne, Berkshire,” 50 miles from Oxford.\nMinor joined the army of volunteers sending words and quotations to Murray. Over the next 17 years, he became one of the staff’s most valued contributors.\nBut he was also a mystery. In spite of many invitations, he would always decline to visit Oxford. So in 1897, Murray finally decided to travel to Crowthorne himself. When he arrived, he found Minor locked in a book-lined cell at the Broadmoor Asylum (精神病院) for the Criminally Insane.\nMurray and Minor became friends, sharing their love of words. Minor continued contributing to the dictionary, sending in more than 10,000 submissions in 20 years. Murray continued to visit Minor regularly, sometimes taking walks with him around the asylum grounds.\nIn 1910, Minor left Broadmoor for an asylum in his native America. Murray was at the port to wave goodbye to his remarkable friend.\nMinor died in 1920, seven years before the first edition of the Oxford English Dictionary was completed. The 12 volumes defined 414,825 words, and thousands of them were contributions from a very scholarly and devoted asylum patient.",
+      "parts": [
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "According to the text, the first Oxford English Dictionary ________.",
+          "score": 2,
+          "choices": [
+            "came out before Minor died",
+            "was edited by an American volunteer",
+            "included the English words invented by Murray",
+            "was intended to be the most ambitious English dictionary"
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "How did Dr. Minor contribute to the dictionary?",
+          "score": 2,
+          "choices": [
+            "He helped Murray to find hundreds of volunteers.",
+            "He sent newspapers, magazines and books to Murray.",
+            "He provided a great number of words and quotations.",
+            "He went to England to work with Murray."
+          ]
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "Why did Dr. Minor refuse to visit Oxford?",
+          "score": 2,
+          "choices": [
+            "He was shut in an asylum.",
+            "He lived far from Oxford.",
+            "He was busy writing a book.",
+            "He disliked traveling."
+          ]
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "Prof. Murray and Dr. Minor became friends mainly because ________.",
+          "score": 2,
+          "choices": [
+            "they both served in the Civil War",
+            "they had a common interest in words",
+            "Minor recovered with the help of Murray",
+            "Murray went to America regularly to visit Minor"
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "Which of the following best describes Dr. Minor?",
+          "score": 2,
+          "choices": [
+            "Brave and determined.",
+            "Cautious and friendly.",
+            "Considerate and optimistic.",
+            "Unusual and scholarly."
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "What does the text mainly talk about?",
+          "score": 2,
+          "choices": [
+            "The history of the English language.",
+            "The friendship between Murray and Minor.",
+            "Minor and the first Oxford English Dictionary.",
+            "Broadmoor Asylum and its patients."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "67–71",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 10,
+      "passage": "San Francisco has its cable cars. Seattle has its Space Needle. And, Longview has its squirrel bridge. The bridge, which has attracted international attention, is now a local landmark.\nThe Nutty Narrows Bridge was built in 1963 by a local builder, Amos Peters, to give squirrels a way to cross the busy road without getting flattened by passing cars. The original bridge was built over Olympia Way on the west edge of the library grounds.\nBefore the bridge was built, squirrels had to avoid traffic to and from the Park Plaza office building where office staff put out a nutty feast for the squirrels. Many times, Peters and others who worked in and near Park Plaza witnessed squirrels being run over.\nOne day Peters found a dead squirrel with a nut still in its mouth, and that day’s coffee break discussion turned into squirrel safety. The group of businessmen cooked up the squirrel bridge idea and formed a committee to ask the blessing of the City Council (市政会). The Council approved, and Councilwoman Bess LaRiviere jokingly named the bridge “Nutty Narrows”.\nAfter architects designed the bridge, Amos Peters and Bill Hutch started construction. They built the 60-foot bridge from aluminum and lengths of fire hose (消防水带). It cost $1,000.\nIt didn’t take long before reports of squirrels using the bridge started. Squirrels were even seen guiding their young and teaching them the ropes. The story was picked up by the media, and Nutty Narrows became known in newspapers all over the world.\nIn 1983, after 20 years of use, Peters took down the worn-out bridge. Repairs were made and crosspieces were replaced. The faded sign was repainted and in July 1983, hundreds of animal lovers attended the completion ceremony of the new bridge.\nPeters died in 1984, and a ten-foot wooden squirrel sculpture was placed near the bridge in memory of its builder and his devotion to the project.",
+      "parts": [
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "The Nutty Narrows Bridge was built in order to ________.",
+          "score": 2,
+          "choices": [
+            "offer squirrels a place to eat nuts",
+            "set up a local landmark",
+            "help improve traffic",
+            "protect squirrels"
+          ]
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "What happened over the coffee break discussion?",
+          "score": 2,
+          "choices": [
+            "The committee got the Council’s blessing.",
+            "The squirrel bridge idea was born.",
+            "A councilwoman named the bridge.",
+            "A squirrel was found dead."
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "What does the underlined phrase “teaching them the ropes” probably mean in the text?",
+          "score": 2,
+          "choices": [
+            "Passing them a rope.",
+            "Directing them to store food for winter.",
+            "Teaching them a lesson.",
+            "Showing them how to use the bridge."
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "Which of the following is true of the squirrel bridge?",
+          "score": 2,
+          "choices": [
+            "It was replaced by a longer one.",
+            "It was built from wood and metal.",
+            "It was rebuilt after years of use.",
+            "It was designed by Bill Hutch."
+          ]
+        },
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "What can we learn about Amos Peters?",
+          "score": 2,
+          "choices": [
+            "He is remembered for his love of animals.",
+            "He donated ＄1,000 to build the bridge.",
+            "He was a member of the City Council.",
+            "He was awarded a medal for building the bridge."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "72–75",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "For those who are tired of doing the laundry, Samsung has found an answer: a washing machine that can tell you when your laundry is done via a smartphone app (application).\nStrange though it may seem—“my wife already does that” was a common response among attendees viewing the device when it was introduced at the Consumer Electronics Show (CES) this week—Samsung is just one of many appliance makers racing to install (安装) a large number of Internet-connected features in machines in an effort to make them “smart”.\nLast year, it was a refrigerator that tweeted. This year, it’s Wi-Fi-enabled laundry machines and fridges that can tell you when your groceries are going bad.\nThe washers and dryers, available starting in the spring, connect to any smartphone through a downloadable application. The phone can then be used as a remote control, so the machines can be turned on and off while their owner is at work or on the bus.\nSamsung says it’s not just something new—the app connection actually has some practical uses.\n“If you started to dry clothes in the morning and forgot to take them out, you can go to your phone and restart your dryer for the time when you come home, so your clothes are refreshed and ready to go,” said spokesperson Amy Schmidt.\nThe company also says that with electricity rates (电价) varying depending on the time of day, more control over when the machines are used can help save money.\nPerhaps, but what they will probably really accomplish is what all good technologies do—enable laziness. Rather than getting up to check on whether the laundry is done, users will instead monitor it on their phones while watching TV.",
+      "parts": [
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "What can be inferred from the common response of the attendees at the CES?",
+          "score": 2,
+          "choices": [
+            "The machine will be a big success.",
+            "Their wives like doing the laundry.",
+            "The machine is unrelated to their life.",
+            "This kind of technology is familiar to them."
+          ]
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "What can we learn about the new laundry machines?",
+          "score": 2,
+          "choices": [
+            "They can tell you when your clothes need washing.",
+            "They can be controlled with a smartphone.",
+            "They are difficult to operate.",
+            "They are sold at a low price."
+          ]
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "We can conclude from Samsung’s statements that ________.",
+          "score": 2,
+          "choices": [
+            "the app connection makes life easier",
+            "it is better to dry clothes in the morning",
+            "smartphones can shorten the drying time",
+            "we should refresh clothes back at home"
+          ]
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "What is the main idea of the last paragraph?",
+          "score": 2,
+          "choices": [
+            "The laundry should be frequently checked.",
+            "Lazy people like using such machines.",
+            "Good technologies also cause problems.",
+            "Television may help do the laundry."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "76–80",
+      "section": "阅读表达",
+      "task": "阅读理解",
+      "stem": "阅读下面的短文并用英语回答问题。请注意问题后的词数要求。",
+      "score": 15,
+      "passage": "[1] Ashley Power’s mother bought a computer for her when she was eight. When she was thirteen, she was surfing the Internet regularly, but she couldn’t find anywhere for teenagers to meet and talk. And one day she thought, “If I had my own website, I’d make it a really interesting site for teenagers.”\n[2] So, when Ashley was sixteen, she launched her own website, called GooseHead. She had no idea how big a success it would be, but three years later, the site was the most successful teen site in the USA! It was getting 100,000 hits every day, and Ashley had about 30 employees.\n[3] After a few years, the website closed down. Then Ashley, who lives in Los Angeles, was asked to write a book called The GooseHead Guide to Life. The book is about how to design a website and start a business. It begins with a section called “All About Ashley”, where Ashley tells readers what it is like to be the boss of a company when you are only sixteen. “I was so happy. But it was crazy in a lot of ways. I got very stressed. I mean, I was only sixteen—I didn’t even have a car! If you were sixteen and you had your own company, you’d be stressed, too!”\n[4] In an interview Ashley gave advice to teenagers who wanted to start their own business, “Just be strong and have your dreams and work hard at them. And don’t listen when ________, because I heard ‘no’ a lot. Just keep going until you hear ‘yes’!”",
+      "parts": [
+        {
+          "key": "Q76",
+          "number": "76",
+          "stem": "For what purpose did Ashley create GooseHead?(no more than 10 words)",
+          "score": 3
+        },
+        {
+          "key": "Q77",
+          "number": "77",
+          "stem": "What is the main idea of Paragraph 2?(no more than 6 words)",
+          "score": 3
+        },
+        {
+          "key": "Q78",
+          "number": "78",
+          "stem": "According to Paragraph 3, what did Ashley do after GooseHead closed down?(no more than 10 words)",
+          "score": 3
+        },
+        {
+          "key": "Q79",
+          "number": "79",
+          "stem": "How did Ashley feel as a young boss of a company?(no more than 5 words)",
+          "score": 3
+        },
+        {
+          "key": "Q80",
+          "number": "80",
+          "stem": "Fill in the blank in Paragraph 4 with proper words.",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "第四部分第二节",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "假设你是新华中学的学生李华，不久前在学校举办的英语竞赛中获得一等奖。校报请你写一篇稿件刊登在英文版面上，介绍你课外学习英语的经验。请根据以下提示用英语写一篇短文：\n1. 参加英语角的益处；\n2. 坚持写英语日记的作用；\n3. 英文阅读网站（EnjoyReading）对你的帮助。\n注意：\n1. 词数 120-150；\n2. 可适当增加细节，以使行文连贯。",
+      "score": 30,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 30
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

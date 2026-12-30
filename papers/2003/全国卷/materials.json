@@ -1,0 +1,1523 @@
+{
+  "year": 2003,
+  "paper": "全国卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "沪江英语、夜雨聆风 307528",
+  "items": 86,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Excuse me, but it's a bit hot in here. Is it OK if I open the window?"
+        },
+        {
+          "speaker": "B",
+          "text": "Fine with me. I feel a little hot too."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What is the man going to do?",
+          "choices": [
+            "Open the window.",
+            "Find another room.",
+            "Go out with the woman."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can I speak to Peter Schmidt?"
+        },
+        {
+          "speaker": "B",
+          "text": "He went out about an hour ago. Can I take a message?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes. This is Global Travel. Could you tell him his ticket's ready?"
+        },
+        {
+          "speaker": "B",
+          "text": "OK. I'll do that."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What do we know about Peter Schmidt?",
+          "choices": [
+            "He has lost his ticket.",
+            "He is expecting a ticket.",
+            "He went out to buy a ticket."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Mom, I'm watching today's football game on tape. If you happen to know the score, please don't tell me."
+        },
+        {
+          "speaker": "B",
+          "text": "OK. But you are not going to like it."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What do we know about mother and son?",
+          "choices": [
+            "She wants to tell him the result of the game.",
+            "She doesn't like him to watch TV.",
+            "She knows which team he supports."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Right, class. There're some changes to your exam timetable. Your math exam will be changed to the next day."
+        },
+        {
+          "speaker": "B",
+          "text": "You mean the 18th?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, and the exam will start and end one hour earlier."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What are the speakers talking about?",
+          "choices": [
+            "Exam results.",
+            "Time for the exam.",
+            "Change of class hours."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Don't forget to write to me, Jason."
+        },
+        {
+          "speaker": "A",
+          "text": "I won't, but let me make sure I have the right address. Is it 42 East Drive, Birmingham?"
+        },
+        {
+          "speaker": "B",
+          "text": "That's right. By the way, my office number has changed since I began to work at Morrison."
+        },
+        {
+          "speaker": "A",
+          "text": "Has it? Tell me what it is then."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What will the woman tell the man?",
+          "choices": [
+            "Her company's name.",
+            "Her new address.",
+            "Her phone number."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Morning, Bob. Late again?"
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, I'm so sorry. I can't tell you how sorry I am."
+        },
+        {
+          "speaker": "B",
+          "text": "Um, what's the excuse this time?"
+        },
+        {
+          "speaker": "A",
+          "text": "Um, I must've turned the clock off and gone back to sleep again. I..."
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah. And last week one of the children wasn't well."
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, I know."
+        },
+        {
+          "speaker": "B",
+          "text": "Hmm..."
+        },
+        {
+          "speaker": "A",
+          "text": "I am really sorry. I promise it won't happen again."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "What is the possible relationship between the woman and the man?",
+          "choices": [
+            "Wife and husband.",
+            "Doctor and patient.",
+            "Boss and secretary."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What does the woman think about the man?",
+          "choices": [
+            "He is not good to the children.",
+            "He is not telling the truth.",
+            "He sleeps too much."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hello."
+        },
+        {
+          "speaker": "B",
+          "text": "Hello, Mark, it's Jane. I think I am close to your office."
+        },
+        {
+          "speaker": "A",
+          "text": "So where are you?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm not sure. I got off the bus at the police station, walked straight down the road, passed a fruit shop then I turned left, crossed the road and that's where I am."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, well. You made the wrong turn. Now get back to where you turned and make a right turn. Walk ahead for about 200 meters and our office building is right across the road."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "Where does the woman want to go?",
+          "choices": [
+            "An office.",
+            "A fruit shop.",
+            "A police station."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What does the woman have to do now?",
+          "choices": [
+            "Wait for Mark at the crossroads.",
+            "Walk ahead and turn right.",
+            "Walk a little way back."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–12",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hello, Mrs. Smith. I'm from the Daily Mirror. And I am doing a report on public opinion about the city bus service. So what do you think of the bus service?"
+        },
+        {
+          "speaker": "B",
+          "text": "The bus service? Actually, I don't use it that often unless I have to go shopping."
+        },
+        {
+          "speaker": "A",
+          "text": "What... um, how could the bus service be improved?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, they could turn up on time. I mean you look at the timetable and you think, oh well, 5 minutes to wait. And it turns out to be an hour."
+        },
+        {
+          "speaker": "A",
+          "text": "Do any other people in your family use the bus service?"
+        },
+        {
+          "speaker": "B",
+          "text": "My husband. He uses it more often. But fortunately, a girl who works in his office often gives him a lift into work. But when he does need to use it, he is often angry at it. Once he waited up to 50 minutes at the station for a bus. So I think there should be some way of warning people when a bus is not going to arrive and certainly much more frequent bus services."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What exactly does the man want to find out?",
+          "choices": [
+            "What people think of the bus service.",
+            "How many people are using the bus service.",
+            "Which group of people use the bus service most often."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What does the woman say about the bus service?",
+          "choices": [
+            "The distance between bus stops is too long.",
+            "The bus timetables are full of mistakes.",
+            "Buses are often not on time."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "Why does the woman say her husband is fortunate?",
+          "choices": [
+            "He often goes to work in a friend's car.",
+            "He doesn't need to go shopping by bus.",
+            "He lives close to the bus station."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13–16",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hello! It's... it is Carol, isn't it?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, Mike! Oh, my goodness! I haven't seen you for ages."
+        },
+        {
+          "speaker": "A",
+          "text": "Nice to see you again after all these years. What've you been doing?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I've tried many things after we left school. I'm now working for a large oil company, um... in charge of sales mainly. So I travel a lot."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, that's great! You must really enjoy that."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, I do. Yeah. Yeah, it's lovely! It's quite tiring though but um... what about you, Mike? What do you do?"
+        },
+        {
+          "speaker": "A",
+          "text": "I work in a law firm. I'm practicing business law, you know."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, that's interesting!"
+        },
+        {
+          "speaker": "A",
+          "text": "Yeah, I'm happy doing what I do."
+        },
+        {
+          "speaker": "B",
+          "text": "Good!"
+        },
+        {
+          "speaker": "A",
+          "text": "Anyway, it's great to see you. We must get together sometime."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, we should. Look, give me your address and phone number. Um, I've got my book here. OK, and then I will give you a ring and we can fix something up."
+        },
+        {
+          "speaker": "A",
+          "text": "Right, well... it's..."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What is the probable relationship between the two speakers?",
+          "choices": [
+            "Salesperson and customer.",
+            "Old school friends.",
+            "Fellow workers."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What do we know about the woman?",
+          "choices": [
+            "She is fond of her work.",
+            "She is tired of travelling.",
+            "She is interested in law."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What is the man?",
+          "choices": [
+            "A company manager.",
+            "A salesperson.",
+            "A lawyer."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "Why does the woman ask for the man's address?",
+          "choices": [
+            "To send him a book.",
+            "To get together with him.",
+            "To repair something at his home."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "17–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Good morning, Ladies and Gentlemen. I want to take a little of your time to let you know about a short training program the company is now planning. The program is called Learning from Adventure and it is designed to develop leadership skills. There will be lectures on public relations and management as well as outdoor activities such as climbing mountains, long distance running and camping. You don't need any past experience. There will be no end-of-program test. However, the company will receive a full report on your performance. You are sure to improve your ability to help others to realize their goals and to deal with difficult tasks under difficult conditions. The twelve-day program will be in July. If you like, you can use part of your twenty-day paid holidays. There's no charge for this program. If you are interested, please write your name on this piece of paper after the meeting. Thank you."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "What is the aim of the program?",
+          "choices": [
+            "To keep trainees in shape.",
+            "To improve public relations.",
+            "To develop leadership skills."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "Which of the following will the trainees be doing during the program?",
+          "choices": [
+            "Attending lectures on management.",
+            "Preparing reports for the company.",
+            "Making plans for a journey."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "How long will the program last?",
+          "choices": [
+            "8 days.",
+            "12 days.",
+            "20 days."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "If people want to join the program, what should they do after the meeting?",
+          "choices": [
+            "Take a pre-test.",
+            "Pay for the program.",
+            "Sign on a piece of paper."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。\n例：It is generally considered unwise to give a child ______ he or she wants.\nA. however　B. whatever　C. whichever　D. whenever\n答案是 B。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q21",
+          "number": "21",
+          "stem": "Don’t be afraid of asking for help ______ it is needed.",
+          "score": 1,
+          "choices": [
+            "unless",
+            "since",
+            "although",
+            "when"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q22",
+          "number": "22",
+          "stem": "A cook will be immediately fired if he is found ______ in the kitchen.",
+          "score": 1,
+          "choices": [
+            "smoke",
+            "smoking",
+            "to smoke",
+            "smoked"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q23",
+          "number": "23",
+          "stem": "Allen had to call a taxi because the box was ______ to carry all the way home.",
+          "score": 1,
+          "choices": [
+            "much too heavy",
+            "too much heavy",
+            "heavy too much",
+            "too heavy much"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q24",
+          "number": "24",
+          "stem": "—Sorry, Joe, I didn’t mean to …\n—Don’t call me “Joe”. I’m Mr Parker to you, and ______ you forget it!",
+          "score": 1,
+          "choices": [
+            "do",
+            "didn’t",
+            "did",
+            "don’t"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q25",
+          "number": "25",
+          "stem": "If anybody calls, tell them I’m out, and ask them to ______ their name and address.",
+          "score": 1,
+          "choices": [
+            "pass",
+            "write",
+            "take",
+            "leave"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q26",
+          "number": "26",
+          "stem": "The sign reads “In case of ______ fire, break the glass and push ______ red button.”",
+          "score": 1,
+          "choices": [
+            "不填; a",
+            "不填; the",
+            "the; the",
+            "a; a"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q27",
+          "number": "27",
+          "stem": "All morning as she waited for the medical report from the doctor, her nervousness ______.",
+          "score": 1,
+          "choices": [
+            "has grown",
+            "is growing",
+            "grew",
+            "had grown"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q28",
+          "number": "28",
+          "stem": "A left-luggage office is a place where bags ______ be left for a short time, especially at a railway station.",
+          "score": 1,
+          "choices": [
+            "should",
+            "can",
+            "must",
+            "will"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q29",
+          "number": "29",
+          "stem": "We’re going to the bookstore in John’s car. You can come with us ______ you can meet us there later.",
+          "score": 1,
+          "choices": [
+            "but",
+            "and",
+            "or",
+            "then"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q30",
+          "number": "30",
+          "stem": "Why don’t you put the meat in the fridge? It will ______ fresh for several days.",
+          "score": 1,
+          "choices": [
+            "be stayed",
+            "stay",
+            "be staying",
+            "have stayed"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q31",
+          "number": "31",
+          "stem": "News reports say peace talks between the two countries ______ with no agreement reached.",
+          "score": 1,
+          "choices": [
+            "have broken down",
+            "have broken out",
+            "have broken in",
+            "have broken up"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q32",
+          "number": "32",
+          "stem": "—There’s coffee and tea; you can have ______.\n—Thanks.",
+          "score": 1,
+          "choices": [
+            "either",
+            "each",
+            "one",
+            "it"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q33",
+          "number": "33",
+          "stem": "—Susan, go and join your sister cleaning the yard.\n—Why ______? John is sitting there doing nothing.",
+          "score": 1,
+          "choices": [
+            "him",
+            "he",
+            "I",
+            "me"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q34",
+          "number": "34",
+          "stem": "The old couple have been married for 40 years and never once ______ with each other.",
+          "score": 1,
+          "choices": [
+            "they had quarreled",
+            "they have quarreled",
+            "have they quarreled",
+            "had they quarreled"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q35",
+          "number": "35",
+          "stem": "—I think you should phone Jenny and say sorry to her.\n—______. It was her fault.",
+          "score": 1,
+          "choices": [
+            "No way",
+            "Not possible",
+            "No chance",
+            "Not at all"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36–55",
+      "section": "第二部分 英语知识运用 第二节 完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，掌握其大意，然后从各题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 30.0,
+      "passage": "I played a racquetball game against my cousin Ed last week. It was one of the most [[Q36]] and tiring games I’ve ever had. When Ed first phoned and [[Q37]] we play, I laughed quietly, figuring on an [[Q38]] victory. After all, Ed’s idea of [[Q39]] has always been nothing more [[Q40]] than lifting a fork to his mouth. [[Q41]] I can remember, Ed’s been the least physically fit member in the family, and [[Q42]] proud of himself. His big stomach has always ballooned out between his T-shirt and trousers. Although the family often [[Q43]] about that, Ed refused to buy a [[Q44]] T-shirt or to lose weight. So when Ed [[Q45]] for our game not only with the bottom of his shirt gathered inside his trousers but also with a stomach you could hardly [[Q46]], I was so surprised that I was [[Q47]]. My cousin must have made an effort to get himself into shape. [[Q48]], at the point in our game when I’d have predicted（预计） the score to be about 9 to 1 in my favor, it was [[Q49]] 7 to 9—and Ed was [[Q50]]. The sudden realization was painful. We [[Q51]] to play like two mad men. When the score was 16 up, I was having serious [[Q52]] about staying alive until 21 years old, let alone [[Q53]] that many points. When the game finally ended, both of us were lying flat on our backs, too tired to [[Q54]]. In a way, I think we both won: I the game, but cousin Ed my [[Q55]].",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "encouraging",
+            "hopeless",
+            "surprising",
+            "regular"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "declared",
+            "mentioned",
+            "persuaded",
+            "suggested"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "unforgettable",
+            "unexpected",
+            "easy",
+            "early"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "exercise",
+            "preparation",
+            "joy",
+            "fitness"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "time-saving",
+            "comfortable",
+            "suitable",
+            "effort-making"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "As soon as",
+            "As long as",
+            "When",
+            "Since"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "strangely",
+            "personally",
+            "reasonably",
+            "eagerly"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "cared",
+            "forgot",
+            "quarreled",
+            "joked"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "clean",
+            "larger",
+            "straight",
+            "darker"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "set out",
+            "got ready",
+            "arrived",
+            "returned"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "notice",
+            "admire",
+            "believe",
+            "measure"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "nervous",
+            "curious",
+            "careless",
+            "speechless"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "After all",
+            "As a result",
+            "Above all",
+            "At last"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "mistakenly",
+            "then",
+            "instead",
+            "naturally"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "leading",
+            "coming",
+            "waiting",
+            "counting"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "pretended",
+            "stopped",
+            "continued",
+            "decided"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "thoughts",
+            "doubts",
+            "situations",
+            "problems"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "scoring",
+            "completing",
+            "receiving",
+            "keeping"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "play",
+            "start",
+            "sleep",
+            "move"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "friendship",
+            "respect",
+            "support",
+            "favor"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "56–58",
+      "section": "第三部分 阅读理解 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 6,
+      "passage": "Tristan da Cunha, a 38-square-mile island, is the farthest inhabited island in the world, according to the Guinness Book of Records. It is 1,510 miles southwest of its nearest neighbor, St. Helena, and 1,950 miles west of Africa. Discovered by the Portuguese Admiral（葡萄牙海军上将） of the same name in 1506, and settled in 1810, the island belongs to Great Britain and has a population of a few hundred.\nComing in a close second—and often wrongly mentioned as the most distant land—is Easter Island, which lies 1,260 miles east of its nearest neighbor, Pitcairn Island, and 2,300 miles west of South America.\nThe mountainous 64-square-mile island was settled around the 5th century, supposedly by people who were lost at sea. They had no connection with the outside world for more than a thousand years, giving them plenty of time to build more than 1,000 huge stone figures, called moai, for which the island is most famous.\nOn Easter Sunday, 1722, however, settlers from Holland moved in and gave the island its name. Today, 2,000 people live on the Chilean territory（智利领土）. They share one street, a small airport, and a few hours of television per day.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "It can be learned from the text that the island of Tristan da Cunha ______.",
+          "score": 2,
+          "choices": [
+            "was named after its discoverer",
+            "got its name from Holland settlers",
+            "was named by the British government",
+            "got its name from the Guinness Book of Records"
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "Which of the following is most famous for moai?",
+          "score": 2,
+          "choices": [
+            "Tristan da Cunha.",
+            "Pitcairn Island.",
+            "Easter Island.",
+            "St. Helena."
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "Which country does Easter Island belong to?",
+          "score": 2,
+          "choices": [
+            "Britain.",
+            "Holland.",
+            "Portugal.",
+            "Chile."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "59–62",
+      "section": "第三部分 阅读理解 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 8,
+      "passage": "Reading to dogs is an unusual way to help children improve their literacy skills（读写能力）. With their shining brown eyes, wagging tails, and unconditional love, dogs can provide the nonjudgmental listeners needed for a beginning reader to gain confidence（自信心）, according to Intermountain Therapy Animals (ITA) in Salt Lake City. The group says it is the first program in the country to use dogs to help develop literacy in children, with the introduction of Reading Education Assistance Dogs (READ).\nThe Salt Lake City Public Library is sold on the idea. “Literacy specialists admit that children who read below the level of their fellow pupils are often afraid of reading aloud in a group, often have lower self-respect, and regard reading as a headache,” said Lisa Myron, manager of the children’s department.\nLast November the two groups started “Dog Day Afternoon” in the children’s department of the main library. About 25 children attended each of the four Saturday-afternoon classes, reading for half an hour. Those who attended three of the four classes received a “pawgraphed” book at the last class.\nThe program was so successful that the library plans to repeat it in April, according to Dana Thumpowsky, public relations manager.",
+      "parts": [
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "What is mainly discussed in the text?",
+          "score": 2,
+          "choices": [
+            "Children’s reading difficulties.",
+            "Advantages of raising dogs.",
+            "Service in a public library.",
+            "A special reading program."
+          ]
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "Specialists use dogs to listen to children reading because they think ______.",
+          "score": 2,
+          "choices": [
+            "dogs are young children’s best friends",
+            "children can play with dogs while reading",
+            "dogs can provide encouragement for shy children",
+            "children and dogs understand each other"
+          ]
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "By saying “The Salt Lake City Public Library is sold on the idea”, the writer means the library ______.",
+          "score": 2,
+          "choices": [
+            "uses dogs to attract children",
+            "accepts the idea put forward by ITA",
+            "has opened a children’s department",
+            "has decided to train some dogs"
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "A “pawgraphed” book is most probably ______.",
+          "score": 2,
+          "choices": [
+            "a book used in Saturday classes",
+            "a book written by the children",
+            "a prize for the children",
+            "a gift from parents"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "63–67",
+      "section": "第三部分 阅读理解 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。〔〕表示划线范围。",
+      "score": 10,
+      "passage": "Tales From Animal Hospital\nDavid Grant\nDavid Grant has become a familiar face to millions of fans of Animal Hospital. Here Dr Grant tells us the very best of his personal stories about the animals he has treated, including familiar patients such as the dogs Snowy and Duchess, the delightful cat Marigold Serendipity Diamond. He also takes the reader behind the scenes at Harmsworth Memorial Animal Hospital as he describes his day, from ordinary medical check-ups to surgery（外科手术）. Tales From Animal Hospital will delight all fans of the programme and anyone who has a lively interest in their pet, whether it be cat, dog or snake!\n£14.99 Hardback 272pp Simon Schuster\nISBN 0751304417\n\nIsaac Newton: The Last Sorcerer\nMichael White\nFrom the author of Stephen Hawking: A Life in Science, comes this colourful description of the life of the world’s first modern scientist. Interesting yet based on fact, Michael White’s learned yet readable new book offers a true picture of Newton completely different from what people commonly know about him. Newton is shown as a gifted scientist with very human weaknesses who stood at the point in history where magic（魔术） ended and science began.\n£18.99 Hardback 320pp Fourth Estate\nISBN 1857024168\n\nFermat’s Last Theorem\nSimon Singh\nIn 1963 a schoolboy called Andrew Wiles reading in his school library came across the world’s greatest mathematical problem: Fermat’s Last Theorem（定理）. First put forward by the French mathematician Pierre de Fermat in the seventeenth century, the theorem had 〔baffled〕 and beaten the finest mathematical minds, including a French woman scientist who made a major advance in working out the problem, and who had to dress like a man in order to be able to study at the Ecole Polytechnique. Through unbelievable determination Andrew Wiles finally worked out the problem in 1995. An unusual story of human effort over three centuries, Fermat’s Last Theorem will delight specialists and general readers alike.\n£12.99 Hardback 384pp Fourth Estate\nISBN 1857025210",
+      "parts": [
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "What is Animal Hospital?",
+          "score": 2,
+          "choices": [
+            "A news story.",
+            "A popular book.",
+            "A research report.",
+            "A TV programme."
+          ]
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "In Michael White’s book, Newton is described as ______.",
+          "score": 2,
+          "choices": [
+            "a person who did not look the same as in many pictures",
+            "a person who lived a colourful and meaningful life",
+            "a great but not perfect man",
+            "an old-time magician"
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "Which of the following best explains the meaning of the word “baffle” as it is used in the text?",
+          "score": 2,
+          "choices": [
+            "To encourage people to raise questions.",
+            "To cause difficulty in understanding.",
+            "To provide a person with an explanation.",
+            "To limit people’s imagination."
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "The person who finally proved Fermat’s Last Theorem is ______.",
+          "score": 2,
+          "choices": [
+            "Simon Singh",
+            "Andrew Wiles",
+            "Pierre de Fermat",
+            "a French woman scientist"
+          ]
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "What is the purpose of writing these three texts?",
+          "score": 2,
+          "choices": [
+            "To make the books easier to read.",
+            "To show the importance of science.",
+            "To introduce new authors.",
+            "To sell the books."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "68–71",
+      "section": "第三部分 阅读理解 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 8,
+      "passage": "There is one foreign product the Japanese are buying faster than others, and its popularity has caused an uneasy feeling among many Japanese.\nThat product is foreign words.\nGairaigo—words that come from outside—have been part of the Japanese language for centuries. Mostly borrowed from English and Chinese, these terms are often changed into forms no longer understood by native speakers.\nBut in the last few years the trickle（涓涓细流） of foreign words has become a flood, and people fear the increasing use of foreign words is making it hard for the Japanese to understand each other and could lead to many people forgetting the good qualities of traditional（传统的） Japanese.\n“The popularity of foreign words is part of the Japanese interest in anything new,” says university lecturer and writer Takashi Saito. “By using a foreign word you can make a subject seem new, which makes it easier for the media（媒体） to pick up.”\n“Experts（专家） often study abroad and use English terms when they speak with people in their own fields. Those terms are then included in government white papers,” said Muturo Kai, president of the National Language Research Institute. “Foreign words find their way easily into announcements made to the general public, when they should really be explained in Japanese.”\nAgainst the flow of new words, many Japanese are turning back to the study of their own language. Saito’s Japanese to Be Read Aloud is one of many language books that are now flying off booksellers’ shelves.\n“We were expecting to sell the books to young people,” said the writer, “but it turns out they are more popular with the older generation, who seem uneasy about the future of Japanese.”",
+      "parts": [
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "What advantages do foreign words have over traditional Japanese terms?",
+          "score": 2,
+          "choices": [
+            "The ideas expressed in foreign words sound new.",
+            "Foreign words are best suited for announcements.",
+            "Foreign words make new subjects easier to understand.",
+            "The use of foreign words makes the media more popular."
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "In the opinion of Takashi Saito, Japanese people ______.",
+          "score": 2,
+          "choices": [
+            "are good at learning foreign languages",
+            "are willing to learn about new things",
+            "trust the media",
+            "respect experts"
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "Which of the following plays an important part in the spread of foreign words?",
+          "score": 2,
+          "choices": [
+            "The media and government papers.",
+            "Best-selling Japanese textbooks.",
+            "The interest of young Japanese.",
+            "Foreign products and experts."
+          ]
+        },
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "The book Japanese to Be Read Aloud ______.",
+          "score": 2,
+          "choices": [
+            "sells very well in Japan",
+            "is supported by the government",
+            "is questioned by the old generation",
+            "causes misunderstanding among the readers"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "72–75",
+      "section": "第三部分 阅读理解 E",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 8,
+      "passage": "At one time, computers were expected largely to remove the need for paper copies of documents（文件） because they could be stored electronically. But for all the texts that are written, stored and sent electronically, a lot of them are still ending up on paper.\nIt is difficult to measure the quantity of paper used as a result of use of Internet-connected computers, although just about anyone who works in an office can tell you that when e-mail is introduced, the printers start working overtime. “I feel in my bones this revolution is causing more trees to be cut down,” says Ted Smith of the Earth Village Organisation.\nPerhaps the best sign of how computer and Internet use pushes up demand for paper comes from the high-tech industry itself, which sees printing as one of its most promising new markets. Several Internet companies have been set up to help small businesses print quality documents from a computer. Earlier this week Hewlett-Packard Co. announced a plan to develop new technologies that will enable people to print even more so they can get a hard copy of a business document, a medical record or just a one-line e-mail, even if they are nowhere near a computer. As the company sees it, the more use of the Internet the greater demand for printers.\nDoes all this mean environmental concerns（环境问题） have been forgotten? Some activists suggest people have been led to believe that a lot of dangers to the environment have gone away. “I guess people believe that the problem is taken care of, because of recycling（回收利用）,” said Kelly Quirke, director of the Rainforest Action Network in San Francisco. Yet Quirke is hopeful that high-tech may also prove helpful. He says printers that print on both sides are growing in popularity. The action group has also found acceptable paper made from materials other than wood, such as agricultural waste.",
+      "parts": [
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "The growing demand for paper in recent years is largely due to ______.",
+          "score": 2,
+          "choices": [
+            "the rapid development of small businesses",
+            "the opening up of new markets",
+            "the printing of high quality copies",
+            "the increased use of the Internet"
+          ]
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "Environmentalists believe one possible way of dealing with the paper situation is ______.",
+          "score": 2,
+          "choices": [
+            "to encourage printing more quality documents",
+            "to develop new printers using recycled paper",
+            "to find new materials for making paper",
+            "to plant more fast-growing trees"
+          ]
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "Hewlett-Packard Co. has decided to develop new technologies because ______.",
+          "score": 2,
+          "choices": [
+            "people are concerned about the environment",
+            "printers in many offices are working overtime",
+            "small companies need more hard copies",
+            "they see a growing market for printers"
+          ]
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "What would be the best title for the text?",
+          "score": 2,
+          "choices": [
+            "Computers and Printers",
+            "E-mail and the Business World",
+            "Internet Revolution and Environment",
+            "Modern Technology and New Markets"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "76–85",
+      "section": "第四部分 写作 第一节 短文改错",
+      "task": "综合运用",
+      "stem": "此题要求改正所给短文中的错误。对标有题号的每一行作出判断：如无错误，在该行右边横线上画一个勾（√）。如有错误（每行只有一个错误），则按下列情况改正：\n此行多一个词：把多余的词用斜线（＼）划掉，在该行右边横线上写出该词，并也用斜线划掉。\n此行缺一个词：在缺词处加一个漏字符号（^），在该行右边横线上写出该加的词。\n此行错一个词：在错的词下划一横线，在该行右边横线上写出改正后的词。\n注意：原行没有错的不要改。",
+      "score": 10,
+      "passage": "L1  When I first learned to write in English, I ran into many\nL2  difficulties. The main problem was in that I always thought\nL3  in Chinese and tried to translate anything into English.\nL4  My teacher advised me to keep my diary. I followed her\nL5  advice and should put down 100 words or so each day.\nL6  Soon I began to enjoy talk to myself on paper as I was\nL7  learning to express me in simple English. One day I wrote\nL8  a little story and showed to my teacher. She liked it\nL9  very much and reads it to the class. All said the story was\nL10  a good one. Their word were a great encouragement to me.",
+      "parts": [
+        {
+          "key": "Q76",
+          "number": "76",
+          "stem": "第 1 行",
+          "score": 1
+        },
+        {
+          "key": "Q77",
+          "number": "77",
+          "stem": "第 2 行",
+          "score": 1
+        },
+        {
+          "key": "Q78",
+          "number": "78",
+          "stem": "第 3 行",
+          "score": 1
+        },
+        {
+          "key": "Q79",
+          "number": "79",
+          "stem": "第 4 行",
+          "score": 1
+        },
+        {
+          "key": "Q80",
+          "number": "80",
+          "stem": "第 5 行",
+          "score": 1
+        },
+        {
+          "key": "Q81",
+          "number": "81",
+          "stem": "第 6 行",
+          "score": 1
+        },
+        {
+          "key": "Q82",
+          "number": "82",
+          "stem": "第 7 行",
+          "score": 1
+        },
+        {
+          "key": "Q83",
+          "number": "83",
+          "stem": "第 8 行",
+          "score": 1
+        },
+        {
+          "key": "Q84",
+          "number": "84",
+          "stem": "第 9 行",
+          "score": 1
+        },
+        {
+          "key": "Q85",
+          "number": "85",
+          "stem": "第 10 行",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "第四部分 第二节",
+      "section": "第四部分 写作 第二节 书面表达",
+      "task": "书面表达",
+      "stem": "假设你是李华，你的英国笔友 Bob 将于九月到你所在城市的建新华文学校学中文，来信请你在学校附近为他找一套住房。请根据图画提供的信息，写信介绍住房的情况，并告知住房面积为 25 平方米，月租 500 元。\n{{table}}\n注意：\n1．词数：100 左右。\n2．参考词汇：房租 rent（n.）。\nDear Bob,\n\nYours,\nLi Hua",
+      "table": [
+        [
+          "{{media:001}}"
+        ]
+      ],
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "请按要求写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "001": {
+      "web": "figures/001.svg",
+      "print": "figures/001.pdf"
+    }
+  },
+  "figureHashes": {
+    "figures/001.svg": "ddac29c31a4c8783e512ac8392850ff90546142ad2da3231fdffa8b4c44e0314",
+    "figures/001.pdf": "281d76aa41e14eec9af95229d33d1abaa2b40bf3d6b8ddd83af6af4617e75cf9"
+  }
+}

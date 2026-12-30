@@ -1,0 +1,1462 @@
+{
+  "year": 2013,
+  "paper": "北京卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "人民网 2013 年 6 月 10 日公布的北京卷 16 页题面及 2 页参考答案",
+  "items": 77,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Good evening, how can I help you?"
+        },
+        {
+          "speaker": "A",
+          "text": "Do you have any rooms?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Would you like a single room, a double room or a twin room?"
+        },
+        {
+          "speaker": "A",
+          "text": "Single please."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What room does the man want?",
+          "choices": [
+            "Single.",
+            "Double.",
+            "Twin."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I'm going to the shops in a minute. What do we need?"
+        },
+        {
+          "speaker": "B",
+          "text": "We are OK for vegetables and meat, but we need some bread, can you go and get some?"
+        },
+        {
+          "speaker": "A",
+          "text": "No problem, I'll go and get it."
+        },
+        {
+          "speaker": "B",
+          "text": "OK, see you later then."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What will the man buy?",
+          "choices": [
+            "Vegetables.",
+            "Meat.",
+            "Bread."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I'm so glad the weekend is finally here. So, where are you going?"
+        },
+        {
+          "speaker": "A",
+          "text": "Me? I'm thinking of going fishing in the river nearby. How about you?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm going to go camping in the mountains. I want to go jogging while I'm there."
+        },
+        {
+          "speaker": "A",
+          "text": "That sounds exciting."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What does the man plan to do?",
+          "choices": [
+            "Go fishing.",
+            "Go jogging.",
+            "Go camping."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hello, is this everything for you today?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes."
+        },
+        {
+          "speaker": "B",
+          "text": "OK, the total is 8 dollars."
+        },
+        {
+          "speaker": "A",
+          "text": "Can you break a fifty?"
+        },
+        {
+          "speaker": "B",
+          "text": "No problem. Here is your change, 42 dollars."
+        },
+        {
+          "speaker": "A",
+          "text": "Thank you."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "How much is the change?",
+          "choices": [
+            "＄8.",
+            "＄42.",
+            "＄50."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "It's so good to see the sun again."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, much better than the rain we've been having."
+        },
+        {
+          "speaker": "A",
+          "text": "But it's supposed to be cloudy this afternoon."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, what a pity!"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What's the weather like this afternoon?",
+          "choices": [
+            "{{media:001}}",
+            "{{media:002}}",
+            "{{media:003}}"
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I'd like two tickets for the movie on Friday please."
+        },
+        {
+          "speaker": "A",
+          "text": "For which movie, Madam?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, that's right. Dark and Stormy Night."
+        },
+        {
+          "speaker": "A",
+          "text": "I'm sorry, that show is sold out."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, how about Saturday or Sunday?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, Madam, we do have tickets available for that movie on those days."
+        },
+        {
+          "speaker": "B",
+          "text": "Are there any seats left in the middle row for Saturday?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, but they are not next to each other."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, that's a pity. We prefer to sit together."
+        },
+        {
+          "speaker": "A",
+          "text": "In that case, we still have some seats together in the front or at the back."
+        },
+        {
+          "speaker": "B",
+          "text": "The front row sounds good. How much are the tickets?"
+        },
+        {
+          "speaker": "A",
+          "text": "25 dollars in total."
+        },
+        {
+          "speaker": "B",
+          "text": "OK, I'll take them."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "When will the woman go to see the movie?",
+          "choices": [
+            "Friday.",
+            "Saturday.",
+            "Sunday."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "Where will the woman sit for the movie?",
+          "choices": [
+            "In the front.",
+            "In the middle.",
+            "At the back."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you free on the 13th? I was wondering if we could have lunch together."
+        },
+        {
+          "speaker": "B",
+          "text": "No, I'm afraid not. I'm meeting John then. How about the 14th?"
+        },
+        {
+          "speaker": "A",
+          "text": "The 14th? Let me check my schedule. Oh, I'm sorry; I'm in a meeting the whole day."
+        },
+        {
+          "speaker": "B",
+          "text": "I can also manage the day after. Are you free then?"
+        },
+        {
+          "speaker": "A",
+          "text": "You mean the 15th? Let me see. Yes, I think I am. Shall we meet for lunch at the Mash Restaurant?"
+        },
+        {
+          "speaker": "B",
+          "text": "Good idea. What time should we meet?"
+        },
+        {
+          "speaker": "A",
+          "text": "Is 1 o'clock OK with you?"
+        },
+        {
+          "speaker": "B",
+          "text": "Great, see you then."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "When will the two speakers meet?",
+          "choices": [
+            "On the 13th.",
+            "On the 14th.",
+            "On the 15th."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What is the man doing?",
+          "choices": [
+            "Persuading the woman to accept his suggestion.",
+            "Making an apology to the woman.",
+            "Inviting the woman to lunch."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–12",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "The service is really slow here. I've been trying to get the waiter's attention for the last 10 minutes."
+        },
+        {
+          "speaker": "A",
+          "text": "I hope he takes our order soon. Otherwise, I'll be late for my class at 2 o'clock."
+        },
+        {
+          "speaker": "B",
+          "text": "Me too, I have class at 2 as well. I notice you have a math book. Do you like the summer school here?"
+        },
+        {
+          "speaker": "A",
+          "text": "It's pretty good. I think I've learned a lot."
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, I only wish the classes were a little smaller. But I like my teachers a lot. They are very kind and patient."
+        },
+        {
+          "speaker": "A",
+          "text": "I see. By the way, where are you from?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm from Boston. How about you?"
+        },
+        {
+          "speaker": "A",
+          "text": "I'm from Washington D.C. I'm only staying here for 3 more weeks. Then, I'll go to Columbia University in New York."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, here comes the waiter. It seems we are going to get served after all."
+        },
+        {
+          "speaker": "A",
+          "text": "Good, I'm starving."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "Where are the two speakers?",
+          "choices": [
+            "In the library.",
+            "In the café.",
+            "In the classroom."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What does the woman like about the summer school?",
+          "choices": [
+            "The size of the class.",
+            "The math book.",
+            "The teachers."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "Where is the man planning to go?",
+          "choices": [
+            "Boston.",
+            "Washington D.C.",
+            "New York."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13–15",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Before I go on vacation, I always plan my trip very carefully. I usually go online to look up all the necessary information, because I don't trust the descriptions in the guide books or what the travel agents tell me. To begin with, I look up possible destinations and compare them carefully to see which one best suits my needs. Then I check the cost of traveling to that particular place. If I'm going by plane, then I have to compare prices for different airlines in order to get the cheapest tickets. If I'm traveling by train, then I have to look into train passes or special ticket offers. I seldom travel by bus, because of the high rate of traffic accidents on the highway. I also need to check hotels. Usually, I choose to stay at cheap hotels. Finally, I try to plan how much I need to spend on meals and sightseeing. If I plan carefully, I can usually have a good time for the lowest cost."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "Where does the speaker get information for the trip?",
+          "choices": [
+            "The Internet.",
+            "Travel agents.",
+            "Guidebooks."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What public transportation does the speaker seldom take?",
+          "choices": [
+            "Planes.",
+            "Buses.",
+            "Trains."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What kind of hotels does the speaker usually stay in?",
+          "choices": [
+            "Hotels with low prices.",
+            "Hotels providing meals.",
+            "Hotels near sightseeing places."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "16–20",
+      "section": "听力 · 第三节",
+      "task": "听力",
+      "stem": "请听下面一段对话，补全表格，每空只填写一个词。\n{{table}}",
+      "table": [
+        [
+          {
+            "text": "Customer Pick-up / Delivery Form",
+            "colspan": 2
+          }
+        ],
+        [
+          {
+            "colspan": 2,
+            "text": "Pick-up [　]　　 Delivery [√]"
+          }
+        ],
+        [
+          "Name",
+          "(a) ______ Smith"
+        ],
+        [
+          "Address",
+          "Apartment No. 23, No. 2 Front (b) ______"
+        ],
+        [
+          "Telephone No.",
+          "(c) ______"
+        ],
+        [
+          "Type & Amount",
+          "One (d) ______ pizza with mushrooms and extra cheese"
+        ],
+        [
+          "Price & Payment",
+          "£12.50, paid in (e) ______"
+        ]
+      ],
+      "score": 7.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Peppy's Pizza. How can I help you?"
+        },
+        {
+          "speaker": "A",
+          "text": "I'd like to order a pizza please."
+        },
+        {
+          "speaker": "B",
+          "text": "Is this for pick-up or delivery?"
+        },
+        {
+          "speaker": "A",
+          "text": "Delivery, please."
+        },
+        {
+          "speaker": "B",
+          "text": "Can I have your name and address please?"
+        },
+        {
+          "speaker": "A",
+          "text": "This is Cyril Smith C-Y-R-I-L. My address is No. 2, Front Street."
+        },
+        {
+          "speaker": "B",
+          "text": "Is that an apartment or a house?"
+        },
+        {
+          "speaker": "A",
+          "text": "It's an apartment. No. 23."
+        },
+        {
+          "speaker": "B",
+          "text": "Your phone number please?"
+        },
+        {
+          "speaker": "A",
+          "text": "74829356."
+        },
+        {
+          "speaker": "B",
+          "text": "OK, and what would you like to order today?"
+        },
+        {
+          "speaker": "A",
+          "text": "A large pizza with mushrooms and extra cheese."
+        },
+        {
+          "speaker": "B",
+          "text": "One large pizza with mushrooms and extra cheese. OK, I've got that all down. Is there anything else?"
+        },
+        {
+          "speaker": "A",
+          "text": "No, thank you. And how much will it be?"
+        },
+        {
+          "speaker": "B",
+          "text": "That'll be 12.50 pounds. How would you like to pay? Cash, check or credit card?"
+        },
+        {
+          "speaker": "A",
+          "text": "Cash, and how long will it take?"
+        },
+        {
+          "speaker": "B",
+          "text": "About 30 minutes Mr. Smith."
+        },
+        {
+          "speaker": "A",
+          "text": "Great, thank you, bye for now."
+        },
+        {
+          "speaker": "B",
+          "text": "Bye. Thanks for calling."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "(a) Name",
+          "score": 1.5
+        },
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "(b) Address",
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "(c) Telephone No.",
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "(d) Type & Amount",
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "(e) Payment",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Volunteering gives you a chance ________ lives, including your own.",
+      "score": 1,
+      "choices": [
+        "change",
+        "changing",
+        "changed",
+        "to change"
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Don’t turn off the computer before closing all programs, ________ you could have problems.",
+      "score": 1,
+      "choices": [
+        "or",
+        "and",
+        "but",
+        "so"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Shakespeare’s play Hamlet ________ into at least ten different films over the past years.",
+      "score": 1,
+      "choices": [
+        "had been made",
+        "was made",
+        "has been made",
+        "would be made"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "________ the course very difficult, she decided to move to a lower level.",
+      "score": 1,
+      "choices": [
+        "Find",
+        "Finding",
+        "To find",
+        "Found"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Do you think Mom and Dad ________ late?\n— No, Swiss Air is usually on time.",
+      "score": 1,
+      "choices": [
+        "were",
+        "will be",
+        "would be",
+        "have been"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "I have an appointment ________ Dr. Smith, but I need to change it.",
+      "score": 1,
+      "choices": [
+        "to",
+        "off",
+        "with",
+        "from"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Many countries are now setting up national parks ________ animals and plants can be protected.",
+      "score": 1,
+      "choices": [
+        "when",
+        "which",
+        "whose",
+        "where"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Hurry up! Mark and Carl ________ us.",
+      "score": 1,
+      "choices": [
+        "expect",
+        "are expecting",
+        "have expected",
+        "will expect"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "When we saw the road ________ with snow, we decided to spend the holiday at home.",
+      "score": 1,
+      "choices": [
+        "block",
+        "to block",
+        "blocking",
+        "blocked"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "I took my driving license with me on holiday, ________ I wanted to hire a car.",
+      "score": 1,
+      "choices": [
+        "in case",
+        "even if",
+        "ever since",
+        "if only"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "________ makes the book so extraordinary is the creative imagination of the writer.",
+      "score": 1,
+      "choices": [
+        "That",
+        "What",
+        "Who",
+        "Which"
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— So what is the procedure?\n— All the applicants ________ before a final decision is made by the authority.",
+      "score": 1,
+      "choices": [
+        "interview",
+        "are interviewing",
+        "are interviewed",
+        "are being interviewed"
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Experts believe ________ people can waste less food by shopping only when it is necessary.",
+      "score": 1,
+      "choices": [
+        "why",
+        "where",
+        "that",
+        "what"
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "If we ________ a table earlier, we wouldn’t be standing here in a queue.",
+      "score": 1,
+      "choices": [
+        "have booked",
+        "booked",
+        "book",
+        "had booked"
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— You needn’t take an umbrella. It isn’t going to rain.\n— Well, I don’t know. It ________ do.",
+      "score": 1,
+      "choices": [
+        "might",
+        "need",
+        "would",
+        "should"
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 30.0,
+      "passage": "A Leap（跳跃）to Honor\nLeaping on a narrow balance beam（平衡木）is not easy. But Lola Walter, a 13-year-old gymnast, is an expert at it.\nTo perfect her skills, Lola [[Q36]] for four hours a day, five days a week. At the state championships in March, she finished seventh out of 16 girls.\nThat’s especially impressive, [[Q37]] she is legally blind, born with a rare condition that causes her eyes to shift (移动) constantly. She often sees double and can’t [[Q38]] how far away things are.\nWhen she was little, her mom [[Q39]] that even though she couldn’t see [[Q40]], she was fearless. So her mom signed her up for gymnastics when she was three. She loved the [[Q41]] right away and gymnastics became her favorite.\nThough learning gymnastics has been more [[Q42]] for her than for some of her teammates, she has never quit. She doesn’t let her [[Q43]] stop her from doing anything that she wants to.\nShe likes the determination it takes to do the sport. Her biggest [[Q44]] is the balance beam. Because she has double vision, she often sees two beams. She must use her sense of touch to help her during her routine. Sometimes she even closes her eyes. “You have to [[Q45]] your mind that it’ll take you where you want to go,” says Lola.\nTo be a top-level gymnast, one must be brave. The beam is probably the most [[Q46]] for anyone because it’s four inches wide. At the state competition, Lola didn’t fall [[Q47]] the beam. In fact, she got an 8.1 out of 10— her highest score yet.\nLola doesn’t want to be [[Q48]] differently from the other girls on her team. At the competitions, the judges don’t know about her vision [[Q49]]. She doesn’t tell them, because she doesn’t think they need to know. Her mom is amazed by her [[Q50]] attitude.\nLola never thinks about [[Q51]]. She is presently at level 7 while the highest is level 10 in gymnastics. Her [[Q52]] is to reach level 9. She says she wants to be a gymnastics coach to pass down what she’s learned to other kids [[Q53]] she grows up.\nLola is [[Q54]] of all her hard work and success. She says it’s helped her overcome problems in her life outside gymnastics too. Her [[Q55]] for others is “just believe in yourself.”",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "runs",
+            "teaches",
+            "trains",
+            "dances"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "since",
+            "unless",
+            "after",
+            "though"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "tell",
+            "guess",
+            "assume",
+            "predict"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "suspected",
+            "remembered",
+            "imagined",
+            "noticed"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "deeply",
+            "well",
+            "ahead",
+            "closely"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "task",
+            "sport",
+            "event",
+            "show"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "boring",
+            "enjoyable",
+            "difficult",
+            "satisfactory"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "talent",
+            "quality",
+            "nature",
+            "condition"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "doubt",
+            "advantage",
+            "challenge",
+            "progress"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "examine",
+            "express",
+            "open",
+            "trust"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "fearful",
+            "harmful",
+            "unfair",
+            "inconvenient"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "to",
+            "on",
+            "off",
+            "against"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "greeted",
+            "treated",
+            "served",
+            "paid"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "pains",
+            "stresses",
+            "injuries",
+            "problems"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "positive",
+            "friendly",
+            "flexible",
+            "cautious"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "defending",
+            "quitting",
+            "winning",
+            "bargaining"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "standard",
+            "range",
+            "view",
+            "goal"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "until",
+            "as",
+            "when",
+            "before"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "proud",
+            "tired",
+            "ashamed",
+            "confident"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "plan",
+            "advice",
+            "reward",
+            "responsibility"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "56–59",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。\n{{media:004}}",
+      "score": 8,
+      "passage": "EP Portable Heater\nWe all know that the cost of heating our homes will continue to be a significant burden on the family budget. Now millions of people are saving on their heating bills with the EP portable heater. With over one million satisfied customers around the world, the new EP heats better and faster, saves more on heating bills, and runs almost silent.\nThe EP has no exposed heating parts that can cause a fire. The outside of the EP only gets warm to the touch so that it will not burn children or pets.\nThe EP will not reduce oxygen in the room. With other heaters, you’ll notice that you get sleepy when the heat comes on because they are burning up oxygen.\nThe advanced EP also heats the room evenly, wall to wall and floor to ceiling. It comfortably covers an area up to 350 square feet. Other heaters heat rooms unevenly with most of the heat concentrated to the center of the room. And they only heat an area a few feet around the heater. With the EP, the temperature will not vary in any part of the room.\nThe EP comes with a 3-year warranty(保修) and a 60-day, no questions asked, satisfaction guarantee. If you are not totally satisfied, return it at our expense and your money will be given back to you.\nNow we have a special offer for 10 days, during which you can enjoy a half price discount and a free delivery. If you order after that, we reserve the right to either accept or reject order requests at the discounted price.\nTake action right now!",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "What is mainly discussed in Paragraph 2?",
+          "score": 2,
+          "choices": [
+            "The heat of the EP.",
+            "The safety of the EP.",
+            "The appearance of the EP.",
+            "The material of the EP."
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "From the passage, we can learn that the EP ________.",
+          "score": 2,
+          "choices": [
+            "doesn’t burn up oxygen",
+            "runs without any noise",
+            "makes people get sleepy",
+            "is unsuitable for children and pets"
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "The underlined word “evenly” in Paragraph 4 probably means ________.",
+          "score": 2,
+          "choices": [
+            "continuously",
+            "separately",
+            "quickly",
+            "equally"
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "The main purpose of the passage is to ________.",
+          "score": 2,
+          "choices": [
+            "persuade people to buy the product",
+            "advise people to save on heating bills",
+            "report the new development of portable heaters",
+            "compare the functions of different heater brands"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "60–62",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。\n{{media:005}}",
+      "score": 6,
+      "passage": "Tail Spin\nTwo dolphins race around in a big pool in the Ocean Park. The smaller dolphin, Grace, shows off a few of her tricks, turning around and waving hello to the crowd. The most amazing thing about her, however, is that she’s even swimming at all. She doesn’t have a tail.\nGrace lost her tail as a baby when she got caught up in a fish trap. When the dolphin arrived at the Ocean Park in December 2005, she was fighting for her life. “Is she going to make it?” Her trainer, Abbey Stone, feared the worst. Grace did make it — but her tail didn’t. She ended up losing her flukes and the lower part of her peduncle.\nOver the past six years, she has learned to swim without her tail. Dolphins swim by moving their flukes and peduncle up and down. Grace taught herself to move another way—like a fish! She pushes herself forward through the water by moving her peduncle from side to side.\nThe movements put harmful pressure on Grace’s backbone. So a company offered to create a man-made tail for her. The tail had to be strong enough to stay on Grace as she swam but soft enough that it wouldn’t hurt her.\nThe first time Grace wore the artificial tail, she soon shook it off and let it sink to the bottom of the pool. Now, she is still learning to use the tail. Some days she wears it for an hour at a time, others not at all. “The new tail isn’t necessary for her to feel comfortable,” says Stone, “but it helps to keep that range of motion(动作) and build muscles(肌肉).”\nNow, the dolphin is about to get an even happier ending. This month, Grace will star in Dolphin Tale, a film that focuses on her rescue and recovery. Her progress has inspired more than just a new movie. Many people travel from near and far to meet her. Seeing Grace swim with her man-made tail gives people so much courage.",
+      "parts": [
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "When Grace first arrived at the Ocean Park, her trainer worried about her ________.",
+          "score": 2,
+          "choices": [
+            "physical build",
+            "potential ability",
+            "chance of survival",
+            "adaptation to the surroundings"
+          ]
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "A man-made tail is created for Grace to ________.",
+          "score": 2,
+          "choices": [
+            "let her recover faster",
+            "make her comfortable",
+            "adjust her way of swimming",
+            "help her perform better tricks"
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "The story of Grace inspires people to ________.",
+          "score": 2,
+          "choices": [
+            "stick to their dreams",
+            "treat animals friendly",
+            "treasure what they have",
+            "face difficulties bravely"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "63–66",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Does Fame Drive You Crazy?\nAlthough being famous might sound like a dream come true, today’s stars, feeling like zoo animals, face pressures that few of us can imagine. They are at the center of much of the world’s attention. Paparazzi (狗仔队) camp outside their homes, cameras ready. Tabloids (小报) publish thrilling stories about their personal lives. Just imagine not being able to do anything without being photographed or interrupted for a signature.\nAccording to psychologist Christina Villarreal, celebrities — famous people — worry constantly about their public appearance. Eventually, they start to lose track of who they really are, seeing themselves the way their fans imagine them, not as the people they were before everyone knew their names. “Over time,” Villarreal says, “they feel separated and alone.”\nThe phenomenon of tracking celebrities has been around for ages. In the 4th century B.C., painters followed Alexander the Great into battle, hoping to picture his victories for his admirers. When Charles Dickens visited America in the 19th century, his sold-out readings attracted thousands of fans, leading him to complain (抱怨) about his lack of privacy. Tabloids of the 1920s and 1930s ran articles about film-stars in much the same way that modern tabloids and websites do.\nBeing a public figure today, however, is a lot more difficult than it used to be. Superstars cannot move about without worrying about photographers with modern cameras. When they say something silly or do something ridiculous, there is always the Internet to spread the news in minutes and keep their “story” alive forever.\nIf fame is so troublesome, why aren’t all celebrities running away from it? The answer is there are still ways to deal with it. Some stars stay calm by surrounding themselves with trusted friends and family or by escaping to remote places away from big cities. They focus not on how famous they are but on what they love to do or whatever made them famous in the first place.\nSometimes a few celebrities can get a little justice. Still, even stars who enjoy full justice often complain about how hard their lives are. They are tired of being famous already.",
+      "parts": [
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "It can be learned from the passage that stars today ________.",
+          "score": 2,
+          "choices": [
+            "are often misunderstood by the public",
+            "can no longer have their privacy protected",
+            "spend too much on their public appearance",
+            "care little about how they have come into fame"
+          ]
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "What is the main idea of Paragraph 3?",
+          "score": 2,
+          "choices": [
+            "Great heroes of the past were generally admired.",
+            "The problem faced by celebrities has a long history.",
+            "Well-known actors are usually targets of tabloids.",
+            "Works of popular writers often have a lot of readers."
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "What makes it much harder to be a celebrity today?",
+          "score": 2,
+          "choices": [
+            "Availability of modern media.",
+            "Inadequate social recognition.",
+            "Lack of favorable chances.",
+            "Huge population of fans."
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "What is the author’s attitude toward modern celebrity?",
+          "score": 2,
+          "choices": [
+            "Sincere.",
+            "Sceptical.",
+            "Disapproving.",
+            "Sympathetic."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "67–70",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Multitasking\nPeople who multitask all the time may be the worst at doing two things at once, a new research suggests. The findings, based on performances and self-evaluations by about 275 college students, indicate that many people multitask not out of a desire to increase productivity, but because they are easily distracted (分心) and can’t focus on one activity. And “those people turn out to be the worst at handling different things,” said David Sanbonmatsu, a psychologist at the University of Utah.\nSanbonmatsu and his colleagues gave the students a set of tests and asked them to report how often they multitasked, how good they thought they were at it, and how sensation-seeking (寻求刺激) or impulsive (冲动) they were. They then evaluated the participants’ multitasking ability with a tricky mental task that required the students to do simple mathematical calculations while remembering a set of letters.\nNot surprisingly, the scientists said, most people thought they were better than average at multitasking, and those who thought they were better at it were more likely to report using a cellphone while driving or viewing multiple kinds of media at once. But those who frequently deal with many things at the same time were found to perform the worst at the actual multitasking test. They also were more likely to admit to sensation-seeking and impulsive behavior, which connects with how easily people get bored and distracted.\n“People multitask not because it’s going to lead to greater productivity, but because they’re distractible, and they get sucked into things that are not as important,” Sanbonmatsu said.\nAdam Gazzaley, a researcher at the University of California, San Francisco, who was not a member of the research group, said one limitation of the study was that it couldn’t find out whether people who start out less focused tend toward multitasking or whether people’s recognizing and understanding abilities change as a result of multitasking.\nThe findings do suggest, however, why the sensation-seekers who multitask the most may enjoy risky distracted driving. “People who are multitasking are generally less sensitive to risky situations,” said Paul Atchley, another researcher not in the group. “This may partly explain why people go in for these situations even though they’re dangerous.”",
+      "parts": [
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "The research led by Sanbonmatsu indicates that people who multitask ________.",
+          "score": 2,
+          "choices": [
+            "seek high productivity constantly",
+            "prefer handling different things when getting bored",
+            "are more focused when doing many things at a time",
+            "have the poorest results in doing various things at the same time"
+          ]
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "When Sanbonmatsu and his colleagues conducted their research, they ________.",
+          "score": 2,
+          "choices": [
+            "assessed the multitasking ability of the students",
+            "evaluated the academic achievements of the students",
+            "analyzed the effects of the participants’ tricky mental tasks",
+            "measured the changes of the students’ understanding ability"
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "According to Sanbonmatsu, people multitask because of their ________.",
+          "score": 2,
+          "choices": [
+            "limited power in calculation",
+            "interests in doing things differently",
+            "inability to concentrate on one task",
+            "impulsive desire to try new things"
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "From the last paragraph, we can learn that multitaskers usually ________.",
+          "score": 2,
+          "choices": [
+            "drive very skillfully",
+            "go in for difficult tasks",
+            "fail to react quickly to potential dangers",
+            "refuse to explain the reasons for their behavior"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "71–75",
+      "section": "七选五",
+      "task": "七选五",
+      "stem": "根据短文内容，从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。\nA. That kept cities very small.\nB. The rest live in small towns.\nC. The effects of urban living on people should be considered.\nD. Soon many other industrial nations became urban societies.\nE. But even 200 years ago, only a few people could live in cities.\nF. Modernization drew people to the cities and made farmers more productive.\nG. Modern cities have destroyed social relations and the health of human beings.",
+      "score": 10,
+      "passage": "Urbanization\nUntil relatively recently, the vast majority of human beings lived and died without ever seeing a city. The first city was probably founded no more than 5,500 years ago. [[Q71]] In fact, nearly everyone lived on farms or in tiny rural (乡村的) villages. It was not until the 20th century that Great Britain became the first urban society in history— a society in which the majority of people live in cities and do not farm for a living.\nBritain was only the beginning. [[Q72]] The process of urbanization— the migration (迁移) of people from the countryside to the city— was the result of modernization, which has rapidly transformed how people live and where they live.\nIn 1900, fewer than 40% of Americans lived in urban areas. Today, over 82% of Americans live in cities. Only about 2% live on farms. [[Q73]]\nLarge cities were impossible until agriculture became industrialized. Even in advanced agricultural societies, it took about ninety-five people on farms to feed five people in cities. [[Q74]] Until modern times, those living in cities were mainly the ruling elite(精英) and the servants, laborers and professionals who served them. Cities survived by taxing farmers and were limited in size by the amount of surplus food that the rural population produced and by the ability to move this surplus from farm to city.\nOver the past two centuries, the Industrial Revolution has broken this balance between the city and the country. [[Q75]] Today, instead of needing ninety-five farmers to feed five city people, one American farmer is able to feed more than a hundred non-farmers.",
+      "parts": [
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "空位",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "第四部分第一节",
+      "section": "情景作文",
+      "task": "书面表达",
+      "stem": "假设你是红星中学高三（1）班的学生李华，请按照以下四幅图的先后顺序，用英文写一篇周记。记述爸爸出差期间，妈妈生病，你照顾她的过程。\n注意：1. 周记的开头已经为你写好。\n2. 词数不少于 60.\n{{table}}\nLast Monday, ________",
+      "table": [
+        [
+          "{{media:006}}"
+        ]
+      ],
+      "score": 20,
+      "parts": [
+        {
+          "key": "Write1",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 20
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "第四部分第二节",
+      "section": "开放作文",
+      "task": "书面表达",
+      "stem": "请根据下面提示，写一篇作文。词数不少于 50.\nYou are discussing the following picture with your English friend Jim. Now you are telling him how you understand the picture and what makes you think so.\n{{media:007}}",
+      "score": 15,
+      "parts": [
+        {
+          "key": "Write2",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 15
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "001": {
+      "web": "figures/001.svg",
+      "print": "figures/001.pdf"
+    },
+    "002": {
+      "web": "figures/002.svg",
+      "print": "figures/002.pdf"
+    },
+    "003": {
+      "web": "figures/003.svg",
+      "print": "figures/003.pdf"
+    },
+    "004": {
+      "web": "figures/004.svg",
+      "print": "figures/004.pdf"
+    },
+    "005": {
+      "web": "figures/005.svg",
+      "print": "figures/005.pdf"
+    },
+    "006": {
+      "web": "figures/006.png",
+      "print": "figures/006.png"
+    },
+    "007": {
+      "web": "figures/007.svg",
+      "print": "figures/007.pdf"
+    }
+  },
+  "figureHashes": {
+    "figures/001.svg": "f75c02771d17ec4af86c8ba1744180048d27d97d8c0a52de0e50a0efabdd856e",
+    "figures/001.pdf": "852d80457cfb67fead558e540ef7b4ea5869f0adac8b808ff09591d16e9fe005",
+    "figures/002.svg": "77a6c266265487d18e75f154d75dec60f74535cc31cb5bcede342e94f4e4ef22",
+    "figures/002.pdf": "b06a9b292dfe4a28772d01d9bf064b8fce0d9c7580c935867528afa6010277ea",
+    "figures/003.svg": "3d404db0a1c6b24cd0a1e2a2deb6e2f1cdce0e5e831d71dfeeb6119ec9f445dc",
+    "figures/003.pdf": "f3e37fd67174f82158e9e45053055fd407a2ed52b86e07ab000313a8f52d0f03",
+    "figures/004.svg": "2fc1ded02185692bf7f0066ae3a5777485d573da8f0056eb32ef4496ce5b8ee1",
+    "figures/004.pdf": "10dd079cbfa5c4446a3d1b4d9f5b41107e4654ff879c6c3d2139bc4f680cdb57",
+    "figures/005.svg": "33e2f91edfe34dee9b706df7f363e5263cbff8f80623b3dfbbc48a469397769e",
+    "figures/005.pdf": "784ccd6345aa47514cc36bc3aba496a13db7ad257ab67e8aedd048edd7a160e5",
+    "figures/006.png": "85ceac6fb36703979f08b96a99b69817043c95abdc506a2ee9e48381873b8117",
+    "figures/007.svg": "e94964ca37572d521ffb6b94ae89ead3a22e039fc6c87977d424a189b4618a22",
+    "figures/007.pdf": "e2f48ca83290bec0f4d5ecb936061c468657990b10a0d07b3caf8de920b3388c"
+  }
+}

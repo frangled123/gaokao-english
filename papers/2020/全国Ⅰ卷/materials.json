@@ -1,0 +1,1207 @@
+{
+  "year": 2020,
+  "paper": "全国Ⅰ卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "《金考卷》10 真，第 34 套",
+  "items": 72,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Can I help you?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, I'd like to try this jacket on, please."
+        },
+        {
+          "speaker": "B",
+          "text": "OK, the changing rooms are over there."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "Where are the speakers?",
+          "choices": [
+            "At a swimming pool.",
+            "In a clothing shop.",
+            "At a school lab."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Tom, your music is too loud."
+        },
+        {
+          "speaker": "A",
+          "text": "Our band is practicing for the show, Mom!"
+        },
+        {
+          "speaker": "B",
+          "text": "But it's already the middle of the night!"
+        },
+        {
+          "speaker": "A",
+          "text": "OK. We'll cut it off right away."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What will Tom do next?",
+          "choices": [
+            "Turn down the music.",
+            "Postpone the show.",
+            "Stop practicing."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You look pretty busy! What's up?"
+        },
+        {
+          "speaker": "B",
+          "text": "We're putting together an office party this Friday evening. There will be about 30 people and I'm the organizer."
+        },
+        {
+          "speaker": "A",
+          "text": "Nice! But it's probably best not to overwork yourself. Enjoy!"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What is the woman busy doing?",
+          "choices": [
+            "Working on a paper.",
+            "Tidying up the office.",
+            "Organizing a party."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hi Henry, did you say you're going to take a vacation next week?"
+        },
+        {
+          "speaker": "A",
+          "text": "Actually, I'm leaving for San Francisco this weekend."
+        },
+        {
+          "speaker": "B",
+          "text": "Cool! But I can't get away until the end of August."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "When will Henry start his vacation?",
+          "choices": [
+            "This weekend.",
+            "Next week.",
+            "At the end of August."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Donna, have you booked the flight to London for me?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure, Bill. Do you need a ride to the airport? I can do it."
+        },
+        {
+          "speaker": "A",
+          "text": "No, thanks. I will park my car at the airport."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What does Donna offer to do for Bill?",
+          "choices": [
+            "Book a flight for him.",
+            "Drive him to the airport.",
+            "Help him park the car."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hi Lucy, this is Pete."
+        },
+        {
+          "speaker": "B",
+          "text": "Hi! What's up?"
+        },
+        {
+          "speaker": "A",
+          "text": "Listen, I'm afraid I'll be a little late tonight. Remember I said earlier that I would pick you up at six? Now I'm going to meet you at about a quarter to seven as there's been a problem here at work."
+        },
+        {
+          "speaker": "B",
+          "text": "OK, don't worry. The film begins at 8. I'll wait."
+        },
+        {
+          "speaker": "A",
+          "text": "Good. Get something to eat before I arrive, OK?"
+        },
+        {
+          "speaker": "B",
+          "text": "I will."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Why does Pete call Lucy?",
+          "choices": [
+            "To say that he'll be late.",
+            "To tell her about his work.",
+            "To invite her to dinner."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "When is Pete going to see Lucy?",
+          "choices": [
+            "At 6:00 pm.",
+            "At 6:45 pm.",
+            "At 8:00 pm."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–10",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hi Mark. I've decided to leave the company. I had an amazing time here, but it is time for me to move on."
+        },
+        {
+          "speaker": "A",
+          "text": "May I ask why, Cathy? I do hope that you stay with us here."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, you know, I've got a new job in a big engineering firm. It's a management position."
+        },
+        {
+          "speaker": "A",
+          "text": "In that case, I think that I understand your decision and you have my support."
+        },
+        {
+          "speaker": "B",
+          "text": "Thanks for understanding. But I can work here for two more weeks."
+        },
+        {
+          "speaker": "A",
+          "text": "That's great! Will you be able to finish your present project?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure, and if you hire someone within 10 days, I'd be happy to provide training in my areas."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "Why does Cathy want to quit her job?",
+          "choices": [
+            "She'll join another firm.",
+            "She'll run her own business.",
+            "She's fed up with it."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What is Mark's attitude towards Cathy's decision?",
+          "choices": [
+            "Forgiving.",
+            "Sympathetic.",
+            "Supportive."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What might Cathy do for the present company?",
+          "choices": [
+            "Apply for a project.",
+            "Train a new person.",
+            "Recommend an engineer."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "11–13",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Well done! Congratulations! How are you feeling?"
+        },
+        {
+          "speaker": "A",
+          "text": "Tired, I'm just tired."
+        },
+        {
+          "speaker": "B",
+          "text": "But you did so well to get second place in today's car race."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I came out here aiming for the gold. I got third place last time, and it was not the result I had hoped for."
+        },
+        {
+          "speaker": "B",
+          "text": "What happened today? You were looking extremely good at the start."
+        },
+        {
+          "speaker": "A",
+          "text": "I blew it. The car was a bit out of control."
+        },
+        {
+          "speaker": "B",
+          "text": "Some people might have given up at that point."
+        },
+        {
+          "speaker": "A",
+          "text": "I was determined to do it, to finish the round."
+        },
+        {
+          "speaker": "B",
+          "text": "So what now?"
+        },
+        {
+          "speaker": "A",
+          "text": "Tomorrow's going to be tough, much tougher than today."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I think you showed great determination today, good luck for tomorrow, and thanks for speaking to us."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "How did the man feel about his performance today?",
+          "choices": [
+            "Greatly encouraged.",
+            "A bit dissatisfied.",
+            "Terribly disappointed."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What did the man say helped him overcome the problem?",
+          "choices": [
+            "Patience.",
+            "Luck.",
+            "Determination."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What is the woman doing?",
+          "choices": [
+            "Conducting an interview.",
+            "Holding a press conference.",
+            "Hosting a ceremony."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "14–16",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "So what is your new apartment like, Terry?"
+        },
+        {
+          "speaker": "A",
+          "text": "Oh it's great! There are two bedrooms, a nice kitchen, and a living room."
+        },
+        {
+          "speaker": "B",
+          "text": "Sounds nice!"
+        },
+        {
+          "speaker": "A",
+          "text": "Yeah! And there is a grocery store next to the apartment building, and there is a laundry and a fast food restaurant across the street. So it is a quick way to get a meal."
+        },
+        {
+          "speaker": "B",
+          "text": "That's good. How much do you pay in rent?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I have a roommate, so I pay half the rent. That is 275 dollars a month with gas, water, and electricity included. And the Internet and satellite TV are separate."
+        },
+        {
+          "speaker": "B",
+          "text": "That's really a wonderful price. How on earth did you find a place like that?"
+        },
+        {
+          "speaker": "A",
+          "text": "I just found it online."
+        },
+        {
+          "speaker": "B",
+          "text": "Great!"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What is next to the apartment building?",
+          "choices": [
+            "A restaurant.",
+            "A laundry.",
+            "A grocery store."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "Which is included in the rent?",
+          "choices": [
+            "Electricity.",
+            "The Internet.",
+            "Satellite TV."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What does the woman think of the apartment?",
+          "choices": [
+            "It's quite large.",
+            "It's well furnished.",
+            "It's worth the money."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "17–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Hello! I'm Jeff Anderson from Coventry, England. And in today's program, I'd like to share with you a special kind of English culture: the football. A lot of people in England are crazy about football. During the football season, whenever there is a big match, all the flags for local football teams, such as Liverpool and Newcastle, are hung outside every window, or even spread proudly on T-shirts or scarves. There is an atmosphere of excitement in the air. Groups of young men crowd into dark packed pubs, staring at television screens. Of course they are covered head to toe in the colors of their team. They shout and scream in sadness when their team loses a goal, or with joy when there is a moment of success. You do not have to be a fan of football to get caught up in the excitement. As far as victories are concerned, England had its big moment in 1966 in Wembley Stadium. A World Cup victory is in the hearts and minds of all football fans. Now, whenever England is playing a big match, red and white covers every inch of every pub, a symbol of hope: the English flag. While football has never been something I am particularly interested in, for years I've had to pretend excitement and pick a team to support. You cannot say you don't like or do not follow football in England, as often this would lead to a long dialogue in which someone would begin telling you why you should support their team."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "Where is Jeff from?",
+          "choices": [
+            "Liverpool.",
+            "Coventry.",
+            "Newcastle."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "Where do young men go to watch big games according to Jeff?",
+          "choices": [
+            "Pubs.",
+            "Stadiums.",
+            "Friends' homes."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "Why does Jeff have to pick a team to support?",
+          "choices": [
+            "To avoid being bothered.",
+            "To open a conversation.",
+            "To earn respect from others."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "What does Jeff mainly talk about?",
+          "choices": [
+            "England's moment of success.",
+            "English flag as a symbol of hope.",
+            "England's all-time favourite sport."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21–23",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C、D 四个选项中选出最佳选项。\n{{table}}",
+      "table": [
+        [
+          "Depart",
+          "Origin",
+          "Destination",
+          "Arrive"
+        ],
+        [
+          "6:42 pm",
+          "Altandi",
+          "Varsity Lakes",
+          "7:37 pm"
+        ],
+        [
+          "7:29 pm",
+          "Central",
+          "Varsity Lakes",
+          "8:52 pm"
+        ],
+        [
+          "8:57 pm",
+          "Fortitude Valley",
+          "Varsity Lakes",
+          "9:52 pm"
+        ],
+        [
+          "11:02 pm",
+          "Roma Street",
+          "Varsity Lakes",
+          "12:22 am"
+        ]
+      ],
+      "score": 6,
+      "passage": "Train Information\n\nAll customers travelling on TransLink services must be in possession of a valid ticket before boarding. For ticket information, please ask at your local station or call 13 12 30.\n\nWhile Queensland Rail makes every effort to ensure trains run as scheduled, there can be no guarantee of connections between trains or between train services and bus services.\n\nLost property (失物招领)\n\nCall Lost Property on 13 16 17 during business hours for items lost on Queensland Rail services.\n\nThe lost property office is open Monday to Friday 7:30am to 5:00pm and is located (位于) at Roma Street station.\n\nPublic holidays\n\nOn public holidays, generally a Sunday timetable operates. On certain major event days, i.e. Australia Day, Anzac Day, sporting and cultural days, special additional services may operate.\n\nChristmas Day services operate to a Christmas Day timetable. Before travel please visit translink.com.au or call TransLink on 13 12 30 anytime.\n\nCustomers using mobility devices\n\nMany stations have wheelchair access from the car park or entrance to the station platforms.\n\nFor assistance, please call Queensland Rail on 13 16 17.\n\nGuardian trains (outbound)",
+      "parts": [
+        {
+          "key": "Q21",
+          "number": "21",
+          "stem": "What would you do to get ticket information?",
+          "score": 2,
+          "choices": [
+            "Call 13 16 17.",
+            "Visit translink.com.au.",
+            "Ask at the local station.",
+            "Check the train schedule."
+          ]
+        },
+        {
+          "key": "Q22",
+          "number": "22",
+          "stem": "At which station can you find the lost property office?",
+          "score": 2,
+          "choices": [
+            "Altandi.",
+            "Roma Street.",
+            "Varsity Lakes.",
+            "Fortitude Valley."
+          ]
+        },
+        {
+          "key": "Q23",
+          "number": "23",
+          "stem": "Which train would you take if you go from Central to Varsity Lakes?",
+          "score": 2,
+          "choices": [
+            "6:42 pm.",
+            "7:29 pm.",
+            "8:57 pm.",
+            "11:02 pm."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "no": "24–27",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+      "score": 8,
+      "passage": "Returning to a book you’ve read many times can feel like drinks with an old friend. There’s a welcome familiarity - but also sometimes a slight suspicion that time has changed you both, and thus the relationship. But books don’t change, people do. And that’s what makes the act of rereading so rich and transformative.\n\nThe beauty of rereading lies in the idea that our bond with the work is based on our present mental register. It’s true, the older I get, the more I feel time has wings. But with reading, it’s all about the present. It’s about the now and what one contributes to the now, because reading is a give and take between author and reader. Each has to pull their own weight.\n\nThere are three books I reread annually. The first, which I take to reading every spring, is Ernest Hemingway’s A Moveable Feast. Published in 1964, it’s his classic memoir of 1920s Paris. The language is almost intoxicating (令人陶醉的), an aging writer looking back on an ambitious yet simpler time. Another is Annie Dillard’s Holy the Firm, her poetic 1975 ramble (随笔) about everything and nothing. The third book is Julio Cortazar’s Save Twilight: Selected Poems, because poetry. And because Cortazar.\n\nWhile I tend to buy a lot of books, these three were given to me as gifts, which might add to the meaning I attach to them. But I imagine that, while money is indeed wonderful and necessary, rereading an author’s work is the highest currency a reader can pay them. The best books are the ones that open further as time passes. But remember, it’s you that has to grow and read and reread in order to better understand your friends.",
+      "parts": [
+        {
+          "key": "Q24",
+          "number": "24",
+          "stem": "Why does the author like rereading?",
+          "score": 2,
+          "choices": [
+            "It evaluates the writer-reader relationship.",
+            "It’s a window to a whole new world.",
+            "It’s a substitute for drinking with a friend.",
+            "It extends the understanding of oneself."
+          ]
+        },
+        {
+          "key": "Q25",
+          "number": "25",
+          "stem": "What do we know about the book A Moveable Feast?",
+          "score": 2,
+          "choices": [
+            "It’s a brief account of a trip.",
+            "It’s about Hemingway’s life as a young man.",
+            "It’s a record of a historic event.",
+            "It’s about Hemingway’s friends in Paris."
+          ]
+        },
+        {
+          "key": "Q26",
+          "number": "26",
+          "stem": "What does the underlined word “currency” in paragraph 4 refer to?",
+          "score": 2,
+          "choices": [
+            "Debt",
+            "Reward.",
+            "Allowance.",
+            "Face value."
+          ]
+        },
+        {
+          "key": "Q27",
+          "number": "27",
+          "stem": "What can we infer about the author from the text?",
+          "score": 2,
+          "choices": [
+            "He loves poetry.",
+            "He’s an editor.",
+            "He’s very ambitious.",
+            "He teaches reading."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "no": "28–31",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+      "score": 8,
+      "passage": "Race walking shares many fitness benefits with running, research shows, while most likely contributing to fewer injuries. It does, however, have its own problem.\n\nRace walkers are conditioned athletes. The longest track and field event at the Summer Olympics is the 50-kilometer race walk, which is about five miles longer than the marathon. But the sport’s rules require that a race walker’s knees stay straight through most of the leg swing and one foot remain in contact (接触) with the ground at all times. It’s this strange form that makes race walking such an attractive activity, however, says Jaclyn Norberg, an assistant professor of exercise science at Salem State University in Salem, Mass.\n\nLike running, race walking is physically demanding, she says, According to most calculations, race walkers moving at a pace of six miles per hour would burn about 800 calories (卡路里) per hour, which is approximately twice as many as they would burn walking, although fewer than running, which would probably burn about 1,000 or more calories per hour.\n\nHowever, race walking does not pound the body as much as running does, Dr. Norberg says. According to her research, runners hit the ground with as much as four times their body weight per step, while race walkers, who do not leave the ground, create only about 1.4 times their body weight with each step.\n\nAs a result, she says, some of the injuries associated with running, such as runner’s knee, are uncommon among race walkers. But the sport’s strange form does place considerable stress on the ankles and hips, so people with a history of such injuries might want to be cautious in adopting the sport. In fact, anyone wishing to try race walking should probably first consult a coach or experienced racer to learn proper technique, she says. It takes some practice.",
+      "parts": [
+        {
+          "key": "Q28",
+          "number": "28",
+          "stem": "Why are race walkers conditioned athletes?",
+          "score": 2,
+          "choices": [
+            "They must run long distances.",
+            "They are qualified for the marathon.",
+            "They have to follow special rules.",
+            "They are good at swinging their legs."
+          ]
+        },
+        {
+          "key": "Q29",
+          "number": "29",
+          "stem": "What advantage does race walking have over running?",
+          "score": 2,
+          "choices": [
+            "It’s more popular at the Olympics.",
+            "It’s less challenging physically.",
+            "It’s more effective in body building.",
+            "It’s less likely to cause knee injuries."
+          ]
+        },
+        {
+          "key": "Q30",
+          "number": "30",
+          "stem": "What is Dr. Norberg’s suggestion for someone trying race walking?",
+          "score": 2,
+          "choices": [
+            "Getting experts’ opinions.",
+            "Having a medical checkup.",
+            "Hiring an experienced coach.",
+            "Doing regular exercises."
+          ]
+        },
+        {
+          "key": "Q31",
+          "number": "31",
+          "stem": "Which word best describes the author’s attitude to race walking?",
+          "score": 2,
+          "choices": [
+            "Skeptical.",
+            "Objective.",
+            "Tolerant.",
+            "Conservative."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "no": "32–35",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+      "score": 8,
+      "passage": "The connection between people and plants has long been the subject of scientific research. Recent studies have found positive effects. A study conducted in Youngstown, Ohio, for example, discovered that greener areas of the city experienced less crime. In another, employees were shown to be 15% more productive when their workplaces were decorated with houseplants.\n\nThe engineers at the Massachusetts Institute of Technology (MIT) have taken it a step further—changing the actual composition of plants in order to get them to perform diverse, even unusual functions. These include plants that have sensors printed onto their leaves to show when they’re short of water and a plant that can detect harmful chemicals in groundwater. \"We’re thinking about how we can engineer plants to replace functions of the things that we use every day,\"explained Michael Strano, a professor of chemical engineering at MIT.\n\nOne of his latest projects has been to make plants glow (发光) in experiments using some common vegetables. Strano’s team found that they could create a faint light for three-and-a-half hours. The light, about one-thousandth of the amount needed to read by, is just a start. The technology, Strano said, could one day be used to light the rooms or even to turn trees into self-powered street lamps.\n\nIn the future, the team hopes to develop a version of the technology that can be sprayed onto plant leaves in a one-off treatment that would last the plant’s lifetime. The engineers are also trying to develop an on and off\"switch\"where the glow would fade when exposed to daylight.\n\nLighting accounts for about 7% of the total electricity consumed in the US. Since lighting is often far removed from the power source (电源)-such as the distance from a power plant to street lamps on a remote highway-a lot of energy is lost during transmission (传输).\n\nGlowing plants could reduce this distance and therefore help save energy.",
+      "parts": [
+        {
+          "key": "Q32",
+          "number": "32",
+          "stem": "What is the first paragraph mainly about?",
+          "score": 2,
+          "choices": [
+            "A new study of different plants.",
+            "A big fall in crime rates.",
+            "Employees from various workplaces.",
+            "Benefits from green plants."
+          ]
+        },
+        {
+          "key": "Q33",
+          "number": "33",
+          "stem": "What is the function of the sensors printed on plant leaves by MIT engineers?",
+          "score": 2,
+          "choices": [
+            "To detect plants’ lack of water",
+            "To change compositions of plants",
+            "To make the life of plants longer.",
+            "To test chemicals in plants."
+          ]
+        },
+        {
+          "key": "Q34",
+          "number": "34",
+          "stem": "What can we expect of the glowing plants in the future?",
+          "score": 2,
+          "choices": [
+            "They will speed up energy production.",
+            "They may transmit electricity to the home.",
+            "They might help reduce energy consumption.",
+            "They could take the place of power plants."
+          ]
+        },
+        {
+          "key": "Q35",
+          "number": "35",
+          "stem": "Which of the following can be the best title for the text?",
+          "score": 2,
+          "choices": [
+            "Can we grow more glowing plants?",
+            "How do we live with glowing plants?",
+            "Could glowing plants replace lamps?",
+            "How are glowing plants made pollution-free?"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "no": "36–40",
+      "section": "阅读第二节",
+      "task": "七选五",
+      "stem": "阅读下面短文，从短文后的选项中选出可以填入空白处的最佳选项。选项中有两项为多余选项。\nA. Feeling upset again?\nB. Where do you start?\nC. Nothing is too small to celebrate.\nD. Remember, you are only human.\nE. Set an intention for self-acceptance.\nF. Stop comparing yourself with others.\nG. When does the comparison game start?",
+      "score": 10,
+      "passage": "A Few Tips for Self-Acceptance\n\nWe all want to accept and love ourselves. But at times it seems too difficult and too far out of reach. [[Q36]] Here’s a handful of ways that will set you in the right direction.\n\n• [[Q37]] Do not follow the people who make you feel not-good-enough. Why do you follow them? Are you hoping that eventually you will feel empowered because your life is better than theirs? Know that your life is your own;you are the only you in this world.\n\n• Forgive yourself for mistakes that you have made. We are often ashamed of our shortcomings, our mistakes and our failures. [[Q38]] You will make mistakes, time and time again. Rather than getting caught up in how you could have done better, why not offer yourself a compassionate (有同情心) response? \"That didn’t go as planned. But, I tried my best.\"\n\n• Recognize all of your strengths. Write them down in a journal. Begin to train your brain to look at strength before weakness. List all of your accomplishments and achievements. You have a job, earned your degree, and you got out of bed today. [[Q39]]\n\n• Now that you’ve listed your strengths, list your imperfections. Turn the page in your journal. Put into words why you feel unworthy, why you don’t feel good enough. Now, read these words back to yourself. [[Q40]] Turn to a page in your journal to your list of strengths and achievements. See how awesome you are?",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "no": "41–60",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从每题所给的 A、B、C、D 四个选项中选出可以填入空白处的最佳选项。",
+      "score": 30.0,
+      "passage": "Since our twins began learning to walk, my wife and I have kept telling them that our sliding glass door is just a window. The [[Q41]] is obvious. If we [[Q42]] it is a door, they’ll want to go outside [[Q43]]. It will drive us crazy. The kids apparently know the [[Q44]]. But our insisting it’s [[Q45]] a window has kept them from [[Q46]] millions of requests to open the door.\n\nI hate lying to the kids. One day they’ll [[Q47]] and discover that everything they’ve always known about windows is a [[Q48]].\n\nI wonder if [[Q49]] should always tell the truth no matter the [[Q50]]. I have a very strong [[Q51]] that the lie we’re telling is doing [[Q52]] damage to our children. Windows and doors have [[Q53]] metaphorical (比喻) meanings. I’m telling them they can’t open what they absolutely know is a door. What if later in [[Q54]] they come to a metaphorical door, like an opportunity (机会) of some sort, and [[Q55]] opening the door and taking the opportunity, they just [[Q56]] it and wonder, \"What if it isn’t a door?\" That is, \"What if it isn’t a [[Q57]] opportunity?\"\n\nMaybe it’s an unreasonable fear. But the [[Q58]] is that I shouldn’t lie to my kids. I should just [[Q59]] repeatedly having to say, \"No. We can’t go outside now.\" Then when they come to other doors in life, be they real or metaphorical, they won’t [[Q60]] to open them and walk through.",
+      "parts": [
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "relief",
+            "target",
+            "reason",
+            "case"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "admit",
+            "believe",
+            "mean",
+            "realize"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "gradually",
+            "constantly",
+            "temporarily",
+            "casually"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "result",
+            "danger",
+            "method",
+            "truth"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "merely",
+            "slightly",
+            "hardly",
+            "partly"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "reviewing",
+            "approving",
+            "receiving",
+            "attempting"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "win out",
+            "give up",
+            "wake up",
+            "stand out"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "dream",
+            "lie",
+            "fantasy",
+            "fact"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "parents",
+            "twins",
+            "colleagues",
+            "teachers"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "restrictions",
+            "explanations",
+            "differences",
+            "consequences"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "demand",
+            "fear",
+            "desire",
+            "doubt"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "physical",
+            "biological",
+            "spiritual",
+            "behavioral"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "traditional",
+            "important",
+            "double",
+            "original"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "life",
+            "time",
+            "reply",
+            "history"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "by comparison with",
+            "in addition to",
+            "regardless of",
+            "instead of"
+          ]
+        },
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "get hold of",
+            "stare at",
+            "knock on",
+            "make use of"
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "real",
+            "Typical",
+            "similar",
+            "limited"
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "safety rule",
+            "comfort zone",
+            "bottom line",
+            "top secret"
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "delay",
+            "regret",
+            "enjoy",
+            "accept"
+          ]
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "hurry",
+            "decide",
+            "hesitate",
+            "intend"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "no": "61–70",
+      "section": "语法填空",
+      "task": "语法填空",
+      "stem": "阅读下面短文，在空白处填入 1 个适当的单词或括号内单词的正确形式。",
+      "score": 15.0,
+      "passage": "China has become the first country to land a spacecraft on the far side of the moon. The unmanned Chang’e-4 probe (探测器) — the name was inspired by an ancient Chinese moon goddess — [[Q61]] down last week in the South Pole-Aitken basin. Landing on the moon’s far side is [[Q62]] challenging. Because the moon’s body blocks direct radio communication with a probe, China first had to put a satellite in orbit above the moon in a spot [[Q63]] it could send signals to the spacecraft and to Earth. The far side of the moon is of particular [[Q64]] to scientists because it has a lot of deep craters (环形山),  more so [[Q65]] the familiar near side. Chinese researchers hope to use the instruments onboard Chang’e-4 [[Q66]] and study areas of the South Pole-Aitken basin. \"This really excites scientists,\" Carle Pieters, a scientist at Brown University, says, \"because it [[Q67]] we have the chance to obtain information about how the moon [[Q68]].\" Data about the moon’s composition, such as how [[Q69]] ice and other treasures it contains, could help China decide whether [[Q70]] plans for a future lunar (月球的) base are practical.",
+      "parts": [
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "touch",
+          "score": 1.5
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "extreme",
+          "score": 1.5
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "interesting",
+          "score": 1.5
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "find",
+          "score": 1.5
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "mean",
+          "score": 1.5
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "construct",
+          "score": 1.5
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "it",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "no": "第四部分第一节",
+      "section": "短文改错",
+      "task": "综合运用",
+      "stem": "假定英语课上老师要求同桌之间交换修改作文，请你修改你同桌写的以下作文。文中共有10处语言错误，每句中最多有两处。每处错误仅涉及一个单词的增加、删除或修改。\n增加：在缺词处加一个漏字符号（^），并在其下面写出该加的词。\n删除：把多余的词用斜线（＼）划掉。\n修改：在错的词下划一横线，并在该词下面写出修改后的词。\n注意：\n1. 每处错误及其修改均仅限一词。\n2. 只允许修改10处，多者（从第11处起）不计分。",
+      "score": 10,
+      "passage": "Today I tried cooking a simply dish myself. I like eating frying tomatoes with eggs, and I thought it must to be easy to cook. My mom told me how to preparing it. First I cut the tomatoes into pieces but put them aside. Next I broke the eggs into a bowl and beat them quickly with chopstick. After that I poured oil into a pan and turned off the stove. I waited patiently unless the oil was hot. Then I put the tomatoes and the beaten eggs into pan together. “Not that way,” my mom tried to stop us but failed. She was right. It didn’t turn out as I had wished.",
+      "parts": [
+        {
+          "key": "Edit",
+          "number": "1",
+          "stem": "在原文中完成十处订正。",
+          "score": 10
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "no": "第四部分第二节",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "你校正在组织英语作文比赛。请以身边值得尊敬和爱戴的人为题，写一篇短文参赛，内容包括：\n1. 人物简介；\n2. 尊敬和爱戴的原因。\n注意：\n1. 词数 100 左右；\n2. 短文题目和首句已为你写好。\n\nThe person I respect\nThere are many respectable people around us. ______",
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

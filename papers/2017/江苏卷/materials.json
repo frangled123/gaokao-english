@@ -1,0 +1,1356 @@
+{
+  "year": 2017,
+  "paper": "江苏卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "江苏省教育考试院原 PDF，英语试题及参考答案",
+  "items": 81,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Have you seen the movie Hangover? We went to see it last night."
+        },
+        {
+          "speaker": "A",
+          "text": "How was it?"
+        },
+        {
+          "speaker": "B",
+          "text": "Jason thought it was extremely amusing, but I was a bit disappointed."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What does the woman think of the movie?",
+          "choices": [
+            "It's amusing.",
+            "It's exciting.",
+            "It's disappointing."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Susan, I heard you are going to France. How long will you be staying there?"
+        },
+        {
+          "speaker": "B",
+          "text": "A whole year. My aunt lives there. I'm going to do a one-month course at a language school and spend the rest of the time traveling."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "How will Susan spend most of her time in France?",
+          "choices": [
+            "Traveling around.",
+            "Studying at a school.",
+            "Looking after her aunt."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Let's see what drinks you've got for the party tonight."
+        },
+        {
+          "speaker": "B",
+          "text": "Everything, beer, wine, soft drinks like Coke, Seven-Up — you name it, I've got it. Have you ordered the cake?"
+        },
+        {
+          "speaker": "A",
+          "text": "Of course."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What are the speakers talking about?",
+          "choices": [
+            "Going out.",
+            "Ordering drinks.",
+            "Preparing for a party."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I don't have a library card. Do I need one?"
+        },
+        {
+          "speaker": "B",
+          "text": "You have to have one — only to take books out. You're OK if you just sit in one of the rooms reading."
+        },
+        {
+          "speaker": "A",
+          "text": "Well then, I'll just read here. Thank you."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "Where are the speakers?",
+          "choices": [
+            "In a classroom.",
+            "In a library.",
+            "In a bookstore."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I wish I knew the times of the trains to London, but our phone's out of order."
+        },
+        {
+          "speaker": "A",
+          "text": "Don't worry, Grandma. I'll find out for you on the Internet."
+        },
+        {
+          "speaker": "B",
+          "text": "Thank you."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What is the man going to do?",
+          "choices": [
+            "Go on the Internet.",
+            "Make a phone call.",
+            "Take a train trip."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 2,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Excuse me, I wonder if you could tell me how to find a place to have my shoes mended. I'm new in town."
+        },
+        {
+          "speaker": "A",
+          "text": "Ah, there is a good shop not far from here. Go straight ahead and walk about three blocks. I can't remember the name of the shop, but you'll find it. It's near the police station. By the way, you know about the Town Guide? It's a thin book and has all kinds of useful information. You'll find one in any bookstore."
+        },
+        {
+          "speaker": "B",
+          "text": "Thanks a lot, you've been so helpful. Let's see, did you say the repair shop was three blocks away from here?"
+        },
+        {
+          "speaker": "A",
+          "text": "Exactly."
+        },
+        {
+          "speaker": "B",
+          "text": "Thanks again."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "What is the woman looking for?",
+          "choices": [
+            "An information office.",
+            "A police station.",
+            "A shoe repair shop."
+          ],
+          "score": 1
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What is the Town Guide according to the man?",
+          "choices": [
+            "A brochure.",
+            "A newspaper.",
+            "A map."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 2,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I've been here many times. There are quite a lot of delicious dishes to choose from. What are you thinking of ordering?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I haven't decided yet. What are you going to order?"
+        },
+        {
+          "speaker": "A",
+          "text": "I think I'll have the roast chicken. They really make it well here."
+        },
+        {
+          "speaker": "B",
+          "text": "I had roast chicken yesterday when I ate out with Shelly."
+        },
+        {
+          "speaker": "A",
+          "text": "Their beef steak is good, too. You can have it served with beans and mushrooms."
+        },
+        {
+          "speaker": "B",
+          "text": "But I'm not that hungry. Is the fried fish or the seafood salad good?"
+        },
+        {
+          "speaker": "A",
+          "text": "Never had them before. Maybe if you get the steak, we could share."
+        },
+        {
+          "speaker": "B",
+          "text": "That sounds like a good idea."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What does the man say about the restaurant?",
+          "choices": [
+            "It's the biggest one around.",
+            "It offers many tasty dishes.",
+            "It's famous for its seafood."
+          ],
+          "score": 1
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What will the woman probably order?",
+          "choices": [
+            "Fried fish.",
+            "Roast chicken.",
+            "Beef steak."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–12",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hello, Mr. White, do you think it's possible for us to talk sometime today?"
+        },
+        {
+          "speaker": "A",
+          "text": "I'd love to, Miss Wilson, but I've got a pretty tight schedule today. I've got to finish reading the yearly financial report by ten. Then I have to drive to the airport to pick up an advertiser at eleven. After that, I'll have a meeting with him over lunch."
+        },
+        {
+          "speaker": "B",
+          "text": "Can I see you after lunch?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, let me see. After lunch, I have to attend a senior staff meeting, which may last about two hours. Can you come at three? We can talk for an hour before I meet my sales team at four."
+        },
+        {
+          "speaker": "B",
+          "text": "I'm afraid an hour is too short. What about tomorrow morning?"
+        },
+        {
+          "speaker": "A",
+          "text": "Nine to eleven, then. I'll wait for you at the office."
+        },
+        {
+          "speaker": "B",
+          "text": "OK. See you then."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "Where will Mr. White be at 11 o'clock?",
+          "choices": [
+            "At the office.",
+            "At the airport.",
+            "At the restaurant."
+          ],
+          "score": 1
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What will Mr. White probably do at one in the afternoon?",
+          "choices": [
+            "Receive a guest.",
+            "Have a meeting.",
+            "Read a report."
+          ],
+          "score": 1
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "When will Miss Wilson see Mr. White?",
+          "choices": [
+            "At lunch time.",
+            "Late in the afternoon.",
+            "The next morning."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13–16",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hey, Bill, I hear they're going to send you to Germany for the new project."
+        },
+        {
+          "speaker": "A",
+          "text": "Boy, news travels fast around here. I only got the orders a couple of hours ago — Rachel doesn't even know!"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh no? So what are you waiting for? When do you plan to tell her?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, she's at work at the moment — she doesn't finish until 5. I'll have to wait until tonight now, I suppose."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I was posted there before — back in 2008. It's OK. A bit like England really — at least the weather's similar and the people aren't much different. The only thing I didn't like is the food, especially the sausages. What do you intend to do about the family? Are you going to take them with you?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I'd like to, but I don't know much about the situation at the moment — you know, about schools and all that, but I hope to move the family out there in a couple of months' time. I don't think I want to spend a year and a half out there on my own — I mean, without Rachel and the kids. I mean, I don't see that much of them now as it is."
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, well that's the way it is normally in our company, I suppose."
+        },
+        {
+          "speaker": "A",
+          "text": "Yeah, well, we'll see. Let me pay for the coffee."
+        },
+        {
+          "speaker": "B",
+          "text": "No, no, I'll pay."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "Why is Bill going to Germany?",
+          "choices": [
+            "To work on a project.",
+            "To study German.",
+            "To start a new company."
+          ],
+          "score": 1
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What did the woman dislike about Germany?",
+          "choices": [
+            "The weather.",
+            "The food.",
+            "The schools."
+          ],
+          "score": 1
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What does Bill hope to do about his family?",
+          "choices": [
+            "Bring them to Germany.",
+            "Leave them in England.",
+            "Visit them in a few months."
+          ],
+          "score": 1
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What is the probable relationship between the speakers?",
+          "choices": [
+            "Fellow-travelers.",
+            "Colleagues.",
+            "Classmates."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "17–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Hello, everyone. Welcome to our program. I'm Jenny Jackson. The weather here in Juárez has become unbearable. With no rains for over a year, the city is suffering from unusually hot weather. Some light showers have been forecast since last month, but all of them have been effective in surrounding areas. Summer has not even started yet but temperatures have reached 40 degrees Centigrade in the past three days, and people have been warned not to go out of their homes, not if you walk on foot, at least, between 11 in the morning and 7 in the evening. Little kids and the elderly are the ones who have suffered the most from this extreme heat wave. They must drink water all the time. To help our audience have a better understanding of this extreme weather, we have invited Professor Torres from University of Mexico to our studio this evening."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "When did it rain last time in Juárez?",
+          "choices": [
+            "Three days ago.",
+            "A month ago.",
+            "A year ago."
+          ],
+          "score": 1
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "What season is it now in Juárez?",
+          "choices": [
+            "Spring.",
+            "Summer.",
+            "Autumn."
+          ],
+          "score": 1
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "What are the elderly advised to do?",
+          "choices": [
+            "Take a walk in the afternoon.",
+            "Keep their homes cool.",
+            "Drink plenty of water."
+          ],
+          "score": 1
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "What is the speaker doing?",
+          "choices": [
+            "Hosting a radio program.",
+            "Conducting a seminar.",
+            "Forecasting the weather."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Many Chinese brands, ________  their reputations over centuries, are facing new challenges from the modern market.",
+      "score": 1,
+      "choices": [
+        "having developed",
+        "being developed",
+        "developed",
+        "developing"
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "________ not for the support of the teachers, the student could not overcome her difficulty.",
+      "score": 1,
+      "choices": [
+        "It were",
+        "Were it",
+        "It was",
+        "Was it"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Located ________  the Belt meets the Road, Jiangsu will contribute more to the Belt and Road construction.",
+      "score": 1,
+      "choices": [
+        "why",
+        "when",
+        "which",
+        "where"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The publication of Great Expectations, which ________  both widely reviewed and highly praised, strengthened Dickens’ status as a leading novelist.",
+      "score": 1,
+      "choices": [
+        "is",
+        "are",
+        "was",
+        "were"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Working with the medical team in Africa has ________  the best in her as a doctor.",
+      "score": 1,
+      "choices": [
+        "held out",
+        "brought out",
+        "picked out",
+        "given out"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "We choose this hotel because the price for a night here is down to ＄20, half of ________  it used to charge.",
+      "score": 1,
+      "choices": [
+        "that",
+        "which",
+        "what",
+        "how"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "He hurried home, never once looking back to see if he ________.",
+      "score": 1,
+      "choices": [
+        "was being followed",
+        "was following",
+        "had been followed",
+        "followed"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "In 1963 the UN set up the World Food Programme, one of ________  purposes is to relieve worldwide starvation.",
+      "score": 1,
+      "choices": [
+        "which",
+        "its",
+        "whose",
+        "whom"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Only five years after Steve Jobs’ death, smart-phones defeated ________  PCs in sales.",
+      "score": 1,
+      "choices": [
+        "controversial",
+        "contradictory",
+        "confidential",
+        "conventional"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "A quick review of successes and failures at the end of year will help ________  your year ahead.",
+      "score": 1,
+      "choices": [
+        "shape",
+        "switch",
+        "stretch",
+        "sharpen"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "He’s been informed that he ________  for the scholarship because of his academic background.",
+      "score": 1,
+      "choices": [
+        "hasn’t qualified",
+        "hadn’t qualified",
+        "doesn’t qualify",
+        "wasn’t qualifying"
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Determining where we are ________  our surroundings remains an essential skill for our survival.",
+      "score": 1,
+      "choices": [
+        "in contrast to",
+        "in defense of",
+        "in face of",
+        "in relation to"
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— What does the stuff on your T-shirt mean?\n— It’s nothing. Just something ________.",
+      "score": 1,
+      "choices": [
+        "as clear as day",
+        "off the top of my head",
+        "under my nose",
+        "beyond my wildest dreams"
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The disappearance of dinosaurs is not necessarily caused by astronomical incidents. But ________  explanations are hard to find.",
+      "score": 1,
+      "choices": [
+        "alternative",
+        "aggressive",
+        "ambiguous",
+        "apparent"
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Going to watch the Women’s Volleyball Match on Wednesday?\n— ________! Will you go with me?",
+      "score": 1,
+      "choices": [
+        "You there",
+        "You bet",
+        "You got me",
+        "You know better"
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 20,
+      "passage": "For a long time Gabriel didn’t want to be involved in music at all. In his first years of high school, Gabriel would look pityingly at the music students, [[Q36]] across the campus with their heavy instrument cases, [[Q37]] at school for practice hours [[Q38]] anyone else had to be there. He swore to himself to [[Q39]] music, as he hated getting to school extra early.\n[[Q40]], one day, in the music class that was [[Q41]] of his school’s standard curriculum, he was playing idly (随意地) on the piano and found it [[Q42]] to pick out tunes. With a sinking feeling, he realized that he actually [[Q43]] doing it. He tried to hide his [[Q44]] pleasure from the music teacher, who had [[Q45]] over to listen. He might not have done this particularly well, [[Q46]] the teacher told Gabriel that he had a good [[Q47]] and suggested that Gabriel go into the music store-room to see if any of the instruments there [[Q48]] him. There he decided to give the cello (大提琴) a [[Q49]]. When he began practicing, he took it very [[Q50]]. But he quickly found that he loved playing this instrument, and was [[Q51]] to practicing it so that within a couple of months he was playing reasonably well.\nThis [[Q52]], of course, that he arrived at school early in the morning, [[Q53]] his heavy instrument case across the campus to the [[Q54]] looks of the non-musicians he had left [[Q55]].",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "travelling",
+            "marching",
+            "pacing",
+            "struggling"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "rising up",
+            "coming up",
+            "driving up",
+            "turning up"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "before",
+            "after",
+            "until",
+            "since"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "betray",
+            "accept",
+            "avoid",
+            "appreciate"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "Therefore",
+            "However",
+            "Thus",
+            "Moreover"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "part",
+            "nature",
+            "basis",
+            "spirit"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "complicated",
+            "safe",
+            "confusing",
+            "easy"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "missed",
+            "disliked",
+            "enjoyed",
+            "denied"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "transparent",
+            "obvious",
+            "false",
+            "similar"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "run",
+            "jogged",
+            "jumped",
+            "wandered"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "because",
+            "but",
+            "though",
+            "so"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "ear",
+            "taste",
+            "heart",
+            "voice"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "occurred to",
+            "took to",
+            "appealed to",
+            "held to"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "change",
+            "chance",
+            "mission",
+            "function"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "seriously",
+            "proudly",
+            "casually",
+            "naturally"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "committed",
+            "used",
+            "limited",
+            "admitted"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "proved",
+            "showed",
+            "stressed",
+            "meant"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "pushing",
+            "dragging",
+            "lifting",
+            "rushing"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "admiring",
+            "pitying",
+            "annoying",
+            "teasing"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "over",
+            "aside",
+            "behind",
+            "out"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "56–57",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "请认真阅读下列短文，从短文后各题所给的 A、B、C、D 四个选项中，选出最佳选项。\n{{table}}",
+      "table": [
+        [
+          "{{media:001}}",
+          "{{media:002}}",
+          "{{media:003}}",
+          "{{media:004}}"
+        ]
+      ],
+      "score": 4,
+      "passage": "CHRONOLOGICA\n— The Unbelievable Years that Defined History\nDID YOU KNOW...\n- In 105 AD paper was invented in China?\n- When Columbus discovered the New World?\n- The British Museum opened in 1759?\nCHRONOLOGICA is a fascinating journey through time, from the foundation of Rome to the creation of the internet. Along the way are tales of kings and queens, hot air balloons... and monkeys in space.\nTravel through 100 of the most unbelievable years in world history and learn why being a Roman Emperor wasn’t always as good as it sounds, how the Hundred Years’ War didn’t actually last for 100 years and why Spencer Perceval holds a rather unfortunate record.\nCHRONOLOGICA is an informative and entertaining tour into history, beautifully illustrated and full of unbelievable facts. While CHRONOLOGICA tells the stories of famous people in history such as Thomas Edison and Alexander the Great, this book also gives an account of the lives of lesser-known individuals including the explorer Mungo Park and sculptor Gutzon Borglum.\nThis complete but brief historical collection is certain to entertain readers young and old, and guaranteed to present even the biggest history lover with something new!",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "What is CHRONOLOGICA according to the text?",
+          "score": 2,
+          "choices": [
+            "A biography.",
+            "A travel guide.",
+            "A history book.",
+            "A science fiction."
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "How does the writer recommend CHRONOLOGICA to readers?",
+          "score": 2,
+          "choices": [
+            "By giving details of its collection.",
+            "By introducing some of its contents.",
+            "By telling stories at the beginning.",
+            "By comparing it with other books."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "58–60",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "请认真阅读下列短文，从短文后各题所给的 A、B、C、D 四个选项中，选出最佳选项。\n{{media:005}}",
+      "score": 6,
+      "passage": "Before birth, babies can tell the difference between loud sounds and voices. They can even distinguish their mother’s voice from that of a female stranger. But when it comes to embryonic learning (胎教), birds could rule the roost. As recently reported in The Auk: Ornithological Advances, some mother birds may teach their young to sing even before they hatch (孵化). New-born chicks can then imitate their mom’s call within a few days of entering the world.\nThis educational method was first observed in 2012 by Sonia Kleindorfer, a biologist at Flinders University in South Australia, and her colleagues. Female Australian superb fairy wrens were found to repeat one sound over and over again while hatching their eggs. When the eggs were hatched, the baby birds made the similar chirp to their mothers—a sound that served as their regular “feed me!” call.\nTo find out if the special quality was more widespread in birds, the researchers sought the red-backed fairy wren, another species of Australian songbird. First they collected sound data from 67 nests in four sites in Queensland before and after hatching. Then they identified begging calls by analyzing the order and number of notes. A computer analysis blindly compared calls produced by mothers and chicks, ranking them by similarity.\nIt turns out that baby red-backed fairy wrens also emerge chirping like their moms. And the more frequently mothers had called to their eggs, the more similar were the babies’ begging calls. In addition, the team set up a separate experiment that suggested that the baby birds that most closely imitated their mom’s voice were rewarded with the most food.\nThis observation hints that effective embryonic learning could signal neurological (神经系统的) strengths of children to parents. An evolutionary inference can then be drawn. “As a parent, do you invest in quality children, or do you invest in children that are in need?” Kleindorfer asks. “Our results suggest that they might be going for quality.”",
+      "parts": [
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "The underlined phrase “rule the roost” in Paragraph 1 means “________”.",
+          "score": 2,
+          "choices": [
+            "be the worst",
+            "be the best",
+            "be just as bad",
+            "be just as good"
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "What are Kleindorfer’s findings based on?",
+          "score": 2,
+          "choices": [
+            "Similarities between the calls of moms and chicks.",
+            "The observation of fairy wrens across Australia.",
+            "The data collected from Queensland’s locals.",
+            "Controlled experiments on wrens and other birds."
+          ]
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "Embryonic learning helps mother birds to identify the baby birds which ________.",
+          "score": 2,
+          "choices": [
+            "can receive quality signals",
+            "are in need of training",
+            "fit the environment better",
+            "make the loudest call"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "61–64",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "A new commodity brings about a highly profitable, fast-growing industry, urging antitrust (反垄断) regulators to step in to check those who control its flow. A century ago, the resource in question was oil. Now similar concerns are being raised by the giants (巨头) that deal in data, the oil of the digital age. The most valuable firms are Google, Amazon, Facebook and Microsoft. All look unstoppable.\nSuch situations have led to calls for the tech giants to be broken up. But size alone is not a crime. The giants’ success has benefited consumers. Few want to live without search engines or a quick delivery. Far from charging consumers high prices, many of these services are free (users pay, in effect, by handing over yet more data). And the appearance of new-born giants suggests that newcomers can make waves, too.\nBut there is cause for concern. The internet has made data abundant, all-present and far more valuable, changing the nature of data and competition. Google initially used the data collected from users to target advertising better. But recently it has discovered that data can be turned into new services: translation and visual recognition, to be sold to other companies. Internet companies’ control of data gives them enormous power. So they have a “God’s eye view” of activities in their own markets and beyond.\nThis nature of data makes the antitrust measures of the past less useful. Breaking up firms like Google into five small ones would not stop remaking themselves: in time, one of them would become great again. A rethink is required—and as a new approach starts to become apparent, two ideas stand out.\nThe first is that antitrust authorities need to move from the industrial age into the 21st century. When considering a merger (兼并), for example, they have traditionally used size to determine when to step in. They now need to take into account the extent of firms’ data assets (资产) when assessing the impact of deals. The purchase price could also be a signal that an established company is buying a new-born threat. When this takes place, especially when a new-born company has no revenue to speak of, the regulators should raise red flags.\nThe second principle is to loosen the control that providers of on-line services have over data and give more to those who supply them. Companies could be forced to reveal to consumers what information they hold and how much money they make from it. Governments could order the sharing of certain kinds of data, with users’ consent.\nRestarting antitrust for the information age will not be easy. But if governments don’t want a data economy controlled by a few giants, they must act soon.",
+      "parts": [
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "Why is there a call to break up giants?",
+          "score": 2,
+          "choices": [
+            "They have controlled the data market.",
+            "They collect enormous private data.",
+            "They no longer provide free services.",
+            "They dismissed some new-born giants."
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "What does the technological innovation in Paragraph 3 indicate?",
+          "score": 2,
+          "choices": [
+            "Data giants’ technology is very expensive.",
+            "Google’s idea is popular among data firms.",
+            "Data can strengthen giants’ controlling position.",
+            "Data can be turned into new services or products."
+          ]
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "By paying attention to firms’ data assets, antitrust regulators could ________.",
+          "score": 2,
+          "choices": [
+            "kill a new threat",
+            "avoid the size trap",
+            "favour bigger firms",
+            "charge higher prices"
+          ]
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "What is the purpose of loosening the giants’ control of data?",
+          "score": 2,
+          "choices": [
+            "Big companies could relieve data security pressure.",
+            "Governments could relieve their financial pressure.",
+            "Consumers could better protect their privacy.",
+            "Small companies could get more opportunities."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "65–70",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 12,
+      "passage": "Old Problem, New Approaches\nWhile clean energy is increasingly used in our daily life, global warming will continue for some decades after CO2 emissions (排放) peak. So even if emissions were to begin to decrease today, we would still face the challenge of adapting to climate change. Here I will stress some smarter and more creative examples of climate adaptation.\nWhen it comes to adaptation, it is important to understand that climate change is a process. We are therefore not talking about adapting to a new standard, but to a constantly shifting set of conditions. This is why, in part at least, the US National Climate Assessment says that: “There is no ‘one-size fits all’ adaptation.” Nevertheless, there are some actions that offer much and carry little risk or cost.\nAround the world, people are adapting in surprising ways, especially in some poor countries. Floods have become more damaging in Bangladesh in recent decades. Mohammed Rezwan saw opportunity where others saw only disaster. His not-for-profit organization runs 100 river boats that serve as floating libraries, schools, and health clinics, and are equipped with solar panels and other communicating facilities. Rezwan is creating floating connectivity (连接) to replace flooded roads and highways. But he is also working at a far more fundamental level: his staff show people how to make floating gardens and fish ponds to prevent starvation during the wet season.\nElsewhere in Asia even more astonishing actions are being taken. Chewang Norphel lives in a mountainous region in India, where he is known as the Ice Man. The loss of glaciers (冰川) there due to global warming represents an enormous threat to agriculture. Without the glaciers, water will arrive in the rivers at times when it can damage crops. Norphel’s inspiration came from seeing the waste of water over winter, when it was not needed. He directed the wasted water into shallow basins where it froze, and was stored until the spring. His fields of ice supply perfectly timed irrigation (灌溉) water. Having created nine such ice reserves, Norphel calculates that he has stored about 200,000 m³ of water. Climate change is a continuing process, so Norphel’s ice reserves will not last forever. Warming will overtake them. But he is providing a few years during which the farmers will, perhaps, be able to find other means of adapting.\nIncreasing Earth’s reflectiveness can cool the planet. In southern Spain the sudden increase of greenhouses (which reflect light back to space) has changed the warming trend locally, and actually cooled the region. While Spain as a whole is heating up quickly, temperatures near the greenhouses have decreased. This example should act as an inspiration for all cities. By painting buildings white, cities may slow down the warming process.\nIn Peru, local farmers around a mountain with a glacier that has already fallen victim to climate change have begun painting the entire mountain peak white in the hope that the added reflectiveness will restore the life-giving ice. The outcome is still far from clear. But the World Bank has included the project on its list of “100 ideas to save the planet”.\nMore ordinary forms of adaptation are happening everywhere. A friend of mine owns an area of land in western Victoria. Over five generations the land has been too wet for cropping. But during the past decade declining rainfall has allowed him to plant highly profitable crops. Farmers in many countries are also adapting like this—either by growing new produce, or by growing the same things differently. This is common sense. But some suggestions for adapting are not. When the polluting industries argue that we’ve lost the battle to control carbon pollution and have no choice but to adapt, it’s a nonsense designed to make the case for business as usual.\nHuman beings will continue to adapt to the changing climate in both ordinary and astonishing ways. But the most sensible form of adaptation is surely to adapt our energy systems to emit less carbon pollution. After all, if we adapt in that way, we may avoid the need to change in so many others.",
+      "parts": [
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "The underlined part “There is no ‘one-size fits all’ adaptation” in Paragraph 2 implies ________.",
+          "score": 2,
+          "choices": [
+            "adaptation is an ever-changing process",
+            "the cost of adaptation varies with time",
+            "global warming affects adaptation forms",
+            "adaptation to climate change is challenging"
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "What is special with regard to Rezwan’s project?",
+          "score": 2,
+          "choices": [
+            "The project receives government support.",
+            "Different organizations work with each other.",
+            "His organization makes the best of a bad situation.",
+            "The project connects flooded roads and highways."
+          ]
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "What did the Ice Man do to reduce the effect of global warming?",
+          "score": 2,
+          "choices": [
+            "Storing ice for future use.",
+            "Protecting the glaciers from melting.",
+            "Changing the irrigation time.",
+            "Postponing the melting of the glaciers."
+          ]
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "What do we learn from the Peru example?",
+          "score": 2,
+          "choices": [
+            "White paint is usually safe for buildings.",
+            "The global warming trend cannot be stopped.",
+            "This country is heating up too quickly.",
+            "Sunlight reflection may relieve global warming."
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "According to the author, polluting industries should ________.",
+          "score": 2,
+          "choices": [
+            "adapt to carbon pollution",
+            "plant highly profitable crops",
+            "leave carbon emission alone",
+            "fight against carbon pollution"
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "What’s the author’s preferred solution to global warming?",
+          "score": 2,
+          "choices": [
+            "Setting up a new standard.",
+            "Reducing carbon emission.",
+            "Adapting to climate change.",
+            "Monitoring polluting industries."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "71–80",
+      "section": "任务型阅读",
+      "task": "阅读理解",
+      "stem": "请认真阅读下面短文，并根据所读内容在图中每个空格里填入一个最恰当的单词。每个空格只填一个单词。\n图内标记 (a) 至 (j) 与各小问一一对应。\n{{table}}",
+      "table": [
+        [
+          "{{media:006}}"
+        ]
+      ],
+      "score": 10,
+      "passage": "Population Change\nWhy is the world’s population growing? The answer is not what you might think. The reason for the explosion is not that people have been reproducing like rabbits, but that people have stopped dropping dead like flies. In 1900, people died at the average age of 30. By 2000 the average age was 65. But while increasing health was a typical feature of the 20th century, declining birth rate could be a defining one of the 21st.\nStatistics show that the average number of births per woman has fallen from 4.9 in the early 1960s to 2.5 nowadays. Furthermore, around 50% of the world’s population live in regions where the figure is now below the replacement level (i.e. 2.1 births per woman) and almost all developed nations are experiencing sub-replacement birth rate. You might think that developing nations would make up the loss (especially since 80% of the world’s people now live in such nations), but you’d be wrong. Declining birth rate is a major problem in many developing regions too, which might cause catastrophic global shortages of work force within a few decades.\nA great decline in young work force is likely to occur in China, for instance. What does it imply? First, China needs to undergo rapid economic development before a population decline hits the country. Second, if other factors such as technology remain constant, economic growth and material expectations will fall well below recent standards and this could invite trouble.\nRussia is another country with population problems that could break its economic promise. Since 1992 the number of people dying has been bigger than that of those being born by a massive 50%. Indeed official figures suggest the country has shrunk by 5% since 1993 and people in Russia live a shorter life now than those in 1961. Why is this occurring? Nobody is quite sure, but poor diet and above all long-time alcoholism have much to do with it. If current trends don’t bend, Russia’s population will be about the size of Yemen’s by the year 2050.\nIn the north of India, the population is booming due to high birth rates, but in the south, where most economic development is taking place, birth rate is falling rapidly. In a further twist, birth rate is highest in poorly educated rural areas and lowest in highly educated urban areas. In total, 25% of India’s working-age population has no education. In 2030, a sixth of the country’s potential work force could be totally uneducated.\nOne solution is obviously to import foreign workers via immigration. As for the USA, it is almost unique among developed nations in having a population that is expected to grow by 20% from 2010-2030. Moreover, the USA has a track record of successfully accepting immigrants. As a result it’s likely to see a rise in the size of its working-age population and to witness strong economic growth over the longer term.",
+      "parts": [
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "图中 (a)",
+          "score": 1
+        },
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "图中 (b)",
+          "score": 1
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "图中 (c)",
+          "score": 1
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "图中 (d)",
+          "score": 1
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "图中 (e)",
+          "score": 1
+        },
+        {
+          "key": "Q76",
+          "number": "76",
+          "stem": "图中 (f)",
+          "score": 1
+        },
+        {
+          "key": "Q77",
+          "number": "77",
+          "stem": "图中 (g)",
+          "score": 1
+        },
+        {
+          "key": "Q78",
+          "number": "78",
+          "stem": "图中 (h)",
+          "score": 1
+        },
+        {
+          "key": "Q79",
+          "number": "79",
+          "stem": "图中 (i)",
+          "score": 1
+        },
+        {
+          "key": "Q80",
+          "number": "80",
+          "stem": "图中 (j)",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "81",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "请认真阅读下面有关我国电影票房收入（box-office income）的柱状图及相关文字，并按照要求用英语写一篇 150 词左右的文章。\n{{media:007}}\n【写作内容】\n1. 用约 30 个单词概述柱状图信息的主要内容；\n2. 我国电影票房收入变化的原因有哪些，简要谈谈你的看法（上述对话仅供参考，原因不少于两点）；\n3. 谈谈你对我国电影票房收入走向的看法，并简要说明理由。\n【写作要求】\n1. 写作过程中不能直接引用原文语句；\n2. 作文中不能出现真实姓名和学校名称；\n3. 不必写标题。\n【评分标准】\n内容完整，语言规范，语篇连贯，词数适当。",
+      "score": 25,
+      "passage": "Saturday Afternoon. In a Shopping Centre.\nLi Jiang: Hi, Su Hua. Which movie shall we see?\nSu Hua: Whatever. We’ve got so many choices, Kung Fu Yoga, Journey to the West… Each sounds great!\nLi Jiang: Yeah! And some movie stars are fantastic.\nSu Hua: And the high-tech!…\nLi Jiang: Perfect! Let’s get some food first. We only have 20 minutes left.\nSu Hua: No hurry. The cinema is on the same floor.\nOne Day in 2016. At Home.\nSon: Mum, shall we go and see a film tonight?\nMother: Why bother? We can stay at home and watch films online. It’s convenient with our new and faster network.\nSon: But it feels good in a cinema.\nMother: And the price… We have to pay 50 yuan a ticket.\nSon: Only 10 yuan more than last year.\nMother: But still we cannot get the money’s worth. Some films are just boring…",
+      "parts": [
+        {
+          "key": "Q81",
+          "number": "81",
+          "stem": "按要求完成写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "001": {
+      "web": "figures/001.png",
+      "print": "figures/001.png"
+    },
+    "002": {
+      "web": "figures/002.png",
+      "print": "figures/002.png"
+    },
+    "003": {
+      "web": "figures/003.png",
+      "print": "figures/003.png"
+    },
+    "004": {
+      "web": "figures/004.png",
+      "print": "figures/004.png"
+    },
+    "005": {
+      "web": "figures/005.png",
+      "print": "figures/005.png"
+    },
+    "006": {
+      "web": "figures/006.svg",
+      "print": "figures/006.pdf"
+    },
+    "007": {
+      "web": "figures/007.svg",
+      "print": "figures/007.pdf"
+    }
+  },
+  "figureHashes": {
+    "figures/001.png": "c241a30efa82890b034970f623d5aea897a36f8d0b83b0afd60d7db66957b732",
+    "figures/002.png": "1bc1f4741d30d2e5043f7267e4cec7c2cdc95c1a5a02349d12e88e8810bd168a",
+    "figures/003.png": "c618358e52fb70b702fcee2d5c83bb75acd8a09364986d6d064c1c2b866cf928",
+    "figures/004.png": "a6eb778179979b6cd89b962803adc035ccdc7c123fc80c12a207c648225ce4b1",
+    "figures/005.png": "0edad8038652d7afd77b24b4234913fc27fc75e40ab5a8757de26707a2018dbc",
+    "figures/006.svg": "9ecffbb172528e10aaeb28e0969276ad7d74bb860fd63d0f4e94453cd9c10d3a",
+    "figures/006.pdf": "ac3b9c971713ef7e57abd36ad0bf8f9529b862dbe9daaca0e2f18ef266ecca00",
+    "figures/007.svg": "db55884b22a16cfb7ab7154506d8b5b16de5aac8ad2a49af3ac32b17291dfa8a",
+    "figures/007.pdf": "577064ed56748b4f92dd993cfc2655a336ac8f8dd5bc0880c9e61742abe7233a"
+  }
+}

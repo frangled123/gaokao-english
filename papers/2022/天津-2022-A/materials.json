@@ -1,0 +1,420 @@
+{
+  "year": 2022,
+  "paper": "天津 2022 A",
+  "category": "分场",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "按场次与适用地区对照，见分场及卷型另核表",
+  "items": 15,
+  "listeningStatus": "可读 8 组听力原文",
+  "listeningGroups": 8,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you going to the movie tonight?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, I'm going to watch a volleyball game on TV at home."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What is the woman going to do tonight?",
+          "choices": [
+            "Go to the theater.",
+            "Watch television.",
+            "Play volleyball."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "We needn't feed the cows or the sheep, but we must feed the hens and ducks."
+        },
+        {
+          "speaker": "A",
+          "text": "Yes. These bags of food are for the ducks."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "Where are most probably the speakers?",
+          "choices": [
+            "On a farm.",
+            "In a park",
+            "At a restaurant."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I've got a bad cold. Could I see one of the doctors?"
+        },
+        {
+          "speaker": "B",
+          "text": "Hold on for a moment. Doctor Smith will be free in about 15 minutes at 10 o'clock."
+        },
+        {
+          "speaker": "A",
+          "text": "Great."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "When will the man see the doctor?",
+          "choices": [
+            "In 5 minutes.",
+            "At the moment.",
+            "At 10 o'clock."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I'm leaving work now."
+        },
+        {
+          "speaker": "A",
+          "text": "Great! So you will be home for dinner at 7 o'clock."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I'll pick up the kids from school and then go home."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What will the woman do first after work?",
+          "choices": [
+            "Go directly home.",
+            "Pick up the kids.",
+            "Get dinner ready."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I got a few things from the shop."
+        },
+        {
+          "speaker": "A",
+          "text": "A few? It looks like you brought the whole shop back home."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What does the man mean?",
+          "choices": [
+            "The woman owns the whole shop.",
+            "The woman has bought too much.",
+            "The woman came back late."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–8",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "So, what do you want to do tomorrow?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, let's look at this city guide here. Why don't we first visit the Art Museum in the morning?"
+        },
+        {
+          "speaker": "A",
+          "text": "OK. I like that idea. And then we can go to that Chinese restaurant the guide recommends for lunch."
+        },
+        {
+          "speaker": "B",
+          "text": "Sounds great!"
+        },
+        {
+          "speaker": "A",
+          "text": "After that what do you think about visiting the zoo? It says here that there are some unique animals, not found anywhere else."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, to tell you the truth, I'm not really interested in going there. Why don't we go shopping instead? There should be some really nice places to pick up gifts."
+        },
+        {
+          "speaker": "A",
+          "text": "No, I don't think that's a good idea. I only have 50 dollars left in cash."
+        },
+        {
+          "speaker": "B",
+          "text": "All right. Let's take the subway down to the seashore and walk along the beach."
+        },
+        {
+          "speaker": "A",
+          "text": "That sounds like a wonderful plan."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Where are the speakers planning to go in the morning?",
+          "choices": [
+            "To the art museum.",
+            "To the city hall.",
+            "To the shopping center."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "Why does the man want to go to the zoo?",
+          "choices": [
+            "To have Chinese food.",
+            "To buy nice gifts.",
+            "To see unusual animals."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "How will the speakers get to the beach?",
+          "choices": [
+            "By bike.",
+            "By subway.",
+            "On foot."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "9–11",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What are your favorite sports, Sophia?"
+        },
+        {
+          "speaker": "B",
+          "text": "It's really difficult to say. I play tennis, table tennis and volleyball. I also swim and do some skating and skiing in winter."
+        },
+        {
+          "speaker": "A",
+          "text": "Are you good at skiing?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I'm not the world's greatest skier. I'm a careful skier. I enjoy skiing in the forest, but I like skiing in the mountains most of all."
+        },
+        {
+          "speaker": "A",
+          "text": "A lot of people like skiing in the mountains, though it is very expensive."
+        },
+        {
+          "speaker": "B",
+          "text": "What games do you prefer to play?"
+        },
+        {
+          "speaker": "A",
+          "text": "Football and volleyball are my favorite games."
+        },
+        {
+          "speaker": "B",
+          "text": "Do you play regularly?"
+        },
+        {
+          "speaker": "A",
+          "text": "It depends on the season. During the summer, I play volleyball on the beach, and that's only once a week, but I play football regularly."
+        },
+        {
+          "speaker": "B",
+          "text": "Where do you play football?"
+        },
+        {
+          "speaker": "A",
+          "text": "I play it at our local sports center as I'm a member of our city football team."
+        },
+        {
+          "speaker": "B",
+          "text": "Does your team do quite well?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, we have won several matches this season."
+        },
+        {
+          "speaker": "B",
+          "text": "Congratulations!"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What do we know about the woman?",
+          "choices": [
+            "She decides to learn skating.",
+            "She finds it hard to do sports.",
+            "She plays a lot of sports."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What does the man say about skiing in the mountains?",
+          "choices": [
+            "It's expensive.",
+            "It's dangerous.",
+            "It's unpopular."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "Where does the man play football?",
+          "choices": [
+            "In a local school.",
+            "At a sports center.",
+            "On the beach."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "12–15",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Hi, everyone! I'm Sam. It's my pleasure to talk about the part-time job I'm doing. I'm working in my uncle's cafe. I work there every Saturday afternoon for four hours when it gets particularly busy, because everyone's in town doing their shopping. I help in the kitchen, preparing salads and snacks and washing dishes. During summer holidays, my uncle sometimes calls me and asks if I can come in for a few extra hours when a staff member is off sick or there are just a lot of customers that day. It's good working experience for me, because I'm learning how to work quickly under pressure in a small kitchen and how to get on with different kinds of people. I don't really have any difficulties except when I have to rush so much that I break a glass or a plate. But luckily, my uncle doesn't get angry about things like that. I suppose it's difficult when I've got a lot of school work to do as well, but I usually manage it."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What kind of work does the speaker do?",
+          "choices": [
+            "Helping in the kitchen.",
+            "Shopping for the staff.",
+            "Greeting customers."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "Why does the speaker like the job?",
+          "choices": [
+            "It's good to his health.",
+            "There is no pressure.",
+            "He can learn something."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What happens when the speaker has to rush?",
+          "choices": [
+            "He makes his uncle angry.",
+            "He complains to the manager.",
+            "He tends to break things."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What is most probably the speaker?",
+          "choices": [
+            "A college student.",
+            "A school cleaner.",
+            "An assistant cook."
+          ],
+          "score": 1.5
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

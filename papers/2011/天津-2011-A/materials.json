@@ -1,0 +1,424 @@
+{
+  "year": 2011,
+  "paper": "天津 2011 A",
+  "category": "分场",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "按场次与适用地区对照，见分场及卷型另核表",
+  "items": 15,
+  "listeningStatus": "可读 8 组听力原文",
+  "listeningGroups": 8,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should we go to the concert tonight?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sorry, I can't do anything like that. I feel terrible. My head aches."
+        },
+        {
+          "speaker": "A",
+          "text": "You must be sick. You should see a doctor."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What does the man advise the woman to do?",
+          "choices": [
+            "Go to bed.",
+            "Go to the concert.",
+            "Go to the hospital."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "If we hurry, we can take the express train and save an hour, can't we?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, the express takes only two hours to get to New York."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "How long does it take the slow train to get to New York?",
+          "choices": [
+            "Two hours.",
+            "Three hours.",
+            "Four hours."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I have finally finished my experiment. Shall I lock the lab now before I go home?"
+        },
+        {
+          "speaker": "A",
+          "text": "Don't bother! I'll check it myself later."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What will the woman probably do?",
+          "choices": [
+            "Leave for home.",
+            "Check the lab.",
+            "Do her experiment."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Waiter! Waiter!"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, madam?"
+        },
+        {
+          "speaker": "B",
+          "text": "I can't quite understand how you could have got 82 dollars, plus 24 dollars, to add up to 108 dollars?"
+        },
+        {
+          "speaker": "A",
+          "text": "I'm terribly sorry, madam. I do apologise for the mistake."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What do we learn about the woman?",
+          "choices": [
+            "She is upset about the bill.",
+            "She misunderstands the waiter.",
+            "She complains about the food."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Do you want to see a baseball game tomorrow? Joe has an extra ticket."
+        },
+        {
+          "speaker": "A",
+          "text": "You must be kidding! Just before the final exams, when everybody is studying day and night?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What does the man imply?",
+          "choices": [
+            "He will be playing baseball.",
+            "He will be seeing the game.",
+            "He will be studying."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–8",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "You live in Washington D. C., don't you?"
+        },
+        {
+          "speaker": "A",
+          "text": "No, I work in Washington, but I live in Maryland."
+        },
+        {
+          "speaker": "B",
+          "text": "How far is it from Washington?"
+        },
+        {
+          "speaker": "A",
+          "text": "It's not very far, just about 15 miles."
+        },
+        {
+          "speaker": "B",
+          "text": "So you drive from home to work?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes."
+        },
+        {
+          "speaker": "B",
+          "text": "How do you like the journey?"
+        },
+        {
+          "speaker": "A",
+          "text": "It's not bad. I'm used to it now. How about you?"
+        },
+        {
+          "speaker": "B",
+          "text": "I come to work by bus. By the way, how long does it take you to drive?"
+        },
+        {
+          "speaker": "A",
+          "text": "It depends on the traffic. It takes 45 minutes in the morning, because the traffic is very bad then."
+        },
+        {
+          "speaker": "B",
+          "text": "I suppose the traffic is bad at the end of the day too when people are leaving the city."
+        },
+        {
+          "speaker": "A",
+          "text": "Yes. The worst time is between five and six. It sometimes takes me 55 minutes to drive home."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "How does the man go to work?",
+          "choices": [
+            "By bus.",
+            "By car.",
+            "By train."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "How far is it from the man's home to his workplace?",
+          "choices": [
+            "Fifteen miles.",
+            "Forty-five miles.",
+            "Fifty-five miles."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "When is the worst traffic time during the day for the man?",
+          "choices": [
+            "In the morning.",
+            "At noon.",
+            "At the end of the day."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "9–11",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Jackie, could I talk to you about something?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure. What's on your mind?"
+        },
+        {
+          "speaker": "A",
+          "text": "There's an opportunity to work part-time at a TV station. I was thinking of applying for it."
+        },
+        {
+          "speaker": "B",
+          "text": "Sounds good. But I'm afraid that it will affect your study."
+        },
+        {
+          "speaker": "A",
+          "text": "Don't worry. I only work part time on weekends."
+        },
+        {
+          "speaker": "B",
+          "text": "Does it pay well?"
+        },
+        {
+          "speaker": "A",
+          "text": "Actually no. But I want the experience, the chance to work in television, and you know, my dream job is to be a play writer at the TV station."
+        },
+        {
+          "speaker": "B",
+          "text": "OK, then go for it."
+        },
+        {
+          "speaker": "A",
+          "text": "But I've heard many students are also interested in it. There will be an interview for those who apply for it, and I guess the competition will be very fierce."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I can help you prepare the interview as I have some successful experience."
+        },
+        {
+          "speaker": "A",
+          "text": "Wonderful! Thank you so much."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What is the conversation mainly about?",
+          "choices": [
+            "An interview for a TV job.",
+            "A job opportunity at a TV station.",
+            "A successful TV job experience."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "Why does the man want to get the job?",
+          "choices": [
+            "To earn a high wage.",
+            "To improve his study.",
+            "To gain working experience."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "How will the woman help the man?",
+          "choices": [
+            "Give some advice to him.",
+            "Write a play for him.",
+            "Offer a job to him."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "12–15",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Welcome to college of higher education. Today I'll talk about some services offered by the college. All student services are to be found in the north building. Social life is run by the student union. All students are automatically members of it. After registration take your receipt to the student union. And they will give you your student card. With the card you become a member of the student club. The student union will give you a handbook which gives more details on all the services offered, plus more information on the health services, accommodation, and so on. Let's talk about medical services. First, the college has the student health centre. The centre is open from 9:30 a.m. to 8:45 p.m. Monday to Thursday, and from 9:30 a.m. to 2:00 p.m. on Fridays. The college doctor, Dr Smith works in the centre three days a week. On other days Dr Smith can be found at her office. Next, we'll..."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What is the Student Union responsible for?",
+          "choices": [
+            "Medical care.",
+            "Social life.",
+            "Registration."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What is the last step of becoming a member of the Student Club?",
+          "choices": [
+            "Getting a Student Union membership.",
+            "Getting a registration receipt.",
+            "Getting a student card."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "When can a student go to the student health centre?",
+          "choices": [
+            "10:00 a.m. Wednesday.",
+            "8:45 a.m. Thursday.",
+            "3:00 p.m. Friday."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What is the speech mainly about?",
+          "choices": [
+            "Campus accommodation.",
+            "The health centre.",
+            "Student services."
+          ],
+          "score": 1.5
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

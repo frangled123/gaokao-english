@@ -1,0 +1,527 @@
+{
+  "year": 2023,
+  "paper": "山东 2023 第1次",
+  "category": "分场",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "按场次与适用地区对照，见分场及卷型另核表",
+  "items": 20,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Billy needs some beans for his science project at school. Maybe we can stop by a store on our way home."
+        },
+        {
+          "speaker": "B",
+          "text": "Let's go to Green's. It's just around the corner."
+        },
+        {
+          "speaker": "A",
+          "text": "Okay."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What will the speakers do next?",
+          "choices": [
+            "Visit a friend.",
+            "Pick up Billy.",
+            "Buy some beans."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hi, Stephen, guess who I saw at the city library? Andy Clarks — the leading actor in The Good Lawyer — the famous TV series."
+        },
+        {
+          "speaker": "A",
+          "text": "What was he doing there? His popularity has slipped since the final season of the show."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "Who is Andy Clarks?",
+          "choices": [
+            "A public librarian.",
+            "A TV actor.",
+            "A famous lawyer."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "It seems as if everybody is talking about Jason's retirement."
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, his office is filled with gifts. I gave him a T-shirt with a baseball pattern on it."
+        },
+        {
+          "speaker": "B",
+          "text": "That's nice. I'll get him something this afternoon. Hope it's not late."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What are the speakers talking about?",
+          "choices": [
+            "Gifts for Jason.",
+            "A baseball game.",
+            "The woman's retirement."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Did you go to Cooper's last night?"
+        },
+        {
+          "speaker": "A",
+          "text": "No, was there anything special?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, the employees dressed up as movie characters, and every customer received a discount card."
+        },
+        {
+          "speaker": "A",
+          "text": "That was interesting."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What went on at Cooper's last night?",
+          "choices": [
+            "A movie show.",
+            "A birthday party.",
+            "A sales promotion."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Oh, the road is jammed with traffic again. We are going to be late for work."
+        },
+        {
+          "speaker": "A",
+          "text": "Let's make a U-turn at the next crossroads and try another way."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What problem do the speakers have?",
+          "choices": [
+            "They are late for work.",
+            "They get stuck in traffic.",
+            "They have lost their way."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Do you think Janet could make it?"
+        },
+        {
+          "speaker": "A",
+          "text": "I'm sure she can. Have you tried calling her?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, of course. But I can't get through. The flight has already been called twice. What are we going to do? Board without her? I should have reminded her at the office yesterday. She may have totally forgotten it."
+        },
+        {
+          "speaker": "A",
+          "text": "Take it easy, Sara. Let me call her home number. Oh, there she is."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Where are the speakers?",
+          "choices": [
+            "At home.",
+            "At the office.",
+            "At the airport."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "How does Sara sound?",
+          "choices": [
+            "Anxious.",
+            "Surprised.",
+            "Grateful."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–10",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Welcome to our program, Miss Johnson. Congratulations on winning the Teacher of the Year Award."
+        },
+        {
+          "speaker": "B",
+          "text": "Thank you, Peter. I'm more than happy to be here."
+        },
+        {
+          "speaker": "A",
+          "text": "What inspired you to be a teacher, Miss Johnson?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I've always loved to learn, but I've enjoyed teaching others even more. It's in the family."
+        },
+        {
+          "speaker": "A",
+          "text": "Could you tell us what the best part about your job is?"
+        },
+        {
+          "speaker": "B",
+          "text": "Getting to know all of the different kids and communicating with them. I have always loved kids. So, I will always enjoy that part of my job."
+        },
+        {
+          "speaker": "A",
+          "text": "Then, what do you hope to achieve by being a teacher?"
+        },
+        {
+          "speaker": "B",
+          "text": "My goal is to help my students develop awareness of their strengths, weaknesses, and learning needs, and to enable them to learn throughout their lives."
+        },
+        {
+          "speaker": "A",
+          "text": "That sounds great."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What made Miss Johnson choose teaching as a profession?",
+          "choices": [
+            "Pressure from her family.",
+            "Her passion for the work.",
+            "A teacher's encouragement."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What does Miss Johnson think is the best part of her job?",
+          "choices": [
+            "Being with children.",
+            "Winning others' respect.",
+            "Learning different things."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What does Miss Johnson want her students to become?",
+          "choices": [
+            "Lifelong learners.",
+            "Creative thinkers.",
+            "Good communicators."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "11–13",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Ethan, have you thought about getting your own house?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yeah. But I'm convinced my parents love having me back. What about you?"
+        },
+        {
+          "speaker": "B",
+          "text": "Um... Not sure yet. Right now, I enjoy getting my meals cooked for me every day."
+        },
+        {
+          "speaker": "A",
+          "text": "Do you pay a contribution to the house?"
+        },
+        {
+          "speaker": "B",
+          "text": "Of course I do. But it's still much less than I would pay to live in my own flat. Right?"
+        },
+        {
+          "speaker": "A",
+          "text": "Obviously."
+        },
+        {
+          "speaker": "B",
+          "text": "The only thing I don't like is that my mom wants to know every part of my life. Becky, what are you doing tomorrow? Where? With whom? The same questions every day."
+        },
+        {
+          "speaker": "A",
+          "text": "Moms are like that. They ask because they care. You've got to be patient with them. My parents ask those questions too, but I may not move out soon. The thought of leaving them fills me with fear. What if one of them falls over? What if they both have a fall together?"
+        },
+        {
+          "speaker": "B",
+          "text": "That would be terrible."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What does Becky like about living with her parents?",
+          "choices": [
+            "They have a big house.",
+            "They cook meals for her.",
+            "They pay all her expenses."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What does Ethan suggest Becky do regarding her mother?",
+          "choices": [
+            "Have patience.",
+            "Provide company.",
+            "Express gratitude."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "Why is Ethan concerned about his parents living on their own?",
+          "choices": [
+            "They may feel lonely.",
+            "They may fail to get along.",
+            "They may have an emergency."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "14–17",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "It's a pretty good conference, huh?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yeah. All speakers are well-known and knowledgeable in the subject matter. Did you listen to John Miller's speech on how to avoid business risks this morning?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, I missed that one. I went to a speech at Allan Brown Hall. The speaker was David Thompson."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, that should be a good one, too. I attended his lecture last year. By the way, there will be a workshop this afternoon on how to motivate employees. Are you interested?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure. I was promoted to the position of manager a few months ago. And I have to manage a staff of 12 people. It can be quite a difficult situation sometimes. That's why I am here today."
+        },
+        {
+          "speaker": "A",
+          "text": "Same here. I only have seven people reporting to me. Yet, sometimes I feel like pulling my hair out. I need to find a way to create harmony within my department."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "Whose speech did the woman listen to this morning?",
+          "choices": [
+            "John Miller's.",
+            "David Thompson's.",
+            "Allan Brown's."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What is the workshop in the afternoon about?",
+          "choices": [
+            "Knowledge economy.",
+            "Risk assessment.",
+            "Employee motivation."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What does the woman say about her job?",
+          "choices": [
+            "It can be challenging.",
+            "It is truly interesting.",
+            "It will be rewarding."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "What do the man and the woman both want to do?",
+          "choices": [
+            "Apply for a new position.",
+            "Offer their staff a salary raise.",
+            "Improve their management skills."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "18–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Welcome to Star Fitness Club. I'm Tina Harrison. Before you start, I'd like to offer you some tips. We all know that regular exercise is important, but few of us know how to exercise properly. I've seen many people make the same workout mistakes in this place. One mistake people often make is sticking to the same routine. It is not good for building up your muscles. I'd like to suggest that you change your routine every other month. What's more, you can try different kinds of workouts, such as jogging, biking, or swimming. This can help keep your whole body in shape. Another mistake most people make is to work out intensely almost every day. You need to give your body a break, and allow time for the muscles to grow. It is not \"the harder the better\". Two hard workout days every week is enough. If you really hate to skip a day, you can plan easy exercises on other days. However, experts' suggestion is that you take one day off completely each week."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "What does the speaker probably do?",
+          "choices": [
+            "She's a medical doctor.",
+            "She's a fitness instructor.",
+            "She's a swimming coach."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "What is a common workout mistake?",
+          "choices": [
+            "Focusing only on building muscles.",
+            "Taking too many types of exercises.",
+            "Doing the same routine all the time."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "How often does the speaker suggest people do hard workouts?",
+          "choices": [
+            "Once a week.",
+            "Twice a week.",
+            "Three times a week."
+          ],
+          "score": 1.5
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

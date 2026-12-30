@@ -1,0 +1,1541 @@
+{
+  "year": 2007,
+  "paper": "北京卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "沪江英语、考试酷 107190",
+  "items": 77,
+  "listeningStatus": "可读 11 组听力原文",
+  "listeningGroups": 11,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Where are you from?"
+        },
+        {
+          "speaker": "A",
+          "text": "I'm from Atlanta, but I live in New York now."
+        },
+        {
+          "speaker": "B",
+          "text": "I live in Washington D.C."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "Where is the man from?",
+          "choices": [
+            "Atlanta.",
+            "New York.",
+            "Washington, D.C."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "OK, John. How much do you pay for electricity and telephone services?"
+        },
+        {
+          "speaker": "A",
+          "text": "My electricity bill is about 50 dollars a month, and my telephone bill is usually 24 dollars a month."
+        },
+        {
+          "speaker": "B",
+          "text": "How much do you pay for transportation?"
+        },
+        {
+          "speaker": "A",
+          "text": "30 dollars a month."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "How much is the man's telephone bill?",
+          "choices": [
+            "＄50.",
+            "＄24.",
+            "＄30."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Do you happen to know what's on after the news?"
+        },
+        {
+          "speaker": "A",
+          "text": "I think it's the Animal World. Do you mind if we watch it?"
+        },
+        {
+          "speaker": "B",
+          "text": "Mm... can we watch the movie on Channel 6 instead?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What does the woman want to watch?",
+          "choices": [
+            "News.",
+            "“Animal World”.",
+            "Movie."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hello."
+        },
+        {
+          "speaker": "B",
+          "text": "Hello. I'm calling about the apartment you advertised in the newspaper."
+        },
+        {
+          "speaker": "A",
+          "text": "Two-bedroom or three-bedroom?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, the advertisement says one-bedroom, one bath."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, sorry. That's not available now."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "Which apartment is the woman interested in?",
+          "choices": [
+            "The one-bedroom apartment.",
+            "The two-bedroom apartment.",
+            "The three-bedroom apartment."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Excuse me."
+        },
+        {
+          "speaker": "A",
+          "text": "Yes?"
+        },
+        {
+          "speaker": "B",
+          "text": "I need something for drawing a straight line."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, you want a ruler. There's one on my desk. I'll get it for you."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What is the woman doing?",
+          "choices": [
+            "Giving advice.",
+            "Asking the way.",
+            "Making a request."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Mary, I am here!"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, hi! I'm sorry I'm so late. The car wouldn't start, so I had to come by bus."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, no. What do you think is the matter with your car?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, it wouldn't start at all. I mean, I turned the key and nothing happened. So I guess it's something to do with the electrical system."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, let's forget about that now, and order our food. What would you like? The fish is good."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Why is the woman late?",
+          "choices": [
+            "She missed the bus.",
+            "She couldn't start her car.",
+            "She couldn't find the key."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "Where are the two speakers?",
+          "choices": [
+            "At a garage.",
+            "At a bus stop.",
+            "At a restaurant."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Right, where shall we go now? We've seen the church and the modern art exhibition. I don't know what else there is here."
+        },
+        {
+          "speaker": "B",
+          "text": "How about some shops? I could buy something to take back for the kids."
+        },
+        {
+          "speaker": "A",
+          "text": "Mm... yes. OK. Let's go down here and we'll go into the main street."
+        },
+        {
+          "speaker": "B",
+          "text": "You know, it's really good of you to spend so much time showing me around."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, that's all right. I'm enjoying it, actually. You know how it is. When you live in a town, you never really look at it yourself. Come on, let's go down here."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What are the two speakers going to do?",
+          "choices": [
+            "Go shopping.",
+            "Visit a church.",
+            "See an exhibition."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What do we learn about the man?",
+          "choices": [
+            "He is a tour guide.",
+            "He works in a shop.",
+            "He lives in the city."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–11",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Do you have a moment, Mark?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yeah, sure, Susan."
+        },
+        {
+          "speaker": "B",
+          "text": "I know this is short notice, but I wonder if you'd be able to fly out and give a speech about our project this weekend."
+        },
+        {
+          "speaker": "A",
+          "text": "But I thought you were going to do that."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, yes. I was. But I'm terribly busy at the moment."
+        },
+        {
+          "speaker": "A",
+          "text": "This weekend? Couldn't John go? He knows all about the project."
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, but he doesn't know the people, and he doesn't know the city. Mark, I think you're the right person for the job."
+        },
+        {
+          "speaker": "A",
+          "text": "I get the message."
+        },
+        {
+          "speaker": "B",
+          "text": "Thanks, Mark."
+        },
+        {
+          "speaker": "A",
+          "text": "Yeah."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "Who is going to give the speech?",
+          "choices": [
+            "Mark.",
+            "Susan.",
+            "John."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What is the speech about?",
+          "choices": [
+            "A project.",
+            "A city.",
+            "A job."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "12–14",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hi, Tony!"
+        },
+        {
+          "speaker": "A",
+          "text": "Hello, Kate! How are you?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, fine, thanks. And you and Jane?"
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, we're fine. How long are you staying?"
+        },
+        {
+          "speaker": "B",
+          "text": "Just a couple of days. And then I'll be back to work in Tokyo."
+        },
+        {
+          "speaker": "A",
+          "text": "What a pity you are not staying in London for a bit longer. Anyway, how about dinner tonight?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'd love to, but I'm seeing some customers from Oxford this evening. What about tomorrow?"
+        },
+        {
+          "speaker": "A",
+          "text": "That'd be lovely. Jane will be pleased."
+        },
+        {
+          "speaker": "B",
+          "text": "What time shall I come?"
+        },
+        {
+          "speaker": "A",
+          "text": "How about eight?"
+        },
+        {
+          "speaker": "B",
+          "text": "Great. I'll see you tomorrow then."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "Where does the woman work?",
+          "choices": [
+            "Tokyo.",
+            "London.",
+            "Oxford."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What are the speakers going to do together tomorrow evening?",
+          "choices": [
+            "Visit Jane.",
+            "Have dinner.",
+            "See customers."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "Who is probably Jane?",
+          "choices": [
+            "Tony's customer.",
+            "Tony's boss.",
+            "Tony's wife."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "15–17",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Oh, Frank's in your class? He was in my class last term. I didn't like him at all."
+        },
+        {
+          "speaker": "A",
+          "text": "What? You didn't like Frank? He's one of my best students."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, no. Not Frank! He was always asking questions. Frank always interrupted me and the other students. He was never quiet."
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, that's Frank. That's why he is such a good student. He is always thinking and trying to use English. He laughs a lot. Frank doesn't worry about making mistakes. I enjoy having him in class."
+        },
+        {
+          "speaker": "B",
+          "text": "Not me. I love students like David. Do you have him in your conversation class this term?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, but to be honest, David is too quiet for me. I can't tell if he's learning. David is so silent. He doesn't say anything."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, that's David. That's how good students should be. They have to listen to their teachers."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "Who is the woman talking to?",
+          "choices": [
+            "A student.",
+            "A teacher.",
+            "A secretary."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What does the man say about Frank?",
+          "choices": [
+            "He is quiet.",
+            "He is active.",
+            "He is honest."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "What does the woman think good students should be like?",
+          "choices": [
+            "They should ask questions.",
+            "They should pay attention in class.",
+            "They should not be afraid of making mistakes."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "18–20",
+      "section": "听力 · 第11段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "When I tell people that I paint the Golden Gate Bridge, they think I start at one end, paint to the other end, and then start again. But that's not true. We are always painting the bridge. But we have to go where paint is in bad condition. It's a dangerous job. You have to be careful all the time. You can't work up here without safety equipment. And the weather, it gets cold up here. Sometimes it's so cold there's ice on the bridge. You have to wear warm clothes. Sometimes it's windy and foggy. On foggy days, you can't see anything. Other times, you're above the fog. The view from the top is the thing that I love about the job. On a sunny day like today, you can see from the ocean to the port and all the way to the mountains."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "What does the man do?",
+          "choices": [
+            "A painter.",
+            "An engineer.",
+            "A weatherman."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "What does the man say about his job?",
+          "choices": [
+            "Easy.",
+            "Tiring.",
+            "Dangerous."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "Why does the man love his job?",
+          "choices": [
+            "He can stay in the mountains.",
+            "He can enjoy the beautiful view.",
+            "He can experience different weather."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "no": "21",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。\n例：It’s so nice to hear from her again. ______, we last met more than thirty years ago.\nA. What’s more　B. That’s to say　C. In other words　D. Believe it or not\n答案是 D。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q21",
+          "number": "21",
+          "stem": "This is a junior school. You should go to a senior school ______ girls of your age.",
+          "score": 1,
+          "choices": [
+            "for",
+            "about",
+            "from",
+            "to"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "no": "22",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q22",
+          "number": "22",
+          "stem": "I looked under ______ bed and found ______ book I lost last week.",
+          "score": 1,
+          "choices": [
+            "the; a",
+            "the; the",
+            "不填; the",
+            "the; 不填"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "no": "23",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q23",
+          "number": "23",
+          "stem": "We shouldn’t spend our money testing so many people, most of ______ are healthy.",
+          "score": 1,
+          "choices": [
+            "that",
+            "which",
+            "what",
+            "whom"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "no": "24",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q24",
+          "number": "24",
+          "stem": "—How can I apply for an online course?\n—Just fill out this form and we ______ what we can do for you.",
+          "score": 1,
+          "choices": [
+            "see",
+            "are seeing",
+            "have seen",
+            "will see"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "no": "25",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q25",
+          "number": "25",
+          "stem": "—Where’s that report?\n—I brought it to you ______ you were in Mr. Black’s office yesterday.",
+          "score": 1,
+          "choices": [
+            "if",
+            "when",
+            "because",
+            "before"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "no": "26",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q26",
+          "number": "26",
+          "stem": "In crowded places like airports and railway stations, you ______ take care of your luggage.",
+          "score": 1,
+          "choices": [
+            "can",
+            "may",
+            "must",
+            "will"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "no": "27",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q27",
+          "number": "27",
+          "stem": "He has made a lot of films, but ______ good ones.",
+          "score": 1,
+          "choices": [
+            "any",
+            "some",
+            "few",
+            "many"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "no": "28",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q28",
+          "number": "28",
+          "stem": "—Excuse me sir, where is Room 301?\n—Just a minute. I’ll have Bob ______ you to your room.",
+          "score": 1,
+          "choices": [
+            "show",
+            "shows",
+            "to show",
+            "showing"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 20,
+      "no": "29",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q29",
+          "number": "29",
+          "stem": "He is a student at Oxford University, ______ for a degree in computer science.",
+          "score": 1,
+          "choices": [
+            "studied",
+            "studying",
+            "to have studied",
+            "to be studying"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 21,
+      "no": "30",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q30",
+          "number": "30",
+          "stem": "The new group of students is better-behaved than the other group who stayed here ______.",
+          "score": 1,
+          "choices": [
+            "early",
+            "earlier",
+            "earliest",
+            "the earliest"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 22,
+      "no": "31",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q31",
+          "number": "31",
+          "stem": "You have failed two tests. You’d better start working harder, ______ you won’t pass the course.",
+          "score": 1,
+          "choices": [
+            "and",
+            "so",
+            "but",
+            "or"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 23,
+      "no": "32",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q32",
+          "number": "32",
+          "stem": "I got caught in the rain and my suit ______.",
+          "score": 1,
+          "choices": [
+            "has ruined",
+            "had ruined",
+            "has been ruined",
+            "had been ruined"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "no": "33",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q33",
+          "number": "33",
+          "stem": "Leave your key with a neighbor ______ you lock yourself out one day.",
+          "score": 1,
+          "choices": [
+            "ever since",
+            "even if",
+            "soon after",
+            "in case"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 25,
+      "no": "34",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q34",
+          "number": "34",
+          "stem": "When you’ve finished with that book, don’t forget to put it back on the shelf, ______?",
+          "score": 1,
+          "choices": [
+            "do you",
+            "don’t you",
+            "will you",
+            "won’t you"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "no": "35",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q35",
+          "number": "35",
+          "stem": "—It was really very kind of you to give me a lift home.\n—Oh, don’t mention it. I ______ past your house anyway.",
+          "score": 1,
+          "choices": [
+            "was coming",
+            "will come",
+            "had come",
+            "have come"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "36–55",
+      "section": "第二部分 英语知识运用 第二节 完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，掌握其大意，然后从各题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 30.0,
+      "passage": "Ban the Band（乐队）?\nEvery year, our school has a dance for all the students. It’s a little funny seeing friends in clean shoes and trousers or colorful [[Q36]], instead of the usual school uniform.\nMost of us think the dance is great [[Q37]] — even the teachers enjoy being there. [[Q38]], two weeks ago someone said that there would be no [[Q39]] band this year — only CDs.\n“I don’t [[Q40]] it!” Amy cried out during the lunch break.\n“Someone said the school couldn’t [[Q41]] a band, and they think it’s too noisy anyway,” added Daniel.\n“Well, I don’t think it’s [[Q42]] enough without a band!” declared Angela, “and I’m going to see what can be done.”\nAngela was as good as her [[Q43]]. In the afternoon she went to see the school headmaster who agreed to give the [[Q44]] some more thought. And he suggested that one [[Q45]] for having a band was to increase the price of each ticket from $5 to $10. Angela had to [[Q46]] out whether the students would like to do that.\n“I need all of you to help me,” she [[Q47]] to our group before school the next day. “Mr. Berry gave me a list of all the names, and suggested we ask each one their [[Q48]] about the band and the extra cost.”\n[[Q49]] the day we asked around as Angela suggested, and wrote down people’s feelings about the band and the cost. We were amazed how much [[Q50]] there was for the band and everyone agreed to pay the extra $5.\n“I’m surprised,” smiled Mr. Berry, when we gave him the [[Q51]]. “I really thought that only a few people [[Q52]] their band and that the cost would be too high. OK, Angela, your next [[Q53]] is to find a good band and line them up for the dance.”\nAngela was all smiles and [[Q54]] the news to Amy and Daniel. “You’re [[Q55]],” smiled Daniel to Angela as he thought how close they came to having a less than perfect dance.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "shapes",
+            "dresses",
+            "flowers",
+            "pictures"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "fun",
+            "work",
+            "effort",
+            "progress"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "Besides",
+            "Otherwise",
+            "However",
+            "Therefore"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "new",
+            "live",
+            "foreign",
+            "marching"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "mean",
+            "need",
+            "accept",
+            "believe"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "lead",
+            "serve",
+            "afford",
+            "form"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "good",
+            "clear",
+            "useful",
+            "easy"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "look",
+            "behavior",
+            "mind",
+            "word"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "schedule",
+            "situation",
+            "view",
+            "action"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "possibility",
+            "concern",
+            "decision",
+            "chance"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "call",
+            "find",
+            "carry",
+            "point"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "admitted",
+            "replied",
+            "apologized",
+            "announced"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "knowledge",
+            "instruction",
+            "opinion",
+            "information"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "On",
+            "For",
+            "By",
+            "During"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "trust",
+            "money",
+            "support",
+            "care"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "results",
+            "notices",
+            "questions",
+            "examples"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "welcomed",
+            "wanted",
+            "defended",
+            "invited"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "task",
+            "business",
+            "exercise",
+            "duty"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "showed",
+            "wrote",
+            "broke",
+            "read"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "amusing",
+            "interesting",
+            "exciting",
+            "amazing"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "56–59",
+      "section": "第三部分 阅读理解 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。\n{{table}}",
+      "table": [
+        [
+          "{{media:001}}"
+        ]
+      ],
+      "score": 8,
+      "passage": "EXERCISE IN EXACTLY 4 MINUTES PER DAY!\n$14,615\nTIME IS IT. Over 92% of people who own exercise equipment and 88% of people who own health club memberships do not exercise. A 4-minute complete workout is no longer hard to believe for all the people who have bought our excellent Range of Motion machine (ROM) since 1990. Over 97% of people who rent our ROM for 30 days end up buying it, due to the health benefits experienced during that tryout and the ROM performance score that tells the story of health and fitness improvement. At under 20 cents per use, the 4-minute ROM exercise is the least expensive full body complete exercise a person can do. How do we know that it is under 20 cents per use? Over 90% of ROM machines go to private homes, but we have a few that are in commercial use for 12 years and they have endured over 80,000 uses each, without need of repair. The ROM 4-minute workout is for people from 10 to over 100 years old and highly trained athletes as well. The ROM balances blood sugar, and repairs bad backs and shoulders. Too good to be true? Get our free video and see for yourself. The best proof for us is that 97% of rentals become sales. Please visit our website at www.fitness.com or call (800) 123-6460.\nFactory Showroom: ROMFAB, 823 Main Street, Baton Rouge, LA 70893\nFax: (800) 123-6461　Email: sales@fitness.com",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "What is ROM?",
+          "score": 2,
+          "choices": [
+            "A piece of exercise equipment.",
+            "A club membership card.",
+            "A commercial health club.",
+            "An electric wheelchair."
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "How many people bought ROM after trying it out?",
+          "score": 2,
+          "choices": [
+            "92%",
+            "88%",
+            "97%",
+            "90%"
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "One selling point of ROM is that ______.",
+          "score": 2,
+          "choices": [
+            "it makes full body exercise possible in 4 minutes",
+            "it can kill back and shoulder pains in 10 minutes",
+            "it needs no repair in the first 20 years",
+            "it is sold on a 3-month trial basis"
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "The advertisement is made believable by ______.",
+          "score": 2,
+          "choices": [
+            "telling stories",
+            "using figures",
+            "making comparisons",
+            "asking questions"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "60–62",
+      "section": "第三部分 阅读理解 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。〔〕表示划线范围。",
+      "score": 6,
+      "passage": "The Book of Life\nSo far, scientists have named about 1.8 million living species（物种）, and that’s just a small number of what probably exists on Earth. With so many plants, animals, and other living things covering the planet, it can be tough to figure out what type of grass is growing by the roadside or what kind of bird just flew by.\nA soon-to-be-started Web site might help. An international team of researchers has announced the creation of Web-based Encyclopedia（百科全书） of Life (EoL). The project aims to list every species on Earth in a single, easy-to-use reference guide.\nTo get the encyclopedia started, the creators will use information from scientific databases（数据库） that already exist. And eventually, in special sections of the site, non-scientists with specialized knowledge will come to help. Bird-watchers, for example, will be able to input what birds they’ve seen and where. To make sure the encyclopedia is accurate, scientists will review much of the information added to it.\nAs the EoL develops, you might find it useful for school projects. The site will feature（以……为特色） special pages for kids who are studying ecosystems in their neighborhoods. Another convenient feature of the EoL is that you’ll be able to pick the level of detail you want to see to match your interests, age, and knowledge.\nIt now takes years for scientists to collect all the data they need to describe and analyze species. The creators of the Encyclopedia of Life hope that their new tool will speed up 〔that process〕.",
+      "parts": [
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "The Web-based EoL aims to ______.",
+          "score": 2,
+          "choices": [
+            "find out what covers the earth",
+            "list all living things on Earth",
+            "work out the number of birds",
+            "save the existing plants"
+          ]
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "One characteristic of the EoL is that ______.",
+          "score": 2,
+          "choices": [
+            "it is run by school students",
+            "it focuses on different types of grass",
+            "it provides different levels of information",
+            "it allows non-scientists to review its data"
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "In the last paragraph, “that process” means ______.",
+          "score": 2,
+          "choices": [
+            "analyzing species",
+            "creating a new tool",
+            "collecting data",
+            "describing species"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "63–66",
+      "section": "第三部分 阅读理解 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 8,
+      "passage": "Lying in the sun on a rock, the cougar（美洲豹） saw Jeb and his son, Tom, before they saw it. Jeb put his bag down quickly and pulled his jacket open with both hands, making himself look big to the cougar. It worked. The cougar hesitated, ready to attack Jeb, but ready to forget the whole thing, too.\nJeb let go of his jacket, grasped Tom and held him across his body, making a cross. Now the cougar’s enemy looked even bigger, and it rose up, ready to move away, but unfortunately Tom got scared and struggled free of Jeb.\n“Tom, no!” shouted his father.\nBut Tom broke and ran and that’s the last thing you do with a cougar. The second Tom broke free, Jeb threw himself on the cougar, just as it jumped from the rock. They hit each other in mid-air and both fell. The cougar was on Jeb in a flash, forgetting about Tom, which was what Jeb wanted.\nCougars are not as big as most people think and a determined man stands a chance, even with just his fists. As the cougar’s claws（爪子） got into his left shoulder, Jeb swung his fist at its eyes and hit hard. The animal howled（吼叫） and put its head back. Jeb followed up with his other fist. Then out of the corner of his eye, Jeb saw Tom. The boy was running back to help his father.\n“Knife, Tom,” shouted Jeb.\nThe boy ran to his father’s bag, while Jeb started shouting as well as hitting, to keep the cougar’s attention away from Tom. Tom got the knife and ran over to Jeb. The cougar was moving its head in and out, trying to find a way through the wall Jeb was making out of his arms. Tom swung with the knife, into the cougar’s back. It howled horribly and ran off into the mountains.\nThe whole fight had taken about thirty seconds.",
+      "parts": [
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "Why did Jeb pull his jacket open when he saw the cougar?",
+          "score": 2,
+          "choices": [
+            "To get ready to fight.",
+            "To frighten it away.",
+            "To protect the boy.",
+            "To cool down."
+          ]
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "What do we know about cougars?",
+          "score": 2,
+          "choices": [
+            "They are afraid of noises.",
+            "They hesitate before they hit.",
+            "They are bigger than we think.",
+            "They like to attack running people."
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "How did Jeb try to hold the cougar’s attention?",
+          "score": 2,
+          "choices": [
+            "By keeping shouting and hitting.",
+            "By making a wall out of his arms.",
+            "By throwing himself on the cougar.",
+            "By swinging his fists at the cougar’s eyes."
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "Which of the following happened first?",
+          "score": 2,
+          "choices": [
+            "The cougar jumped from the rock.",
+            "Tom struggled free of his father.",
+            "Jeb asked Tom to get the knife.",
+            "Jeb held Tom across his body."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "67–71",
+      "section": "第三部分 阅读理解 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 10,
+      "passage": "The Best of Friends\nThe evidence for harmony may not be obvious in some families. But it seems that four out of five young people now get on with their parents, which is the opposite of the popularly-held image（印象） of unhappy teenagers locked in their room after endless family quarrels.\nAn important new study into teenage attitudes surprisingly shows that their family life is more harmonious than it has ever been in the past. “We were surprised by just how positive today’s young people seem to be about their families,” said one member of the research team. “They’re expected to be rebellious（叛逆的） and selfish but actually they have other things on their minds; they want a car and material goods, and they worry about whether school is serving them well. There’s more negotiation（商议） and discussion between parents and children, and children expect to take part in the family decision-making process. They don’t want to rock the boat.”\nSo it seems that this generation of parents is much more likely than parents of 30 years ago to treat their children as friends. “My parents are happy to discuss things with me and willing to listen to me,” says 17-year-old Daniel Lazall. “I always tell them when I’m going out clubbing. As long as they know what I’m doing, they’re fine with it.” Susan Crome, who is now 21, agrees. “Looking back on the last 10 years, there was a lot of what you could call negotiation. For example, as long as I’d done all my homework, I could go out on a Saturday night. But I think my grandparents were a lot stricter with my parents than that.”\nMaybe this positive view of family life should not be unexpected. It is possible that the idea of teenage rebellion is not rooted in real facts. A researcher comments, “Our surprise that teenagers say they get along well with their parents comes because of a brief period in our social history when teenagers were regarded as different beings. But that idea of rebelling and breaking away from their parents really only happened during that one time in the 1960s when everyone rebelled. The normal situation throughout history has been a smooth change from helping out with the family business to taking it over.”",
+      "parts": [
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "What is the popular image of teenagers today?",
+          "score": 2,
+          "choices": [
+            "They worry about school.",
+            "They dislike living with their parents.",
+            "They have to be locked in to avoid troubles.",
+            "They quarrel a lot with other family members."
+          ]
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "The study shows that teenagers don’t want to ______.",
+          "score": 2,
+          "choices": [
+            "share family responsibility",
+            "cause trouble in their families",
+            "go boating with their family",
+            "make family decisions"
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "Compared with parents of 30 years ago, today’s parents ______.",
+          "score": 2,
+          "choices": [
+            "go to clubs more often with their children",
+            "are much stricter with their children",
+            "care less about their children’s life",
+            "give their children more freedom"
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "According to the author, teenage rebellion ______.",
+          "score": 2,
+          "choices": [
+            "may be a false belief",
+            "is common nowadays",
+            "existed only in the 1960s",
+            "resulted from changes in families"
+          ]
+        },
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "What is the passage mainly about?",
+          "score": 2,
+          "choices": [
+            "Negotiation in family.",
+            "Education in family.",
+            "Harmony in family.",
+            "Teenage trouble in family."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "72–75",
+      "section": "第三部分 阅读理解 E",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 8,
+      "passage": "Hunting\nThe days of the hunter are almost over in India. This is partly because there is practically nothing left to kill, and partly because some steps have been taken, mainly by banning tiger-shooting, to protect those animals which still survive.\nSome people say that Man is naturally a hunter. I disagree with this view. Surely our earliest forefathers, who at first possessed no weapons, spent their time digging for roots, and were no doubt themselves often hunted by meat-eating animals.\nI believe the main reason why the modern hunter kills is that he thinks people will admire his courage in overpowering dangerous animals. Of course, there are some who truly believe that the killing is not really the important thing, and that the chief pleasure lies in the joy of the hunt and the beauties of the wild countryside. There are also those for whom hunting in fact offers a chance to prove themselves and risk death by design; these men go out after dangerous animals like tigers, even if they say they only do it to rid the countryside of a threat. I can respect reasons like these, but they are clearly different from the need to strengthen your high opinion of yourself.\nThe greatest big-game hunters expressed in their writings something of these finer motives（动机）. One of them wrote:\n“You must properly respect what you are after and shoot it cleanly and on the animal’s own territory（领地）. You must fix forever in your mind all the wonders of that particular day. This is better than letting him grow a few years older to be attacked and wounded by his own son and eventually eaten, half alive, by other animals. Hunting is not a cruel and senseless killing — not if you respect the thing you kill, not if you kill to enrich your memories, not if you kill to feed your people.”\nI can understand such beliefs, and can compare these hunters with those who hunted lions with spears（矛） and bravely caught them by the tail. But this is very different from many tiger-shoots I have seen, in which modern weapons were used. The so-called hunters fired from tall trees or from the backs of trained elephants. Such methods made tigers seem no more dangerous than rabbits.",
+      "parts": [
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "There is no more hunting in India now partly because ______.",
+          "score": 2,
+          "choices": [
+            "it is dangerous to hunt there",
+            "hunting is already out of date",
+            "hunters want to protect animals",
+            "there are few animals left to hunt"
+          ]
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "The author thinks modern hunters kill mainly ______.",
+          "score": 2,
+          "choices": [
+            "to make the countryside safe",
+            "to earn people’s admiration",
+            "to gain power and influence",
+            "to improve their health"
+          ]
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "What do we learn about the big-game hunters?",
+          "score": 2,
+          "choices": [
+            "They hunt old animals.",
+            "They mistreat animals.",
+            "They hunt for food.",
+            "They hunt for money."
+          ]
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "What is the author’s view on the tiger-shoots he has seen?",
+          "score": 2,
+          "choices": [
+            "Modern hunters lack the courage to hunt face-to-face.",
+            "Modern hunters should use more advanced weapons.",
+            "Modern hunters like to hunt rabbits instead of tigers.",
+            "Modern hunters should put their safety first."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "第四部分 第一节",
+      "section": "第四部分 书面表达 第一节 情景作文",
+      "task": "书面表达",
+      "stem": "假设你是李华，要给英国笔友 Harry 写封信，介绍你班两位同学竞选班长的过程。请按下图顺序描述。\n注意：\n1．信的开头已为你写好。\n2．词数不少于 60。\n提示词　竞选班长 monitor election\n{{table}}\nDear Harry,\nHow are things going?\nLast Monday,（请将情景作文写在答题卡Ⅱ第一页指定区域内）\nBest wishes,\nLi Hua",
+      "table": [
+        [
+          "{{media:002}}"
+        ]
+      ],
+      "score": 20,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "请按要求写作。",
+          "score": 20
+        }
+      ]
+    },
+    {
+      "order": 34,
+      "no": "第四部分 第二节",
+      "section": "第四部分 书面表达 第二节 开放作文",
+      "task": "书面表达",
+      "stem": "请根据下面提示，写一篇短文。词数不少于 50。\nIn your English class, you are asked to describe the following picture and explain to your classmates how you understand it.\n{{table}}\n（请将开放作文写在答题卡Ⅱ第二页指定区域内）",
+      "table": [
+        [
+          "{{media:003}}"
+        ]
+      ],
+      "score": 15,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "请按要求写作。",
+          "score": 15
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "001": {
+      "web": "figures/001.svg",
+      "print": "figures/001.pdf"
+    },
+    "002": {
+      "web": "figures/002.png",
+      "print": "figures/002.png"
+    },
+    "003": {
+      "web": "figures/003.svg",
+      "print": "figures/003.pdf"
+    }
+  },
+  "figureHashes": {
+    "figures/001.svg": "484914c6cc6bad6ed6d892bc793965a985877a9dcc7484fb7584a0d0dd009d4a",
+    "figures/001.pdf": "9f61f34459c89784e12a96e88de58266c5a6344301e2877c39991a0828e1e17a",
+    "figures/002.png": "bb6de7ae0eaf97d1155df45da39be4285a95b7a930cac1d89ab29754dda0f2b2",
+    "figures/003.svg": "790eb23d25b86c0ee658fb74b02e53aef6f6f603b237431feb1f3978e1e65353",
+    "figures/003.pdf": "fa62d16bb8da11017a1f99c14e31c37d82f93014b4f9a889037f71b3bda376f5"
+  }
+}

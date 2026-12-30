@@ -1,0 +1,416 @@
+{
+  "year": 2021,
+  "paper": "天津 2021 A",
+  "category": "分场",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "按场次与适用地区对照，见分场及卷型另核表",
+  "items": 15,
+  "listeningStatus": "可读 8 组听力原文",
+  "listeningGroups": 8,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "David, can you take me to the shopping center?"
+        },
+        {
+          "speaker": "A",
+          "text": "I am sorry I can't. My car broke down yesterday."
+        },
+        {
+          "speaker": "B",
+          "text": "That's OK. I'll take the bus."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "How will the woman go to the shopping center?",
+          "choices": [
+            "By car.",
+            "By bus.",
+            "On foot."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why didn't you go camping with us last Sunday?"
+        },
+        {
+          "speaker": "B",
+          "text": "I didn't feel well, so I stayed at home."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What did the woman do last Sunday?",
+          "choices": [
+            "She went to hospital.",
+            "She went camping.",
+            "She stayed at home."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What shall I do? I can't go out to play this Saturday."
+        },
+        {
+          "speaker": "B",
+          "text": "Why not?"
+        },
+        {
+          "speaker": "A",
+          "text": "My mum said my schoolwork was bad and there is an exam on Monday."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What will the man probably do on Saturday?",
+          "choices": [
+            "Study hard.",
+            "Play outside.",
+            "Take an exam."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Guess what? Paul and Susan got married."
+        },
+        {
+          "speaker": "A",
+          "text": "Really? When did that happen?"
+        },
+        {
+          "speaker": "B",
+          "text": "A week ago. They met last summer and got engaged this January."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "When did Paul and Susan get married?",
+          "choices": [
+            "Last summer.",
+            "A week ago.",
+            "This January."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "How do you learn to play the violin so well?"
+        },
+        {
+          "speaker": "A",
+          "text": "Little by little, step by step, and finally you can do it well. Don't forget: practice makes perfect."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What does the man mean?",
+          "choices": [
+            "His violin is perfect.",
+            "He is forgetful.",
+            "He practices a lot."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–8",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hi, Melissa, this is Brian!"
+        },
+        {
+          "speaker": "B",
+          "text": "Hi, Brian, what's happening?"
+        },
+        {
+          "speaker": "A",
+          "text": "Actually, I'm calling you for a favor. My friends and I are going to Florida, and I was wondering whether you could keep an eye on my house."
+        },
+        {
+          "speaker": "B",
+          "text": "When will you leave?"
+        },
+        {
+          "speaker": "A",
+          "text": "We are leaving the day after tomorrow, and we'll be back next Sunday."
+        },
+        {
+          "speaker": "B",
+          "text": "That's OK then, I will be there. What do you want me to do?"
+        },
+        {
+          "speaker": "A",
+          "text": "Just come over every day and give the cat some food and fresh water."
+        },
+        {
+          "speaker": "B",
+          "text": "I can do that. How about all those house plants you've got? Do you want me to water them, too?"
+        },
+        {
+          "speaker": "A",
+          "text": "That would be great. I'll bring the keys over tonight."
+        },
+        {
+          "speaker": "B",
+          "text": "Sure. I'll get home from work at about six. You can come anytime after that."
+        },
+        {
+          "speaker": "A",
+          "text": "Thanks, Melissa."
+        },
+        {
+          "speaker": "B",
+          "text": "No problem."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Why does the man call the woman?",
+          "choices": [
+            "To invite her to a trip.",
+            "To ask for help.",
+            "To make an apology."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What does the woman offer to do?",
+          "choices": [
+            "Water the plants.",
+            "Wash the cats.",
+            "Clean the house."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What will the man probably do tonight?",
+          "choices": [
+            "Work from home.",
+            "Leave for Florida.",
+            "Go to the woman's place."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "9–11",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "What do you think we should buy dad for his birthday next week? I am considering paying for him and mum to go on holiday."
+        },
+        {
+          "speaker": "A",
+          "text": "Yes. But I think it would be nice to buy something he could keep."
+        },
+        {
+          "speaker": "B",
+          "text": "You have a point. What about a watch then?"
+        },
+        {
+          "speaker": "A",
+          "text": "I think that's a better idea, but it might be too expensive. Anyway, he has a couple of watches already."
+        },
+        {
+          "speaker": "B",
+          "text": "Why don't we buy him some kind of jewelry, like a ring?"
+        },
+        {
+          "speaker": "A",
+          "text": "Perhaps. But I don't think he ever wears jewelry except for his wedding ring. He likes music though. What do you think about buying him concert tickets?"
+        },
+        {
+          "speaker": "B",
+          "text": "That's a good idea. But I checked and couldn't see any concerts he would be interested in."
+        },
+        {
+          "speaker": "A",
+          "text": "How about a good camera then? He could use it to take photos of his fiftieth birthday. The pictures would remind him of the day."
+        },
+        {
+          "speaker": "B",
+          "text": "Great, let's buy him a new digital camera."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What are the speakers talking about?",
+          "choices": [
+            "Buying a birthday gift.",
+            "Preparing for a holiday.",
+            "Celebrating Father's Day."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What do we know about the speakers' father?",
+          "choices": [
+            "He has no watch.",
+            "He is fond of music.",
+            "He likes wearing jewelry."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What will the speakers probably do?",
+          "choices": [
+            "Draw a picture.",
+            "Go to a concert.",
+            "Get a digital camera."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "12–15",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Hi, folks! This is our community garden. Can you believe there was an abandoned parking lot in the spot a few years ago? Many people said it was only good for collecting garbage, but the people in our community thought that the space could be used to make a garden. Now our community garden has fifty small pieces of land. Each piece is used by a different person or family. Even some of the local stores have a piece. Every Saturday morning, people come to work in the garden. Some grow fruits and vegetables, others grow flowers. One person even made a goldfish pond. The garden is a busy place especially on sunny days. Sometimes special events take place in the garden, such as music concerts and gardening classes. At other times, schools bring students to the garden to learn about plants and insects. The garden offers much more to our community than just a place to dig in the dirt. Now you can walk around and enjoy yourselves."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What was in the spot in the past?",
+          "choices": [
+            "A parking lot.",
+            "A fish pond.",
+            "A local store."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "When do people come to work in the garden?",
+          "choices": [
+            "On Saturday mornings.",
+            "On Saturday afternoons.",
+            "On Sunday mornings."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "Which of the following events does the speaker mention?",
+          "choices": [
+            "Music lessons.",
+            "Gardening classes.",
+            "Birthday parties."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "How does the speaker feel about the garden?",
+          "choices": [
+            "Curious.",
+            "Worried.",
+            "Proud."
+          ],
+          "score": 1.5
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

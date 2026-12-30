@@ -1,0 +1,1115 @@
+{
+  "year": 2024,
+  "paper": "浙江1月",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "《金考卷》10 真第 17 套",
+  "items": 67,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "IT Department. How can I assist you?"
+        },
+        {
+          "speaker": "B",
+          "text": "My computer is giving me a lot of trouble. Could you help me with it, please?"
+        },
+        {
+          "speaker": "A",
+          "text": "OK, I just need to check on a couple of things."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What does the man do?",
+          "choices": [
+            "A computer technician.",
+            "A hotel receptionist.",
+            "A shop assistant."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hi, I'd like to have this blouse washed and pressed."
+        },
+        {
+          "speaker": "A",
+          "text": "OK, but I'm afraid you won't be able to collect it until next Friday. We've been very busy recently."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "Where does the conversation take place?",
+          "choices": [
+            "At the grocer's.",
+            "At the tailor's.",
+            "At the cleaner's."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "What a journey! Air travel is more tiring than driving. I'm sure."
+        },
+        {
+          "speaker": "A",
+          "text": "I don't think you'd say that if you'd just driven 400 miles. Let's come to Seattle by train next time. It'll be more relaxing."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "How did the speakers come to Seattle?",
+          "choices": [
+            "By plane.",
+            "By car.",
+            "By train."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can I have fried rice or noodles for dinner for a change? I don't feel like steak today."
+        },
+        {
+          "speaker": "B",
+          "text": "I'm in a hurry. I can't cook two different meals today. Tomorrow you can have what you want."
+        },
+        {
+          "speaker": "A",
+          "text": "All right."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What will the speakers have for dinner today?",
+          "choices": [
+            "Fried rice.",
+            "Noodles.",
+            "Steak."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "All well, Sophie?"
+        },
+        {
+          "speaker": "B",
+          "text": "Hmm. Not great. I'm just so down with writing this report."
+        },
+        {
+          "speaker": "A",
+          "text": "Are you almost done with it?"
+        },
+        {
+          "speaker": "B",
+          "text": "Far from it. And I've got to present it in class tomorrow."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "How is Sophie feeling now?",
+          "choices": [
+            "Confused.",
+            "Worried.",
+            "Tired."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Richard, why are you taking everything out of your drawer?"
+        },
+        {
+          "speaker": "A",
+          "text": "I'm looking for a stamp, Sarah."
+        },
+        {
+          "speaker": "B",
+          "text": "A stamp? What do you want a stamp for?"
+        },
+        {
+          "speaker": "A",
+          "text": "I've written a letter to Aunt Vera and I want to put it in the post before midday."
+        },
+        {
+          "speaker": "B",
+          "text": "Can't you just email her?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yeah. But it's her 70th birthday. Vera will be happy to get a real letter with a real birthday card."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "What does the man want to do before noon?",
+          "choices": [
+            "Post a letter.",
+            "Make a card.",
+            "Write an email."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "Whose birthday is it?",
+          "choices": [
+            "Richard's.",
+            "Sarah's.",
+            "Vera's."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Professor Brooks, I'm Vicky Helmore in your European History class. Could I speak with you for a few minutes?"
+        },
+        {
+          "speaker": "A",
+          "text": "Sure. What can I help you with?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I was sick for two weeks. So I didn't take the midterm exam. Could you give me another test?"
+        },
+        {
+          "speaker": "A",
+          "text": "All right. You can take it next Thursday afternoon."
+        },
+        {
+          "speaker": "B",
+          "text": "Thank you so much, Professor Brooks. Could I come to you at 3:30 after my English Literature class?"
+        },
+        {
+          "speaker": "A",
+          "text": "No problem."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What course does Professor Brooks teach?",
+          "choices": [
+            "Public Speaking.",
+            "European History.",
+            "English Literature."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "Why does Vicky come to talk with Professor Brooks?",
+          "choices": [
+            "To sign up for his course.",
+            "To ask for a make-up test.",
+            "To discuss her homework."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–13",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Linda, you work on plays and shows. But you are not on stage. What do you do?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm a costume designer. I help the actors become their characters."
+        },
+        {
+          "speaker": "A",
+          "text": "Is it kind of like playing dress-up?"
+        },
+        {
+          "speaker": "B",
+          "text": "A little bit. But I need to study the play to create the characters' clothes, not just use my imagination."
+        },
+        {
+          "speaker": "A",
+          "text": "How do you do that?"
+        },
+        {
+          "speaker": "B",
+          "text": "I read the play and do research about the time and place of the story. If the story is set in the past, I might study old magazines or paintings. For plays set now, I sometimes collect pictures of people on the street."
+        },
+        {
+          "speaker": "A",
+          "text": "Then what do you do?"
+        },
+        {
+          "speaker": "B",
+          "text": "I take my ideas and pictures to the director of the show. We talk about whether I'm on the right track. If it's good, we will hire a tailor to make the costume."
+        },
+        {
+          "speaker": "A",
+          "text": "Is it finished then?"
+        },
+        {
+          "speaker": "B",
+          "text": "Almost. We still need to try it on the actor to make sure everything fits and looks good."
+        },
+        {
+          "speaker": "A",
+          "text": "Wow, it takes so many steps to make a costume."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, it does. I work with lots of different people to put it all together."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What does Linda do for plays and shows?",
+          "choices": [
+            "She gives actors advice.",
+            "She assigns roles to actors.",
+            "She designs actors' clothes."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What does Linda need to research?",
+          "choices": [
+            "The setting of the story.",
+            "The decoration of the stage.",
+            "The names of the characters."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "Who does Linda report her work to?",
+          "choices": [
+            "The director.",
+            "The editor.",
+            "The photographer."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What does Linda say about her job?",
+          "choices": [
+            "It pays very well.",
+            "It requires team effort.",
+            "It involves frequent travel."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "14–17",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hi, Kevin. I've just got back from the art gallery. There's a wonderful show of abstract art. You should have come with me."
+        },
+        {
+          "speaker": "A",
+          "text": "I don't know. Abstract art seems like children's painting to me."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, if you don't understand what the artist is trying to communicate, it can seem a little like that."
+        },
+        {
+          "speaker": "A",
+          "text": "What did you see then?"
+        },
+        {
+          "speaker": "B",
+          "text": "There were two paintings that impressed me most. The first is a huge one which I supposed was a tree although it could have been anything."
+        },
+        {
+          "speaker": "A",
+          "text": "What did you like about it?"
+        },
+        {
+          "speaker": "B",
+          "text": "Just the way the tree looked. It was like the tree was made of hard metal, and the mix of white and gray made everything look like it was winter, freezing winter."
+        },
+        {
+          "speaker": "A",
+          "text": "That's something. What about the other one?"
+        },
+        {
+          "speaker": "B",
+          "text": "The second looked like a piece of grassland. All the grass was purple and red, and there was green sky in the background. I looked at it and thought of summer."
+        },
+        {
+          "speaker": "A",
+          "text": "Hmm, your description really teaches me something about appreciating abstract art. Maybe I should go and give this show a try this Saturday."
+        },
+        {
+          "speaker": "B",
+          "text": "You really should."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What does Kevin think of abstract art?",
+          "choices": [
+            "It has lasting artistic value.",
+            "It makes little sense to him.",
+            "It appeals mainly to children."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What impression did the first painting give the woman?",
+          "choices": [
+            "Hopefulness.",
+            "Nervousness.",
+            "Coldness."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What color was used for the background in the second painting?",
+          "choices": [
+            "Green.",
+            "Purple.",
+            "Red."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "What will Kevin probably do this Saturday?",
+          "choices": [
+            "Attend an art class.",
+            "Visit an exhibition.",
+            "Buy an abstract painting."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "18–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "You are watching the morning news. This is Steven Johnson. Sydney and the New South Wales coast have been hit by heavy rains. Major roads, the airport, trains and buses were all thrown behind schedule as more than a month's worth of rain fell in just one hour during the morning rush. All traffic into Sydney remains very heavy. Pittwater Road is closed due to a car crash. Consider using Wicks Road instead. A police officer has been hurt assisting drivers in North Ryde. A woman is believed to have broken her leg after a tree fell on her car. The roof of Town Hall Station has fallen in, causing delays for passengers. The rain is expected to be at its heaviest from 9:00 am until 11:00 am. Today a total of up to 200 millimeters of rain is being forecast, along with damaging winds of more than 90 kilometers per hour to follow. All road users are advised to reconsider the need to be on roads in such wild weather and reschedule their day and continue on their journey after the rain stops."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "What caused the closure of Pittwater Road?",
+          "choices": [
+            "A fallen tree.",
+            "A flooded river.",
+            "A car accident."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "What happened at Town Hall Station?",
+          "choices": [
+            "A police officer got hurt.",
+            "A passenger went missing.",
+            "The station roof was broken."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "What are road users advised to do?",
+          "choices": [
+            "Drive at low speed.",
+            "Postpone their trips.",
+            "Follow traffic signs."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21–23",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+      "score": 7.5,
+      "passage": "Tom Sawyer Play Is an Adventure\n\nA 35-minute hand-clapping, foot-stomping musical version of a Mark Twain favorite returns with this Tall Stacks festival.\n\n“Tom Sawyer: A River Adventure” has all the good stuff, including the fence painting, the graveyard, the island and the cave. It is adapted by Joe McDonough, with music by David Kisor. That’s the local stage writing team that creates many of the Children’s Theatre of Cincinnati’s original musicals, along with the holiday family musicals at Ensemble Theatre.\n\nThis year Nathan Turner of Burlington is Tom Sawyer, and Robbie McMath of Fort Mitchell is Huck Finn.\n\nTumer, a 10th-grader at School for Creative and Performing Arts, is a familiar presence on Cincinnati’s stages. He is a star act or of Children’s Theatre, having played leading roles in “The Legend of Sleepy Hollow” and “The Wizard of Oz,” and is fresh from Jersey Production “Ragtime”.\n\nMcMath is a junior at Beechwood High School. He was in the cast of “Tom Sawyer” when it was first performed and is a Children’s Theatre regular, with five shows to his credit. This summer he attended Kentucky’s Governor’s School for the Arts in Musical Theatre.\n\nNote to teachers: Children’s Theatre has a study guide demonstrating how math and science can be taught through “Tom Sawyer.” For downloadable lessons, visit the official website of Children’s Theatre.",
+      "parts": [
+        {
+          "key": "Q21",
+          "number": "21",
+          "stem": "Who wrote the music for “Tom Sawyer: A River Adventure”?",
+          "score": 2.5,
+          "choices": [
+            "David Kisor.",
+            "Joe McDonough.",
+            "Nathan Turner.",
+            "Robbie McMath."
+          ]
+        },
+        {
+          "key": "Q22",
+          "number": "22",
+          "stem": "What can we learn about the two actors?",
+          "score": 2.5,
+          "choices": [
+            "They study in the same school.",
+            "They worked together in ”Ragtime“.",
+            "They are experienced on stage.",
+            "They became friends ten years ago."
+          ]
+        },
+        {
+          "key": "Q23",
+          "number": "23",
+          "stem": "What does Children’s Theatre provide for teachers?",
+          "score": 2.5,
+          "choices": [
+            "Research funding.",
+            "Training opportunities.",
+            "Technical support.",
+            "Educational resources."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "no": "24–27",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C、D 四个选项中选出最佳选项。第 1 段画线词为 it。",
+      "score": 10.0,
+      "passage": "When was the last time you used a telephone box? I mean to make an actual phone call — not to shelter from the rain. Ages ago, right? The last time I used a phone box for its intended purpose was…2006. I was conducting auditions (试演) for my play in my tiny old shared house in London. Hoping to impress some talented actors to come and work for me for nothing, I spread some throws over the sofas and lit candles to make it seem a bit more ”young professional”.\n\nAs I rushed outdoors to empty the wastepaper baskets, the door swung shut behind me. Suddenly I was locked outside. My mobile phone was inside, but luckily there was a telephone box across the street. So, I called Directory Assistance, got put through to our landlady’s managing agent, and had a spare key sent to me with just enough time to get back in before the actors arrived.\n\nAs it has been many years since I last used one, I should hardly be surprised that then are no longer any public telephones near my house. The last one standing has just been turn into a “mini community library”: any passer-by can “borrow” a book from its shelves return it later, or replace it with another title from their own collection.\n\nFor a few months after the “library” opened, I didn’t bother taking a look, as I had assumed that it would be stuffed full of cheese love stories. Then I noticed fork conducting spring cleans dropping boxes of voluminous books on various subjects there. And these books were free. This unbeatable price-point encouraged me to experiment with dozens of titles that I would never normally consider buying. And I’ve discovered some great books!\n\nIf I ever get trapped outside my house again, my local telephone box will, sadly no longer be able to connect me with my keys. But it can certainly keep me entertained while I wait for my wife to rescue me.",
+      "parts": [
+        {
+          "key": "Q24",
+          "number": "24",
+          "stem": "What does the underlined word “it” in the first paragraph refer to?",
+          "score": 2.5,
+          "choices": [
+            "The play.",
+            "The shared house.",
+            "The sofa.",
+            "The telephone box."
+          ]
+        },
+        {
+          "key": "Q25",
+          "number": "25",
+          "stem": "Why did the author use the telephone box in 2006?",
+          "score": 2.5,
+          "choices": [
+            "To place an urgent call.",
+            "To put up a notice.",
+            "To shelter from the rain.",
+            "To hold an audition."
+          ]
+        },
+        {
+          "key": "Q26",
+          "number": "26",
+          "stem": "What do we know about the “mini community library”?",
+          "score": 2.5,
+          "choices": [
+            "It provides phone service for free.",
+            "Anyone can contribute to its collection.",
+            "It is popular among young readers.",
+            "Books must be returned within a month."
+          ]
+        },
+        {
+          "key": "Q27",
+          "number": "27",
+          "stem": "Why did the author start to use the “library”?",
+          "score": 2.5,
+          "choices": [
+            "He wanted to borrow some love stories.",
+            "He was encouraged by a close neighbour.",
+            "He found there were excellent free books.",
+            "He thought it was an ideal place for reading."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "no": "28–31",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+      "score": 10.0,
+      "passage": "On September 7, 1991, the costliest hailstorm (雹暴) in Canadian history hit Calgary’s southern suburbs. As a result, since 1996 a group of insurance companies have spent about $2million per year on the Alberta Hail Suppression Project. Airplanes seed threatening storm cells with a chemical to make small ice crystals fall as rain before they can grow into dangerous hailstones. But farmers in east-central Alberta — downwind of the hail project flights — worry that precious moisture (水分) is being stolen from their thirsty land by the cloud seeding.\n\nNorman Stienwand, who farms in that area, has been addressing public meetings on this issue for years “Basically, the provincial government is letting the insurance companies protect the Calgary-Edmonton urban area from hail,” Mr. Stienwan d says, “but they’re increasing drought risk as far east as Saskatchewan.”\n\nThe Alberta hail project is managed by Terry Krauss, a cloud physicist who works for Weather Modification Inc. of Fargo, North Dakota. “We affect only a very small percentage of the total moisture in the air, so we cannot be cousing drought.” Dr. Krauss says. “In fact, we may be helping increase the moisture downwind by creating wetter ground.”\n\nOne doubter about the safety of cloud seeding is Chuck Doswell, a research scientist who just retired from the University of Oklahoma. “In 1999, I personally saw significant tornadoes (龙卷风) form from a seeded storm cell in Kansas,” Dr. Doswell says. “Does cloud seeding create killer storms or reduce moisture downwind? No one really knows, of course, but the seeding goes on.”\n\nGiven the degree of doubt, Mr. Stienwand suggests, “it would be wise to stop cloud seeding.” In practice, doubt has had the opposite effect. Due to the lack of scientific proof concerning their impacts, no one has succeeded in winning a lawsuit against cloud-seeding companies. Hence, private climate engineering can proceed in relative legal safety.",
+      "parts": [
+        {
+          "key": "Q28",
+          "number": "28",
+          "stem": "What does the project aim to do?",
+          "score": 2.5,
+          "choices": [
+            "Conserve moisture in the soil.",
+            "Prevent the formation of hailstones.",
+            "Forecast disastrous hailstorms.",
+            "Investigate chemical use in farming."
+          ]
+        },
+        {
+          "key": "Q29",
+          "number": "29",
+          "stem": "Who are opposed to the project?",
+          "score": 2.5,
+          "choices": [
+            "Farmers in east-central Alberta.",
+            "Managers of insurance companies.",
+            "Provincial government officials.",
+            "Residents of Calgary and Edmonton"
+          ]
+        },
+        {
+          "key": "Q30",
+          "number": "30",
+          "stem": "Why does Dr. Doswell mention the tornadoes he saw in 1999?",
+          "score": 2.5,
+          "choices": [
+            "To compare different kinds of seeding methods.",
+            "To illustrate the development of big hailstorms.",
+            "To indicate a possible danger of cloud seeding.",
+            "To show the link between storms and moisture."
+          ]
+        },
+        {
+          "key": "Q31",
+          "number": "31",
+          "stem": "What can we infer from the last paragraph?",
+          "score": 2.5,
+          "choices": [
+            "Scientific studies have proved Stienwand right.",
+            "Private climate engineering is illegal in Canada.",
+            "The doubt about cloud seeding has disappeared.",
+            "Cloud-seeding companies will continue to exist."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "no": "32–35",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+      "score": 10.0,
+      "passage": "The Stanford marshmallow (棉花糖) test was originally conducted by psychologist Walter Mischel in the late 1960s. Children aged four to six at a nursery school were placed in a room. A single sugary treat, selected by the child, was placed on a table. Each child was told if they waited for 15 minutes before eating the treat, they would be given a second treat. Then they were left alone in the room. Follow-up studies with the children later in life showed a connect ion between an ability to wait long enough to obtain a second treat and various forms of success.\n\nAs adults we face a version of the marshmallow test every day. We’re not tempted (诱惑) by sugary treats, but by our computers, phones, and tablets — all the devices that connect us to the global delivery system for various types of information that do to us what marshmallows do to preschoolers.\n\nWe are tempted by sugary treats because our ancestors lived in a calorie-poor world, and our brains developed a response mechanism to these treats that reflected their value — a feeling of reward and satisfaction. But as we’ve reshaped the world around us, dramatically reducing the cost and effort involved in obtaining calories, we still have the same brains we had thousands of years ago, and this mismatch is at the heart of why so many of us struggle to resist tempting foods that we know we shouldn’t eat.\n\nA similar process is at work in our response to information. Our formative environment as a species was information-poor, so our brains developed a mechanism that prized new information. But global connectivity has greatly changed our information environment. We are now ceaselessly bombarded (轰炸) with new information. Therefore, just as we need to be more thoughtful about our caloric consumption, we also need to be more thoughtful about our information consumption, resisting the temptation of the mental “junk food” in order to manage our time most effectively.",
+      "parts": [
+        {
+          "key": "Q32",
+          "number": "32",
+          "stem": "What did the children need to do to get a second treat in Mischel’s test?",
+          "score": 2.5,
+          "choices": [
+            "Take an examination alone.",
+            "Show respect for the researchers.",
+            "Share their treats with others.",
+            "Delay eating for fifteen minutes."
+          ]
+        },
+        {
+          "key": "Q33",
+          "number": "33",
+          "stem": "According to paragraph 3, there is a mismatch between ___________.",
+          "score": 2.5,
+          "choices": [
+            "the calorie-poor world and our good appetites",
+            "the shortage of sugar and our nutritional needs",
+            "the rich food supply and our unchanged brains",
+            "the tempting foods and our efforts to keep fit"
+          ]
+        },
+        {
+          "key": "Q34",
+          "number": "34",
+          "stem": "What does the author suggest readers do?",
+          "score": 2.5,
+          "choices": [
+            "Absorb new information readily.",
+            "Be selective information consumers.",
+            "Use diverse information sources.",
+            "Protect the information environment."
+          ]
+        },
+        {
+          "key": "Q35",
+          "number": "35",
+          "stem": "Which of the following is the best title for the text?",
+          "score": 2.5,
+          "choices": [
+            "Eat Less, Read More",
+            "The Bitter Truth about Early Humans",
+            "The Later, the Better",
+            "The Marshmallow Test for Grownups"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "no": "36–40",
+      "section": "阅读第二节",
+      "task": "七选五",
+      "stem": "阅读下面短文，从短文后的选项中选出可以填入空白处的最佳选项。选项中有两项为多余选项。\nA. But that doesn’t mean there aren’t deadlines.\nB. Your motivation should be your main concern.\nC. Do you know that online courses are also part of your education?\nD. Professor Alex Davidson teaches the same course in person and online.\nE. The chief complain t about online courses is that they lack human interaction.\nF. If you take an online course, what can you do to ensure the best possible grade?\nG. A survey found that 29 percent of college students registered for online courses.",
+      "score": 12.5,
+      "passage": "In the past few years, online learning has become a significant part of the university and college experience. [[Q36]] But are all online courses created equal? How can you be sure that digital learning is right for you? [[Q37]]\n\nWe interviewed students and professors to get their advice about online courses, The most obvious advantage of online learning is that you can study anywhere and anytime. [[Q38]] “I think a point that many people lose sight of is how easy it can be to fall behind schedule,” says graduate student Amanda Bindman. Before choosing to study online, consider whether you’re a self-motivated learner and if the material seems interesting enough to keep you going.\n\nThe tip that comes up most often is simple: build online courses into your weekly schedule, just like what you would do with in person courses. [[Q39]] He noted that his online students usually end up with lower grades. It is so easy to let an online course slide, but your grades will suffer as a result. Be sure to schedule set times to watch your lectures, read materials and contribute to online discussion boards.\n\n[[Q40]] A social connection is often a big part of learning. There are things you can do to ease this problem. Jessica Pink, an undergraduate student, suggests taking online courses with a friend, so you can motivate each other to stay on track. You can also find students on the class discussion board to organize a study group, or schedule in-person meeting s with your professor to discuss course concepts.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 2.5
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 2.5
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 2.5
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 2.5
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 2.5
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "no": "41–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从每题所给的 A、B、C、D 四个选项中选出可以填入空白处的最佳选项。",
+      "score": 15,
+      "passage": "While taking a 20-hour train ride along the edge of the Taklimakan Desert in northwestern China, I had the kind of humbling, educational, and above all else, wonderful [[Q41]] with a local that all travelers long for. A young Chinese man [[Q42]] me on the train. My [[Q43]] friend spoke virtually no English, so I happily took the [[Q44]] to practice my Chinese.\n\nOver several hours, he would tell me about how he had [[Q45]] a two-year professional school to quickly find a job [[Q46]] highways in order to help support his family. Perhaps the most [[Q47]], however, was the fact that this man spent hours studying every day after hard physical labor. Without batting an eye, he would [[Q48]] a translated Emerson passage before asking about the literary influence of American [[Q49]] as a whole. ”And what do you all learn about Russian authors?” I [[Q50]] him asking at one point.\n\nIt would have been easy to [[Q51]] my assumptions about this highway builder who had never been more than a few hundred miles from home. But this highly informed, [[Q52]] , and admirable person prevented me doing so. In the course of a couple of hours, he [[Q53]] me just how much one can gain from [[Q54]] with an open mind, and a willingness to [[Q55]] with locals from all walks of life.",
+      "parts": [
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "experiment",
+            "encounter",
+            "competition",
+            "appointment"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "treated",
+            "saved",
+            "lectured",
+            "approached"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "true",
+            "so-called",
+            "new",
+            "long-lost"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "chance",
+            "advice",
+            "trouble",
+            "right"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "visited",
+            "financed",
+            "attended",
+            "founded"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "building",
+            "sweeping",
+            "checking",
+            "guarding"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "typical",
+            "obvious",
+            "natural",
+            "remarkable"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "publish",
+            "quote",
+            "copy",
+            "download"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "writers",
+            "historians",
+            "workers",
+            "students"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "anticipate",
+            "imagine",
+            "recall",
+            "catch"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "look into",
+            "rely on",
+            "go over",
+            "deal with"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "well-behaved",
+            "multi-skilled",
+            "warm-hearted",
+            "self-educated"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "asked",
+            "warned",
+            "showed",
+            "promised"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "traveling",
+            "reading",
+            "searching",
+            "teaching"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "cooperate",
+            "side",
+            "negotiate",
+            "engage"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "no": "56–65",
+      "section": "语法填空",
+      "task": "语法填空",
+      "stem": "阅读下面短文，在空白处填入 1 个适当的单词或括号内单词的正确形式。",
+      "score": 15.0,
+      "passage": "The shelves in most supermarkets are full of family-size this and multi-buy that. However, if you’re shopping for one, buying extra [[Q56]] from price reductions doesn’t make sense. Either your shopping is then too heavy to carry home [[Q57]] you can’t use what you’ve bought while it’s still fresh.\n\nOf course, shops are not charities — they price goods in the way [[Q58]] will make them the most money. If most of their customers are happy to buy larger quantities, that’s [[Q59]] they’ll promote. But that leaves the solo (单独) customers out of pocket and disappointed.\n\nMany supermarkets are no longer doing “buy one get one free” promotions because of the [[Q60]] that they lead to waste. Consumers prefer money off individual items. However, though it’s nice to get a few cents off a pack of sausages, it would help even more if they could sometimes [[Q61]] in smaller packs. Even the biggest sausage fan doesn’t want to eat them every day.\n\nIf your supermarket sells loose produce, then buying smaller quantities is easier. Over the last two years, some supermarkets [[Q62]] selling chicken or salad in packs [[Q63]] with two halves containing separate portions (份). Then, when you use one section, [[Q64]] other stays fresh.\n\nWho knows, perhaps some of the more forward-looking [[Q65]] may yet come out with a whole range of “just for you” pack sizes with special offers as well.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "benefit",
+          "score": 1.5
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "criticize",
+          "score": 1.5
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "offer",
+          "score": 1.5
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "start",
+          "score": 1.5
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "design",
+          "score": 1.5
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "one",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "no": "第四部分第一节",
+      "section": "写作第一节",
+      "task": "书面表达",
+      "stem": "请你写一篇短文向校英文报“Sports and Health”栏目投稿，向同学们推荐一项适合课间开展的运动，内容包括：\n1. 介绍这项运动；\n2. 说明推荐理由。\n注意：\n1. 写作词数应为80个左右；\n2. 请按如下格式在答题卡的相应位置作答：\nStand Up and Exercise, Everybody!\n______",
+      "score": 15,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 15
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "no": "第四部分第二节",
+      "section": "读后续写",
+      "task": "读后续写",
+      "stem": "阅读下面材料, 根据其内容和所给段落开头语续写两段, 使之构成一篇完整的短文。\n注意:\n1. 续写词数应为150左右;\n2, 请按如下格式在答题卡的相应位置作答。\n\nParagraph 1:\nWhen Coach Pitt said “Nice work!” to her at the finish line, Eva was surprised. ______\nParagraph 2:\nEva decided to use the same trick to deal with the school building. ______",
+      "score": 25,
+      "passage": "Eva spent the first week of high school trying to keep her head above water. One of the major headaches for her was finding her way in the huge school building. It was a six-story building. On each floor, hallways stretched in four directions, leading to classrooms, laboratories, and teachers’ offices. Somewhere in the building, there was also a library, a cafeteria, and a gym.\n\nHaving a poor sense of direction, Eva found it impossible to get around in such a huge building. All the different hallways and rooms were too much to think about, let alone commit to memory. She decided that she would memorize where her classes were and then pretend that the rest of the place didn’t exist.\n\nIn her first PE class, Eva was shocked when Coach Pitt announced that everyone had to run one mile around the track outside. She searched the faces of her classmates for signs of panic. There was nothing she feared more than having to run a whole mile. To Eva, “a mile” was used to describe long distances. It was ten miles from her home to her grandfather’s, and that always seemed like a long way, even in a car!\n\nWhen Coach Pitt blew his whistle (哨子), Eva figured she would be left in the dust. However, while some of her classmates edged ahead, others actually fell behind. ” It’s just the beginning, “she thought.” I’ll come in last for sure. “\n\nSoon Eva began to breathe hard, with her heart pounding and legs shaking. Feeling desperate, Eva started using a mind trick on herself. She stopped thinking about the word” mile. “Instead, she focused on reaching the shadow cast on the track by an oak tree up ahead. Then she concentrated on jogging to the spot where the track curved (拐弯). After that, she tried to see if she could complete her first lap. One lap turned into two, then three, then four.",
+      "parts": [
+        {
+          "key": "Continue",
+          "number": "1",
+          "stem": "根据给出的段落开头语完成续写。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

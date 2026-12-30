@@ -1,0 +1,1530 @@
+{
+  "year": 2005,
+  "paper": "湖北卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "沪江英语、考试酷 107094",
+  "items": 86,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hey! What's the matter?"
+        },
+        {
+          "speaker": "A",
+          "text": "I was hurrying out of the office when someone pushed the door open and I ran straight into it."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What happened to the man?",
+          "choices": [
+            "He was pushed down.",
+            "He knocked into a door.",
+            "He ran into someone."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you looking forward to your trip to Hainan?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not really. If I had my way, I'd stay and get some sleep, but everyone else in my family wants to go."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, I'm sure you won't regret it when you get there."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What do we know about the woman?",
+          "choices": [
+            "She's excited about the trip.",
+            "She's uninterested in the trip.",
+            "She's regretful about the trip."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hi, Mark, how is everything?"
+        },
+        {
+          "speaker": "A",
+          "text": "I'm a bit busy right now. We've got guests coming for the weekend, and the house's so untidy. Maggie, you know, I hate housework."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What has the man been doing?",
+          "choices": [
+            "Greeting his guests.",
+            "Cleaning the house.",
+            "Arguing with Maggie."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How was the party, Nancy?"
+        },
+        {
+          "speaker": "B",
+          "text": "Ah, do you like loud music, a lot of cigarette smoke, a small crowded room, and not enough food?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What does the woman mean?",
+          "choices": [
+            "She enjoyed the music at the party.",
+            "She didn't like the food at the party.",
+            "She didn't have a good time at the party."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How about playing some of the records you bought this afternoon?"
+        },
+        {
+          "speaker": "B",
+          "text": "Impossible."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, what happened?"
+        },
+        {
+          "speaker": "B",
+          "text": "I put them on my bed, where I could see them, then left to have a drink. And when I came back, I sat on them."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "Why can't the woman play her records?",
+          "choices": [
+            "Because she's broken them.",
+            "Because she's left them in the cafe.",
+            "Because she's forgotten where she put them."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Police Station."
+        },
+        {
+          "speaker": "B",
+          "text": "We need your help. Someone has broken into our house."
+        },
+        {
+          "speaker": "A",
+          "text": "Are you sure?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I heard a window break, and I hear footsteps downstairs now."
+        },
+        {
+          "speaker": "A",
+          "text": "All right. Lock your bedroom door and keep quiet. Police cars will be right over."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "What is the woman reporting to the police?",
+          "choices": [
+            "A thief is in her house.",
+            "There is a fight downstairs.",
+            "Someone is breaking her window."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What does the man ask the woman to do?",
+          "choices": [
+            "To hide in a car.",
+            "To go downstairs.",
+            "To stay in her bedroom."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "This is Youth Club. May I help you?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. I've heard that you have a lunch meeting this coming Friday. Could you give me some more information about that?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, of course. The guest speaker is Professor John Smith from the University of Kansas, and he'll be talking about the changes brought about by the internet."
+        },
+        {
+          "speaker": "B",
+          "text": "Hmm, that sounds very interesting, and when does the meeting begin?"
+        },
+        {
+          "speaker": "A",
+          "text": "Lunch will be served at 12:30, and Professor Smith will speak at 1:15."
+        },
+        {
+          "speaker": "B",
+          "text": "And do you have any idea when it will end?"
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, Professor Smith will speak for about one and a half hours."
+        },
+        {
+          "speaker": "B",
+          "text": "Very well. Thank you very much."
+        },
+        {
+          "speaker": "A",
+          "text": "You're welcome."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What's the plan for the activity on Friday?",
+          "choices": [
+            "A meeting followed by a lunch.",
+            "A lunch followed by a lecture.",
+            "A lecture followed by a meeting."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What time will Professor Smith finish his talk?",
+          "choices": [
+            "At about 1:45.",
+            "At about 2:15.",
+            "At about 2:45."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–12",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Marcia, what do you think of yesterday's speech competition?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, to be honest, I was quite disappointed."
+        },
+        {
+          "speaker": "A",
+          "text": "You didn't like the speeches?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I did. In fact, I enjoyed listening to most of the speeches, but I just couldn't accept the result, you know."
+        },
+        {
+          "speaker": "A",
+          "text": "Hmm, you mean the judges?"
+        },
+        {
+          "speaker": "B",
+          "text": "I mean, most listeners including me didn't understand why the judges didn't like Cherry. It was such a shock when they announced the winner was Clark. We all thought that Cherry's pronunciation was the best."
+        },
+        {
+          "speaker": "A",
+          "text": "You're probably right. But don't you think the speech itself is more important? As I see it, Clark's speech was more meaningful than Cherry's. I was deeply moved by the story Clark told us."
+        },
+        {
+          "speaker": "B",
+          "text": "That I don't know. In my opinion, we also learned something very important from Cherry's speech."
+        },
+        {
+          "speaker": "A",
+          "text": "That's right. Cherry and Clark were indeed very close. I guess it was difficult for the judges."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I wish I could agree with you. But I do think Cherry was the best."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "Whom is the woman disappointed in?",
+          "choices": [
+            "The judges.",
+            "The listeners.",
+            "The speakers."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "According to the woman, how did most of the listeners feel about the result of the competition?",
+          "choices": [
+            "They were satisfied.",
+            "They were astonished.",
+            "They were worried."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What do the man and woman disagree on?",
+          "choices": [
+            "Whose speech was better.",
+            "Whose pronunciation was better.",
+            "Whose speech was meaningful."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13–16",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Excuse me sir. This bus goes to Sunday Square?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, it does."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, dear me. It's you, Martin, I'm Jane."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, Jane! I didn't expect to meet you here. Where are you going?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sunday Department Store."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, really?"
+        },
+        {
+          "speaker": "B",
+          "text": "You know, we're leaving for Europe tomorrow for a trip. So I'm doing some shopping."
+        },
+        {
+          "speaker": "A",
+          "text": "Good for you! Have a good time!"
+        },
+        {
+          "speaker": "B",
+          "text": "We will. Thank you."
+        },
+        {
+          "speaker": "A",
+          "text": "Mind you, Jane. Take care. My wife got her purse picked at the airport once."
+        },
+        {
+          "speaker": "B",
+          "text": "Really? How?"
+        },
+        {
+          "speaker": "A",
+          "text": "A woman dropped a 100-dollar bill in front of my wife. She picked it up, called the woman, and handed it to her. The woman thanked my wife, while her partner took my wife's handbag and ran away."
+        },
+        {
+          "speaker": "B",
+          "text": "That's too bad."
+        },
+        {
+          "speaker": "A",
+          "text": "We lost not only some of our money, but half the fun of traveling."
+        },
+        {
+          "speaker": "B",
+          "text": "I'm sorry to hear that. Oh! Look! Here comes the bus. Thank you for reminding me."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "Who is the woman talking to?",
+          "choices": [
+            "A stranger.",
+            "A friend.",
+            "Her partner."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "Where are the two speakers?",
+          "choices": [
+            "At an airport.",
+            "At a bus stop.",
+            "At a department store."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "Why does the man say they lost half the fun of traveling?",
+          "choices": [
+            "Because his wife lost a ＄100 bill on their trip.",
+            "Because his wife left her purse at a department store.",
+            "Because his wife's handbag was taken away at the airport."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What does the woman thank the man for at the end of the conversation?",
+          "choices": [
+            "For telling her that the bus was coming.",
+            "For telling her the way to Sunday Square.",
+            "For telling her to be careful during the trip."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "17–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Hello, everyone. First, let me introduce myself. My name is Jenny Barker, and I work at St. James Hospital. As most of you know, I'm here today to talk about blood transfusion. The idea of a blood transfusion is very simple, but that idea has saved many thousands of lives over the past century. Often, if a person is in an accident, or has an operation, he will lose a lot of blood. And these are the times when the blood transfusion is needed. This simply means taking blood from another person and putting it into the body of the patient. Doctors have been carrying out blood transfusions for hundreds of years. At first, they used blood from sheep. But that wasn't very successful. It wasn't until the last century that doctors realized there are several types of blood, and that the correct type must always be used. Once they knew that, blood transfusions had become almost a hundred percent successful. So, you might be thinking, what does this have to do with me? Well, it has something to do with all of us. Hospitals need to keep banks of blood ready for transfusions. The only way they can get that blood is from ordinary people like you. Every human body has 5 liters of blood, and we take 0.5 liters from each person. This is completely safe. In fact, your body will make enough blood to replace it after only a day. Giving blood only takes a short while, and it doesn't hurt. It costs you nothing, and it could save a life. So please give blood."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "What is a blood transfusion?",
+          "choices": [
+            "Losing a lot of blood in a serious accident or a difficult operation.",
+            "Finding out the amount of blood a patient needs for an operation.",
+            "Taking blood from someone else and putting it into a patient's body."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "What finally made almost every blood transfusion successful?",
+          "choices": [
+            "The discovery of blood types.",
+            "The founding of a blood bank.",
+            "The experiment with sheep blood."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "According to the speaker, if you give 10% of your blood, how long does it take your body to replace it?",
+          "choices": [
+            "One week.",
+            "Five days.",
+            "One day."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "What is the main purpose of the speech?",
+          "choices": [
+            "To call on people to give blood.",
+            "To explain what a blood transfusion is.",
+            "To review the history of the research on blood."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。\n例：It is generally considered unwise to give a child ______ he or she wants.\nA. however　B. whatever　C. whichever　D. whenever\n答案是 B。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q21",
+          "number": "21",
+          "stem": "The repairs cost a lot, but it’s money well ______.",
+          "score": 1,
+          "choices": [
+            "to spend",
+            "spent",
+            "being spent",
+            "spending"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q22",
+          "number": "22",
+          "stem": "When the old man ______ to walk back to his house, the sun ______ itself behind the mountain.",
+          "score": 1,
+          "choices": [
+            "started; had already hidden",
+            "had started; had already hidden",
+            "had started; was hiding",
+            "was starting; hid"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q23",
+          "number": "23",
+          "stem": "He was hoping to go abroad but his parents ______ that they won’t support him unless he can borrow money from the bank.",
+          "score": 1,
+          "choices": [
+            "were deciding",
+            "have decided",
+            "decided",
+            "will decide"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q24",
+          "number": "24",
+          "stem": "To understand the grammar of the sentence, you must break it ______ into parts.",
+          "score": 1,
+          "choices": [
+            "down",
+            "up",
+            "off",
+            "out"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q25",
+          "number": "25",
+          "stem": "—Would you mind my coming over and having a look at your new garden? My little son’s curious about those roses you grow.\n—______. You’re welcome.",
+          "score": 1,
+          "choices": [
+            "Yes, I do",
+            "Never mind",
+            "Yes, please",
+            "Not at all"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q26",
+          "number": "26",
+          "stem": "______ from other continents for millions of years, Australia has many plants and animals not found in any other country in the world.",
+          "score": 1,
+          "choices": [
+            "Being separated",
+            "Having separated",
+            "Having been separated",
+            "To be separated"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q27",
+          "number": "27",
+          "stem": "First, it is important to recognize what kind of person you are and which special qualities make you different from ______.",
+          "score": 1,
+          "choices": [
+            "everyone else",
+            "the other",
+            "someone else",
+            "the rest"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q28",
+          "number": "28",
+          "stem": "What a table! I’ve never seen such a thing before. It is ______ it is long.",
+          "score": 1,
+          "choices": [
+            "half not as wide as",
+            "wide not as half as",
+            "not half as wide as",
+            "as wide as not half"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q29",
+          "number": "29",
+          "stem": "Her sister has become a lawyer, ______ she wanted to be.",
+          "score": 1,
+          "choices": [
+            "who",
+            "that",
+            "what",
+            "which"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q30",
+          "number": "30",
+          "stem": "He hasn’t slept at all for three days. ______ he is tired out.",
+          "score": 1,
+          "choices": [
+            "There is no point",
+            "There is no need",
+            "It is no wonder",
+            "It is no way"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q31",
+          "number": "31",
+          "stem": "They started off late and got to the airport with minutes to ______.",
+          "score": 1,
+          "choices": [
+            "spare",
+            "catch",
+            "leave",
+            "make"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q32",
+          "number": "32",
+          "stem": "—Do you know where David is? I couldn’t find him anywhere.\n—Well. He ______ have gone far—his coat’s still here.",
+          "score": 1,
+          "choices": [
+            "shouldn’t",
+            "mustn’t",
+            "can’t",
+            "wouldn’t"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q33",
+          "number": "33",
+          "stem": "If I ______ plan to do anything I wanted to, I’d like to go to Tibet and travel through as much of it as possible.",
+          "score": 1,
+          "choices": [
+            "would",
+            "could",
+            "had to",
+            "ought to"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q34",
+          "number": "34",
+          "stem": "—Father, you promised!\n—Well, ______. But it was you who didn’t keep your word first.",
+          "score": 1,
+          "choices": [
+            "so was I",
+            "so did I",
+            "so I was",
+            "so I did"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q35",
+          "number": "35",
+          "stem": "This picture was taken a long time ago. I wonder if you can ______ my father.",
+          "score": 1,
+          "choices": [
+            "find out",
+            "pick out",
+            "look out",
+            "speak out"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36–55",
+      "section": "第二部分 英语知识运用 第二节 完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，掌握其大意，然后从各题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 30.0,
+      "passage": "You are near the front line of a battle. Around you shells are exploding; people are shooting from a house behind you. What are you doing there? You aren’t a soldier. You aren’t [[Q36]] carrying a gun. You’re standing in front of a [[Q37]] and you’re telling the TV [[Q38]] what is happening.\nIt’s all in a day’s work for a war reporter, and it can be very [[Q39]]. In the first two years of the [[Q40]] in former Yugoslavia（前南斯拉夫）, 28 reporters and photographers were killed. Hundreds more were [[Q41]]. What kind of people put themselves in danger to [[Q42]] pictures to our TV screens and [[Q43]] to our newspapers? Why do they do it?\n“I think it’s every young journalist’s [[Q44]] to be a foreign reporter,” says Michael Nicholson, “that’s [[Q45]] you find the excitement. So when the first opportunity comes, you take it [[Q46]] it is a war.”\nBut there are moments of [[Q47]]. Jeremy Bowen says, “Yes, when you’re lying on the ground and bullets（子弹） are flying [[Q48]] your ears, you think: ‘What am I doing here? I’m not going to do this again.’ But that feeling [[Q49]] after a while and when the next war starts, you’ll be [[Q50]].”\n“None of us believes that we’re going to [[Q51]],” adds Michael. But he always [[Q52]] a lucky charm（护身符） with him. It was given to him by his wife for his first war. It’s a card which says “Take care of yourself.” Does he ever think about dying? “Oh, [[Q53]], and every time it happens you look to the sky and say to God, ‘If you get me out of this, I [[Q54]] I’ll never do it again.’ You can almost hear God [[Q55]], because you know he doesn’t believe you.”",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "simply",
+            "really",
+            "merely",
+            "even"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "crowd",
+            "house",
+            "battlefield",
+            "camera"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "producers",
+            "viewers",
+            "directors",
+            "actors"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "dangerous",
+            "exciting",
+            "normal",
+            "disappointing"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "stay",
+            "fight",
+            "war",
+            "life"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "injured",
+            "buried",
+            "defeated",
+            "saved"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "bring",
+            "show",
+            "take",
+            "make"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "scenes",
+            "passages",
+            "stories",
+            "contents"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "belief",
+            "dream",
+            "duty",
+            "faith"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "why",
+            "what",
+            "how",
+            "where"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "even so",
+            "ever since",
+            "as if",
+            "even if"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "fear",
+            "surprise",
+            "shame",
+            "sadness"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "into",
+            "around",
+            "past",
+            "through"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "returns",
+            "goes",
+            "continues",
+            "occurs"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "there",
+            "away",
+            "out",
+            "home"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "leave",
+            "escape",
+            "die",
+            "remain"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "hangs",
+            "wears",
+            "holds",
+            "carries"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "never",
+            "many times",
+            "some time",
+            "seldom"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "consider",
+            "accept",
+            "promise",
+            "guess"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "whispering",
+            "laughing",
+            "screaming",
+            "crying"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "56–59",
+      "section": "第三部分 阅读理解 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 8,
+      "passage": "Have you ever wondered why birds sing? Maybe you thought that they were just happy. After all, you probably sing or whistle when you are happy.\nSome scientists believe that birds do sing some of the time just because they are happy. However, they sing most of the time for a very different reason. Their singing is actually a warning to other birds to stay out of their territory.\nDo you know what a “territory” is? A territory is an area that an animal, usually the male, claims（声称） as its own. Only he and his family are welcome there. No other families of the same species（物种） are welcome. Your yard and house are your territory where only your family and friends are welcome. If a stranger should enter your territory and threaten you, you might shout. Probably this would be enough to frighten him away.\nIf so, you have actually scared the stranger away without having to fight him. A bird does the same thing. But he expects an outsider almost any time, especially at nesting（筑巢） season. So he is screaming all the time, whether he can see an outsider or not. This screaming is what we call a bird’s song, and it is usually enough to keep an outsider away.\nBirds sing loudest in the spring when they are trying to attract a mate and warn others not to enter the territory of theirs.\nYou can see that birds have a language all their own. Most of it has to do with attracting mates and setting up territories.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "Some scientists believe that most of the time birds’ singing is actually ______.",
+          "score": 2,
+          "choices": [
+            "an expression of happiness",
+            "a way of warning",
+            "an expression of anger",
+            "a way of greeting"
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "What is a bird’s “territory”?",
+          "score": 2,
+          "choices": [
+            "A place where families of other species are not accepted.",
+            "A place where a bird may shout at the top of its voice.",
+            "An area for which birds fight against each other.",
+            "An area which a bird considers to be its own."
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "Why do birds keep on singing at nesting season?",
+          "score": 2,
+          "choices": [
+            "Because they want to invite more friends.",
+            "Because their singing helps frighten outsiders away.",
+            "Because they want to find outsiders around.",
+            "Because their singing helps get rid of their fears."
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "How does the writer explain birds’ singing?",
+          "score": 2,
+          "choices": [
+            "By comparing birds with human beings.",
+            "By reporting experiment results.",
+            "By describing birds’ daily life.",
+            "By telling a bird’s story."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "60–63",
+      "section": "第三部分 阅读理解 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。〔〕表示划线范围。",
+      "score": 8,
+      "passage": "At one time no one could travel on an English road faster than four miles an hour. That was the law until 1896. A man had to walk in front of a car which could not go faster than the man. At night the man had to carry a red lamp.\nOnce Charles Rolls brought a car from France to England, but he wanted to drive faster than four miles an hour. In order to have no trouble with the police, he had a talk with some of the police officers, who ordered their policemen 〔to look the other way〕 when the car came along the road. This was a good plan in the country, but not so easy to follow in the busy streets of London.\nOne night Rolls and some friends started from London on their journey to Cambridge. One of the men walked in front with the red lamp, but he walked as fast as he could. The police became very interested in walls and shop-fronts when they heard the car, and not one of them saw it.\nThey reached a hill; but what a waste of time it was to drive down the hill at four miles an hour! Rolls was getting ready to jump into the car; but then he noticed a policeman who was not looking the other way. The slow car reached him.\n“Good evening,” said the policeman, looking at the car.\n“Good evening,” said Rolls, holding the lamp.\n“One of these horseless things,” said the policeman, looking at it with interest.\n“Yes,” said Rolls, and waited.\n“I’ve often wanted a ride in one; but of course policemen can’t buy things like that.” He turned and looked hopefully in Rolls’s face.\n“Jump in,” said Rolls.\n“Thanks,” said the policeman, and did so. “Now,” he said, sitting down, “you can let it go just as you like down this hill. There isn’t another policeman on this road for a mile and a half.”",
+      "parts": [
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "The policemen were told “to look the other way” (the underlined part in Paragraph 2) so that ______.",
+          "score": 2,
+          "choices": [
+            "they could watch the car coming from the other direction",
+            "the car could go faster than four miles an hour",
+            "they could make sure no one was in the way",
+            "the car would not hit them on the road"
+          ]
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "In what way did the policemen carry out the order from their officers?",
+          "score": 2,
+          "choices": [
+            "They greeted Rolls when the car came along.",
+            "They walked in front of the car with a red lamp.",
+            "They pretended to be attracted by something else.",
+            "They stood on duty every 1.5 miles along the road."
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "The policeman who said “Good evening” to Rolls wanted to ______.",
+          "score": 2,
+          "choices": [
+            "teach Rolls a lesson",
+            "take a free ride home",
+            "have a talk with Rolls",
+            "have a car ride experience"
+          ]
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "After the policeman jumped into the car, Rolls ______.",
+          "score": 2,
+          "choices": [
+            "dared not drive the car faster than he was allowed to",
+            "could drive as fast as he wished within a certain distance",
+            "could drive on any road he liked for the rest of the journey",
+            "drove his car as fast as he could down the hill to Cambridge"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "64–66",
+      "section": "第三部分 阅读理解 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。〔〕表示划线范围。",
+      "score": 6,
+      "passage": "Goods must be of proper quality, must be as described on the package and must be fit for any particular purpose made known by the seller. Those three rules used for the goods you buy can also be used for the goods you get on hire, or for the goods you get as part of a service.\nThere are also rules which deal with the standard of services you get—from, say, travel agents, shoe repairers, hairdressers and builders. 〔These〕 tell you what you should expect from any service you pay for.\nA person providing a service must do so:\n—With reasonable care and skill. You should expect a proper standard of workmanship（工艺）. A new house should have straight walls and the roof must not leak.\n—Within a reasonable time. A shop should not take three months to repair your TV. You can always agree upon a completion time with the supplier of the service.\nYou, the customer, must pay:\n—A reasonable charge for a service, where no price has been fixed in advance. A trader can not expect a large payment for a small job.",
+      "parts": [
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "The underlined word “these” in Paragraph 2 refers to “______”.",
+          "score": 2,
+          "choices": [
+            "the services",
+            "the workers",
+            "the goods",
+            "the rules"
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "What should the supplier do when offering a service?",
+          "score": 2,
+          "choices": [
+            "He should determine the completion time himself.",
+            "He should provide free repairs within three months.",
+            "He should make sure the service meets proper standards.",
+            "He should reach an agreement on the payment with his workers."
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "The passage is trying to ______.",
+          "score": 2,
+          "choices": [
+            "ask the customer to buy goods and services of high quality",
+            "advise the buyer how to pay a reasonable price for a service",
+            "tell the customer what rights he has once he pays for something",
+            "warn the seller what he sells must meet the buyer’s requirements"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "67–71",
+      "section": "第三部分 阅读理解 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 10,
+      "passage": "Thirteen vehicles lined up last March to race across the Mojave Desert, seeking a million in prize money. To win, they had to finish the 142-mile race in less than 10 hours. Teams and watchers knew there might be no winner at all, because these vehicles were missing a key part—drivers.\nDARPA, the Defense Advanced Research Projects Agency, organized the race as part of a push to develop robotic vehicles for future battlefields. But the Grand Challenge, as it was called, just proved how difficult it is to get a car to speed across an unfamiliar desert without human guidance. One had its brake lock up in the starting area. Another began by throwing itself onto a wall. Another got tied up by bushes near the road after 1.9 miles.\nOne turned upside down. One took off in entirely the wrong direction and had to be disabled by remote（远距离的） control. One went a little more than a mile and rushed into a fence; another managed to go for six miles but stuck on a rock. The “winner,” if there was any, reached 7.8 miles before it ran into a long, narrow hole, and the front wheels caught on fire.\n“You get a lot of respect for natural abilities of the living things,” says Reinhold Behringer, who helped design two of the car-size vehicles for a company called Sci-Autonics. “Even ants（蚂蚁） can do all these tasks effortlessly. It’s very hard for us to put these abilities into our machines.”\nThe robotic vehicles, though with necessary modern equipment such as advanced computers and GPS guidance, had trouble figuring out fast enough the blocks ahead that a two-year-old human recognizes immediately. Sure, that very young child, who has just only learned to walk, may not think to wipe apple juice off her face, but she already knows that when there’s a cookie in the kitchen she has to climb up the table, and that when she gets to the cookie it will taste good. She is more advanced, even months old, than any machine humans have designed.",
+      "parts": [
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "Watchers doubted if any of the vehicles could finish the race because ______.",
+          "score": 2,
+          "choices": [
+            "they did not have any human guidance",
+            "the road was not familiar to the drivers",
+            "the distance was too long for the vehicles",
+            "the prize money was unattractive to the drivers"
+          ]
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "DARPA organized the race in order to ______.",
+          "score": 2,
+          "choices": [
+            "raise money for producing more robotic vehicles",
+            "push the development of vehicle industry",
+            "train more people to drive in the desert",
+            "improve the vehicles for future wars"
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "From the passage we know “robotic vehicles” are a kind of machines that ______.",
+          "score": 2,
+          "choices": [
+            "can do effortlessly whatever tasks living things can",
+            "can take part in a race across 142 miles with a time limit",
+            "can show off their ability to turn themselves upside down",
+            "can move from place to place without being driven by human beings"
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "In the race, the greatest distance one robotic vehicle covered was ______.",
+          "score": 2,
+          "choices": [
+            "about eight miles",
+            "six miles",
+            "almost two miles",
+            "about one mile"
+          ]
+        },
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "In the last paragraph, the writer implies that there is a long way to go ______.",
+          "score": 2,
+          "choices": [
+            "for a robotic vehicle to finish a 142-mile race without any difficulties",
+            "for a little child who has just learned to walk to reach the cookie on the table",
+            "for a robotic vehicle to deal with a simple problem that a little child can solve",
+            "for a little child to understand the importance of wiping apple juice off its face"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "72–75",
+      "section": "第三部分 阅读理解 E",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 8,
+      "passage": "From the moment that an animal is born it has to make decisions. It has to decide which of the things around it are for eating, and which are to be avoided; when to attack and when to run away. The animal is, in fact, playing a very dangerous game with its environment, a game in which it must make decisions—a matter of life or death.\nAnimals’ ability to act reasonably is believed to come partly from what we may call “genetic（遗传性的） learning”, which is different from the individual（个体的） learning that an animal does in the course of its own lifetime. Genetic learning is learning by a species —animals of the same kind—as a whole, and it is achieved by selection of those members of each generation that happen to act in the right way. However, the role of genetic learning depends upon how similar the future environment is to the past. The more important individual experience is likely to be, the less important is genetic learning as a means of getting over the problems of the survival game. Because most animals live in ever changing environments from one generation to the next, it is not surprising to find that very few species indeed depend wholly upon genetic learning.\nIn the great majority of animals, their particular ways of acting in a new environment are a compound（复合体） of individual experience added to the action patterns animals are born with. That is why animals can survive.",
+      "parts": [
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "The animal’s life will come to an end ______.",
+          "score": 2,
+          "choices": [
+            "if the animal makes a wrong decision",
+            "if the animal plays a dangerous game",
+            "when the animal attacks its enemy",
+            "when the animal runs too slowly"
+          ]
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "Very few species depend entirely on genetic learning because ______.",
+          "score": 2,
+          "choices": [
+            "each generation has its own way of learning",
+            "their environments change all the time",
+            "they can act reasonably on their own",
+            "it takes their whole life to learn"
+          ]
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "When the environment doesn’t change much, ______.",
+          "score": 2,
+          "choices": [
+            "animals cannot act in a right way",
+            "genetic learning is less important for animals",
+            "individual learning plays a less important role",
+            "animals cannot get over problems on their own"
+          ]
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "Animals’ living on generation after generation depends on ______.",
+          "score": 2,
+          "choices": [
+            "their natural action pattern with their own experience",
+            "the lessons they have learnt during their lifetime",
+            "their experience in particular environments",
+            "the knowledge passed on by their parents"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "76–85",
+      "section": "第四部分 写作 第一节 短文改错",
+      "task": "综合运用",
+      "stem": "此题要求改正所给短文中的错误。对标有题号的每一行作出判断：如无错误，在该行右边横线上画一个勾（√）。如有错误（每行只有一个错误），则按下列情况改正：\n此行多一个词：把多余的词用斜线（＼）划掉，在该行右边横线上写出该词，并也用斜线划掉。\n此行缺一个词：在缺词处加一个漏字符号（^），在该行右边横线上写出该加的词。\n此行错一个词：在错的词下划一横线，在该行右边横线上写出改正后的词。\n注意：原行没有错的不要改。",
+      "score": 10,
+      "passage": "L1  Not all people like to work and everyone likes to play. All over\nL2  the world men and woman, boys and girls enjoy sports. Since\nL3  long ago, many adults and children called their friends together\nL4  to spend hours, even days play games. One of the reasons people\nL5  like to play is that sports help them to live happily. In other words,\nL6  they help to keep people strong and feel good. When people are\nL7  playing games, they move a lot. That is how sports are good activities\nL8  for their health. Having fun with their friends make them happy.\nL9  Many people enjoy sports by watching the others play. In American\nL10  big cities, thousands sell tickets to watch football or basketball games.",
+      "parts": [
+        {
+          "key": "Q76",
+          "number": "76",
+          "stem": "第 1 行",
+          "score": 1
+        },
+        {
+          "key": "Q77",
+          "number": "77",
+          "stem": "第 2 行",
+          "score": 1
+        },
+        {
+          "key": "Q78",
+          "number": "78",
+          "stem": "第 3 行",
+          "score": 1
+        },
+        {
+          "key": "Q79",
+          "number": "79",
+          "stem": "第 4 行",
+          "score": 1
+        },
+        {
+          "key": "Q80",
+          "number": "80",
+          "stem": "第 5 行",
+          "score": 1
+        },
+        {
+          "key": "Q81",
+          "number": "81",
+          "stem": "第 6 行",
+          "score": 1
+        },
+        {
+          "key": "Q82",
+          "number": "82",
+          "stem": "第 7 行",
+          "score": 1
+        },
+        {
+          "key": "Q83",
+          "number": "83",
+          "stem": "第 8 行",
+          "score": 1
+        },
+        {
+          "key": "Q84",
+          "number": "84",
+          "stem": "第 9 行",
+          "score": 1
+        },
+        {
+          "key": "Q85",
+          "number": "85",
+          "stem": "第 10 行",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "第四部分 第二节",
+      "section": "第四部分 写作 第二节 书面表达",
+      "task": "书面表达",
+      "stem": "你堂兄建华在国外学习，你们经常用英文通信。他即将完成学业，不久前来信就是否回国工作征求你的意见。请根据下列提示回信：\n1．建议他回国；\n2．你的理由是：1）学有所用，就业容易；2）照顾父母。\n注意：\n1．词数 100 左右。\n2．行文应连贯，内容应完整。\n3．开头语与落款已为你写好。\nJune 8th\nDear Jianhua,\nI’m very glad to have received the letter you sent me two weeks ago.\n______\nBest wishes,\nMinghua",
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "请按要求写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

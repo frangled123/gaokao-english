@@ -1,0 +1,1334 @@
+{
+  "year": 2015,
+  "paper": "湖南卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "红网同期试题册与新浪分题页",
+  "items": 85,
+  "listeningStatus": "可读 7 组听力原文",
+  "listeningGroups": 7,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1–2",
+      "section": "听力 · Section A · Conversation 1",
+      "task": "听力",
+      "stem": "Listen carefully and then choose the best answer for each question.",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What time do you usually get home from work?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, about 6:30, but if there's a lot of traffic, it will be around 7:30. Last night, I got home very late. It was almost 8:30."
+        },
+        {
+          "speaker": "A",
+          "text": "That's too bad. By the way, did you watch that special TV program last night?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, I didn't have the time, and I forgot to record it. You know, I had to prepare for a lecture."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "When does the woman usually get home from work?",
+          "choices": [
+            "About 6:30.",
+            "About 7:30.",
+            "About 8:30."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What did the woman do last night?",
+          "choices": [
+            "She watched TV.",
+            "She recorded a program.",
+            "She prepared for a lecture."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "3–4",
+      "section": "听力 · Section A · Conversation 2",
+      "task": "听力",
+      "stem": "Listen carefully and then choose the best answer for each question.",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hi, Sam. I didn't know you exercised at this gym. Do you come here every day?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I've been busy with my project, but usually, I exercise here every two days. How about you?"
+        },
+        {
+          "speaker": "B",
+          "text": "I come here once a week, mostly Friday or Saturday."
+        },
+        {
+          "speaker": "A",
+          "text": "Why don't we meet at the park this Friday after work? We can exercise together at the gym, and then go for a drink or a movie."
+        },
+        {
+          "speaker": "B",
+          "text": "Sounds good."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "How often does the man exercise at the gym?",
+          "choices": [
+            "Every day.",
+            "Every two days.",
+            "Once a week."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "Where will the two speakers meet before doing exercise this Friday?",
+          "choices": [
+            "At the park.",
+            "At the cafe.",
+            "At the cinema."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "5–6",
+      "section": "听力 · Section A · Conversation 3",
+      "task": "听力",
+      "stem": "Listen carefully and then choose the best answer for each question.",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Good morning. Can I help you?"
+        },
+        {
+          "speaker": "A",
+          "text": "This is Mr. Horst speaking. Could I speak to Mr. Chester, please?"
+        },
+        {
+          "speaker": "B",
+          "text": "One moment, please. I'm sorry, but Mr. Chester is on the other line. Would you like to leave a message?"
+        },
+        {
+          "speaker": "A",
+          "text": "Could you ask Mr. Chester to call me back?"
+        },
+        {
+          "speaker": "B",
+          "text": "Of course. What is your name again?"
+        },
+        {
+          "speaker": "A",
+          "text": "My name is Richard Horst."
+        },
+        {
+          "speaker": "B",
+          "text": "Could you please spell your last name?"
+        },
+        {
+          "speaker": "A",
+          "text": "That's H for Harry, O for Oliver, R for Robert, S for sugar, and T for Tommy."
+        },
+        {
+          "speaker": "B",
+          "text": "Thank you for calling, and goodbye."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What is Mr. Chester doing?",
+          "choices": [
+            "Telephoning someone.",
+            "Speaking to the woman.",
+            "Leaving the man a message."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "What is the man's last name?",
+          "choices": [
+            "Oliver.",
+            "Horst.",
+            "Robert."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "7–9",
+      "section": "听力 · Section A · Conversation 4",
+      "task": "听力",
+      "stem": "Listen carefully and then choose the best answer for each question.",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hello?"
+        },
+        {
+          "speaker": "B",
+          "text": "Honey, it's me!"
+        },
+        {
+          "speaker": "A",
+          "text": "Where are you?"
+        },
+        {
+          "speaker": "B",
+          "text": "At the station. I missed my train, so I'm going to be late."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, that's too bad. Will you get back in time to pick up the kids?"
+        },
+        {
+          "speaker": "B",
+          "text": "I don't think so. Can you get them?"
+        },
+        {
+          "speaker": "A",
+          "text": "No problem."
+        },
+        {
+          "speaker": "B",
+          "text": "How was your day?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I worked on my paper for a few hours, and then I got sleepy. So I slept for a while."
+        },
+        {
+          "speaker": "B",
+          "text": "Wow, you're so lucky you work at home. I can't sleep at the office, you know."
+        },
+        {
+          "speaker": "A",
+          "text": "But I also did the dishes. You can't do those things at the office."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, that's true."
+        },
+        {
+          "speaker": "A",
+          "text": "See you around 6:30?"
+        },
+        {
+          "speaker": "B",
+          "text": "I hope so. See you."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "Why will the woman be late?",
+          "choices": [
+            "She didn't catch the train.",
+            "She didn't finish her paper.",
+            "She didn't wake up in time."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "Where is the man?",
+          "choices": [
+            "At the station.",
+            "At home.",
+            "At the office."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What is the probable relationship between the two speakers?",
+          "choices": [
+            "Teacher and student.",
+            "Parent and child.",
+            "Husband and wife."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "10–12",
+      "section": "听力 · Section A · Conversation 5",
+      "task": "听力",
+      "stem": "Listen carefully and then choose the best answer for each question.",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What can I do for you, madam?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. My husband and I were thinking of buying something. May I have a look at that T-shirt?"
+        },
+        {
+          "speaker": "A",
+          "text": "Certainly. You have very good taste, madam. It really suits you."
+        },
+        {
+          "speaker": "B",
+          "text": "Thanks, but it's not for me. It's for my friend. How much is it?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, madam, you're very lucky because we have a special offer on for this week only. That T-shirt is normally sixty dollars, but we are offering a ten percent discount."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, dear. That's still 54 dollars."
+        },
+        {
+          "speaker": "A",
+          "text": "I see. Well, madam, just look at the quality."
+        },
+        {
+          "speaker": "B",
+          "text": "It's very nice, but I think your prices seem very high. A T-shirt like this is much cheaper on the Internet."
+        },
+        {
+          "speaker": "A",
+          "text": "But not of this quality, madam."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I'm in a hurry, so why not 48?"
+        },
+        {
+          "speaker": "A",
+          "text": "48? At that price, I'm losing money. How about 50?"
+        },
+        {
+          "speaker": "B",
+          "text": "50? Well... Oh, look! There's a button missing."
+        },
+        {
+          "speaker": "A",
+          "text": "Really? OK, let's make it 48."
+        },
+        {
+          "speaker": "B",
+          "text": "Thank you. I'll take it."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "For whom does the woman buy the T-shirt?",
+          "choices": [
+            "Herself.",
+            "Her husband.",
+            "Her friend."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "How much does the T-shirt normally cost?",
+          "choices": [
+            "＄54.",
+            "＄60.",
+            "＄70."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "Why does the salesman agree to sell the T-shirt at ＄48?",
+          "choices": [
+            "It is cheaper online.",
+            "He is in a hurry.",
+            "A button is lost."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "13–15",
+      "section": "听力 · Section A · Conversation 6",
+      "task": "听力",
+      "stem": "Listen carefully and then choose the best answer for each question.",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hi, Tim. Have you been here long?"
+        },
+        {
+          "speaker": "A",
+          "text": "Hi. I arrived on Sunday. How about you?"
+        },
+        {
+          "speaker": "B",
+          "text": "I got here a few days ago, on Saturday... Oh, no, wait a minute... Sorry, Friday, not Saturday."
+        },
+        {
+          "speaker": "A",
+          "text": "But we didn't have to be here until today."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I know, but I wanted to get my things moved into my room and take a look around. So, did you choose English as your major in the end?"
+        },
+        {
+          "speaker": "A",
+          "text": "No. I changed my mind and chose history instead. And you are doing biology, if I remember correctly."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes."
+        },
+        {
+          "speaker": "A",
+          "text": "How much reading have you got? I was given an amazingly long list of books to read. See?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, mine isn't as long as yours. But I don't know how to get through them all. Do I have to make notes while reading?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, you'd better skim the books first to see what's important and what isn't."
+        },
+        {
+          "speaker": "B",
+          "text": "But what if you miss something?"
+        },
+        {
+          "speaker": "A",
+          "text": "You don't mean you're going to read every word, do you?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "When did the woman arrive?",
+          "choices": [
+            "Friday.",
+            "Saturday.",
+            "Sunday."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What major did the man choose in the end?",
+          "choices": [
+            "English.",
+            "Biology.",
+            "History."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What suggestion does the man give on reading the books?",
+          "choices": [
+            "Making notes.",
+            "Skimming first.",
+            "Reading word by word."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "16–20",
+      "section": "听力 · Section B",
+      "task": "听力",
+      "stem": "Listen carefully and then fill in the numbered blanks with the information you have heard. Fill in each blank with NO MORE THAN THREE WORDS.\n{{table}}",
+      "table": [
+        [
+          {
+            "text": "School Web Design (a) ______",
+            "colspan": 1
+          }
+        ],
+        [
+          "I. Meet on (b) ______ from 2:30 to 3:15"
+        ],
+        [
+          "II. Create a website for a competition"
+        ],
+        [
+          "• Website"
+        ],
+        [
+          "- on your ancestor (c) ______"
+        ],
+        [
+          "- (d) ______ long & well constructed"
+        ],
+        [
+          "• Competition"
+        ],
+        [
+          "- has a first prize of ＄300 for beginners & ＄ (e) ______ for the advanced"
+        ],
+        [
+          "- do it by yourself; list the software you used"
+        ]
+      ],
+      "score": 7.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Good afternoon, boys and girls. Welcome to the web design club of our school. It meets on Monday from 2:30 to 3:15. The only purpose of it is to create a website that can win you a competition. Your website has to do with the background of your ancestors and has to be 5 pages long. The pages need to be well constructed in order to win you the competition. The competition has two levels, the beginners and the advanced. Both levels have prizes. The first prize is 300 dollars for the beginners and 750 dollars for the advanced. All the work has to be your own. You should also list the software you use to edit any images. Enjoy yourselves while learning about web design and make new friends in the club."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "(a) School Web Design",
+          "score": 1.5
+        },
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "(b) Meet on",
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "(c) your ancestor",
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "(d) length",
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "(e) first prize for the advanced",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "21",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "It was when we were returning home ________ I realized what a good feeling it was to have helped someone in trouble.",
+      "score": 1,
+      "choices": [
+        "which",
+        "that",
+        "where",
+        "how"
+      ]
+    },
+    {
+      "order": 9,
+      "no": "22",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "As you go through this book, you ________ that each of the millions of people who lived through World War II had a different experience.",
+      "score": 1,
+      "choices": [
+        "will find",
+        "found",
+        "had found",
+        "have found"
+      ]
+    },
+    {
+      "order": 10,
+      "no": "23",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Only after talking to two students ________ that having strong motivation is one of the biggest factors in reaching goals.",
+      "score": 1,
+      "choices": [
+        "I did discover",
+        "did I discover",
+        "I discovered",
+        "discovered I"
+      ]
+    },
+    {
+      "order": 11,
+      "no": "24",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Video games can be a poor influence if ________ in the wrong hands.",
+      "score": 1,
+      "choices": [
+        "to leave",
+        "leaving",
+        "leave",
+        "left"
+      ]
+    },
+    {
+      "order": 12,
+      "no": "25",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "I wasn’t able to hide my eagerness when I ________, “What do you wish me to do now?”",
+      "score": 1,
+      "choices": [
+        "ask",
+        "have asked",
+        "am asking",
+        "asked"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "26",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "You have to know ________ you're going if you are to plan the best way of getting there.",
+      "score": 1,
+      "choices": [
+        "what",
+        "that",
+        "where",
+        "who"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "27",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "It is important to remember that success ________ a sum of small efforts made each day and often ________ years to achieve.",
+      "score": 1,
+      "choices": [
+        "is; takes",
+        "are; takes",
+        "are; take",
+        "is; take"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "28",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "He must have sensed that I ________ him. He suddenly glanced at me and said quietly, “Why are you staring at me like that?”",
+      "score": 1,
+      "choices": [
+        "would look at",
+        "looked at",
+        "was looking at",
+        "am looking at"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "29",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "It is a truly delightful place, ________ looks the same as it must have done 100 years ago with its winding streets and pretty cottages.",
+      "score": 1,
+      "choices": [
+        "as",
+        "where",
+        "that",
+        "which"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "30",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "When the clerk saw a kind face wrinkled in an apologetic smile, she stood rooted to the ground, ________ whether to stay or leave.",
+      "score": 1,
+      "choices": [
+        "wondering",
+        "wonder",
+        "to wonder",
+        "wondered"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "31",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Always ________ in mind that your main task is to get this company running smoothly.",
+      "score": 1,
+      "choices": [
+        "to keep",
+        "to have kept",
+        "keep",
+        "have kept"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "32",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "I had a strong desire to reach in and play with the toy, but ________ thankfully by the shop window.",
+      "score": 1,
+      "choices": [
+        "am held back",
+        "held back",
+        "hold back",
+        "was held back"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "33",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "________ the job takes a significant amount of time, most students agree that the experience is worth it.",
+      "score": 1,
+      "choices": [
+        "If only",
+        "After",
+        "Although",
+        "In case"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "34",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Sometimes I act as a listening ear for fellow students ________ what is bothering them.",
+      "score": 1,
+      "choices": [
+        "to talk over",
+        "talked over",
+        "talk over",
+        "having talked over"
+      ]
+    },
+    {
+      "order": 22,
+      "no": "35",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "That’s why I help brighten people’s days. If you ________, who’s to say that another person will?",
+      "score": 1,
+      "choices": [
+        "didn’t",
+        "don’t",
+        "weren’t",
+        "haven’t"
+      ]
+    },
+    {
+      "order": 23,
+      "no": "36–47",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "Directions: For each blank in the following passage there are four words or phrases marked A, B, C and D. Fill in each blank with the word or phrase that best fits the context.",
+      "score": 18.0,
+      "passage": "It was a rainy morning and the children, mainly boys with various learning difficulties, refused to settle for the start of the lesson. As an inexperienced teacher, I tried every means to get them to be [[Q36]], but in vain. My panic was rising and I could feel my heart beating wildly. This was the [[Q37]] of my job as a music teacher, I thought—teaching was not for me. Then I had an idea. Hoping that no one would notice that I was [[Q38]] inside, I threw my voice as far as it would reach: “Put your heads on the desks and close your [[Q39]]! We are going on a journey.”\n[[Q40]], the children fell silent. “Now what should I do?” I thought to myself. Reaching over to my collection of CDs, I blindly [[Q41]], put it in the machine and played it.\nObediently (顺从地), my class lay their heads on their desks, closed their eyes and [[Q42]]. When the music started, the room was filled with the most beautiful tones and musical colors I could have ever imagined. All the children were [[Q43]]. When the music finished, I asked them all to raise their [[Q44]] slowly so that we could share our musical journeys.\nAt this point, when all the children were willing to share their experiences, I began to learn how to [[Q45]]. The music allowed me to learn that teaching is about sharing and respect, tears and smiles, the knowing and the [[Q46]] and, most of all, an understanding of each other. This was the power that [[Q47]] in the classroom could have.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "glad",
+            "safe",
+            "kind",
+            "quiet"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "end",
+            "aim",
+            "rule",
+            "plan"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "guessing",
+            "shaking",
+            "responding",
+            "laughing"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "eyes",
+            "mouths",
+            "books",
+            "doors"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "Punctually",
+            "Importantly",
+            "Amazingly",
+            "Obviously"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "passed one on",
+            "gave one back",
+            "turned one in",
+            "took one out"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "slept",
+            "nodded",
+            "waited",
+            "continued"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "talking",
+            "singing",
+            "dancing",
+            "listening"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "legs",
+            "heads",
+            "arms",
+            "shoulders"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "teach",
+            "imagine",
+            "play",
+            "understand"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "unprepared",
+            "unspoken",
+            "unknown",
+            "unforgotten"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "games",
+            "music",
+            "tears",
+            "knowledge"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "no": "48–55",
+      "section": "短文填空",
+      "task": "语法填空",
+      "stem": "Directions: Complete the following passage by filling in each blank with one word that best fits the context.",
+      "score": 12.0,
+      "passage": "Research has become both simpler and more complex. It's simpler because, [[Q48]] you have a computer, you can find information you need by searching the Internet. For all your information, you don't have to go to [[Q49]] library to find the relevant resource and take notes on it. Instead, you can find some sources from the Internet [[Q50]] print the copies needed. Remember, however, that you should usually consult different types of sources. That is, you [[Q51]] always rely just on the Internet for your research.\nWhile finding information is easier than ever, at the same time, researching has become [[Q52]] complex. There is a lot more material available, which means you may be overwhelmed [[Q53]] the amount of information. You need to learn [[Q54]] to sort through and find the relevant information for your particular project. Also, [[Q55]] need to check the accuracy of it.",
+      "parts": [
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "无提示词",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 25,
+      "no": "56–60",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "Directions: Read the following passage. Each passage is followed by several questions or unfinished statements. For each of them there are four choices marked A, B, C and D. Choose the one that fits best according to the information given in the passage.",
+      "score": 10,
+      "passage": "Forget Cyclists, Pedestrians Are Real Danger\nWe are having a debate about this topic. Here are some letters from our readers.\n• Yes, many cyclists behave dangerously. Many drivers are disrespectful of cyclists. But pedestrians are probably the worse offenders.\nPeople of all ages happily walk along the pavement with eyes and hands glued to the mobile phone, quite unaware of what is going on around them. They may even do the same thing while crossing a road at a pedestrian crossing or elsewhere. The rest of us have to evade (避让) them or just stand still to wait for the unavoidable collision.\nThe real problem is that some pedestrians seem to be, at least for the moment, in worlds of their own that are, to them, much more important than the welfare of others.\n——Michael Horan\n• I loved the letter from Bob Brooks about cyclists (Viewpoints, May 29). I am afraid they seem to think they own the roads.\nI was walking across Altrincham Road one morning when a cyclist went round me and on being asked what he was doing he shouted at me.\nThe government built a cycle lane on the road but it is hardly used.\nThe police do nothing. What a laugh they are!\nThe cyclists should all have to be made to use the cycle lanes and wear helmets, fluorescent (发荧光的) jackets and lights at night and in the morning. They should pay some sort of tax and be fined for not wearing them.\n——Carol Harvey\n• Cyclists jump on and off pavements (which are meant for pedestrians), ride at speed along the pavements, and think they have a special right to go through traffic lights when they are on red.\nI was almost knocked down recently by a cyclist riding on the pavement when there was a cycle lane right next to him.\nOther road users, including horse riders, manage to obey the rules so why not cyclists?\nIt's about time they had to be registered and insured, so when they do hit a pedestrian or a vehicle, or cause an accident, at least they can be traced and there might be an opportunity to claim.\n——JML\nWrite to Viewpoints of the newspaper.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "Michael Horan wrote the letter mainly to show that _______.",
+          "score": 2,
+          "choices": [
+            "drivers should be polite to cyclists",
+            "road accidents can actually be avoided",
+            "some pedestrians are a threat to road safety",
+            "walking while using phones hurts one's eyes"
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "Carol Harvey suggests that cyclists should _______.",
+          "score": 2,
+          "choices": [
+            "be provided with enough roads",
+            "be asked to ride on their own lanes",
+            "be made to pay less tax for cycling",
+            "be fined for laughing at policemen"
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "What is a complaint of JML?",
+          "score": 2,
+          "choices": [
+            "Very few drivers are insured.",
+            "Cyclists ride fast on pavements.",
+            "Pedestrians go through red traffic lights.",
+            "Horse riders disrespect other road users."
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "The underlined word “they” in “at least they can be traced” in the third letter refers to ______.",
+          "score": 2,
+          "choices": [
+            "accidents",
+            "vehicles",
+            "pedestrians",
+            "cyclists"
+          ]
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "The three letters present viewpoints on _______.",
+          "score": 2,
+          "choices": [
+            "real sources of road dangers",
+            "ways to improve road facilities",
+            "measures to punish road offences",
+            "increased awareness of road rules"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "no": "61–65",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "Directions: Read the following passage. Each passage is followed by several questions or unfinished statements. For each of them there are four choices marked A, B, C and D. Choose the one that fits best according to the information given in the passage.",
+      "score": 10,
+      "passage": "In its early history, Chicago had floods frequently, especially in the spring, making the streets so muddy that people, horses, and carts got stuck. An old joke that was popular at the time went something like this: A man is stuck up to his waist in a muddy Chicago street. Asked if he needs help, he replies, “No, thanks. I’ve got a good horse under me.”\nThe city planners decided to build an underground drainage (排水) system, but there simply wasn’t enough difference between the height of the ground level and the water level. The only two options were to lower the Chicago River or raise the city.\nAn engineer named Ellis Chesbrough convinced the city that it had no choice but to build the pipes above ground and then cover them with dirt. This raised the level of the city’s streets by as much as 12 feet.\nThis of course created a new problem: dirt practically buried the first floors of every building in Chicago. Building owners were faced with a choice: either change the first floors of their buildings into basements, and the second stories into main floors, or hoist the entire buildings to meet the new street level. Small wood-frame buildings could be lifted fairly easily. But what about large, heavy structures like the Tremont Hotel, which was a six-story brick building?\nThat's where George Pullman came in. He had developed some house-moving skills successfully. To lift a big structure like the Tremont Hotel, Pullman would place thousands of jackscrews (螺旋千斤顶) beneath the building’s foundation. One man was assigned to operate each section of roughly 10 jackscrews. At Pullman’s signal each man turned his jackscrew the same amount at the same time, thereby raising the building slowly and evenly. Astonishingly, the Tremont Hotel stayed open during the entire operation, and many of its guests didn't even notice anything was happening.\nSome people like to say that every problem has a solution. But in Chicago’s early history, every engineering solution seemed to create a new problem. Now that Chicago’s waste water was draining efficiently into the Chicago River, the city’s next step was to clean the polluted river.",
+      "parts": [
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "The author mentions the joke to show ______.",
+          "score": 2,
+          "choices": [
+            "horses were fairly useful in Chicago",
+            "Chicago’s streets were extremely muddy",
+            "Chicago was very dangerous in the spring",
+            "the Chicago people were particularly humorous"
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "The city planners were convinced by Ellis Chesbrough to_______.",
+          "score": 2,
+          "choices": [
+            "get rid of the street dirt",
+            "lower the Chicago River",
+            "fight against heavy floods",
+            "build the pipes above ground"
+          ]
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "The underlined word “hoist” in Paragraph 4 means “_______”.",
+          "score": 2,
+          "choices": [
+            "change",
+            "lift",
+            "repair",
+            "decorate"
+          ]
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "What can we conclude about the moving operation of the Tremont Hotel?",
+          "score": 2,
+          "choices": [
+            "It went on smoothly as intended.",
+            "It interrupted the business of the hotel.",
+            "It involved Pullman turning ten jackscrews.",
+            "It separated the building from its foundation."
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "The passage is mainly about the early Chicago’s ______.",
+          "score": 2,
+          "choices": [
+            "popular life styles and their influences",
+            "environmental disasters and their causes",
+            "engineering problems and their solutions",
+            "successful businessmen and their achievements"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "66–70",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "Directions: Read the following passage. Each passage is followed by several questions or unfinished statements. For each of them there are four choices marked A, B, C and D. Choose the one that fits best according to the information given in the passage.",
+      "score": 10,
+      "passage": "Have your parents ever inspected your room to see if you cleaned it properly? Imagine having your entire house, garage, and yard inspected at any time—with no warning. Inspections were a regular part of lighthouse (灯塔) living, and a keeper's reputation depended on the results. A few times each year, an inspector arrived to look over the entire light station. The inspections were supposed to be a surprise, but keepers sometimes had advance notice.\nOnce lighthouses had telephones, keepers would call each other to warn that the inspector was approaching. After boats began flying special flags noting the inspector was aboard, the keeper's family made it a game to see who could notice the boat first. As soon as someone spotted the boat, everyone would do last-minute tidying and change into fancy clothes. The keeper then scurried to put on his dress uniform and cap. Children of keepers remember inspectors wearing white gloves to run their fingers over door frames and windowsills looking for dust.\nDespite the serious nature of inspections, they resulted in some funny moments. Betty Byrnes remembered when her mother did not have time to wash all the dishes before an inspection. At the time, people did not have dishwashers in their homes. In an effort to clean up quickly, Mrs. Byrnes tossed all the dishes into a big bread pan, covered them with a cloth and stuck them in the oven. If the inspector opened the oven door, it would look like bread was baking. He never did.\nOne day, Glenn Furst’s mother put oil on the kitchen floor just before the inspector entered their house. Like floor wax, the oil made the floors shiny and helped protect the wood. This time, though, she used a little too much oil. When the inspector extended his hand to greet Glenn’s mother, he slipped on the freshly oiled surface. “He came across that floor waving his arms like a young bird attempting its first flight,” Glenn later wrote. After he steadied himself, he shook Glenn’s mother’s hand, and the inspection continued as though nothing had happened.",
+      "parts": [
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "What does Paragraph 1 tell us about the inspection at the light station?",
+          "score": 2,
+          "choices": [
+            "It was carried out once a year.",
+            "It was often announced in advance.",
+            "It was important for the keeper’s fame.",
+            "It was focused on the garage and yard."
+          ]
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "The family began making preparations immediately after ______.",
+          "score": 2,
+          "choices": [
+            "one of the members saw the boat",
+            "a warning call reached the lighthouse",
+            "the keeper put on the dress uniform and cap",
+            "the inspector flew special flags in the distance"
+          ]
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "Mrs. Byrnes put the dishes in the oven because this would ______.",
+          "score": 2,
+          "choices": [
+            "result in some fun",
+            "speed up washing them",
+            "make her home look tidy",
+            "be a demand from the inspector"
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "If the inspector had opened the oven door, he would have seen _______.",
+          "score": 2,
+          "choices": [
+            "an empty pan",
+            "many clean dishes",
+            "pieces of baked bread",
+            "a cloth covering something"
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "The inspector waved his arms ______.",
+          "score": 2,
+          "choices": [
+            "to try his best to keep steady",
+            "to show his satisfaction with the floor",
+            "to extend a warm greeting to Glenn’s mother",
+            "to express his intention to continue the inspection"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "71–80",
+      "section": "任务型阅读",
+      "task": "阅读理解",
+      "stem": "Directions: Read the following passage. Fill in the numbered blanks by using the information from the passage. Write NO MORE THAN THREE WORDS for each answer.\n注意：每空不超过 3 个单词。图中 (a) 至 (j) 依次与各小问对应。\n{{table}}",
+      "table": [
+        [
+          "{{media:001}}"
+        ]
+      ],
+      "score": 10,
+      "passage": "Not all print dictionaries are the same, as you will notice when you select one. To make a wise selection, you should know how to distinguish among three kinds of print dictionaries: pocket, desk, and unabridged. You should also know the copyright date of your dictionary, and check its special features.\nA pocket dictionary is small. Generally, it contains no more than 75,000 entries, making it easy to carry to class and efficient to use. However, a pocket dictionary doesn't contain enough entries to be adequate for college reference homework. In addition, the information about each word in a pocket dictionary is generally limited. A desk dictionary is medium-sized, generally containing over 170,000 entries as well as extra features. For college work you should own a current desk dictionary. An unabridged dictionary is a complete dictionary. Abridged dictionaries, such as pocket and desk dictionaries, are shortened. Because unabridged dictionaries contain nearly all English words, they are large and heavy. They are often used by schools and libraries.\nIf the copyright date of your current dictionary shows that it was published five or more years ago, consider investing in a more recent edition. English is a dynamic language that admits new words and recognizes changes in meaning, spelling, and usage of familiar words. This is reflected in an up-to-date dictionary.\nIn selecting a dictionary, check the features it offers besides vocabulary definitions. Many editions contain signs, symbols and foreign words. Some also contain CD-ROMs and access to special online features.",
+      "parts": [
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "图中 (a)",
+          "score": 1
+        },
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "图中 (b)",
+          "score": 1
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "图中 (c)",
+          "score": 1
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "图中 (d)",
+          "score": 1
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "图中 (e)",
+          "score": 1
+        },
+        {
+          "key": "Q76",
+          "number": "76",
+          "stem": "图中 (f)",
+          "score": 1
+        },
+        {
+          "key": "Q77",
+          "number": "77",
+          "stem": "图中 (g)",
+          "score": 1
+        },
+        {
+          "key": "Q78",
+          "number": "78",
+          "stem": "图中 (h)",
+          "score": 1
+        },
+        {
+          "key": "Q79",
+          "number": "79",
+          "stem": "图中 (i)",
+          "score": 1
+        },
+        {
+          "key": "Q80",
+          "number": "80",
+          "stem": "图中 (j)",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "81–84",
+      "section": "阅读表达",
+      "task": "阅读理解",
+      "stem": "Directions: Read the following passage. Answer the questions according to the information given in the passage.",
+      "score": 10,
+      "passage": "Walk Out of the Comfort Zone and Try New Things\nFor most high school students, free periods are useless. From what I have seen, few do homework; instead many are on their phones and talking, making it impossible for those who actually want to do work to complete any. As a senior next year, I think extra periods should be used to take optional subjects.\nOur school offers many classes. Now is the time to experiment in different fields of study. We will never know if we are interested or talented in a subject if we don't try it.\nIn my 8th grade, I was told that I had to take an art class as a graduation requirement; so in the 9th grade I took Studio and Art. One of the projects was to build a clay pot, but I built mine incorrectly, so it broke in the kiln (窑). I found out that I have no artistic ability at all, and now I know for sure that I do not want to be an artist. However, the class was one of my favorites that year. I was able to try new activities and test my ability.\nWalk out of our comfort zone and try new things! College is when we should focus on a specific major, but high school is when we have to figure it out.\nHalf of all college students change their major at some point. By doing that hundreds of dollars are wasted on classes that they would have never needed to take.\nSo use our extra periods to find out what we want to do in college. The classes we choose can impact us in the future. Taking optional subjects will enrich our mind. It will also show colleges we are diverse students.",
+      "parts": [
+        {
+          "key": "Q81",
+          "number": "81",
+          "stem": "How should we use our extra periods in the author's opinion? (No more than 9 words)",
+          "score": 2
+        },
+        {
+          "key": "Q82",
+          "number": "82",
+          "stem": "Why does the author think we should experiment in different fields of study? (No more than 17 words)",
+          "score": 2
+        },
+        {
+          "key": "Q83",
+          "number": "83",
+          "stem": "Why did the clay pot show the author's lack of artistic ability? (No more than 10 words)",
+          "score": 3
+        },
+        {
+          "key": "Q84",
+          "number": "84",
+          "stem": "According to the author, how will taking optional subjects impact us in the future? (No more than 13 words)",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "Part IV Section C",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "Directions: Write an English composition according to the instructions given below.\n请以老师当众表扬你为话题，用下面所给的句子开头，续写一篇英语短文。\nAs a student, I can tell you that there is nothing better than being praised by my teacher before my classmates.\n注意：1. 将所有句子写在答题卡上；2. 续写词数不少于 120 个；3. 不能使用真实姓名和学校名称。",
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "001": {
+      "web": "figures/001.svg",
+      "print": "figures/001.pdf"
+    }
+  },
+  "figureHashes": {
+    "figures/001.svg": "3fdd3398693d37258723c70dd3e5729e3a500cdb4fe07b97ce52c58dbf8d88dd",
+    "figures/001.pdf": "d507aa108ee78623b5a83f97ed67311ee63c38c40b3321f0847a5aa44ee7a212"
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "year": 2011,
+  "paper": "广东 2011 E",
+  "category": "分场",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "按场次与适用地区对照，见分场及卷型另核表",
+  "items": 10,
+  "listeningStatus": "可读 2 组听力原文，朗读材料见题面",
+  "listeningGroups": 2,
+  "groups": [
+    {
+      "order": 1,
+      "no": "Part A",
+      "section": "英语听说 · 模仿朗读",
+      "task": "口语",
+      "stem": "Watch the video clip and read after the speaker in the video.",
+      "score": 20,
+      "passage": "Navigating and surviving in this vast, remote wilderness, had proved almost impossible for these experienced sailors. And at times, even the ultimate ocean travelers need help. Natural harbours may be safe havens for sailors, but for the migratory whales, they can be death traps. One whale is still alive. Left like this, he will die within days. But he's held fast. The only option left is to use nets. At last he's free. But he's not out of trouble yet. First, he must negotiate the rocky heads of the bay. His sensitive skin, never designed to touch rock, is badly lacerated. He is through and back into the safety of the endless blue.",
+      "parts": [
+        {
+          "key": "A1",
+          "number": "A1",
+          "stem": "模仿朗读所给短文。",
+          "score": 20
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "Part B",
+      "section": "英语听说 · 角色扮演",
+      "task": "听力",
+      "stem": "Listen to the conversation. Ask the speaker three questions in English, then answer five questions in English.\n角色：你是学生。\n任务：（1）向英国老师询问英国人对旧物品的态度；（2）根据谈话内容回答问题。\n生词：registration plate 车牌",
+      "score": 16,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Doctor Brown, is it true that English people prefer old things to new ones?"
+        },
+        {
+          "speaker": "A",
+          "text": "I suppose so, the English are very fond of traditions."
+        },
+        {
+          "speaker": "B",
+          "text": "I was thinking more about houses and other things."
+        },
+        {
+          "speaker": "A",
+          "text": "It depends on what kind of old things you are talking about. I would always prefer to live in an old house with a garden than some new one. I used to live in a house that is over one hundred years old. It was really something I am proud of, so yes, on the whole, I think the English do prefer old things."
+        },
+        {
+          "speaker": "B",
+          "text": "Why do you think that is the case?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, a lot of people feel that old things were much better made. It also goes better with old style houses. We think lots of modern furniture is poorly made."
+        },
+        {
+          "speaker": "A",
+          "text": "In fact, we love new cars. In England, people care much about first letter of their car number."
+        },
+        {
+          "speaker": "A",
+          "text": "In August, each year, there is a new letter before the number on the registration plate. For example, my car is an “M” registration, which means it was made in 2004. People love to have a really recent letter on their number plate. An English person would buy a brand new car and drive it if they had a lot of money."
+        },
+        {
+          "speaker": "A",
+          "text": "We generally don't care much about clothes, some are even quite proud that they find their clothes in second-hand shops. I guess this is mainly because in England what really matters is not clothes but background."
+        },
+        {
+          "speaker": "N",
+          "text": "Where would the man prefer to live?"
+        },
+        {
+          "speaker": "N",
+          "text": "What do the English people think of modern furniture?"
+        },
+        {
+          "speaker": "N",
+          "text": "What do English people care about their cars?"
+        },
+        {
+          "speaker": "N",
+          "text": "When was the man's car made?"
+        },
+        {
+          "speaker": "N",
+          "text": "What is really important in England?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "BQ1",
+          "number": "BQ1",
+          "stem": "提问　英国人喜欢旧车吗？",
+          "score": 2
+        },
+        {
+          "key": "BQ2",
+          "number": "BQ2",
+          "stem": "提问　你什么意思呢？",
+          "score": 2
+        },
+        {
+          "key": "BQ3",
+          "number": "BQ3",
+          "stem": "提问　英国人不太在乎穿什么衣服，对吗？",
+          "score": 2
+        },
+        {
+          "key": "BA1",
+          "number": "BA1",
+          "stem": "听第一个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA2",
+          "number": "BA2",
+          "stem": "听第二个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA3",
+          "number": "BA3",
+          "stem": "听第三个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA4",
+          "number": "BA4",
+          "stem": "听第四个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA5",
+          "number": "BA5",
+          "stem": "听第五个口播问题，用英语作答。",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "Part C",
+      "section": "英语听说 · 故事复述",
+      "task": "听力",
+      "stem": "Listen to the monologue twice, then retell the story in your own words.\n梗概：Brown 夫妇把狗寄养在宠物店，度假归来接狗回家，发现领错了狗。\n关键词：holiday（假期）dog（狗） pet shop（宠物店） bark（狗叫） wrong（错的）",
+      "score": 24,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "This is not Jacky. Mrs. and Mr. Brown were going abroad for their holiday. They had a dog called Jacky. They loved the dog very much but they would not take him abroad with them. So they looked for a suitable place to leave him while they were not at home. Finally, they found a very good pet shop. The pet shop looked after dogs and other pets very well while the owners were away. They took Jacky there just before they left for their holiday and sadly said goodbye to the dog. About one month later, they came back from holiday. Mr. Brown drove his car to get Jacky. When he reached home with the dog, he said to his wife, “Do you know, dear, I don't think Jacky has enjoyed his stay at that place very much. He barked all the way home in the car as if he wanted to tell me something.” Mrs. Brown looked at the dog carefully and answered, “You are quite right, dear, he was certainly trying to tell you something. But he was not trying to tell you that he had not enjoyed his stay at that place. He was only trying to tell you that you were bringing the wrong dog home. This is not Jacky.”"
+        }
+      ],
+      "parts": [
+        {
+          "key": "C1",
+          "number": "C1",
+          "stem": "用自己的话以英语口头复述故事。",
+          "score": 24
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

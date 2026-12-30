@@ -1,0 +1,932 @@
+{
+  "year": 2008,
+  "paper": "广东卷",
+  "category": "主目录",
+  "status": "部分题组",
+  "missing": "阅读 A（41–45）、阅读 C（51–55）",
+  "evidence": "同期媒体分题原图，1–62 题",
+  "items": 52,
+  "listeningStatus": "可读 6 组听力原文，以本页已列材料为准",
+  "listeningGroups": 6,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1–3",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hi, Jack. I heard that you are back at school now."
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, Susan. I just started college after taking three years off after high school."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, yeah?"
+        },
+        {
+          "speaker": "A",
+          "text": "I am feeling completely out of practice. I don't know how to handle it, because my former classmates are already seniors and they are graduating this year. And I am just a first year student and I feel kind of at a disadvantage."
+        },
+        {
+          "speaker": "B",
+          "text": "Really? Well, I don't know. I kind of did the same thing. I started college right after high school, but I went back after a year. Then after two years, I came back to school again. I actually felt like I appreciated my education more, because I was ready for it."
+        },
+        {
+          "speaker": "A",
+          "text": "That's a good point. I didn't go on to college after high school, because I wasn't ready. I needed a break."
+        },
+        {
+          "speaker": "B",
+          "text": "Exactly."
+        },
+        {
+          "speaker": "A",
+          "text": "Did it take you a while to remember how to format papers, and stuff like that?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, and I was an English major, so I had to do a lot of that. But you catch on quickly and you just learn. Are you taking a lot of courses? Because if you overload yourself, you know, right away it can be difficult."
+        },
+        {
+          "speaker": "A",
+          "text": "I am trying to take it slow and ease back into it."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What is Jack worried about when he starts college?",
+          "choices": [
+            "His former classmates will graduate this year.",
+            "His time off will put him at a disadvantage.",
+            "He will have to practice a lot."
+          ],
+          "score": 2
+        },
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "After how many years did Susan return to college?",
+          "choices": [
+            "Three years.",
+            "Two years.",
+            "One year."
+          ],
+          "score": 2
+        },
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What advice does Susan give Jack about his study?",
+          "choices": [
+            "Don't expect to catch on quickly.",
+            "Don't take the English major.",
+            "Don't take too many courses."
+          ],
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "4–6",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "So I was just in San Francisco, and..."
+        },
+        {
+          "speaker": "A",
+          "text": "Nice."
+        },
+        {
+          "speaker": "B",
+          "text": "I know, I love that town, and we went into Chinatown, which...err, I love Chinatown in San Francisco."
+        },
+        {
+          "speaker": "A",
+          "text": "Theirs is the best, you know. Ours is like two blocks here."
+        },
+        {
+          "speaker": "B",
+          "text": "Absolutely. Yeah, anyhow, Chinese New Year, it changes every year, because it's not a set holiday."
+        },
+        {
+          "speaker": "A",
+          "text": "Is that right?"
+        },
+        {
+          "speaker": "B",
+          "text": "It's because every year is actually...is based on the different calendars. And I...I can't speak very specifically on that. But they have an extra month."
+        },
+        {
+          "speaker": "A",
+          "text": "The Jewish calendar is kind of like that too."
+        },
+        {
+          "speaker": "B",
+          "text": "Anyhow, back to Chinese New Year, so do you know what year this year is? It's the year of the pig."
+        },
+        {
+          "speaker": "A",
+          "text": "How many different animals do they have?"
+        },
+        {
+          "speaker": "B",
+          "text": "Twelve, twelve different animals."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, yeah?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah. It's really interesting. But do you know what year, what animal you are?"
+        },
+        {
+          "speaker": "A",
+          "text": "Err, I don't know why I know, but I was born in the year of the rooster."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, yeah? I am an ox."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What does the man think of Chinatown in San Francisco?",
+          "choices": [
+            "It's larger than his own town.",
+            "It's like any other town.",
+            "It's the best in the U.S."
+          ],
+          "score": 2
+        },
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "Why does the Chinese New Year change every year?",
+          "choices": [
+            "It's based on the different calendars.",
+            "It's in the extra month.",
+            "It's set as a holiday."
+          ],
+          "score": 2
+        },
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "In what year was the man born?",
+          "choices": [
+            "Year of the Rooster.",
+            "Year of the Pig.",
+            "Year of the Ox."
+          ],
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "7–9",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "The marathon is an exciting event in any year as runners push themselves to extreme limits of their body to complete the over 42-kilometer race. But during the 1968 Mexico City Olympics, three runners performed such great acts that the race is considered a truly historic event. One of the runners, Abebe Bikila from Ethiopia, was famous for having won the Olympic marathons at the Rome and Tokyo games. He hoped to win a third in Mexico City. Bikila was running strong as he began the marathon, but a third of the way into the race, he suddenly dropped out. He'd been suffering from a pain in his left leg and could run no more. Mamo Wolde, another Ethiopian runner, saw Bikila drop out and immediately poured on the speed, as if he were filling his fallen teammate's shoes. Wolde gave Ethiopia its third marathon victory. But the drama of this marathon did not end when Wolde crossed the finish line. A little more than an hour later, word was passed to the remaining audience that the last runner in the marathon was arriving. Into the stadium came Akhwari of Tanzania. His leg was bloody and bandaged. Moving with pain at every step, he pressed on and finally got past the finish line. The crowd cheered as if this last runner had been the winner."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "Why is the marathon at the 1968 Olympics a truly historic event?",
+          "choices": [
+            "Because three runners tried very hard to win the marathon.",
+            "Because Bikila won his third victory in the marathon.",
+            "Because the last runner won the Olympic marathon."
+          ],
+          "score": 2
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What did Wolde do when he saw Bikila drop out?",
+          "choices": [
+            "He stopped to assist Bikila.",
+            "He filled Bikila's shoes.",
+            "He ran even faster."
+          ],
+          "score": 2
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "Why did the crowd cheer when the last runner crossed the finish line?",
+          "choices": [
+            "They were surprised to see his wounded leg.",
+            "They were greatly moved by his spirit.",
+            "They thought he was the winner."
+          ],
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "10–12",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hey, Lucy, I have a question I'd like to ask you."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, go ahead."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, don't laugh. But I met this really nice woman through an online music group. I need some advice. You see, Claudia."
+        },
+        {
+          "speaker": "B",
+          "text": "OK. So it's Claudia."
+        },
+        {
+          "speaker": "A",
+          "text": "Yeah, yeah. She invited me to spend two weeks in Germany. She is planning on introducing me to her parents. What should you do when you greet someone for the first time in Germany?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, it depends upon your relationship with the person, now speaking of your girlfriend Claudia."
+        },
+        {
+          "speaker": "A",
+          "text": "Hey, I didn't say she was my girlfriend."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, OK, OK. Now if you are meeting someone for the first time, like Claudia's parents, you should make sure you arrive on time."
+        },
+        {
+          "speaker": "A",
+          "text": "OK, so arrive on time. Err, what about common greetings?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, Germans often shake hands and they use the person's family name unless they are really close friends."
+        },
+        {
+          "speaker": "A",
+          "text": "OK, what about with Claudia?"
+        },
+        {
+          "speaker": "B",
+          "text": "Err, you can call her Claudia, shake hands, and why don't you take her some flowers?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "Where did the man meet Claudia?",
+          "choices": [
+            "At a class discussion.",
+            "At a music store.",
+            "On the Internet."
+          ],
+          "score": 2
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What is the relation between the man and Claudia?",
+          "choices": [
+            "Boy friend and girl friend.",
+            "Close friends.",
+            "Web friends."
+          ],
+          "score": 2
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What does the woman suggest about greeting Claudia?",
+          "choices": [
+            "Bringing her some flowers.",
+            "Using her family name.",
+            "Arriving on time."
+          ],
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "13–15",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Rain forests are the lungs of the planet, storing vast quantities of carbon dioxide and producing a significant amount of the world's oxygen. Rain forests have their own perfect system for guaranteeing their own survival. The tall trees make a cover of branches and leaves which protect themselves, smaller plants and the forest animals from heavy rain, dry heat and strong winds. Amazingly, the trees grow in such a way that their leaves and branches, although close together, never actually touch those of another tree. Scientists think that this is a deliberate method to prevent the spread of any tree diseases and make life more difficult for leaf-eating insects. To survive in the forest, animals must climb from tree to tree. The ground floor of the forest is not all covered with leaves and bushes, but is where leaves turn into food for the trees and other forest life. They are not called rain forests for nothing. Rain forests can produce 75% of their own rain. At least 80 inches of rain a year is normal. And in some areas, there may be as much as 430 inches of rain annually. This is real rain. In just two hours, streams can rise 10 to 20 feet."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "How do rainforests manage to survive?",
+          "choices": [
+            "By storing large quantities of carbon dioxide.",
+            "By developing ways to protect themselves.",
+            "By producing a large amount of oxygen."
+          ],
+          "score": 2
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "Why do the leaves of a tree never actually touch those of others?",
+          "choices": [
+            "Because it's a way to prevent the spread of any tree diseases.",
+            "Because it makes it difficult for insects to eat leaves.",
+            "Because animals can jump between them."
+          ],
+          "score": 2
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "How much rain can rainforests produce in some areas in a year?",
+          "choices": [
+            "About 75% of their own rain.",
+            "As much as 430 inches.",
+            "At least 80 inches."
+          ],
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "16–20",
+      "section": "听力 · 第二节 听取信息",
+      "task": "听力",
+      "stem": "请听下面一段对话，根据题目要求，从所听到的内容中获取必要的信息，填入对应的空格中。\n{{table}}",
+      "table": [
+        [
+          "Secretary",
+          {
+            "text": "Jane",
+            "colspan": 2
+          }
+        ],
+        [
+          "Office phone",
+          {
+            "text": "(a) ______",
+            "colspan": 2
+          }
+        ],
+        [
+          "Membership fee",
+          {
+            "text": "(b) ______",
+            "colspan": 2
+          }
+        ],
+        [
+          {
+            "text": "Club evenings",
+            "rowspan": 2
+          },
+          "Time",
+          "Once a month, Wednesday, 8 - 10 p.m."
+        ],
+        [
+          "Place",
+          "(c) ______"
+        ],
+        [
+          {
+            "text": "Computer group",
+            "rowspan": 2
+          },
+          "Time",
+          "(d) ______"
+        ],
+        [
+          "Chairman",
+          "(e) ______"
+        ]
+      ],
+      "score": 5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hello?"
+        },
+        {
+          "speaker": "A",
+          "text": "Hello, is that 8821199?"
+        },
+        {
+          "speaker": "B",
+          "text": "It is, Jane speaking."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, are you? I mean I'd like to speak to the secretary of the Readers' Club."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, speaking."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, oh. Hello, my name is Denis. I am interested in joining the Readers' club, and I'd like some more information. Would you mind telling me how much it costs to join?"
+        },
+        {
+          "speaker": "B",
+          "text": "Membership fee, for an adult it's 2 pounds 50, for a year, of course."
+        },
+        {
+          "speaker": "A",
+          "text": "What sort of events do you have? I mean..."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, there is the club evenings, for instance, once a month, usually Wednesdays from 8 till about 10."
+        },
+        {
+          "speaker": "A",
+          "text": "And where do you hold them?"
+        },
+        {
+          "speaker": "B",
+          "text": "The location is usually the Beach Hotel. Do you know it?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, I think I do. Do you have any other interest groups? I kinda like the computer thing."
+        },
+        {
+          "speaker": "B",
+          "text": "There you are then. The club's got a computer group that practices every Friday afternoon."
+        },
+        {
+          "speaker": "A",
+          "text": "What's the procedure? I mean if I decide to join the group, how do I go about it?"
+        },
+        {
+          "speaker": "B",
+          "text": "You can write to the chairman. His name is Hosegood, H-O-S-E and then GOOD."
+        },
+        {
+          "speaker": "A",
+          "text": "Yes?"
+        },
+        {
+          "speaker": "B",
+          "text": "Initial: P; address: 3 Playhills Road, Appleton."
+        },
+        {
+          "speaker": "A",
+          "text": "Thank you very much. You've been very helpful."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "(a) Office phone",
+          "score": 1
+        },
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "(b) Membership fee",
+          "score": 1
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "(c) Club evenings, place",
+          "score": 1
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "(d) Computer group, time",
+          "score": 1
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "(e) Computer group, chairman",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "21–30",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 20,
+      "passage": "Tales of the supernatural are common in all parts of Britain. In particular, there was (and perhaps still is) a belief in fairies (仙女). Not all of these [[Q21]] are the friendly, people-loving characters that appear in Disney films, and in some folktales they are [[Q22]] and cause much human suffering. This is true in the tales about the Changeling. These tell the story of a mother whose baby grows [[Q23]] and pale and has changed so much that it is almost [[Q24]] to the parents. It was then [[Q25]] that the fairies had come and stolen the baby away and [[Q26]] the human baby with a fairy Changeling. There were many ways to prevent this from happening: hanging a knife over the baby’s head while he slept or covering him with some of his father’s clothes were just two of the recommended [[Q27]]. However, hope was not lost even if the baby had been [[Q28]]. In those cases there was often a way to get the [[Q29]] baby back. You could [[Q30]] the Changeling on the fire—then it would rise up the chimney, and you would hear the sound of fairies’ laughter and soon after you would find your own child safe and sound nearby.",
+      "parts": [
+        {
+          "key": "Q21",
+          "number": "21",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "babies",
+            "believers",
+            "fairies",
+            "supermen"
+          ]
+        },
+        {
+          "key": "Q22",
+          "number": "22",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "powerful",
+            "cruel",
+            "frightened",
+            "extraordinary"
+          ]
+        },
+        {
+          "key": "Q23",
+          "number": "23",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "sick",
+            "slim",
+            "short",
+            "small"
+          ]
+        },
+        {
+          "key": "Q24",
+          "number": "24",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "uncomfortable",
+            "unbelievable",
+            "unacceptable",
+            "unrecognizable"
+          ]
+        },
+        {
+          "key": "Q25",
+          "number": "25",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "feared",
+            "predicted",
+            "heard",
+            "reported"
+          ]
+        },
+        {
+          "key": "Q26",
+          "number": "26",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "covered",
+            "changed",
+            "replaced",
+            "terrified"
+          ]
+        },
+        {
+          "key": "Q27",
+          "number": "27",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "cases",
+            "tools",
+            "steps",
+            "methods"
+          ]
+        },
+        {
+          "key": "Q28",
+          "number": "28",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "missed",
+            "stolen",
+            "found",
+            "lost"
+          ]
+        },
+        {
+          "key": "Q29",
+          "number": "29",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "little",
+            "pale",
+            "sad",
+            "real"
+          ]
+        },
+        {
+          "key": "Q30",
+          "number": "30",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "seize",
+            "burn",
+            "place",
+            "hold"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "31–40",
+      "section": "语法填空",
+      "task": "语法填空",
+      "stem": "阅读下面短文，在空白处填入 1 个适当的单词或括号内单词的正确形式。",
+      "score": 15.0,
+      "passage": "Chinese proverbs are rich and they are still widely used in Chinese people’s daily life. [[Q31]] these proverbs there are often interesting stories. For example, the proverb, “plucking up a crop [[Q32]] it grow”, is based on the following story.\nIt is said that a short-tempered man in the Song Dynasty (960-1279) was very anxious to help [[Q33]] rice crop grow up quickly. He was thinking about [[Q34]] day and night. But the crop was growing much slower than he expected.\nOne day, he came up with an idea [[Q35]] he would pluck up all of his crop a few inches. He did so the next day.\nHe was very tired [[Q36]] doing this for a whole day, [[Q37]] he felt very happy since the crop did “grow” [[Q38]].\nHis son heard about this and went to see the crop. Unfortunately the leaves of the crop began to wither.\nThis proverb is saying we have to let things go in their [[Q39]] course. Being too anxious to help an event develop often [[Q40]] in the contrary to our intention.",
+      "parts": [
+        {
+          "key": "Q31",
+          "number": "31",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q32",
+          "number": "32",
+          "stem": "help",
+          "score": 1.5
+        },
+        {
+          "key": "Q33",
+          "number": "33",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q34",
+          "number": "34",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q35",
+          "number": "35",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "high",
+          "score": 1.5
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "nature",
+          "score": 1.5
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "result",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "46–50",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 10,
+      "passage": "Sometimes you’ll hear people say that you can’t love others until you love yourself. Sometimes you’ll hear people say that you can’t expect someone else to love you until you love yourself. Either way, you’ve got to love yourself first and this can be tricky. Sure we all know that we’re the apple of our parents’ eyes, and that our Grandmas think we’re great talents and our Uncle Roberts think that we will go to the Olympics, but sometimes it’s a lot harder to think such nice thoughts about ourselves. If you find that believing in yourself is a challenge, it is time you build a positive self-image and learn to love yourself.\nSelf-image is your own mind’s picture of yourself. This image includes the way you look, the way you act, the way you talk and the way you think. Interestingly, our self-images are often quite different from the images others hold about us. Unfortunately, most of these images are more negative than they should be. Thus changing the way you think about yourself is the key to changing your self-image and your whole world.\nThe best way to defeat a passive self-image is to step back and decide to stress your successes. That is, make a list if you need to, but write down all of the great things you do every day. Don’t allow doubts to occur in it.\nIt very well might be that you are experiencing a negative self-image because you can’t move past one flaw or weakness that you see about yourself. Well, roll up your sleeves and make a change of it as your primary task. If you think you’re silly because you aren’t good at math, find a tutor. If you think you’re weak because you can’t run a mile, get to the track and practice. If you think you’re dull because you don’t wear the latest trends, buy a few new clothes. But remember, just because you think it doesn’t mean it’s true.\nThe best way to get rid of a negative self-image is to realize that your image is far from objective, and to actively convince yourself of your positive qualities. Changing the way you think and working on those you need to improve will go a long way towards promoting a positive self-image. When you can pat (拍) yourself on the back, you’ll know you’re well on your way. Good luck!",
+      "parts": [
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "You need to build a positive self-image when you _________.",
+          "score": 2,
+          "choices": [
+            "dare to challenge yourself",
+            "feel it hard to change yourself",
+            "are unconfident about yourself",
+            "have a high opinion of yourself"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "According to the passage, our self-images _________.",
+          "score": 2,
+          "choices": [
+            "have positive effects",
+            "are probably untrue",
+            "are often changeable",
+            "have different functions"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "How should you change your self-image according to the passage?",
+          "score": 2,
+          "choices": [
+            "To keep a different image of others.",
+            "To make your life successful.",
+            "To understand your own world.",
+            "To change the way you think."
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "What is the passage mainly about?",
+          "score": 2,
+          "choices": [
+            "How to prepare for your success.",
+            "How to face challenges in your life.",
+            "How to build a positive self-image.",
+            "How to develop your good qualities."
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "Who are the intended readers of the passage?",
+          "score": 2,
+          "choices": [
+            "Parents.",
+            "Adolescents.",
+            "Educators.",
+            "People in general."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "no": "56–60",
+      "section": "信息匹配",
+      "task": "匹配",
+      "stem": "阅读以下为留英学生编写的系列留学指南简介，将每个图书或杂志封面与相应的简介匹配起来，选填 A 至 F 的字母。",
+      "score": 10,
+      "passage": "A. The number-one guide to what to study in the UK\nThis two-volume Guide features up-to-date and in-depth information about UK course options and institutions. It also includes course charts, teaching and research ratings, and advice on choosing your course.\nB. The A to Z of where to study in the UK\nA reference directory of UK institutions belonging to the British Council’s Education Counselling Service. Includes easy-to-use comparative data on everything from accommodation to courses and fees.\nC. The essential online guide to UK education\nThis site gives you instant access to a wide range of information on studying and living in the UK, including hotlinks to the British Council’s Virtual Campus and institutions’ own web sites.\nD. The practical guide to making the most of your UK experience\nThis fully updated book features the latest information about study opportunities, traveling to the UK, arranging accommodation, working in the UK, financial and legal matters, and student life.\nE. New guide to choosing the right UK course\nEvery year, The Times newspaper compiles a league table of all the UK's ninety-seven universities. This is published as The Good University Guide, which features over fifty tables ranking universities by degree subject.\nF. The magazine that shows why so many international students choose to study in the UK\nIf you’ve enjoyed reading this magazine and want to keep up with the latest UK student news and views, place your order now for issues 3 and 4.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "{{media:002}}",
+          "score": 2
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "{{media:001}}",
+          "score": 2
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "{{media:003}}",
+          "score": 2
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "{{media:004}}",
+          "score": 2
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "{{media:005}}",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "no": "第四部分第一节",
+      "section": "基础写作",
+      "task": "书面表达",
+      "stem": "你很荣幸地成为2008北京奥运会的一名志愿者，负责编写奥运比赛项目的英语介绍。\n[写作内容]\n请根据以下中文提纲，编写射击项目的英语介绍：\n背景：射击最初只是生存工具，19世纪末才发展成为一项体育运动。\n1896：第一次成为奥运项目\n1904：中断\n1928：中断\n1932：重回奥运会\n1968：第一次允许妇女参加奥运射击比赛\n现状：稳步发展，1896奥运会只有三项射击项目，现今有17项。\n[写作要求]\n只能使用5个句子表达全部内容\n[评分标准]\n句子结构准确，信息内容完整，篇章结构连贯。",
+      "score": 15,
+      "parts": [
+        {
+          "key": "Write1",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 15
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "no": "第四部分第二节",
+      "section": "读写任务",
+      "task": "综合读写",
+      "stem": "阅读下面的短文，然后按照要求写一篇150词左右的英语短文。\n[写作内容]\n学校最近组织了一次中美学生交流活动，你参加其中的“大学校园生活”讨论。听完Mike的发言之后，你准备写一份发言稿，题目是“Preparing Myself for College Life”，内容要点包括：\n1. 以约30个词概括Mike的发言要点；\n2. 然后以约120个词谈谈你理想的大学生活，内容包括：\n(1) 对中学生活的感受；\n(2) 理想的大学生活；\n(3) 中学生活和大学生活的差别，以及你打算如何适应。\n[写作要求]\n1. 在作文中可以使用自己亲身的经历或虚构的故事，也可以参照阅读材料的内容但不得直接引用原文中的句子；\n2. 作文中不能出现真实姓名和学校名称。\n[评分标准]\n概括准确，语言规范，内容合适，篇章连贯。",
+      "score": 25,
+      "passage": "Hi, I am Mike. I just went through my first year of college. The toughest part on me at first was the general adjustment. I went to a very small high school where my mom was a teacher and she did practically everything for me. But at the college I needed to know some basic life skills, such as balancing a check-book, laundry, and the things you have to be able to handle that I never thought of in the high school! It was really tough for me at first and I got badly homesick.\nOnce that first semester was over and I got used to the college life, I loved it—good facilities, helpful instructors, and a good library. The Students’ Union organizes various parties every week. I also go to cinemas and concerts, and often spend Saturday nights in pubs and clubs.\nOne thing I think is important is to get yourself active in things. I was on the dance team in college and met a ton of people that way…it was so much easier to make friends when you had a common ground.",
+      "parts": [
+        {
+          "key": "Write2",
+          "number": "1",
+          "stem": "以 Preparing Myself for College Life 为题写一份发言稿。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "001": {
+      "web": "figures/001.svg",
+      "print": "figures/001.pdf"
+    },
+    "002": {
+      "web": "figures/002.png",
+      "print": "figures/002.png"
+    },
+    "003": {
+      "web": "figures/003.png",
+      "print": "figures/003.png"
+    },
+    "004": {
+      "web": "figures/004.png",
+      "print": "figures/004.png"
+    },
+    "005": {
+      "web": "figures/005.png",
+      "print": "figures/005.png"
+    }
+  },
+  "figureHashes": {
+    "figures/001.svg": "6ec46ff4fe98440594d9f1b0f8753819c2b91c3b219332b383cdd860594b6a5b",
+    "figures/001.pdf": "ed9426a2dd4b9d661c9527088b92a0046ebbd3d5b2e0b496d7d0b5302e9d6da9",
+    "figures/002.png": "259132438c4b81fc171811d16dfd2444267f180f89a2c5fdf6778e24c6a7507e",
+    "figures/003.png": "1b5f5ccc672c8bca954c616f2dbeeabcf56229ac023112f0987c6fddbc31fb44",
+    "figures/004.png": "32f786f883d7798f7851b9fab8f3e50436f5d45e43b2d1dd70716599ac22a143",
+    "figures/005.png": "4036257f9155110183449d1ad7dc652c1fda076cff64227dbfe6c3356a34b2ef"
+  }
+}

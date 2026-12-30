@@ -1,0 +1,1790 @@
+{
+  "year": 1985,
+  "paper": "上海卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "上海教育考试中心编《上海市高校招生考试试题汇析》印刷页 169–195",
+  "items": 120,
+  "listeningStatus": "不要求随卷听力",
+  "listeningGroups": 0,
+  "groups": [
+    {
+      "order": 1,
+      "no": "一、A1",
+      "section": "单词辨音",
+      "task": "语音",
+      "stem": "下列各组单词中有三个单词的元音读音相同，只有一个单词例外。要求在读音不同的单词下面划一横线。\n例：now　how　cow　〔low〕（〔〕表示划线。）",
+      "score": 0.5,
+      "parts": [
+        {
+          "key": "P01",
+          "number": "P01",
+          "stem": "home　lose　hope　those",
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "一、A2",
+      "section": "单词辨音",
+      "task": "语音",
+      "stem": "下列各组单词中有三个单词的元音读音相同，只有一个单词例外。要求在读音不同的单词下面划一横线。",
+      "score": 0.5,
+      "parts": [
+        {
+          "key": "P02",
+          "number": "P02",
+          "stem": "book　wood　took　food",
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "一、A3",
+      "section": "单词辨音",
+      "task": "语音",
+      "stem": "下列各组单词中有三个单词的元音读音相同，只有一个单词例外。要求在读音不同的单词下面划一横线。",
+      "score": 0.5,
+      "parts": [
+        {
+          "key": "P03",
+          "number": "P03",
+          "stem": "fear　bear　near　hear",
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "一、A4",
+      "section": "单词辨音",
+      "task": "语音",
+      "stem": "下列各组单词中有三个单词的元音读音相同，只有一个单词例外。要求在读音不同的单词下面划一横线。",
+      "score": 0.5,
+      "parts": [
+        {
+          "key": "P04",
+          "number": "P04",
+          "stem": "dug　luck　put　love",
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "一、A5",
+      "section": "单词辨音",
+      "task": "语音",
+      "stem": "下列各组单词中有三个单词的元音读音相同，只有一个单词例外。要求在读音不同的单词下面划一横线。",
+      "score": 0.5,
+      "parts": [
+        {
+          "key": "P05",
+          "number": "P05",
+          "stem": "lost　post　most　host",
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "一、A6",
+      "section": "单词辨音",
+      "task": "语音",
+      "stem": "下列各组单词中有三个单词的元音读音相同，只有一个单词例外。要求在读音不同的单词下面划一横线。",
+      "score": 0.5,
+      "parts": [
+        {
+          "key": "P06",
+          "number": "P06",
+          "stem": "speak　leave　meal　breath",
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "一、A7",
+      "section": "单词辨音",
+      "task": "语音",
+      "stem": "下列各组单词中有三个单词的元音读音相同，只有一个单词例外。要求在读音不同的单词下面划一横线。",
+      "score": 0.5,
+      "parts": [
+        {
+          "key": "P07",
+          "number": "P07",
+          "stem": "form　worst　sword　force",
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "一、A8",
+      "section": "单词辨音",
+      "task": "语音",
+      "stem": "下列各组单词中有三个单词的元音读音相同，只有一个单词例外。要求在读音不同的单词下面划一横线。",
+      "score": 0.5,
+      "parts": [
+        {
+          "key": "P08",
+          "number": "P08",
+          "stem": "warm　harm　part　mark",
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "一、A9",
+      "section": "单词辨音",
+      "task": "语音",
+      "stem": "下列各组单词中有三个单词的元音读音相同，只有一个单词例外。要求在读音不同的单词下面划一横线。",
+      "score": 0.5,
+      "parts": [
+        {
+          "key": "P09",
+          "number": "P09",
+          "stem": "mount　round　wound　sound",
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "一、A10",
+      "section": "单词辨音",
+      "task": "语音",
+      "stem": "下列各组单词中有三个单词的元音读音相同，只有一个单词例外。要求在读音不同的单词下面划一横线。",
+      "score": 0.5,
+      "parts": [
+        {
+          "key": "P10",
+          "number": "P10",
+          "stem": "burst　church　turn　bury",
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "一、B1",
+      "section": "单词拼写",
+      "task": "词汇运用",
+      "stem": "用英语写出下列单词。",
+      "score": 0.5,
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "黑板",
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "no": "一、B2",
+      "section": "单词拼写",
+      "task": "词汇运用",
+      "stem": "用英语写出下列单词。",
+      "score": 0.5,
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "饥饿的",
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "no": "一、B3",
+      "section": "单词拼写",
+      "task": "词汇运用",
+      "stem": "用英语写出下列单词。",
+      "score": 0.5,
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "词典",
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "no": "一、B4",
+      "section": "单词拼写",
+      "task": "词汇运用",
+      "stem": "用英语写出下列单词。",
+      "score": 0.5,
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "猜测",
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "no": "一、B5",
+      "section": "单词拼写",
+      "task": "词汇运用",
+      "stem": "用英语写出下列单词。",
+      "score": 0.5,
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "十二月",
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "no": "一、B6",
+      "section": "单词拼写",
+      "task": "词汇运用",
+      "stem": "用英语写出下列单词。",
+      "score": 0.5,
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "直接地",
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "no": "一、B7",
+      "section": "单词拼写",
+      "task": "词汇运用",
+      "stem": "用英语写出下列单词。",
+      "score": 0.5,
+      "parts": [
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "尊敬",
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "no": "一、B8",
+      "section": "单词拼写",
+      "task": "词汇运用",
+      "stem": "用英语写出下列单词。",
+      "score": 0.5,
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "不规则的",
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "no": "一、B9",
+      "section": "单词拼写",
+      "task": "词汇运用",
+      "stem": "用英语写出下列单词。",
+      "score": 0.5,
+      "parts": [
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "认出",
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "order": 20,
+      "no": "一、B10",
+      "section": "单词拼写",
+      "task": "词汇运用",
+      "stem": "用英语写出下列单词。",
+      "score": 0.5,
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "民主",
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "order": 21,
+      "no": "二、1–20",
+      "section": "词义配对",
+      "task": "词汇运用",
+      "stem": "下面 A 栏中有 20 个单词，B 栏中有 22 个解释。请把 B 栏中适当解释前的字母填入同它相配的 A 栏括号内。",
+      "score": 10.0,
+      "passage": "B 栏\na. say it again\nb. come or go back\nc. any particular human being\nd. fast\ne. apparently\nf. not large\ng. only thinking of one’s own interests\nh. frightened\ni. (number of) people living in a place, country, etc.\nj. as it ought to be; right\nk. chance; something that comes by chance\nl. fall\nm. surprise greatly\nn. sick person\no. form an opinion about\np. come to understand\nq. arrive\nr. answer\ns. excellent\nt. need\nu. present\nv. cause of something",
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "small",
+          "score": 0.5
+        },
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "quick",
+          "score": 0.5
+        },
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "afraid",
+          "score": 0.5
+        },
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "return",
+          "score": 0.5
+        },
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "reply",
+          "score": 0.5
+        },
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "astonish",
+          "score": 0.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "gift",
+          "score": 0.5
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "reason",
+          "score": 0.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "drop",
+          "score": 0.5
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "judge",
+          "score": 0.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "proper",
+          "score": 0.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "luck",
+          "score": 0.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "realize",
+          "score": 0.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "patient",
+          "score": 0.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "perfect",
+          "score": 0.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "population",
+          "score": 0.5
+        },
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "selfish",
+          "score": 0.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "require",
+          "score": 0.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "obviously",
+          "score": 0.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "repeat",
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "order": 22,
+      "no": "三、1",
+      "section": "词类转换",
+      "task": "词汇运用",
+      "stem": "用每句后面所给单词的适当形式填空，使句子意思完整。每个空格只填一个英语单词。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "His composition is quite good on the whole except for a few ______ mistakes. (care)",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 23,
+      "no": "三、2",
+      "section": "词类转换",
+      "task": "词汇运用",
+      "stem": "用每句后面所给单词的适当形式填空，使句子意思完整。每个空格只填一个英语单词。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "He made his first ______ in public in 1980. (appear)",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "no": "三、3",
+      "section": "词类转换",
+      "task": "词汇运用",
+      "stem": "用每句后面所给单词的适当形式填空，使句子意思完整。每个空格只填一个英语单词。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "Smoking does great ______ to one’s health. (harmful)",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 25,
+      "no": "三、4",
+      "section": "词类转换",
+      "task": "词汇运用",
+      "stem": "用每句后面所给单词的适当形式填空，使句子意思完整。每个空格只填一个英语单词。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "At first most people found her ______ ideas difficult to accept. (advance)",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "no": "三、5",
+      "section": "词类转换",
+      "task": "词汇运用",
+      "stem": "用每句后面所给单词的适当形式填空，使句子意思完整。每个空格只填一个英语单词。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "We came to the ______ that he was very much interested in science. (conclude)",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "三、6",
+      "section": "词类转换",
+      "task": "词汇运用",
+      "stem": "用每句后面所给单词的适当形式填空，使句子意思完整。每个空格只填一个英语单词。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "He is a person of great ______ in the business circle of Japan. (important)",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "三、7",
+      "section": "词类转换",
+      "task": "词汇运用",
+      "stem": "用每句后面所给单词的适当形式填空，使句子意思完整。每个空格只填一个英语单词。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "The audience all listened ______ to the speaker. (attention)",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "三、8",
+      "section": "词类转换",
+      "task": "词汇运用",
+      "stem": "用每句后面所给单词的适当形式填空，使句子意思完整。每个空格只填一个英语单词。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "China is among the ______ countries of the world. (develop)",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "三、9",
+      "section": "词类转换",
+      "task": "词汇运用",
+      "stem": "用每句后面所给单词的适当形式填空，使句子意思完整。每个空格只填一个英语单词。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "May I have your attention, please? I have an ______ to make. (announce)",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "三、10",
+      "section": "词类转换",
+      "task": "词汇运用",
+      "stem": "用每句后面所给单词的适当形式填空，使句子意思完整。每个空格只填一个英语单词。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "He went to England and made London the base for his ______ work. (revolution)",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "四、1",
+      "section": "动词填空",
+      "task": "综合运用",
+      "stem": "在每句句子的空格内填入所给动词的适当形式。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "We ______ class now. Would you please wait for a few minutes? (have)",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "四、2",
+      "section": "动词填空",
+      "task": "综合运用",
+      "stem": "在每句句子的空格内填入所给动词的适当形式。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "The machine ______ several days ago. (repair)",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 34,
+      "no": "四、3",
+      "section": "动词填空",
+      "task": "综合运用",
+      "stem": "在每句句子的空格内填入所给动词的适当形式。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "We ______ in Shanghai for 30 years. (live)",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 35,
+      "no": "四、4",
+      "section": "动词填空",
+      "task": "综合运用",
+      "stem": "在每句句子的空格内填入所给动词的适当形式。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "They told me that he ______ home an hour before. (go)",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 36,
+      "no": "四、5",
+      "section": "动词填空",
+      "task": "综合运用",
+      "stem": "在每句句子的空格内填入所给动词的适当形式。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "At that time they were made ______ ten hours a day. (work)",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 37,
+      "no": "四、6",
+      "section": "动词填空",
+      "task": "综合运用",
+      "stem": "在每句句子的空格内填入所给动词的适当形式。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "He stood at the gate, ______ the notice on the wall. (read)",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 38,
+      "no": "四、7",
+      "section": "动词填空",
+      "task": "综合运用",
+      "stem": "在每句句子的空格内填入所给动词的适当形式。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "She doesn’t feel like ______ anything right now. (eat)",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 39,
+      "no": "四、8",
+      "section": "动词填空",
+      "task": "综合运用",
+      "stem": "在每句句子的空格内填入所给动词的适当形式。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "The weather ______ fine, we went out for a walk. (be)",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 40,
+      "no": "四、9",
+      "section": "动词填空",
+      "task": "综合运用",
+      "stem": "在每句句子的空格内填入所给动词的适当形式。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "Let’s get the rooms ______ before they move in. (paint)",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 41,
+      "no": "四、10",
+      "section": "动词填空",
+      "task": "综合运用",
+      "stem": "在每句句子的空格内填入所给动词的适当形式。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "If we hadn’t built the reservoir two years ago, the flood ______ great damage to our crops. (cause)",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 42,
+      "no": "五、1",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "在下列各句的（A）、（B）、（C）、（D）四个答案中，选择一个正确答案，把它前面的字母填入左边的括号内。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "The eating habits in the north are very much different ______ those in the south.",
+          "score": 1,
+          "choices": [
+            "then",
+            "with",
+            "as",
+            "from"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 43,
+      "no": "五、2",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "在下列各句的（A）、（B）、（C）、（D）四个答案中，选择一个正确答案，把它前面的字母填入左边的括号内。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "This is a secret. Keep it ______ the two of us.",
+          "score": 1,
+          "choices": [
+            "between",
+            "in",
+            "among",
+            "inside"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 44,
+      "no": "五、3",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "在下列各句的（A）、（B）、（C）、（D）四个答案中，选择一个正确答案，把它前面的字母填入左边的括号内。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "______ two years, it was there that we had received the news of battles, of victories and defeats.",
+          "score": 1,
+          "choices": [
+            "In",
+            "Within",
+            "For",
+            "During"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 45,
+      "no": "五、4",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "在下列各句的（A）、（B）、（C）、（D）四个答案中，选择一个正确答案，把它前面的字母填入左边的括号内。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "He greeted me with ______ “Good-morning!” and led me to the director’s office.",
+          "score": 1,
+          "choices": [
+            "the",
+            "a",
+            "an",
+            "one"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 46,
+      "no": "五、5",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "在下列各句的（A）、（B）、（C）、（D）四个答案中，选择一个正确答案，把它前面的字母填入左边的括号内。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "These boxes belong to us, but the ______ on the left belong to our neighbour.",
+          "score": 1,
+          "choices": [
+            "one’s",
+            "once",
+            "thing",
+            "ones"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 47,
+      "no": "五、6",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "在下列各句的（A）、（B）、（C）、（D）四个答案中，选择一个正确答案，把它前面的字母填入左边的括号内。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "English, as well as Chinese, ______ not easy to master.",
+          "score": 1,
+          "choices": [
+            "is",
+            "are",
+            "which",
+            "both are"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 48,
+      "no": "五、7",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "在下列各句的（A）、（B）、（C）、（D）四个答案中，选择一个正确答案，把它前面的字母填入左边的括号内。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "Zhang’s family ______ rather big, with twelve people in all.",
+          "score": 1,
+          "choices": [
+            "is",
+            "are",
+            "being",
+            "was"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 49,
+      "no": "五、8",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "在下列各句的（A）、（B）、（C）、（D）四个答案中，选择一个正确答案，把它前面的字母填入左边的括号内。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "We shall spend our summer holidays at the home of some friends ______.",
+          "score": 1,
+          "choices": [
+            "of us",
+            "of ours",
+            "of our",
+            "to ours"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 50,
+      "no": "五、9",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "在下列各句的（A）、（B）、（C）、（D）四个答案中，选择一个正确答案，把它前面的字母填入左边的括号内。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "I’m sorry, but we don’t have ______ English papers.",
+          "score": 1,
+          "choices": [
+            "much",
+            "some",
+            "some more",
+            "any more"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 51,
+      "no": "五、10",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "在下列各句的（A）、（B）、（C）、（D）四个答案中，选择一个正确答案，把它前面的字母填入左边的括号内。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "I’m afraid he did not do very well in the dictation. There were ______ spelling mistakes in it.",
+          "score": 1,
+          "choices": [
+            "few",
+            "a few of",
+            "fewer",
+            "quite a few"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 52,
+      "no": "五、11",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "在下列各句的（A）、（B）、（C）、（D）四个答案中，选择一个正确答案，把它前面的字母填入左边的括号内。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "She would like to have a dress ______ the one you are wearing.",
+          "score": 1,
+          "choices": [
+            "the same",
+            "like",
+            "such",
+            "that"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 53,
+      "no": "五、12",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "在下列各句的（A）、（B）、（C）、（D）四个答案中，选择一个正确答案，把它前面的字母填入左边的括号内。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "You don’t ______ to go there if you have no time.",
+          "score": 1,
+          "choices": [
+            "need",
+            "want",
+            "must",
+            "ought"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 54,
+      "no": "五、13",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "在下列各句的（A）、（B）、（C）、（D）四个答案中，选择一个正确答案，把它前面的字母填入左边的括号内。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "“News of victories ______ pouring in as our army advances,” the company commander said.",
+          "score": 1,
+          "choices": [
+            "keep",
+            "keeps",
+            "kept",
+            "have kept"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 55,
+      "no": "五、14",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "在下列各句的（A）、（B）、（C）、（D）四个答案中，选择一个正确答案，把它前面的字母填入左边的括号内。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "Jack, ______ brother teaches physics, is an engineer.",
+          "score": 1,
+          "choices": [
+            "his",
+            "of whose",
+            "whose",
+            "who’s"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 56,
+      "no": "五、15",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "在下列各句的（A）、（B）、（C）、（D）四个答案中，选择一个正确答案，把它前面的字母填入左边的括号内。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "As time went on, Einstein’s theory proved ______ and soon he became world famous.",
+          "score": 1,
+          "choices": [
+            "to be corrected",
+            "to correct",
+            "to be correct",
+            "to have been corrected"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 57,
+      "no": "五、16",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "在下列各句的（A）、（B）、（C）、（D）四个答案中，选择一个正确答案，把它前面的字母填入左边的括号内。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "The soldier ______ three days after he had been wounded.",
+          "score": 1,
+          "choices": [
+            "dead",
+            "had died",
+            "has died",
+            "died"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 58,
+      "no": "五、17",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "在下列各句的（A）、（B）、（C）、（D）四个答案中，选择一个正确答案，把它前面的字母填入左边的括号内。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "He ______ on the grass, looking at the clouds in the sky.",
+          "score": 1,
+          "choices": [
+            "is laying",
+            "has laid",
+            "is lying",
+            "has lied"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 59,
+      "no": "五、18",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "在下列各句的（A）、（B）、（C）、（D）四个答案中，选择一个正确答案，把它前面的字母填入左边的括号内。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "No one told her ______.",
+          "score": 1,
+          "choices": [
+            "what to do",
+            "what she does",
+            "to do what",
+            "what she to do"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 60,
+      "no": "五、19",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "在下列各句的（A）、（B）、（C）、（D）四个答案中，选择一个正确答案，把它前面的字母填入左边的括号内。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "Henry shouted to his brother, ______",
+          "score": 1,
+          "choices": [
+            "“Hurry”.",
+            "“Hurry?”",
+            "“Hurry!”",
+            "“Hurry.”"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 61,
+      "no": "五、20",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "在下列各句的（A）、（B）、（C）、（D）四个答案中，选择一个正确答案，把它前面的字母填入左边的括号内。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "Mr. Smith telephoned home to tell his wife that ______",
+          "score": 1,
+          "choices": [
+            "“John is coming for supper.”",
+            "John was coming for supper.",
+            "“John came for supper last night.”",
+            "John is coming for supper."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 62,
+      "no": "六、1",
+      "section": "改错",
+      "task": "综合运用",
+      "stem": "在下列各句划线部分的（A）、（B）、（C）、（D）中均有一处错误。写出错误部分的字母，并写出改正后的词或词组。〔〕表示划线范围。其中选择 0.5 分，改正 0.5 分。\n例：A〔At〕 his surprise he B〔saw〕 his sister C〔singing and dancing〕 D〔on〕 the screen.\n答：（A）To",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "The sun is A〔some〕 ninety-three B〔millions〕 C〔miles〕 D〔away〕 from the earth.",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 63,
+      "no": "六、2",
+      "section": "改错",
+      "task": "综合运用",
+      "stem": "在下列各句划线部分的（A）、（B）、（C）、（D）中均有一处错误。写出错误部分的字母，并写出改正后的词或词组。〔〕表示划线范围。其中选择 0.5 分，改正 0.5 分。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "A〔Few〕 airports in the world B〔is〕 as modern as C〔that〕 D〔of〕 Atlanta.",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 64,
+      "no": "六、3",
+      "section": "改错",
+      "task": "综合运用",
+      "stem": "在下列各句划线部分的（A）、（B）、（C）、（D）中均有一处错误。写出错误部分的字母，并写出改正后的词或词组。〔〕表示划线范围。其中选择 0.5 分，改正 0.5 分。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "Neither his father A〔or〕 his mother had B〔the〕 chance C〔to go〕 to college when D〔they were young〕.",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 65,
+      "no": "六、4",
+      "section": "改错",
+      "task": "综合运用",
+      "stem": "在下列各句划线部分的（A）、（B）、（C）、（D）中均有一处错误。写出错误部分的字母，并写出改正后的词或词组。〔〕表示划线范围。其中选择 0.5 分，改正 0.5 分。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "A〔It〕 is B〔much〕 C〔more warmer〕 in our classroom D〔than〕 in the library.",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 66,
+      "no": "六、5",
+      "section": "改错",
+      "task": "综合运用",
+      "stem": "在下列各句划线部分的（A）、（B）、（C）、（D）中均有一处错误。写出错误部分的字母，并写出改正后的词或词组。〔〕表示划线范围。其中选择 0.5 分，改正 0.5 分。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "It was A〔such〕 hot B〔a〕 day C〔that〕 they decided to go D〔to〕 the beach.",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 67,
+      "no": "六、6",
+      "section": "改错",
+      "task": "综合运用",
+      "stem": "在下列各句划线部分的（A）、（B）、（C）、（D）中均有一处错误。写出错误部分的字母，并写出改正后的词或词组。〔〕表示划线范围。其中选择 0.5 分，改正 0.5 分。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "He found A〔it〕 necessary B〔letting〕 everybody C〔know〕 what D〔had happened〕.",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 68,
+      "no": "六、7",
+      "section": "改错",
+      "task": "综合运用",
+      "stem": "在下列各句划线部分的（A）、（B）、（C）、（D）中均有一处错误。写出错误部分的字母，并写出改正后的词或词组。〔〕表示划线范围。其中选择 0.5 分，改正 0.5 分。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "I hope Jim A〔will not forget〕 B〔posting〕 the letter you C〔wrote〕 D〔to〕 your mother.",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 69,
+      "no": "六、8",
+      "section": "改错",
+      "task": "综合运用",
+      "stem": "在下列各句划线部分的（A）、（B）、（C）、（D）中均有一处错误。写出错误部分的字母，并写出改正后的词或词组。〔〕表示划线范围。其中选择 0.5 分，改正 0.5 分。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "The A〔Minister〕 B〔suggested〕 that the young man C〔became〕 his D〔secretary〕.",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 70,
+      "no": "六、9",
+      "section": "改错",
+      "task": "综合运用",
+      "stem": "在下列各句划线部分的（A）、（B）、（C）、（D）中均有一处错误。写出错误部分的字母，并写出改正后的词或词组。〔〕表示划线范围。其中选择 0.5 分，改正 0.5 分。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "A〔While listening〕 B〔to〕 the radio, it C〔started〕 D〔to rain〕.",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 71,
+      "no": "六、10",
+      "section": "改错",
+      "task": "综合运用",
+      "stem": "在下列各句划线部分的（A）、（B）、（C）、（D）中均有一处错误。写出错误部分的字母，并写出改正后的词或词组。〔〕表示划线范围。其中选择 0.5 分，改正 0.5 分。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "Little Franz was very late that morning A〔on〕 his way B〔to〕 school and was afraid C〔of〕 D〔punishing〕 by the teacher.",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 72,
+      "no": "七、A1–5",
+      "section": "综合填空 A",
+      "task": "完形填空",
+      "stem": "在下列对话中，每个空格有（A）、（B）、（C）、（D）四个选择答案，根据内容选出一个正确的答案，把它前面的字母填入左边的括号内。对原文不得作任何改动。",
+      "score": 5,
+      "passage": "A: I don’t like winter.\nB: [[Q01]]. It’s so cold today.\nA: Yes, [[Q02]] cold. Where’s my [[Q03]] coat?\nB: Your coat’s here, in [[Q04]] place. Are you going to [[Q05]]?\nA: Yes, I am.",
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "Nor I do",
+            "Nor do I",
+            "Nor like I",
+            "Nor I like"
+          ]
+        },
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "I have very",
+            "I have much",
+            "I’m very",
+            "I’m much"
+          ]
+        },
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "long hot",
+            "long warm",
+            "tall hot",
+            "tall warm"
+          ]
+        },
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "its usually",
+            "it’s usually",
+            "its usual",
+            "the usually"
+          ]
+        },
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "put it on",
+            "put on it",
+            "take on it",
+            "take it on"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 73,
+      "no": "七、B6–15",
+      "section": "综合填空 B",
+      "task": "完形填空",
+      "stem": "在下列信件中，每个空格有（A）、（B）、（C）、（D）四个选择答案，根据内容选出一个正确的答案，把它前面的字母填入左边的括号内。对原文不得作任何改动。",
+      "score": 10,
+      "passage": "Wednesday, 20 July\n\nDear Fred,\n\nThanks for your letter. It was [[Q06]] from you. Your new job sounds very interesting and you [[Q07]] with it. I am still with the same law office that I joined five years ago when we [[Q08]].\n\n[[Q09]] I am happy there, I must say that I sometimes feel that I [[Q10]] to move, but here in Bakewell there are only [[Q11]] law offices.\n\nI like this town. What I like [[Q12]] living here is that it is quiet. Perhaps I should say it was quiet [[Q13]] these big trucks started coming through the town. Anyway, they only come through during the day, never [[Q14]] night.\n\nIf you have time before the end of the summer why don’t you come and [[Q15]] with us one weekend? That would be very pleasant.\n\nI hope you are still well. Write again soon.\n\nYours,\nTerry",
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "well to listen",
+            "well to hear",
+            "good to listen",
+            "good to hear"
+          ]
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "look pleased",
+            "seem pleased",
+            "look pleasing",
+            "seem pleasing"
+          ]
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "left school",
+            "left the school",
+            "have left school",
+            "have left the school"
+          ]
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "Although",
+            "Already",
+            "Because",
+            "Through"
+          ]
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "ought",
+            "should",
+            "would",
+            "must"
+          ]
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "some",
+            "any",
+            "few",
+            "a few"
+          ]
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "more about",
+            "most about",
+            "more of",
+            "most of"
+          ]
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "as long as",
+            "as far as",
+            "when",
+            "until"
+          ]
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "during",
+            "at the",
+            "in",
+            "at"
+          ]
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "live",
+            "pass",
+            "stay",
+            "rest"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 74,
+      "no": "八、A1–5",
+      "section": "阅读理解 A",
+      "task": "阅读理解",
+      "stem": "阅读下面短文，然后根据短文内容在（A）、（B）、（C）、（D）四个答案中选出一个正确或最佳答案，把答案前的字母填入左边的括号内。",
+      "score": 5,
+      "passage": "Knowing what to do in case of fire is important. If a fire broke out in your home, what would you do? First you should warn everyone in the house about the danger. Don’t panic and start screaming. Be calm and act fast. Second, you and all the others should get out of the house. Don’t stop to take belongings with you. Once you are out of the house, stay out. Do not go back for any reason. Finally, when you are out of the house, call the fire department. Don’t try to put out the fire yourself. That can be very dangerous.",
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What is the first thing you should do if there’s a fire in your home?",
+          "score": 1,
+          "choices": [
+            "take your belongings",
+            "start screaming",
+            "warn everyone in the house",
+            "don’t go into the house"
+          ]
+        },
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What should you do once you are out of the house?",
+          "score": 1,
+          "choices": [
+            "panic",
+            "make a call",
+            "go back for your belongings",
+            "start screaming"
+          ]
+        },
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "After warning everyone in the house, you should",
+          "score": 1,
+          "choices": [
+            "act fast.",
+            "call the fire department.",
+            "take all your belongings out of the house.",
+            "get out of the house."
+          ]
+        },
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "When should you call the fire department?",
+          "score": 1,
+          "choices": [
+            "before you warn everyone.",
+            "after you take your belongings.",
+            "when you are trying to put out the fire.",
+            "after you leave the house."
+          ]
+        },
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "The passage tells us",
+          "score": 1,
+          "choices": [
+            "what to do in case of fire.",
+            "it is better to let all your belongings burn in the house.",
+            "not to panic before leaving the house.",
+            "to try and put out the fire yourself."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 75,
+      "no": "八、B6–15",
+      "section": "阅读理解 B",
+      "task": "阅读理解",
+      "stem": "阅读下面短文，然后根据短文内容在（A）、（B）、（C）、（D）四个答案中选出一个正确或最佳答案，把答案前的字母填入左边的括号内。",
+      "score": 10,
+      "passage": "Joe wanted a bike. He had asked his parents for the money and they had said he must earn it. But how? He thought about this as he walked home. Not many people wanted to ask kids to work for them. Maybe he could clear away snow for the neighbours. But this was summer. He’d have to wait a long time for that. He couldn’t cut grass for their gardens because he had no tool to do the work with.\n\nThen Joe saw one of his classmates, Dick, delivering（递送）newspapers. I could do that, he thought. Maybe I could even get the bike right away. I could pay for it a little each week. He ran to catch up with Dick. Joe asked a lot of questions about having a paper route（路线）. He learned that it was possible to earn twenty-five dollars each week. He learned that the job took about three hours each night. Dick gave him the phone number of the newspaper manager.\n\nJoe almost flew home. After he had explained his plan, his mother smiled. “I think it’s a great idea,” she said. “I’ll call the newspaper…”\n\n“Wait, Mom,” Joe said. “I’ll call. After all, I’m going to be a businessman now.”\n\nJoe’s mother smiled proudly.",
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "From the story we learned that Joe",
+          "score": 1,
+          "choices": [
+            "sold newspapers.",
+            "liked to read newspapers.",
+            "was a businessman.",
+            "was a student."
+          ]
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "Joe wanted to get a job that summer because",
+          "score": 1,
+          "choices": [
+            "he needed money for school.",
+            "he wanted to buy a bike for himself.",
+            "his parents were poor.",
+            "he wanted to be a businessman."
+          ]
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "How was he to get the money?",
+          "score": 1,
+          "choices": [
+            "He would clear away snow for the neighbours.",
+            "He would cut grass for their gardens.",
+            "He would ask his parents for it.",
+            "He would have a paper route."
+          ]
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "His parents did not give him the money because",
+          "score": 1,
+          "choices": [
+            "they did not have the money.",
+            "they did not want him to have any money of his own.",
+            "they wanted him to earn the money himself.",
+            "they didn’t want him to be a businessman."
+          ]
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "If Joe took a job like Dick’s, he would have to work",
+          "score": 1,
+          "choices": [
+            "nearly three hours every evening",
+            "about three hours every morning.",
+            "twenty-five hours a week.",
+            "six hours a day."
+          ]
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "“Joe almost flew home” suggests that",
+          "score": 1,
+          "choices": [
+            "he took an airplane home.",
+            "he could fly like a bird.",
+            "he ran away from home.",
+            "he ran back as fast as he could."
+          ]
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "At the beginning of the story Joe felt",
+          "score": 1,
+          "choices": [
+            "excited.",
+            "unhappy.",
+            "angry.",
+            "scared."
+          ]
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "Dick probably made Joe feel",
+          "score": 1,
+          "choices": [
+            "eager to go home.",
+            "angry with himself.",
+            "angry with Dick.",
+            "very sad."
+          ]
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What probably happened at the end of the story?",
+          "score": 1,
+          "choices": [
+            "Joe’s mother telephoned the newspaper.",
+            "Joe found a better way to earn money.",
+            "Joe called the newspaper and got a paper route.",
+            "Joe decided not to buy a bike."
+          ]
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "Joe’s mother smiled proudly because",
+          "score": 1,
+          "choices": [
+            "Joe had a good job.",
+            "Joe was going to earn a lot of money.",
+            "Joe was acting like a grown-up person.",
+            "Joe was going to be a newspaper manager."
+          ]
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

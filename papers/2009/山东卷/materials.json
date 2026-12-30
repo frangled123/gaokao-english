@@ -1,0 +1,1373 @@
+{
+  "year": 2009,
+  "paper": "山东卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "同期媒体分题原图，1–81 题",
+  "items": 81,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "What do you think we need to buy for our new kitchen?"
+        },
+        {
+          "speaker": "A",
+          "text": "We've got a fridge and a dinner table already. We need some chairs."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What do the speakers need to buy?",
+          "choices": [
+            "A fridge.",
+            "A dinner table.",
+            "A few chairs."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I'd like to stay two nights, please."
+        },
+        {
+          "speaker": "B",
+          "text": "Do you want full board or half board?"
+        },
+        {
+          "speaker": "A",
+          "text": "What's the difference?"
+        },
+        {
+          "speaker": "B",
+          "text": "Full board includes all meals and half board includes just breakfast and dinner."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "Where are the speakers?",
+          "choices": [
+            "In a restaurant.",
+            "In a hotel.",
+            "In a school."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Shouldn't we invite Cathy to the party tonight?"
+        },
+        {
+          "speaker": "B",
+          "text": "Invite Cathy? She is the one who's planning the whole thing."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What does the woman mean?",
+          "choices": [
+            "Cathy will be at the party.",
+            "Cathy is too busy to come.",
+            "Cathy is going to be invited."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you say you were driving to town this morning?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I have to draw some money from the bank to pay my bookstore bills."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "Why does the woman plan to go to town?",
+          "choices": [
+            "To pay her bills in the bank.",
+            "To buy books in a bookstore.",
+            "To get some money from the bank."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What are you working on so hard?"
+        },
+        {
+          "speaker": "B",
+          "text": "An article for the newspaper. If I'm late, it won't get printed until next week."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What is the woman trying to do?",
+          "choices": [
+            "Finish some writing.",
+            "Print an article.",
+            "Find a newspaper."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Excuse me, I think you're in my seat."
+        },
+        {
+          "speaker": "B",
+          "text": "Sorry, but it says 7A on my boarding card."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, er... right... I asked for a window seat, you see..."
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, so did I. What's your seat number?"
+        },
+        {
+          "speaker": "A",
+          "text": "Let's see... Oh, it's 8A."
+        },
+        {
+          "speaker": "B",
+          "text": "So I guess you're in the seat behind me."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, yes. Sorry about that."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "What is the man doing?",
+          "choices": [
+            "Changing seats on the plane.",
+            "Asking for a window seat.",
+            "Trying to find his seat."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What is the woman's seat number?",
+          "choices": [
+            "6A.",
+            "7A.",
+            "8A."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can I help you?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, how much are these T-shirts?"
+        },
+        {
+          "speaker": "A",
+          "text": "They're $12.50 each."
+        },
+        {
+          "speaker": "B",
+          "text": "I like the green one, but it isn't big enough. Have you got a larger size?"
+        },
+        {
+          "speaker": "A",
+          "text": "Just a minute. No, I'm sorry, we haven't. What about the black one?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, it's too dark. I'd prefer something lighter, yellow or pink."
+        },
+        {
+          "speaker": "A",
+          "text": "How about the pink one?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, that's nice. I'll take it."
+        },
+        {
+          "speaker": "A",
+          "text": "That's $12.50 then, please."
+        },
+        {
+          "speaker": "B",
+          "text": "Here you are."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "Why doesn't the woman take the green T-shirt?",
+          "choices": [
+            "It's too small.",
+            "It's too dark.",
+            "It's too expensive."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What does the woman buy in the end?",
+          "choices": [
+            "A yellow T-shirt.",
+            "A blue T-shirt.",
+            "A pink T-shirt."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–12",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "So, how long have you been living in London?"
+        },
+        {
+          "speaker": "A",
+          "text": "Er, a couple of years. How long have you been working here?"
+        },
+        {
+          "speaker": "B",
+          "text": "Only a few months. I moved down here for the job. There was no work for me where I came from."
+        },
+        {
+          "speaker": "A",
+          "text": "Where did you come from then?"
+        },
+        {
+          "speaker": "B",
+          "text": "I came from a small village called Arnside near Lancaster a year ago. Um, there was nothing to do there, so I moved to London."
+        },
+        {
+          "speaker": "A",
+          "text": "Do you enjoy working here in this restaurant?"
+        },
+        {
+          "speaker": "B",
+          "text": "Very much so."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "How long has the man been in London?",
+          "choices": [
+            "One year.",
+            "A few years.",
+            "A couple of months."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "Why did the woman leave her hometown?",
+          "choices": [
+            "To lead a city life.",
+            "To open a restaurant.",
+            "To find a job."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "Where did the woman come from?",
+          "choices": [
+            "London.",
+            "Arnside.",
+            "Lancaster."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13–16",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I'm sure you've noticed a lot of things that are different about our school."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, yes. In the United States we don't have to carry a big school bag with us like you do."
+        },
+        {
+          "speaker": "A",
+          "text": "Why is that?"
+        },
+        {
+          "speaker": "B",
+          "text": "We have a locker of our own, which is a small box with a lock. We keep textbooks and our personal things in it. I just bring a daypack to school."
+        },
+        {
+          "speaker": "A",
+          "text": "A daypack?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. It's a small bag that you carry on your back."
+        },
+        {
+          "speaker": "A",
+          "text": "What do you carry in it?"
+        },
+        {
+          "speaker": "B",
+          "text": "My notebooks or a few books for homework."
+        },
+        {
+          "speaker": "A",
+          "text": "That's convenient. Is there anything else you've noticed about our school?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. I am surprised that everyone is so silent in class."
+        },
+        {
+          "speaker": "A",
+          "text": "What do you mean?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, we usually ask questions about exams, homework, or textbooks on the first day of the school year. The teacher likes such questions."
+        },
+        {
+          "speaker": "A",
+          "text": "So you felt it different."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. I expected to see a lot of discussions in class, because we learn that way in the United States."
+        },
+        {
+          "speaker": "A",
+          "text": "I see. That'll be a good topic for our school newspaper for the first month of the term. Nice talking with you. See you around. Bye."
+        },
+        {
+          "speaker": "B",
+          "text": "Bye."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What is a daypack?",
+          "choices": [
+            "A box.",
+            "A bag.",
+            "A lock."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What surprises the girl at school?",
+          "choices": [
+            "A lot of discussions in class.",
+            "Teachers giving little homework.",
+            "Few students asking questions in class."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "At what time of the school term does the conversation most probably take place?",
+          "choices": [
+            "At the end of it.",
+            "In the middle of it.",
+            "At the beginning of it."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What do we know about the girl?",
+          "choices": [
+            "She is new to the school.",
+            "She writes for the school newspaper.",
+            "She seldom asks questions in class."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "17–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Good morning, everybody. Today, for our writing class, we are glad to have Mr. Henry Stone with us, a well-known writer in this country. He's going to share with us his writing experiences. Now, Henry, please tell us how you find so many interesting things for your stories."
+        },
+        {
+          "speaker": "A",
+          "text": "OK. I watch people a lot. I do that when I travel. I've been to many countries such as Britain, Italy, and Sweden. So I spend a lot of time at airports. While waiting for my flights, I watch people passing by and start my imagination. For example, the other day, when I was waiting for my flight to Greece, I saw a couple. They were buying magazines at that moment. They were not wearing business clothes, but the man was carrying a suitcase. Every few seconds the woman looked around. I wondered if someone was following them. Perhaps they were running away and... You know, this reminded me of a story in the newspaper that day. A bank clerk stole one million pounds a week before and disappeared with his wife. There was a picture of them in the paper. The couple really looked like the thieves. Maybe I should stop them. Just then, I saw them say goodbye to each other and the woman walked away. Well, sometimes I make mistakes like that. But I find things like that very useful for my writing."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "What does Mr. Henry Stone do?",
+          "choices": [
+            "A bank clerk.",
+            "A teacher.",
+            "A writer."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "What does Henry like doing at airports?",
+          "choices": [
+            "Watching people.",
+            "Telling stories.",
+            "Reading magazines."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "What did Henry learn from the newspaper that day?",
+          "choices": [
+            "A valuable suitcase was missing.",
+            "A man stole money from a bank.",
+            "A woman ran away from home."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "Why was the woman at the airport?",
+          "choices": [
+            "She was traveling on business.",
+            "She was seeing the man off.",
+            "She was leaving for Greece."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— John and I will celebrate our fortieth wedding anniversary next month.\n— Oh, ________!",
+      "score": 1,
+      "choices": [
+        "cheer up",
+        "well done",
+        "go ahead",
+        "congratulations"
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "We are invited to a party ________ in our club next Friday.",
+      "score": 1,
+      "choices": [
+        "to be held",
+        "held",
+        "being held",
+        "holding"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "I felt so bad all day yesterday that I decided this morning I couldn’t face ________ day like that.",
+      "score": 1,
+      "choices": [
+        "other",
+        "another",
+        "the other",
+        "others"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Whenever I met her, ________ was fairly often, she greeted me with a sweet smile.",
+      "score": 1,
+      "choices": [
+        "who",
+        "which",
+        "when",
+        "that"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The number of foreign students attending Chinese universities ________ rising steadily since 1990.",
+      "score": 1,
+      "choices": [
+        "is",
+        "are",
+        "has been",
+        "have been"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Do you have enough to ________ all your daily expenses?\n— Oh yes, enough and to spare.",
+      "score": 1,
+      "choices": [
+        "cover",
+        "spend",
+        "fill",
+        "offer"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "So sudden ________ that the enemy had no time to escape.",
+      "score": 1,
+      "choices": [
+        "did the attack",
+        "the attack did",
+        "was the attack",
+        "the attack was"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The little girl who got lost decided to remain ________ she was and wait for her mother.",
+      "score": 1,
+      "choices": [
+        "where",
+        "what",
+        "how",
+        "who"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— He says that my new car is a ________ of money.\n— Don’t you think those words are just sour grapes?",
+      "score": 1,
+      "choices": [
+        "lack",
+        "load",
+        "question",
+        "waste"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Poor Steve! I could hardly recognize him just now!\n— ________. He has changed so much.",
+      "score": 1,
+      "choices": [
+        "Never mind",
+        "No problem",
+        "Not at all",
+        "Me neither"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Amy joined a painting group but didn’t seem to ________, so she left.",
+      "score": 1,
+      "choices": [
+        "show off",
+        "go up",
+        "fit in",
+        "come over"
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Shall we have our picnic tomorrow?\n— ________ it doesn’t rain.",
+      "score": 1,
+      "choices": [
+        "Until",
+        "While",
+        "Once",
+        "If"
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "It saves time in the kitchen to have things you use a lot ________ easy reach.",
+      "score": 1,
+      "choices": [
+        "near",
+        "upon",
+        "within",
+        "around"
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "I was out of town at the time, so I don’t know exactly how it ________.",
+      "score": 1,
+      "choices": [
+        "was happening",
+        "happened",
+        "happens",
+        "has happened"
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Mary and I see each other ________,but not as often as we used to.",
+      "score": 1,
+      "choices": [
+        "sooner or later",
+        "once in a while",
+        "in the end",
+        "more or less"
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 20,
+      "passage": "Even though it was only October, my students were already whispering about Christmas plans. With each passing day everyone became more [[Q36]], waiting for the final school bell. Upon its [[Q37]] everyone would run for their coats and go home, everyone except David.\nDavid was a small boy in ragged clothes. I had often [[Q38]] what kind of home life David had, and what kind of mother could send her son to school dressed so [[Q39]] for the cold winter months, without a coat, boots, or gloves. But something made David [[Q40]]. I can still remember he was always [[Q41]] a smile and willing to help. He always [[Q42]] after school to straighten chairs and mop the floor. We never talked much. He [[Q43]] just simply smile and ask what else he could do, then thank me for letting him stay and slowly [[Q44]] home.\nWeeks passed and the [[Q45]] over the coming Christmas grew into restlessness until the last day of [[Q46]] before the holiday break. I smiled in [[Q47]] as the last of them hurried out the door. Turning around I saw David [[Q48]] standing by my desk.\n“I have something for you,” he said and [[Q49]] from behind his back a small box. [[Q50]] it to me, he said anxiously, “Open it.” I took the box from him, thanked him and slowly unwrapped it. I lifted the lid and to my [[Q51]] saw nothing. I looked at David’s smiling face and back into the box and said, “The box is nice, David, but it’s [[Q52]].”\n“Oh no it isn’t,” said David. “It’s full of love. My mum told me before she died that love was something you couldn’t see or touch unless you know it’s there.”\nTears filled my eyes [[Q53]] I looked at the proud dirty face that I had rarely given [[Q54]] to. After that Christmas, David and I became good friends and I never forgot the meaning [[Q55]] the little empty box set on my desk.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "anxious",
+            "courageous",
+            "serious",
+            "cautious"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "warning",
+            "ringing",
+            "calling",
+            "yelling"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "scolded",
+            "wondered",
+            "realized",
+            "learned"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "modestly",
+            "naturally",
+            "inaccurately",
+            "inappropriately"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "popular",
+            "upset",
+            "special",
+            "funny"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "expressing",
+            "delivering",
+            "wearing",
+            "sharing"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "practised",
+            "wandered",
+            "studied",
+            "stayed"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "would",
+            "should",
+            "might",
+            "could"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "aim at",
+            "turn to",
+            "put off",
+            "head for"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "argument",
+            "excitement",
+            "movement",
+            "judgment"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "school",
+            "year",
+            "education",
+            "program"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "relief",
+            "return",
+            "vain",
+            "control"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "weakly",
+            "sadly",
+            "quietly",
+            "helplessly"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "searched",
+            "found",
+            "raised",
+            "pulled"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "Holding",
+            "Handing",
+            "Sending",
+            "Leaving"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "delight",
+            "expectation",
+            "appreciation",
+            "surprise"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "cheap",
+            "empty",
+            "useless",
+            "improper"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "as",
+            "until",
+            "because",
+            "though"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "advice",
+            "support",
+            "attention",
+            "command"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "from",
+            "behind",
+            "over",
+            "towards"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "56–60",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 10,
+      "passage": "A year ago August, Dave Fuss lost his job driving a truck for a small company in west Michigan. His wife, Gerrie, was still working in the local school cafeteria, but work for Dave was scarce, and the price of everything was rising. The Fusses were at risk of joining the millions of Americans who have lost their homes in recent years. Then Dave and Gerrie received a timely gift—$7,000,a legacy (遗产) from their neighbors Ish and Arlene Hatch, who died in an accident. “It really made a difference when we were going under financially.” says Dave.\nBut the Fusses weren’t the only folks in Alto and the neighboring town of Lowell to receive unexpected legacy from the Hatches. Dozens of other families were touched by the Hatches’ generosity. In some cases, it was a few thousand dollars; in others, it was more than $100,000.\nIt surprised nearly everyone that the Hatches had so much money, more than $3 million—they were an elderly couple who lived in an old house on what was left of the family farm.\nChildren of the Great Depression, Ish and Arlene were known for their habit of saving. They thrived on (喜欢) comparison shopping and would routinely go from store to store, checking prices before making a new purchase.\nThrough the years, the Hatches paid for local children to attend summer camp when their parents couldn’t afford it. “Ish and Arlene never asked if you needed anything,” says their friend Sandy Van Weelden, “They could see things they could do to make you happier, and they would do them.”\nEven more extraordinary was that the Hatches had their farmland distributed. It was the Hatches’ wish that their legacy—a legacy of kindness as much as one of dollars and cents—should enrich the whole community (社区) and last for generations to come.\nNeighbors helping neighbors —that was Ish and Arlene Hatch’s story.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "According to the text, the Fusses ________.",
+          "score": 2,
+          "choices": [
+            "were employed by a truck company",
+            "were in financial difficulty",
+            "worked in a school cafeteria",
+            "lost their home"
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "Which of the following is true of the Hatches?",
+          "score": 2,
+          "choices": [
+            "They had their children during the Great Depression.",
+            "They left the family farm to live in an old house.",
+            "They gave away their possessions to their neighbors.",
+            "They helped their neighbors to find jobs."
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "Why would the Hatches routinely go from store to store?",
+          "score": 2,
+          "choices": [
+            "They decided to open a store",
+            "They wanted to save money",
+            "They couldn’t afford expensive things",
+            "They wanted to buy gifts for local kids"
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "According to Sandy Van Weelden, the Hatches were ________.",
+          "score": 2,
+          "choices": [
+            "understanding",
+            "optimistic",
+            "childlike",
+            "curious"
+          ]
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "What can we learn from the text?",
+          "score": 2,
+          "choices": [
+            "The community of Alto was poor.",
+            "The summer camp was attractive to the parents.",
+            "Sandy Van Weelden got a legacy form the Hatches.",
+            "The Hatches would like the neighbors to follow their example."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "61–65",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 10,
+      "passage": "“In only six days I lost seven pounds of weight.”\n“Two full inches in the first three days!”\nThese are the kinds of statements used in magazine, newspaper, radio and television ads, promising new shapes and new looks to those who buy the medicine or the device. The promoters of such products say they can shape the legs, slim the face, smooth wrinkles, or in some other way to beauty or desirability.\nOften such products are nothing more than money-making things for their promoters. The results they produce are questionable, and some are dangerous to health.\nTo understand how these products can be legally promoted to the public, it is necessary to understand something of the laws covering their regulation. If the product is a drug, FDA (Food and Drug Administration) can require proof (证明) under the Food, Drug, and Cosmetic Act that it is safe and effective before it is put on the market. But if the product is a device, FDA has no authority to require premarketing proof of safety or effectiveness. If a product already on the market is a danger to health, FDA can request the producer or distributor to remove it from the market voluntarily, or it can take legal action,including seizure (查封) of the product.\nOne notable case a few years ago involved an electrical device called the Relaxacisor, which had been sold for reducing the waistline. The Relaxacisor produced electrical shocks to the body through contact pads. FDA took legal action against the distributor to stop the sale of the device on the grounds that it was dangerous to health and life.\nObviously, most of the devices on the market have never been the subject of court proceedings (法律诉讼), and new devices appear continually. Before buying, it is up to the consumer to judge the safety or effectiveness of such items.",
+      "parts": [
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "It can be inferred that the ads mentioned in the text are ______.",
+          "score": 2,
+          "choices": [
+            "objective",
+            "costly",
+            "unreliable",
+            "illegal"
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "Which of the following is true according to the text?",
+          "score": 2,
+          "choices": [
+            "The court is in charge of removing dangerous products.",
+            "New products are more likely to be questionable.",
+            "The production of a device must be approved by FDA.",
+            "The promoters usually just care about profits."
+          ]
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": ".FDA can ask for the proof of safety and effectiveness of a product ________.",
+          "score": 2,
+          "choices": [
+            "if it is a drug",
+            "if it is a device",
+            "if its consumers make complaints",
+            "if its distributors challenge FDA’s authority"
+          ]
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "The Relaxacisor is mentioned as_______.",
+          "score": 2,
+          "choices": [
+            "a product which was designed to produce electricity",
+            "a product whose distributor was involved in a legal case",
+            "a successful advertisement of a beauty product",
+            "an example of a quality beauty product"
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "The author intends to __________",
+          "score": 2,
+          "choices": [
+            "make consumers aware of the promoters’ false promises",
+            "show the weakness of the law on product safety",
+            "give advice on how to keep young and beautiful",
+            "introduce the organization of FDA"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "66–70",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 10,
+      "passage": "Few laws are so effective that you can see results just days after they take effect. But in the nine days since the federal cigarette tax more than doubled—to $1.01 per pack—smokers have jammed telephone “quit lines” across the country seeking to kick the habit.\nThis is not a surprise to public health advocates. They’ve studied the effect of state tax increases for years, finding that smokers, especially teens, are price sensitive. Nor is it a shock to the industry, which fiercely fights every tax increase.\nThe only wonder is that so many states insist on closing their ears to the message. Tobacco taxes improve public health, they raise money and most particularly, they deter people from taking up the habit as teens, which is when nearly all smokers are addicted. Yet the rate of taxation varies widely.\nIn Manhattan, for instance, which has the highest tax in the nation; a pack of Marlboro Light Kings cost $10.06 at one drugstore Wednesday. In Charleston, S.C., where the 7-cent-a-pack tax is the lowest in the nation, the price was $4.78.\nThe influence is obvious.\nIn New York, high school smoking hit a new low in the latest surveys—13.8%, far below the national average. By comparison, 26% of high school students smoke in Kentucky. Other low-tax states have similarly depressing teen-smoking records.\nHal Rogers, Representative from Kentucky, like those who are against high tobacco taxes, argues that the burden of the tax falls on low-income Americans “who choose to smoke.”\nThat’s true. But there is more reason in keeping future generations of low-income workers from getting hooked in the first place. As for today’s adults, if the new tax drives them to quit, they will have more to spend on their families, cut their risk of cancer and heart disease and feel better.",
+      "parts": [
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "The text is mainly about___________.",
+          "score": 2,
+          "choices": [
+            "the price of cigarettes",
+            "the rate of teen smoking",
+            "the effect of tobacco tax increase",
+            "the differences in tobacco tax rate"
+          ]
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "What does the author think is a surprise?",
+          "score": 2,
+          "choices": [
+            "Teen smokers are price sensitive.",
+            "Some states still keep the tobacco tax low.",
+            "Tobacco taxes improve public health.",
+            "Tobacco industry fiercely fights the tax rise."
+          ]
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "The underlined word \"deter\" in Paragraph 3 most probably means ________.",
+          "score": 2,
+          "choices": [
+            "discourage",
+            "remove",
+            "benefit",
+            "free"
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "Rogers’ attitude towards the low-income smokers might be that of ________.",
+          "score": 2,
+          "choices": [
+            "tolerance",
+            "unconcern",
+            "doubt",
+            "sympathy"
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "What can we learn from the last paragraph?",
+          "score": 2,
+          "choices": [
+            "The new tax will be beneficial in the long run.",
+            "Low-income Americans are more likely to fall ill.",
+            "Future generations will be hooked on smoking.",
+            "Adults will depend more on their families."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "71–75",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 10,
+      "passage": "An increase in students applying to study economics at university is being attributed to (归因于)the global economic crisis awakening a public thirst for knowledge about how the financial system works.\nApplications for degree courses beginning this autumn were up by 15% this January, according to UCAS, the Universities and Colleges Admissions Service. A spokesman for the Royal Economic Society said applications to do economics at A-level were also up.\nProfessor John Beath, the president of the society and a leading lecturer at St Andrews University, said his first-year lectures—which are open to students from all departments—were drawing crowds of 400, rather than the usual 250.\n“There are a large number of students who are not economics majors, who would like to learn something about it. One of the things I have done this year is to relate my teaching to contemporary events in a way that one hasn’t traditionally done,” he added.\nUniversity applications rose 7% last year, but there were rises above average in several subjects. Nursing saw a 15% jump, with people’s renewed interest in careers in the public sector(部门), which are seen as more secure in economic crisis.\nA recent study showed almost two thirds of parents believed schools should do more to teach pupils about financial matters, and almost half said their children had asked them what was going on, although a minority of parents felt they did not understand it themselves well enough to explain.\nZack Hocking, the head of Child Trust Funds, said: “It’s possible that one good thing to arise from the downturn will be a generation that’s financially wiser and better equipped to manage their money through times of economic uncertainty.”",
+      "parts": [
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "Professor John Beath’s lectures are ________.",
+          "score": 2,
+          "choices": [
+            "given in a traditional way",
+            "connected with the present situation",
+            "open to both students and their parents",
+            "warmly received by economists"
+          ]
+        },
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "Careers in the public sector are more attractive because of their ________.",
+          "score": 2,
+          "choices": [
+            "greater stability",
+            "higher pay",
+            "fewer applications",
+            "better reputation"
+          ]
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "In the opinion of most parents, ________.",
+          "score": 2,
+          "choices": [
+            "economics should be the focus of school teaching",
+            "more students should be admitted to universities",
+            "the teaching of financial matters should be strengthened.",
+            "children should solve financial problems themselves"
+          ]
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "According to Hocking, the global economic crisis might make the youngsters ________.",
+          "score": 2,
+          "choices": [
+            "wiser in money management",
+            "have access to better equipment",
+            "confident about their future careers",
+            "get jobs in Child Trust Funds"
+          ]
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "What’s the main idea of the text?",
+          "score": 2,
+          "choices": [
+            "Universities have received more applications.",
+            "Economics is attracting an increasing number of students",
+            "College students benefit a lot from economic uncertainty",
+            "Parents are concerned with children’s subject selection."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "76–80",
+      "section": "阅读表达",
+      "task": "阅读理解",
+      "stem": "阅读下面短文，并根据短文后的要求答题。请注意问题后的字数要求。",
+      "score": 15,
+      "passage": "[1] Hello. It’s one of the first words we learn as babies, yet it’s one of the last ones we think to use as adults. That’s unfortunate, because saying hello is more than just saying hello— it is recognition of another’s worth. How might the world change — how might we change— if we mastered this word? To find out, I spent one month saying hello to every person I met. Here’s what I’ve learned.\n[2] It can boost (促进) productivity. In one of the few studies ever done on this subject, Allan Allday, an assistant professor of special education at Oklahoma State University, had middle school teachers greet their students individually each morning. This exchange of greetings raised the kids’ productivity. School went from impersonal to personal, and that resulted in more class participation and better grades.\n[3]  Environments influence friendliness. One study found that people in the city were less likely to shake hands with a stranger than those in the countryside. And, researchers say, pleasant environments generally encourage more smiles and hellos than unpleasant ones. My experience was similar. Whatever the reason, my urban hellos were answered far less often than my rural ones. Similarly, people in vacation spots, like the Jersey Shore, were far friendlier than those hurrying to work downtown.\n[4] It’s a form of universal health insurance. It’s impossible to say hello without smiling. And smiling has been shown to lower blood pressure, relieve stress and boost happiness. Apparently, a smile creates a similar effect in the recipient (接受者).\n[5] So maybe we can make the world a better place by ____________. After a month of doing it, I feel lighter and more connected and I have a better sense of well-being.",
+      "parts": [
+        {
+          "key": "Q76",
+          "number": "76",
+          "stem": "What does the author say about the adults according to Paragraph 1? （within 8 words）",
+          "score": 3
+        },
+        {
+          "key": "Q77",
+          "number": "77",
+          "stem": "Which sentence in the text is the closest in meaning to the following one? Teachers and students got friendlier so that the students became more active in learning and scored higher in tests.",
+          "score": 3
+        },
+        {
+          "key": "Q78",
+          "number": "78",
+          "stem": "Fill in the blank in Paragraph 5 with proper words. (within 5 words)",
+          "score": 3
+        },
+        {
+          "key": "Q79",
+          "number": "79",
+          "stem": "List three effects of smiling on health according to the text. (within 8 words) (a) ________ (b) ________ (c) ________",
+          "score": 3
+        },
+        {
+          "key": "Q80",
+          "number": "80",
+          "stem": "Translate the underlined sentence in Paragraph 3 into Chinese. (“Whatever the reason, my urban hellos were answered far less often than my rural ones.”)",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "第四部分第二节",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "假设你是李华，曾在美国学习半年，现已回国。你想联系你的美国老师 Mr. Smith，但没有其联系方式。请根据以下要点给你的美国同学 Tom 写一封信：\n1. 感谢 Tom 对你英语学习的帮助；\n2. 询问 Mr. Smith 的近况并索要其联系方式；\n3. 邀请 Tom 在春节期间来中国感受中国文化。\n注意：\n1. 词数 120-150；\n2. 可适当增加细节。",
+      "score": 30,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 30
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

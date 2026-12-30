@@ -1,0 +1,1452 @@
+{
+  "year": 2014,
+  "paper": "北京卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "高考英语真题数据库、斐然英语地方合编稿",
+  "items": 77,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Anything to drink, sir?"
+        },
+        {
+          "speaker": "A",
+          "text": "What fruit juice do you have?"
+        },
+        {
+          "speaker": "B",
+          "text": "We have apple, orange and lemon."
+        },
+        {
+          "speaker": "A",
+          "text": "OK, I'll have an orange juice."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What juice does the man order?",
+          "choices": [
+            "Lemon.",
+            "Apple.",
+            "Orange."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What have you been studying?"
+        },
+        {
+          "speaker": "B",
+          "text": "Biology and chemistry. I like natural sciences. How about you?"
+        },
+        {
+          "speaker": "A",
+          "text": "I prefer social sciences. I like history best."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What subject does the man like best?",
+          "choices": [
+            "History.",
+            "Biology.",
+            "Chemistry."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hello, I'm John. Nice to meet you."
+        },
+        {
+          "speaker": "B",
+          "text": "Nice to meet you, too. I'm Natasha. Are you British?"
+        },
+        {
+          "speaker": "A",
+          "text": "No, I'm American. Where are you from?"
+        },
+        {
+          "speaker": "B",
+          "text": "I am from Russia."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "Where is the woman from?",
+          "choices": [
+            "Britain.",
+            "Russia.",
+            "America."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Good morning. How can I help you?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'd like to buy a student bus pass."
+        },
+        {
+          "speaker": "A",
+          "text": "We have weekly, monthly and yearly ones. Which do you want?"
+        },
+        {
+          "speaker": "B",
+          "text": "Monthly, please."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What kind of student bus pass does the woman want?",
+          "choices": [
+            "Weekly.",
+            "Monthly.",
+            "Yearly."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Mary's birthday is coming. What shall we buy for her?"
+        },
+        {
+          "speaker": "B",
+          "text": "Is a pen OK?"
+        },
+        {
+          "speaker": "A",
+          "text": "En... she has lots of pens. What about getting her a bicycle?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, no. We can't afford it. Let's get her a book. She loves reading very much."
+        },
+        {
+          "speaker": "A",
+          "text": "That's a good idea."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What are the two speakers going to buy for Mary's birthday?",
+          "choices": [
+            "A bicycle.",
+            "A pen.",
+            "A book."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Good morning. Anything wrong?"
+        },
+        {
+          "speaker": "B",
+          "text": "I've been suffering from a fever since yesterday."
+        },
+        {
+          "speaker": "A",
+          "text": "Do you have any other problems, like headache or cough?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, I don't. I think it's only a fever."
+        },
+        {
+          "speaker": "A",
+          "text": "Let me check. It's 39 degrees. I'll give you some medicine."
+        },
+        {
+          "speaker": "B",
+          "text": "Thank you, doctor."
+        },
+        {
+          "speaker": "A",
+          "text": "You'd better take two or three days' rest."
+        },
+        {
+          "speaker": "B",
+          "text": "Thanks."
+        },
+        {
+          "speaker": "A",
+          "text": "This medicine is for one day only. Take two pills as soon as you get home and another two before going to bed."
+        },
+        {
+          "speaker": "B",
+          "text": "I see. Thank you."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "What's wrong with the woman?",
+          "choices": [
+            "She has a cough.",
+            "She has a headache.",
+            "She has a fever."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "How long is the medicine for?",
+          "choices": [
+            "One day.",
+            "Two days.",
+            "Three days."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hello. Hi, Stephanie."
+        },
+        {
+          "speaker": "B",
+          "text": "Hi, Tom. How are things going with you?"
+        },
+        {
+          "speaker": "A",
+          "text": "Great. I've signed the agreement with ABC Company. How are things in the office? Is everything OK?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. When will you be back?"
+        },
+        {
+          "speaker": "A",
+          "text": "I'm on the way now and will be back soon."
+        },
+        {
+          "speaker": "B",
+          "text": "Hmm. Can you pick up some paper for the printer? We have run out of paper."
+        },
+        {
+          "speaker": "A",
+          "text": "Hello? Hello? What did you say?"
+        },
+        {
+          "speaker": "B",
+          "text": "Can you hear me now? I mean I need some paper."
+        },
+        {
+          "speaker": "A",
+          "text": "What? Did you say to pick up some ink for the printer? Sorry, the signal isn't very good here. Can you repeat that, please?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I'll send you a text message to tell you exactly what I need."
+        },
+        {
+          "speaker": "A",
+          "text": "What?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What does the woman need?",
+          "choices": [
+            "Some ink.",
+            "A printer.",
+            "Some paper."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What problem does the man have?",
+          "choices": [
+            "He can't send a text message.",
+            "He can't hear the woman clearly.",
+            "He can't be back to the office soon."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–12",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "So, what's your plan for this weekend?"
+        },
+        {
+          "speaker": "B",
+          "text": "I just want to stay at home."
+        },
+        {
+          "speaker": "A",
+          "text": "How about going to see a movie?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sorry, I've been tired these days. I just want to have a good rest."
+        },
+        {
+          "speaker": "A",
+          "text": "But I think going to movies is a better way to relax yourself."
+        },
+        {
+          "speaker": "B",
+          "text": "You're probably right."
+        },
+        {
+          "speaker": "A",
+          "text": "Maybe we should go out to eat first."
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, I think so."
+        },
+        {
+          "speaker": "A",
+          "text": "I know pizza's been your favorite. Let's meet at Summer Pizza House. I heard they just came up with a new pizza."
+        },
+        {
+          "speaker": "B",
+          "text": "Really? I haven't been there for a long time. When shall we meet?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well. The movie is at 2 p.m. and 4 p.m."
+        },
+        {
+          "speaker": "B",
+          "text": "Why don't we go to the 2 p.m. show?"
+        },
+        {
+          "speaker": "A",
+          "text": "No problem. We can meet at Summer Pizza House at 11 a.m."
+        },
+        {
+          "speaker": "B",
+          "text": "Perfect. If so, we can have plenty of time to enjoy our pizza."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What does the woman plan to do at first?",
+          "choices": [
+            "To stay at home.",
+            "To eat out.",
+            "To see a film."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "When will the two speakers meet?",
+          "choices": [
+            "At 11:00 am.",
+            "At 2:00 pm.",
+            "At 4:00 pm."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What is the man trying to do?",
+          "choices": [
+            "To introduce a new pizza to the woman.",
+            "To remind the woman to relax herself.",
+            "To invite the woman to see a movie."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13–15",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "I was so excited. Guess what? It was my dad's 40th birthday last month, and so he took us all to London for a weekend. Cool, eh? We flew over on Thursday evening. As soon as we arrived, we went on a tour of the city. They say London is really beautiful by night and I was really looking forward to seeing all those famous places. On Friday, we went to the Design Museum. It's not far from our hotel, so we went there on foot. In the afternoon, we visited the London Eye. I was amazed at seeing the Big Ben from up there. Saturday was for shopping. There's no doubt about that. We went to the most famous shops in London. Dad didn't feel like shopping but he enjoyed it when we were there. On Sunday morning we took a taxi to Hyde Park and we went home by train in the afternoon. It was my dream trip and it did happen."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "When did the family visit the Design Museum?",
+          "choices": [
+            "On Friday.",
+            "On Saturday.",
+            "On Sunday."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "How did the family go to Hyde Park?",
+          "choices": [
+            "On foot.",
+            "By taxi.",
+            "By train."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What is the speaker mainly talking about?",
+          "choices": [
+            "Amazing attractions in London.",
+            "A four-day trip to London.",
+            "A dream about London."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "16–20",
+      "section": "听力 · 第三节",
+      "task": "听力",
+      "stem": "请听下面一段对话，补全表格，每空只填写一个词。\n{{table}}",
+      "table": [
+        [
+          {
+            "text": "Ticket-booking Form",
+            "colspan": 2
+          }
+        ],
+        [
+          "Event & Date",
+          "Modern (a) ______ Festival, June 10th"
+        ],
+        [
+          "Number & Section",
+          "Two tickets, (b) ______ section"
+        ],
+        [
+          "Name",
+          "George (c) ______"
+        ],
+        [
+          "Address",
+          "Room (d) ______, Thomas Place, 74 William Avenue"
+        ],
+        [
+          "Payment",
+          "Visa, 2564 8549 7215"
+        ],
+        [
+          "Way of Delivery",
+          "By (e) ______"
+        ]
+      ],
+      "score": 7.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Chestine ticket office. Can I help you?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, I'd like to buy tickets for the Modern Dance Festival on June 10th."
+        },
+        {
+          "speaker": "B",
+          "text": "One moment, please. We still have seats in the middle section from Rows 11 to 15."
+        },
+        {
+          "speaker": "A",
+          "text": "How much is it?"
+        },
+        {
+          "speaker": "B",
+          "text": "45 dollars for one."
+        },
+        {
+          "speaker": "A",
+          "text": "Mmm, I'll have two, please."
+        },
+        {
+          "speaker": "B",
+          "text": "OK. I'll need your credit card information, please."
+        },
+        {
+          "speaker": "A",
+          "text": "It's a Visa card. The number is 2564 8549 7215."
+        },
+        {
+          "speaker": "B",
+          "text": "And your name, sir?"
+        },
+        {
+          "speaker": "A",
+          "text": "George Hinde. H-I-N-D-E."
+        },
+        {
+          "speaker": "B",
+          "text": "Let me check. George Hinde. H-I-N-D-E. Is that right?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes."
+        },
+        {
+          "speaker": "B",
+          "text": "How would you like to get your tickets?"
+        },
+        {
+          "speaker": "A",
+          "text": "By post, please."
+        },
+        {
+          "speaker": "B",
+          "text": "Your tickets should arrive tomorrow."
+        },
+        {
+          "speaker": "A",
+          "text": "Great."
+        },
+        {
+          "speaker": "B",
+          "text": "Your address, sir?"
+        },
+        {
+          "speaker": "A",
+          "text": "I'm in Room 104, Thomas Place, 74 William Avenue."
+        },
+        {
+          "speaker": "B",
+          "text": "Thank you, sir."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "(a) Event",
+          "score": 1.5
+        },
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "(b) Section",
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "(c) Name",
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "(d) Room",
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "(e) Way of Delivery",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Some animals carry seeds from one place to another, ________ plants can spread to new places.",
+      "score": 1,
+      "choices": [
+        "so",
+        "or",
+        "for",
+        "but"
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Hi, let’s go skating.\n— Sorry, I’m busy right now. I ________ in an application form for a new job.",
+      "score": 1,
+      "choices": [
+        "fill",
+        "have filled",
+        "am filling",
+        "will fill"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Jane is in a hurry because the train to the airport leaves ________ half an hour.",
+      "score": 1,
+      "choices": [
+        "by",
+        "in",
+        "for",
+        "until"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "________ carefully if any change occurs when doing experiments in the lab.",
+      "score": 1,
+      "choices": [
+        "Observe",
+        "To observe",
+        "Observed",
+        "Observing"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Last night, there were millions of people ________ the opening ceremony live on TV.",
+      "score": 1,
+      "choices": [
+        "watch",
+        "to watch",
+        "watched",
+        "watching"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "I borrowed the book Sherlock Holmes from the library last week, ________ my classmates recommended to me.",
+      "score": 1,
+      "choices": [
+        "who",
+        "which",
+        "when",
+        "where"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "________ I have a word with you? It won’t take long.",
+      "score": 1,
+      "choices": [
+        "Can",
+        "Must",
+        "Shall",
+        "Should"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "There are still many problems ________ before we are ready for a long stay on the Moon.",
+      "score": 1,
+      "choices": [
+        "solving",
+        "solved",
+        "being solved",
+        "to be solved"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "________ the forest park is far away, a lot of tourists visit it every year.",
+      "score": 1,
+      "choices": [
+        "As",
+        "When",
+        "Even though",
+        "In case"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The best moment for the football star was ________ he scored the winning goal.",
+      "score": 1,
+      "choices": [
+        "where",
+        "when",
+        "how",
+        "why"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— What time is it?\n— I have no idea. But just a minute, I ________ it for you.",
+      "score": 1,
+      "choices": [
+        "check",
+        "checked",
+        "will check",
+        "would check"
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "I found the lecture hard to follow because it ________ when I arrived.",
+      "score": 1,
+      "choices": [
+        "started",
+        "was starting",
+        "would start",
+        "had started"
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Some people believe ________ has happened before or is happening now will repeat itself in the future.",
+      "score": 1,
+      "choices": [
+        "whatever",
+        "whenever",
+        "wherever",
+        "however"
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "We ________ back in the hotel now if you didn’t lose the map.",
+      "score": 1,
+      "choices": [
+        "are",
+        "were",
+        "will be",
+        "would be"
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The film star wears sunglasses. Therefore, he can go shopping without ________.",
+      "score": 1,
+      "choices": [
+        "recognizing",
+        "being recognized",
+        "having recognized",
+        "having been recognized"
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 30.0,
+      "passage": "The Fitting-in of Suzy Khan\nThe first time I saw Suzy Khan, I knew I had to help her. She was really small for her age of 12. The boys in my class often [[Q36]] about her and laughed their heads off. She would open a book, pretending to read, with tears dropping on the open page.\nAll I knew was that she was an orphan (孤儿) from Africa. She had just been adopted by a family in town who [[Q37]] that the best way for her to learn American ways of life was to be with American kids. I looked down at this [[Q38]] girl and promised myself that somehow I would help her.\nBut how could I help her [[Q39]] in with us? There had to be a [[Q40]].\nOne day, when I went into the classroom, I saw that Suzy had [[Q41]] her geography book to a picture of a train, and in her notebook, she had made a(n) [[Q42]] copy.\nI was surprised and thought that she could do something in the coming [[Q43]] show. So, I took her to see the art teacher, Miss Parker, and showed her what Suzy had [[Q44]]. “Why, it’s wonderful,” said Miss Parker, who then showed us a poster she had painted [[Q45]] the talent show. “I need more of these, but I just don’t have enough [[Q46]]. Could you help me, Suzy?”\nOn the day of the talent show, Suzy’s [[Q47]] were everywhere — all over the hall and all over the school, each one different.\n“And finally,” said Mr Brown, the schoolmaster, at the end of the show, “we have a(n) [[Q48]] award. I’m sure you’ve all noticed the wonderful posters.” Everyone nodded. “One of our own students [[Q49]] them.”\nI could hear everyone whispering. “Who in our school could draw [[Q50]] well?”\nMr. Brown waited a while before saying, “[[Q51]] this student worked so hard on the posters, she deserves a [[Q52]], too. Our mystery(神秘) artist is our new student — Suzy Khan!”\nMr. Brown thanked her for all the wonderful posters and gave her a professional artist’s set. “Thank you,” she cried.\nI [[Q53]], at that time when I was looking at her excited face, she’d probably never [[Q54]] anything in her whole life.\nEveryone started to [[Q55]] their hands. Suzy Khan gave them a shy smile and the applause was deafening. I knew then Suzy was going to be all right.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "joked",
+            "cared",
+            "forgot",
+            "worried"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "reported",
+            "decided",
+            "complained",
+            "questioned"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "rich",
+            "proud",
+            "tiny",
+            "popular"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "come",
+            "fall",
+            "fit",
+            "tie"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "manner",
+            "pattern",
+            "choice",
+            "way"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "read",
+            "taken",
+            "opened",
+            "put"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "free",
+            "perfect",
+            "final",
+            "extra"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "art",
+            "talk",
+            "quiz",
+            "talent"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "colored",
+            "written",
+            "carved",
+            "drawn"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "at",
+            "after",
+            "for",
+            "around"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "room",
+            "time",
+            "paper",
+            "interest"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "gifts",
+            "books",
+            "photos",
+            "posters"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "special",
+            "academic",
+            "national",
+            "royal"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "painted",
+            "found",
+            "printed",
+            "collected"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "very",
+            "that",
+            "quite",
+            "too"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "If",
+            "Though",
+            "Unless",
+            "Since"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "prize",
+            "rank",
+            "rest",
+            "place"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "replied",
+            "realized",
+            "remembered",
+            "regretted"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "offered",
+            "valued",
+            "owned",
+            "controlled"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "clap",
+            "wave",
+            "raise",
+            "shake"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "56–59",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Sea Life Melbourne Aquarium (水族馆)\nThe all-new Sea Life Melbourne Aquarium, situated in the heart of Melbourne’s CBD, is one of Victoria’s leading visitor attractions and an unforgettable outing for the whole family. Having 12 amazing zones of discovery, Sea Life Melbourne Aquarium is the very place that you cannot miss when you visit the city.\n* Opening Times\nSea Life Melbourne Aquarium is open from 9:30 am until 6:00 pm every day of the year, including public holidays. Last admission is at 5:00 pm, one hour before closing.\n* Location (位置)\nSea Life Melbourne Aquarium is located on the corner of Flinders Street and King Street, Melbourne. It is situated on the Yarra River, opposite Crown Entertainment Complex.\n* Getting to Sea Life Melbourne Aquarium\nTrain\nSea Life Melbourne Aquarium is a short walk from either Flinders or Southern Cross train stations.\nTram(有轨电车)\nThe Sea Life Melbourne Aquarium tram stop is located on the free City Circle Tram route (公交线路) and also routes 70 and 75. City Circle trams run every 10 minutes in both directions.\nShuttle Bus\nThe Melbourne City Tourist Shuttle is a free bus service, stopping at key tourist attractions in and around the City. Running daily, every 15 minutes from 10:00 am to 4:00 pm.\n* Car Parking\nWhile there is no public car parking at Sea Life Melbourne Aquarium, there are several public car parking lots available only a short walk away.\n* Wheelchair Access\nSea Life Melbourne Aquarium provides people in wheelchairs with full access to all 12 zones. Each floor also has wheelchair accessible toilets.\n* Terms\nTickets will be emailed to you immediately after purchase or you can download and print your ticket once payment has been accepted. Please print out all tickets purchased and present them at the front entrance of Sea Life Melbourne Aquarium. No ticket, no entry!",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "Sea Life Melbourne Aquarium ________.",
+          "score": 2,
+          "choices": [
+            "is located at the center of the CBD in the city",
+            "has 12 most attractive places in Melbourne",
+            "admits visitors from 9:30 am until 6:00 pm",
+            "is beside Crown Entertainment Complex"
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "Getting to Sea Life Melbourne Aquarium, visitors can take ________.",
+          "score": 2,
+          "choices": [
+            "trains from Southern Cross train station",
+            "shuttle buses around the train station",
+            "boats across the Yarra River",
+            "either tram route 70 or 75"
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "Sea Life Melbourne Aquarium offers visitors ________.",
+          "score": 2,
+          "choices": [
+            "free car parking",
+            "wheelchair access",
+            "Internet connection",
+            "transportation service"
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "Tickets to Sea Life Melbourne Aquarium ________.",
+          "score": 2,
+          "choices": [
+            "are free to all visitors",
+            "can be purchased by email",
+            "are checked at the entrance",
+            "can be printed at the ticket office"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "60–62",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 6,
+      "passage": "The Brown Bear\nMy wife Laura and I were on the beach, with three of our children, taking pictures of shore birds near our home in Alaska when we spotted a bear. The bear was thin and small, moving aimlessly.\nJust a few minutes later, I heard my daughter shouting, “Dad! The bear is right behind us!” An aggressive bear will usually rush forward to frighten away its enemy but would suddenly stop at the last minute. This one was silent and its ears pinned back— the sign (迹象) of an animal that is going in for the kill. And it was a cold April day. The bear behaved abnormally, probably because of hunger.\nI held my camera tripod (三脚架) in both hands to form a barrier as the bear rushed into me. Its huge head was level with my chest and shoulders, and the tripod stuck across its mouth. It bit down and I found myself supporting its weight. I knew I would not be able to hold it for long.\nEven so, this was a fight I had to win: I was all that stood between the bear and my family, who would stand little chance of running faster than a brown bear.\nThe bear hit at the camera, cutting it off the tripod. I raised my left arm to protect my face; the beast held tightly on the tripod and pressed it into my side. My arm could not move, and I sensed that my bones were going to break.\nDrawing back my free hand, I struck the bear as hard as I could for five or six times. The bear opened its mouth and I grasped its fur, trying to push it away. I was actually wrestling (扭打) with the bear at this point. Then, as suddenly as it had begun, the fight ended. The bear moved back toward the forest, before returning for another attack— the first time I felt panic.\nApparently satisfied that we caused no further threat, the bear moved off, destroying a fence as it went. My arm was injured, but the outcome for us could hardly have been better. I’m proud that my family remained clear-headed when panic could have led to a very different outcome.",
+      "parts": [
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "The brown bear approached the family in order to ________.",
+          "score": 2,
+          "choices": [
+            "catch shore birds",
+            "start an attack",
+            "protect the children",
+            "set up a barrier for itself"
+          ]
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "The bear finally went away after it ________.",
+          "score": 2,
+          "choices": [
+            "felt safe",
+            "got injured",
+            "found some food",
+            "took away the camera"
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "The writer and his family survived mainly due to their ________.",
+          "score": 2,
+          "choices": [
+            "pride",
+            "patience",
+            "calmness",
+            "cautiousness"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "63–66",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Choosing the Right Resolution (决定)\nMillions of Americans began 2014 with the same resolution they started 2013 with, a goal of losing weight. However, setting weight loss as a goal is a mistake.\nTo reach our goal of losing weight — the output, we need to control what we eat — the input (输入). That is, we tend to care about the output but not to control the input. This is a bad way to construct goals. The alternative is to focus your resolution on the input. Instead of resolving to lose weight, try an actionable resolution: “I’ll stop having dessert for lunch,” or “I’ll walk every day for 20 minutes.” Creating a goal that focuses on a well-specified input will likely be more effective than concentrating on the outcome.\nRecently a new science behind incentives (激励), including in education, has been discussed. For example, researcher Roland Fryer wanted to see what works best in motivating children to do better in school. In some cases, he gave students incentives based on input, like reading certain books, while in others, the incentives were based on output, like results on exams. His main finding was that incentives increased achievement when based on input but had no effect when based on output. Fryer’s conclusion was that the incentives for inputs might be more effective because students do not know how to do better on an exam, aside from general rules like “study harder.” Reading certain books, on the other hand, is a well-set task over which they have much more control.\nAs long as you have direct control over your goal, you have a much higher chance of success. And it’s easier to start again if you fail, because you know exactly what you need to do.\nIf you want to cut down on your spending, a good goal would be making morning coffee at home instead of going to a cafe, for example. This is a well-specified action-based goal for which you can measure your success easily. Spending less money isn’t a goal because it’s too general. Similarly, if you want to spend more time with your family, don’t stop with this general wish. Think about an actionable habit that you could adopt and stick to, like a family movie night every Wednesday.\nIn the long run, these new goals could become a habit.",
+      "parts": [
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "The writer thinks that setting weight loss as a goal is a mistake because ________.",
+          "score": 2,
+          "choices": [
+            "it is hard to achieve for most Americans",
+            "it is focused too much on the result",
+            "it is dependent on too many things",
+            "it is based on actionable decisions"
+          ]
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "In Roland Fryer’s research, some students did better than the others because ________.",
+          "score": 2,
+          "choices": [
+            "they obeyed all the general rules",
+            "they paid more attention to exams",
+            "they were motivated by their classmates",
+            "they were rewarded for reading some books"
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "According to the writer, which of the following statements is a good goal?",
+          "score": 2,
+          "choices": [
+            "“I’ll give up dessert.”",
+            "“I’ll study harder.”",
+            "“I’ll cut down my expenses.”",
+            "“I’ll spend more time with my family.”"
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "The writer strongly believes that we should ________.",
+          "score": 2,
+          "choices": [
+            "develop good habits and focus on the outcome",
+            "be optimistic about final goals and stick to them",
+            "pick specific actions that can be turned into good habits",
+            "set ambitious goals that can balance the input and output"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "67–70",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Store Scent (香味)\nWhat is the first thing you notice when you walk into a shop? The products displayed (展示) at the entrance? Or the soft background music?\nBut have you ever noticed the smell? Unless it is bad, the answer is likely to be no. But while a shop’s scent may not be outstanding compared with sights and sounds, it is certainly there. And it is proving to be an increasingly powerful tool in encouraging people to purchase.\nA brand store has become famous for its distinctive scent which floats through the fairly dark hall and out to the entrance, via scent machines. A smell may be attractive but it may not just be used for freshening air. One sports goods company once reported that when it first introduced scent into its stores, customers’ intention to purchase increased by 80 percent.\nWhen it comes to the best shopping streets in Paris, scent is just as important to a brand’s success as the quality of its window displays and goods on sale. That is mainly because shopping is a very different experience to what it used to be.\nSome years ago, the focus for brand name shopping was on a few people with sales assistants’ disproving attitude and don’t-touch-what-you-can’t-afford displays. Now the rise of electronic commerce (e-commerce) has opened up famous brands to a wider audience. But while e-shops can use sights and sounds, only bricks-and-mortar stores (实体店) can offer a full experience from the minute customers step through the door to the moment they leave. Another brand store seeks to be much more than a shop, but rather a destination. And scent is just one way to achieve this.\nNow a famous store uses complex man-made smell to make sure that the soft scent of baby powder floats through the kid department, and coconut (椰子) scent in the swimsuit section. A department store has even opened a new lab, inviting customers on a journey into the store’s windows to smell books, pots and drawers, in search of their perfect scent.",
+      "parts": [
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "According to the passage, what is an increasingly powerful tool in the success of some brand stores?",
+          "score": 2,
+          "choices": [
+            "Friendly assistants.",
+            "Unique scents.",
+            "Soft background music",
+            "Attractive window displays."
+          ]
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "E-shops are mentioned in the passage to ________.",
+          "score": 2,
+          "choices": [
+            "show the advantages of brick-and-mortar stores",
+            "urge shop assistants to change their attitude",
+            "push stores to use sights and sounds",
+            "introduce the rise of e-commerce"
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "The underlined word “destination” in Paragraph 5 means ________.",
+          "score": 2,
+          "choices": [
+            "a platform that exhibits goods",
+            "a spot where travelers like to stay",
+            "a place where customers love to go",
+            "a target that a store expects to meet"
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "The main purpose of the passage is to ________.",
+          "score": 2,
+          "choices": [
+            "compare and evaluate",
+            "examine and assess",
+            "argue and discuss",
+            "inform and explain"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "71–75",
+      "section": "七选五",
+      "task": "七选五",
+      "stem": "根据短文内容，从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。\nA. Make choices that are right for you.\nB. The goal of an ad is to sell you something.\nC. Be sure to work through the critical questions.\nD. And examine the findings of the original research.\nE. Distinguish between research reports and public health advice.\nF. Be aware that information may also be incorrectly explained by an author’s point of view.\nG. The following suggestions can help you sort through the health information you receive from common sources.",
+      "score": 10,
+      "passage": "Evaluating Sources (来源) of Health Information\nMaking good choices about your own health requires reasonable evaluation. A key first step in bettering your evaluation ability is to look carefully at your sources of health information. Reasonable evaluation includes knowing where and how to find relevant information, how to separate fact from opinions, how to recognize poor reasoning, and how to analyze information and the reliability of sources. [[Q71]]\nGo to the original source. Media reports often simplify the results of medical research. Find out for yourself what a study really reported, and determine whether it was based on good science. Think about the type of study. [[Q72]]\nWatch for misleading language. Some studies will find that a behaviour “contributes to” or is “associated with” an outcome; this does not mean that a certain course must lead to a certain result. [[Q73]] Carefully read or listen to information in order to fully understand it.\nUse your common sense. If a report seems too good to be true, probably it is. Be especially careful of information contained in advertisements. [[Q74]] Evaluate “scientific” statements carefully, and be aware of quackery(江湖骗术).\n[[Q75]] Friends and family members can be a great source of ideas and inspiration, but each of us needs to find a healthy lifestyle that works for us.\nDeveloping the ability to evaluate reasonably and independently about the health problems will serve you well throughout your life.",
+      "parts": [
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "空位",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "第四部分第一节",
+      "section": "书面表达 第一节",
+      "task": "书面表达",
+      "stem": "你给英国朋友Chris写一封信，内容包括：\n1.你们原计划7月份一同去云南旅游；\n2.由于脚部受伤，你无法按原计划前往；\n3.表达你的歉意并建议将旅行推迟到8月份。\n注意： 1.词数不少于50。\n2.可适当增加细节，以使行文连贯。\n3.开头和结尾已给出，不计入总词数。\nDear Chris,\n________\nYours,\nJoe",
+      "score": 15,
+      "parts": [
+        {
+          "key": "Write1",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 15
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "第四部分第二节",
+      "section": "书面表达 第二节",
+      "task": "书面表达",
+      "stem": "假设你是红星中学高三（1）班的学生李华，请根据以下四幅图的先后顺序，为校刊“英语园地”写一篇短文，记述你和同学们向学校提建议，解决自行车存放问题的过程。\n注意：\t1. 词数不少于 60。\n2. 短文的开头已给出，不计入总词数。\n{{table}}\nThere was a problem with the parking place for bikes in our school.\n________",
+      "table": [
+        [
+          "{{media:001}}",
+          "{{media:002}}"
+        ],
+        [
+          "{{media:003}}",
+          "{{media:004}}"
+        ]
+      ],
+      "score": 20,
+      "parts": [
+        {
+          "key": "Write2",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 20
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "001": {
+      "web": "figures/001.jpg",
+      "print": "figures/001.jpg"
+    },
+    "002": {
+      "web": "figures/002.jpg",
+      "print": "figures/002.jpg"
+    },
+    "003": {
+      "web": "figures/003.jpg",
+      "print": "figures/003.jpg"
+    },
+    "004": {
+      "web": "figures/004.jpg",
+      "print": "figures/004.jpg"
+    }
+  },
+  "figureHashes": {
+    "figures/001.jpg": "529021e18c94dc61d975cb1f906e3bd1a22d9ad38f9fe6bfb31c6fdf1badbcab",
+    "figures/002.jpg": "5baa09d3d2a39ad71d6099cb4066f1181a21fc09753063086989769b947460fe",
+    "figures/003.jpg": "ec8b5199cf9edf0c28dfc18d71ac4f84111b1f083c06623f07f8fd08fc7b95f0",
+    "figures/004.jpg": "dbcdb872bb82c84247126b5a8a6bb3b52aa30d54b339127737e12b2766fb5356"
+  }
+}

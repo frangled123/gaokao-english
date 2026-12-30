@@ -1,0 +1,1441 @@
+{
+  "year": 2017,
+  "paper": "北京卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "高考英语真题数据库、斐然英语地方合编稿",
+  "items": 77,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Let's meet after school tomorrow."
+        },
+        {
+          "speaker": "B",
+          "text": "All right, I'll finish school at five o'clock, and I'm free after that."
+        },
+        {
+          "speaker": "A",
+          "text": "So is six o'clock okay with you?"
+        },
+        {
+          "speaker": "B",
+          "text": "Fine. Then we can go to the cinema and see the film that starts at seven o'clock."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "When will the film start?",
+          "choices": [
+            "At 5:00.",
+            "At 6:00.",
+            "At 7:00."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Come on, you just sit around all day! Why don't you do something?"
+        },
+        {
+          "speaker": "A",
+          "text": "What do you suggest?"
+        },
+        {
+          "speaker": "B",
+          "text": "Maybe joining a club is good for you. Look, here are some interesting ones. The film club, the travel club and the sports club."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I think I'll join the travel club so I can visit different places."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "Which club will the man join?",
+          "choices": [
+            "The film club.",
+            "The travel club.",
+            "The sports club."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "What was the weather like yesterday?"
+        },
+        {
+          "speaker": "A",
+          "text": "It was changing all the time!"
+        },
+        {
+          "speaker": "B",
+          "text": "How was that?"
+        },
+        {
+          "speaker": "A",
+          "text": "Uh, it started out warm and sunny, but when I went into the mountains and climbed higher, it started snowing. Then, when I came back, a strong warm wind began to blow."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What was the weather like in the mountains yesterday?",
+          "choices": [
+            "Sunny.",
+            "Windy.",
+            "Snowy."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I'm taking a paper cutting class."
+        },
+        {
+          "speaker": "A",
+          "text": "Cool! What have you cut out so far?"
+        },
+        {
+          "speaker": "B",
+          "text": "I've cut a fish and a monkey out of paper. That was amazing!"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, sounds a lot of fun. If I have the chance to attend the class, I'm going to cut out a bird."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What does the man want to cut out of paper?",
+          "choices": [
+            "A fish.",
+            "A bird.",
+            "A monkey."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "What can I do for you?"
+        },
+        {
+          "speaker": "A",
+          "text": "I want to check out these books."
+        },
+        {
+          "speaker": "B",
+          "text": "Your library card, please. Oh, you have late fees. It comes to 4 dollars. You have to pay it off before you can check out more books."
+        },
+        {
+          "speaker": "A",
+          "text": "OK, no problem."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "Where does the conversation most probably take place?",
+          "choices": [
+            "In a library.",
+            "At a bookstore.",
+            "In a museum."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Ground transportation services. How can I help you?"
+        },
+        {
+          "speaker": "B",
+          "text": "I have several guests coming to visit for the holidays, and I want to know how I can get them from the airport to my house."
+        },
+        {
+          "speaker": "A",
+          "text": "Okay, are you familiar with our door-to-door shuttle service?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I've used it myself. The thing is, at 50 dollars a person, that means 350 dollars for seven people. It's a little expensive."
+        },
+        {
+          "speaker": "A",
+          "text": "How about hiring our minibus?"
+        },
+        {
+          "speaker": "B",
+          "text": "How much is it?"
+        },
+        {
+          "speaker": "A",
+          "text": "It costs 150 dollars, and you can drive straight from the airport to your house."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, that sounds great. Can I make a reservation now?"
+        },
+        {
+          "speaker": "A",
+          "text": "Sure, but I'll need the flight information for your guests."
+        },
+        {
+          "speaker": "B",
+          "text": "Sorry, I don't have the information now, I'll call you back."
+        },
+        {
+          "speaker": "A",
+          "text": "Okay. Goodbye."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Why does the woman make the call?",
+          "choices": [
+            "To make an invitation.",
+            "To ask for information.",
+            "To discuss a holiday plan."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "How much does the woman need to pay for the minibus?",
+          "choices": [
+            "＄50.",
+            "＄150.",
+            "＄350."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hi, what will you do with your broken cellphone?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'll throw it away. I don't need it any more."
+        },
+        {
+          "speaker": "A",
+          "text": "Don't throw away electronic waste carelessly! It's dangerous to the environment!"
+        },
+        {
+          "speaker": "B",
+          "text": "You mean I should keep these useless things at home?"
+        },
+        {
+          "speaker": "A",
+          "text": "I'm not saying that. But do you know that every year a lot of useless computers and cellphones pollute the soil?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, I see. So what do you think I should do then?"
+        },
+        {
+          "speaker": "A",
+          "text": "You can sell the phone, and it can be recycled."
+        },
+        {
+          "speaker": "B",
+          "text": "All right. I think you are right. I'll do that."
+        },
+        {
+          "speaker": "A",
+          "text": "Great."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What are the two speakers mainly talking about?",
+          "choices": [
+            "Electronic waste.",
+            "Soil pollution.",
+            "Recycling benefits."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What does the woman decide to do with her cell phone in the end?",
+          "choices": [
+            "Throw it away.",
+            "Keep it at home.",
+            "Sell it to be recycled."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–12",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Peter? Hi, how are you? I haven't seen you for ages!"
+        },
+        {
+          "speaker": "A",
+          "text": "Hello, Mary. Well, it must be at least five years. What are you doing here?"
+        },
+        {
+          "speaker": "B",
+          "text": "I came for a meeting. Business trip, you know. Anyway, how are you?"
+        },
+        {
+          "speaker": "A",
+          "text": "I'm good, thanks. I still work in a school. What about you?"
+        },
+        {
+          "speaker": "B",
+          "text": "I have a new job now, so I have to travel a lot."
+        },
+        {
+          "speaker": "A",
+          "text": "What do you do?"
+        },
+        {
+          "speaker": "B",
+          "text": "I work for a travel agency. Working in a restaurant was just too boring."
+        },
+        {
+          "speaker": "A",
+          "text": "Your new job sounds interesting! Have you got time for a coffee? So we can catch up?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure, why not?"
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, there's a nice café about two minutes from here."
+        },
+        {
+          "speaker": "B",
+          "text": "Let's go then."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What is the possible relationship between the two speakers?",
+          "choices": [
+            "Friends.",
+            "Wife and husband.",
+            "Business partners."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "Where does the woman work now?",
+          "choices": [
+            "In a school.",
+            "In a restaurant.",
+            "In a travel agency."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What are the two speakers going to do?",
+          "choices": [
+            "To take a trip.",
+            "To have a coffee.",
+            "To attend a meeting."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13–15",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "It's 8:00 am, and I'm on the platform at Sullivan Station. I'm waiting for the train to Central Station. I'm noticing that they've made improvements to this station. It's cleaner, there are benches to sit on, and there's art on the walls. Because of that, this part of my trip has become more pleasant. Now it's 8:30. I've arrived at Central Station. The No. 3 bus is nowhere in sight, and the bus is often very crowded at this time, so I choose to walk to my office. Still I have to say that trains and buses and walking are all better than driving. Traffic is getting worse every day and parking is more expensive. I guess it's worth leaving my car at home. This is Jenny Wexler reporting."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What has been improved according to the speaker?",
+          "choices": [
+            "The train station.",
+            "The bus service.",
+            "The parking lot."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "How does the speaker get to her office today?",
+          "choices": [
+            "By bus and on foot.",
+            "By train and by bus.",
+            "By train and on foot."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "Who is the speaker?",
+          "choices": [
+            "A reporter.",
+            "A policeman.",
+            "A photographer."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "16–20",
+      "section": "听力 · 第三节",
+      "task": "听力",
+      "stem": "请听下面一段对话，补全表格，每空只填写一个词。\n{{table}}",
+      "table": [
+        [
+          {
+            "text": "Pick-up Appointment Form",
+            "colspan": 2
+          }
+        ],
+        [
+          "Item（物品）",
+          "A (a) ______ and some magazines"
+        ],
+        [
+          "Destination",
+          "Overseas to (b) ______"
+        ],
+        [
+          "Delivery",
+          "[√] Air  [　] Regular"
+        ],
+        [
+          "Time to pick up",
+          "5:00 (c) ______ afternoon"
+        ],
+        [
+          "Packing",
+          "A medium box"
+        ],
+        [
+          {
+            "text": "Customer’s information",
+            "rowspan": 3
+          },
+          "Mr. Hudson (d) ______"
+        ],
+        [
+          "89 Street, Chicago, (e) ______"
+        ],
+        [
+          "Tel: 4159786"
+        ]
+      ],
+      "score": 7.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hello, Parker Delivery Services. Can I help you?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes. I need to send one package."
+        },
+        {
+          "speaker": "B",
+          "text": "What's in the package?"
+        },
+        {
+          "speaker": "A",
+          "text": "Uh, a dictionary and some magazines."
+        },
+        {
+          "speaker": "B",
+          "text": "Where are you sending your package?"
+        },
+        {
+          "speaker": "A",
+          "text": "Overseas. To Italy."
+        },
+        {
+          "speaker": "B",
+          "text": "I see. And how will you send it? By air or regular mail?"
+        },
+        {
+          "speaker": "A",
+          "text": "By air, please."
+        },
+        {
+          "speaker": "B",
+          "text": "All right. When is it convenient for the mailman to fetch the package?"
+        },
+        {
+          "speaker": "A",
+          "text": "At 5 o'clock, Monday afternoon."
+        },
+        {
+          "speaker": "B",
+          "text": "OK. By the way, does your package need packing?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes. A medium box will do."
+        },
+        {
+          "speaker": "B",
+          "text": "Your name and address, please?"
+        },
+        {
+          "speaker": "A",
+          "text": "Hudson Acket. 89 Street, Chicago, 15374."
+        },
+        {
+          "speaker": "B",
+          "text": "Could you spell your last name, please?"
+        },
+        {
+          "speaker": "A",
+          "text": "It's A-C-K-E-T."
+        },
+        {
+          "speaker": "B",
+          "text": "And your telephone number, please?"
+        },
+        {
+          "speaker": "A",
+          "text": "It's 4159786."
+        },
+        {
+          "speaker": "B",
+          "text": "How would you like to pay?"
+        },
+        {
+          "speaker": "A",
+          "text": "With my credit card."
+        },
+        {
+          "speaker": "B",
+          "text": "Okay. Our mailman will arrive at 89 Street, Chicago, 15374 at 5 o'clock, Monday afternoon. The package will be packed with a medium box, am I right?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes. That's it. Thank you. Have a nice day!"
+        },
+        {
+          "speaker": "B",
+          "text": "You too."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "(a) Item",
+          "score": 1.5
+        },
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "(b) Destination",
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "(c) Time to pick up",
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "(d) Customer’s name",
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "(e) Address",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Samuel, the tallest boy in our class, ________ easily reach the books on the top shelf.",
+      "score": 1,
+      "choices": [
+        "must",
+        "should",
+        "can",
+        "need"
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Peter, please send us postcards ________ we’ll know where you have visited.\n— No problem.",
+      "score": 1,
+      "choices": [
+        "but",
+        "or",
+        "for",
+        "so"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Every year, ________ makes the most beautiful kite will win a prize in the Kite Festival.",
+      "score": 1,
+      "choices": [
+        "whatever",
+        "whoever",
+        "whomever",
+        "whichever"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— ________ that company to see how they think of our product yesterday?\n— Yes. They are happy with it.",
+      "score": 1,
+      "choices": [
+        "Did you call",
+        "Have you called",
+        "Will you call",
+        "Were you calling"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "________ birds use their feathers for flight, some of their feathers are for other purposes.",
+      "score": 1,
+      "choices": [
+        "Once",
+        "If",
+        "Although",
+        "Because"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Jane moved aimlessly down the tree-lined street, not knowing ________ she was heading.",
+      "score": 1,
+      "choices": [
+        "why",
+        "where",
+        "how",
+        "when"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Many airlines now allow passengers to print their boarding passes online ________ their valuable time.",
+      "score": 1,
+      "choices": [
+        "save",
+        "saving",
+        "to save",
+        "saved"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "If you don’t understand something, you may research, study, and talk to other people ________ you figure it out.",
+      "score": 1,
+      "choices": [
+        "because",
+        "though",
+        "until",
+        "since"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "In the 1950s in the USA, most families had just one phone at home, and wireless phones ________ yet.",
+      "score": 1,
+      "choices": [
+        "haven’t invented",
+        "haven’t been invented",
+        "hadn’t invented",
+        "hadn’t been invented"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The national park has a large collection of wildlife, ________ from butterflies to elephants.",
+      "score": 1,
+      "choices": [
+        "ranging",
+        "range",
+        "to range",
+        "ranged"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The little problems ________ we meet in our daily lives may be inspirations for great inventions.",
+      "score": 1,
+      "choices": [
+        "that",
+        "as",
+        "where",
+        "when"
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Jim has retired, but he still remembers the happy time ________ with his students.",
+      "score": 1,
+      "choices": [
+        "to spend",
+        "spend",
+        "spending",
+        "spent"
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "People ________ better access to health care than they used to, and they’re living longer as a result.",
+      "score": 1,
+      "choices": [
+        "will have",
+        "have",
+        "had",
+        "had had"
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "If the new safety system ________ to use, the accident would never have happened.",
+      "score": 1,
+      "choices": [
+        "had been put",
+        "were put",
+        "should be put",
+        "would be put"
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Many people who live along the coast make a living ________ fishing industry.",
+      "score": 1,
+      "choices": [
+        "at",
+        "in",
+        "on",
+        "by"
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 30.0,
+      "passage": "Hannah Taylor is a schoolgirl from Manitoba, Canada. One day, when she was five years old, she was walking with her mother in downtown Winnipeg. They saw a man [[Q36]] out of a garbage can. She asked her mother why he did that and her mother said that the man was homeless and hungry. Hannah was very [[Q37]]. She couldn’t understand why some people had to live their lives without shelter or enough food. Hannah started to think about how she could [[Q38]], but, of course, there is not a lot one five-year-old can do to solve (解决) the problem of homelessness.\nLater, when Hannah attended school, she saw another homeless person. It was a woman, [[Q39]] an old shopping trolley（购物车）which was piled with [[Q40]]. It seemed that everything the woman owned was in them. This made Hannah very sad, and even more [[Q41]] to do something. She had been talking to her mother about the lives of homeless people [[Q42]] they first saw the homeless man. Her mother told her that if she did something to change the problem that made her sad, she wouldn’t [[Q43]] as bad.\nHannah began to speak out about the homelessness in Manitoba and then in other provinces. She hoped to [[Q44]] her message of hope and awareness. She started the Ladybug Foundation, an organization aiming at getting rid of homelessness. She began to [[Q45]] “Big Bosses” lunches, where she would try to persuade local business leaders to [[Q46]] to the cause. She also organized a fundraising (募捐) drive in “Ladybug Jars” to collect everyone’s spare change during “Make Change” month. More recently, the foundation began another [[Q47]] called National Red Scarf Day — a day when people donate $20 and wear red scarves in support of Canada’s [[Q48]] and homeless.\nThere is an emergency shelter in Winnipeg called “Hannah’s Place”, something that Hannah is very [[Q49]] of. Hannah’s Place is divided into several areas, providing shelter for people when it is so cold that [[Q50]] outdoors can mean death. In the more than five years since Hannah began her activities, she has received a lot of [[Q51]].\nFor example, she received the 2007 BRICK Award recognizing the [[Q52]] of young people to change the world. But [[Q53]] all this, Hannah still has the [[Q54]] life of a Winnipeg schoolgirl, except that she pays regular visits to homeless people.\nHannah is one of many examples of young people who are making a [[Q55]] in the world. You can, too!",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "jumping",
+            "eating",
+            "crying",
+            "waving"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "annoyed",
+            "nervous",
+            "ashamed",
+            "upset"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "behave",
+            "manage",
+            "help",
+            "work"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "pushing",
+            "carrying",
+            "buying",
+            "holding"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "goods",
+            "bottles",
+            "foods",
+            "bags"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "excited",
+            "determined",
+            "energetic",
+            "grateful"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "since",
+            "unless",
+            "although",
+            "as"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "sound",
+            "get",
+            "feel",
+            "look"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "exchange",
+            "leave",
+            "keep",
+            "spread"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "sell",
+            "deliver",
+            "host",
+            "pack"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "contribute",
+            "lead",
+            "apply",
+            "agree"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "campaign",
+            "trip",
+            "procedure",
+            "trial"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "elderly",
+            "hungry",
+            "lonely",
+            "sick"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "aware",
+            "afraid",
+            "proud",
+            "sure"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "going",
+            "sleeping",
+            "traveling",
+            "playing"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "praises",
+            "invitations",
+            "replies",
+            "appointments"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "needs",
+            "interests",
+            "dreams",
+            "efforts"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "for",
+            "through",
+            "besides",
+            "along"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "healthy",
+            "public",
+            "normal",
+            "tough"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "choice",
+            "profit",
+            "judgment",
+            "difference"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "56–58",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 6,
+      "passage": "It was a cold March day in High Point, North Carolina. The girls on the Wesleyan Academy softball team were waiting for their next turns at bat during practice, stamping their feet to stay warm. Eighth-grader Taylor Bisbee shivered(发抖) a little as she watched her teammate Paris White play. The two didn’t know each other well — Taylor had just moved to town a month or so before.\nSuddenly, Paris fell to the ground. “Paris’s eyes rolled back,” Taylor says. “She started shaking. I knew it was an emergency.”\nIt certainly was. Paris had suffered a sudden heart failure. Without immediate medical care, Paris would die. At first no one moved. The girls were in shock. Then the softball coach shouted out, “Does anyone know CPR?”\nCPR is a life-saving technique. To do CPR, you press on the sick person’s chest so that blood moves through the body and takes oxygen to organs. Without oxygen, the brain is damaged quickly.\nAmazingly, Taylor had just taken a CPR course the day before. Still, she hesitated. She didn’t think she knew it well enough. But when no one else came forward, Taylor ran to Paris and began doing CPR. “It was scary. I knew it was the difference between life and death,” says Taylor.\nTaylor’s swift action helped her teammates calm down. One girl called 911. Two more ran to get the school nurse, who brought a defibrillator, an electronic device(器械) that can shock the heart back into work. Luck stayed with them; Paris’ heartbeat returned.\n“I know I was really lucky,” Paris says now. “Most people don’t survive this. My team saved my life.”\nExperts say Paris is right: For a sudden heart failure, the single best chance for survival is having someone nearby step in and do CPR quickly.\nToday, Paris is back on the softball team. Taylor will apply to college soon. She wants to be a nurse. “I feel more confident in my actions now,” Taylor says. “I know I can act under pressure in a scary situation.”",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "What happened to Paris on a March day?",
+          "score": 2,
+          "choices": [
+            "She caught a bad cold.",
+            "She had a sudden heart problem.",
+            "She was knocked down by a ball.",
+            "She shivered terribly during practice."
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "Why does Paris say she was lucky?",
+          "score": 2,
+          "choices": [
+            "She made a worthy friend.",
+            "She recovered from shock.",
+            "She received immediate CPR.",
+            "She came back on the softball team."
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "Which of the following words can best describe Taylor?",
+          "score": 2,
+          "choices": [
+            "Enthusiastic and kind.",
+            "Courageous and calm.",
+            "Cooperative and generous.",
+            "Ambitious and professional."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "59–62",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Inspiring young minds!\nTOKNOW Magazine is a big hit in the world of children’s publishing, bringing a unique combination of challenging ideas and good fun to young fans every month.\nWhat is so special about TOKNOW magazine?\nWell, it has no ads or promotions inside—instead it is jam-packed with serious ideas. TOKNOW makes complex ideas attractive and accessible to children, who can become involved in advanced concepts and even philosophy（哲学）—and they will soon discover that TOKNOW feels more like a club than just a magazine.\nWhat’s inside?\nEvery month the magazine introduces a fresh new topic with articles, experiments and creative things to make — the magazine also explores philosophy and wellbeing to make sure young readers have a balanced take on life.\nSounds too good to be true?\nTake a look online—evidence shows that thousands of teachers and parents know a good thing when they see it and recommend TOKNOW to their friends.\nHappy Birthday All Year!\nWhat could be more fun than a gift that keeps coming through the letterbox every month? The first magazine with your gift message will arrive in time for the special day.\nSUBSCRIBE NOW\n[ ] Annual Subscription\nEurope £55 Rest of World £65\n[ ] Annual Subscription with Gift Pack\nIncludes a Mammoth Map, a Passport Puzzle Booklet, and Subscription\nEurope £60 Rest of World £70\nRefund Policy—the subscription can be canceled within 28 days and you can get your money back.",
+      "parts": [
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "Why is TOKNOW a special magazine?",
+          "score": 2,
+          "choices": [
+            "It entertains young parents.",
+            "It provides serious advertisements.",
+            "It publishes popular science fictions.",
+            "It combines fun with complex concepts."
+          ]
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "What does TOKNOW offer its readers?",
+          "score": 2,
+          "choices": [
+            "Online courses.",
+            "Articles on new topics.",
+            "Lectures on a balanced life.",
+            "Reports on scientific discoveries."
+          ]
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "How much should you pay if you make a 12-month subscription to TOKNOW with gift pack from China?",
+          "score": 2,
+          "choices": [
+            "£55.",
+            "£60.",
+            "£65.",
+            "£70."
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "Subscribers of TOKNOW would get ________.",
+          "score": 2,
+          "choices": [
+            "free birthday presents",
+            "full refund within 28 days",
+            "membership of the TOKNOW club",
+            "chances to meet the experts in person"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "63–66",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Measles(麻疹), which once killed 450 children each year and disabled even more, was nearly wiped out in the United States 14 years ago by the universal use of the MMR vaccine(疫苗). But the disease is making a comeback, caused by a growing anti-vaccine movement and misinformation that is spreading quickly. Already this year, 115 measles cases have been reported in the USA, compared with 189 for all of last year.\nThe numbers might sound small, but they are the leading edge of a dangerous trend. When vaccination rates are very high, as they still are in the nation as a whole, everyone is protected. This is called “herd immunity”, which protects the people who get hurt easily, including those who can’t be vaccinated for medical reasons, babies too young to get vaccinated and people on whom the vaccine doesn’t work.\nBut herd immunity works only when nearly the whole herd joins in. When some refuse vaccination and seek a free ride, immunity breaks down and everyone is in even bigger danger.\nThat’s exactly what is happening in small neighborhoods around the country from Orange County, California, where 22 measles cases were reported this month, to Brooklyn, N.Y., where a 17-year-old caused an outbreak last year.\nThe resistance to vaccine has continued for decades, and it is driven by a real but very small risk. Those who refuse to take that risk selfishly make others suffer.\nMaking things worse are state laws that make it too easy to opt out(决定不参加) of what are supposed to be required vaccines for all children entering kindergarten. Seventeen states allow parents to get an exemption（豁免）, sometimes just by signing a paper saying they personally object to a vaccine.\nNow, several states are moving to tighten laws by adding new regulations for opting out. But no one does enough to limit exemptions.\nParents ought to be able to opt out only for limited medical or religious reasons. But personal opinions? Not good enough. Everyone enjoys the life-saving benefits vaccines provide, but they’ll exist only as long as everyone shares in the risks.",
+      "parts": [
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "The first two paragraphs suggest that ____________.",
+          "score": 2,
+          "choices": [
+            "a small number of measles cases can start a dangerous trend",
+            "the outbreak of measles attracts the public attention",
+            "anti-vaccine movement has its medical reasons",
+            "information about measles spreads quickly"
+          ]
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "Herd immunity works well when ____________.",
+          "score": 2,
+          "choices": [
+            "exemptions are allowed",
+            "several vaccines are used together",
+            "the whole neighborhood is involved in",
+            "new regulations are added to the state laws"
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "What is the main reason for the comeback of measles?",
+          "score": 2,
+          "choices": [
+            "The overuse of vaccine.",
+            "The lack of medical care.",
+            "The features of measles itself.",
+            "The vaccine opt-outs of some people."
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "What is the purpose of the passage?",
+          "score": 2,
+          "choices": [
+            "To introduce the idea of exemption.",
+            "To discuss methods to cure measles.",
+            "To stress the importance of vaccination.",
+            "To appeal for equal rights in medical treatment."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "67–70",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Hollywood’s theory that machines with evil(邪恶) minds will drive armies of killer robots is just silly. The real problem relates to the possibility that artificial intelligence(AI) may become extremely good at achieving something other than what we really want. In 1960 a well-known mathematician Norbert Wiener, who founded the field of cybernetics（控制论）, put it this way: “If we use, to achieve our purposes, a mechanical agency with whose operation we cannot effectively interfere(干预), we had better be quite sure that the purpose put into the machine is the purpose which we really desire.”\nA machine with a specific purpose has another quality, one that we usually associate with living things: a wish to preserve its own existence. For the machine, this quality is not in-born, nor is it something introduced by humans; it is a logical consequence of the simple fact that the machine cannot achieve its original purpose if it is dead. So if we send out a robot with the single instruction of fetching coffee, it will have a strong desire to secure success by disabling its own off switch or even killing anyone who might interfere with its task. If we are not careful, then, we could face a kind of global chess match against very determined, super intelligent machines whose objectives conflict with our own, with the real world as the chessboard.\nThe possibility of entering into and losing such a match should concentrate the minds of computer scientists. Some researchers argue that we can seal the machines inside a kind of firewall, using them to answer difficult questions but never allowing them to affect the real world. Unfortunately, that plan seems unlikely to work: we have yet to invent a firewall that is secure against ordinary humans, let alone super intelligent machines.\nSolving the safety problem well enough to move forward in AI seems to be possible but not easy. There are probably decades in which to plan for the arrival of super intelligent machines. But the problem should not be dismissed out of hand, as it has been by some AI researchers. Some argue that humans and machines can coexist as long as they work in teams—yet that is not possible unless machines share the goals of humans. Others say we can just “switch them off” as if super intelligent machines are too stupid to think of that possibility. Still others think that super intelligent AI will never happen. On September 11, 1933, famous physicist Ernest Rutherford stated, with confidence, “Anyone who expects a source of power in the transformation of these atoms is talking moonshine.” However, on September 12, 1933, physicist Leo Szilard invented the neutron-induced(中子诱导) nuclear chain reaction.",
+      "parts": [
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "Paragraph 1 mainly tells us that artificial intelligence may ________.",
+          "score": 2,
+          "choices": [
+            "run out of human control",
+            "satisfy human’s real desires",
+            "command armies of killer robots",
+            "work faster than a mathematician"
+          ]
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "Machines with specific purposes are associated with living things partly because they might be able to ________.",
+          "score": 2,
+          "choices": [
+            "prevent themselves from being destroyed",
+            "achieve their original goals independently",
+            "do anything successfully with given orders",
+            "beat humans in international chess matches"
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "According to some researchers, we can use firewalls to ________.",
+          "score": 2,
+          "choices": [
+            "help super intelligent machines work better",
+            "be secure against evil human beings",
+            "keep machines from being harmed",
+            "avoid robots’ affecting the world"
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "What does the author think of the safety problem of super intelligent machines?",
+          "score": 2,
+          "choices": [
+            "It will disappear with the development of AI.",
+            "It will get worse with human interference.",
+            "It will be solved but with difficulty.",
+            "It will stay for a decade."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "71–75",
+      "section": "七选五",
+      "task": "七选五",
+      "stem": "根据短文内容，从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。\nA. We should also try to sleep well the night before.\nB. It’s as if the brain is preserving its most important memories.\nC. Similarly, when people go for a few days without sleeping, they get sick.\nD. The processes take place to stop our brains becoming loaded with memories.\nE. That’s why students do better in tests if they get a chance to sleep after learning.\nF. “Sleep is the price we pay for learning,” says Giulio Tononi, who developed the idea.\nG. Tononi’s team measured the size of these connections, or synapses, in the brains of 12 mice.",
+      "score": 10,
+      "passage": "Every animal sleeps, but the reason for this has remained foggy. When lab rats are not allowed to sleep, they die within a month. [[Q71]]\nOne idea is that sleep helps us strengthen new memories. [[Q72]] We know that, while awake, fresh memories are recorded by reinforcing (加强) connections between brain cells, but the memory processes that take place while we sleep have been unclear.\nSupport is growing for a theory that sleep evolved so that connections between neurons(神经元) in the brain can be weakened overnight, making room for fresh memories to form the next day. [[Q73]]\nNow we have the most direct evidence yet that he is right. [[Q74]] The synapses in the mice taken at the end of a period of sleep were 18 percent smaller than those taken before sleep, showing that the connections between neurons weaken while sleeping.\nIf Tononi’s theory is right, it would explain why, when we miss a night’s sleep, we find it harder the next day to concentrate and learn new information — our brains may have smaller room for new experiences.\nTheir research also suggests how we may build lasting memories over time even though the synapses become thinner. The team discovered that some synapses seem to be protected and stayed the same size. [[Q75]] “You keep what matters,” Tononi says.",
+      "parts": [
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "空位",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "第四部分第一节",
+      "section": "书面表达 第一节",
+      "task": "书面表达",
+      "stem": "你的英国朋友Jim所在的学校要组织学生来中国旅行，有两条线路可以选择：“长江之行”或者“泰山之旅”。Jim来信希望你能给些建议。请你给他回信，内容包括：\n1.你建议的线路；\n2.你的理由；\n3.你的祝愿。\n注意：1.词数不少于50；\n2.开头和结尾已给出，不计入总词数。\nDear Jim,\n________\nYours,\nLi Hua",
+      "score": 15,
+      "parts": [
+        {
+          "key": "Write1",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 15
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "第四部分第二节",
+      "section": "书面表达 第二节",
+      "task": "书面表达",
+      "stem": "假设你是红星中学高三学生李华，请根据以下四幅图的先后顺序，写一篇英文周记，记录毕业前夕你们制作以“感恩母校”为主题的毕业纪念视频的全过程。\n注意：词数不少于60。\n提示词：视频 video\n{{table}}",
+      "table": [
+        [
+          "{{media:001}}"
+        ]
+      ],
+      "score": 20,
+      "parts": [
+        {
+          "key": "Write2",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 20
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "001": {
+      "web": "figures/001.png",
+      "print": "figures/001.png"
+    }
+  },
+  "figureHashes": {
+    "figures/001.png": "06af9aa10ca5d12495ae06160362d7320830407ebae485df56b12b78902755dd"
+  }
+}

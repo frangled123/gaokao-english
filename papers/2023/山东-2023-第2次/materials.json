@@ -1,0 +1,623 @@
+{
+  "year": 2023,
+  "paper": "山东 2023 第2次",
+  "category": "分场",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "按场次与适用地区对照，见分场及卷型另核表",
+  "items": 20,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Tom, shall we buy a gift for Maggie's birthday?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, but I don't know what she likes."
+        },
+        {
+          "speaker": "B",
+          "text": "Let's call her roommate, Sofia. She might know what to buy for her."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "Whose birthday is coming up?",
+          "choices": [
+            "Sofia's.",
+            "Maggie's.",
+            "Tom's."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Could you check this bill for me? I don't think it's right."
+        },
+        {
+          "speaker": "A",
+          "text": "Certainly. First, did you have two coffees?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, did I?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes. You had one before the meal and another after."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "Why did the woman raise the problem?",
+          "choices": [
+            "The man is forgetful.",
+            "The bill was wrong.",
+            "The coffee tasted bad."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hi, Mike. What are you doing here? I remember you finished your final exams."
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, but I've got to select next term's courses."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, that's good. We can do this together."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What is Mike doing?",
+          "choices": [
+            "Registering for courses.",
+            "Preparing for final tests.",
+            "Writing a term paper."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "How much time do we have before the movie? We won't have to hurry, will we?"
+        },
+        {
+          "speaker": "A",
+          "text": "Don't worry. It's 6:30 now. We still have two hours. It takes only 30 minutes to get there."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "How soon will the movie start?",
+          "choices": [
+            "In half an hour.",
+            "In one hour.",
+            "In two hours."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Good morning, sir. I'd like to ask you a few questions if I may."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I'm waiting for my flight. So I guess I can if you make it brief."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What will the man probably do next?",
+          "choices": [
+            "Answer questions.",
+            "Wait for friends.",
+            "Book a flight."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hello, can I speak to the sales manager, please?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I'm the sales manager. Can I help you?"
+        },
+        {
+          "speaker": "A",
+          "text": "Right. Well, I phoned two days ago to say I hadn't received my order and I'm ringing again to say it still hasn't arrived."
+        },
+        {
+          "speaker": "B",
+          "text": "Can I just take your name, please?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, it's Frank Edward."
+        },
+        {
+          "speaker": "B",
+          "text": "Ah, Mr. Edward. I think there's been a problem with that order."
+        },
+        {
+          "speaker": "A",
+          "text": "What kind of problem?"
+        },
+        {
+          "speaker": "B",
+          "text": "You see, part of the order didn't arrive here at the storehouse. So we couldn't send it out until we'd received everything from the supplier."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, surely that was not my problem. I placed this order weeks ago."
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, I'm sorry about this, Mr. Edward. But we'll do everything we can to send this out to you today."
+        },
+        {
+          "speaker": "A",
+          "text": "Right, please do. I am badly in need of it."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "What's wrong with the man's order?",
+          "choices": [
+            "It has been misplaced.",
+            "It has been delayed.",
+            "It has been lost."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "Who is to blame for this problem?",
+          "choices": [
+            "The sales manager.",
+            "The customer.",
+            "The supplier."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–10",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Mmm, there's a wonderful smell of fresh coffee in the air."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, welcome! This is the Festo coffee. It's the best in the world, and you can only get it here."
+        },
+        {
+          "speaker": "B",
+          "text": "And, where is here?"
+        },
+        {
+          "speaker": "A",
+          "text": "The Festo Island."
+        },
+        {
+          "speaker": "B",
+          "text": "Festo Island? So that's where we are. Goodness, we really have gone off course."
+        },
+        {
+          "speaker": "A",
+          "text": "Where are you heading?"
+        },
+        {
+          "speaker": "B",
+          "text": "We set off at Cape Island and we're supposed to be sailing toward Dennis Island, but we got lost when our GPS broke."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, you don't have to worry about that. My brother fixes things. I'm sure he can help. Let me take it for you, and if you can come back at four o'clock, it will be ready, hopefully."
+        },
+        {
+          "speaker": "B",
+          "text": "Brilliant, and while I'm here, can I buy some of those coffee beans?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "Where did the woman plan to go?",
+          "choices": [
+            "Cape Island.",
+            "Festo Island.",
+            "Dennis Island."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What does the man do?",
+          "choices": [
+            "A tourist.",
+            "A shop owner.",
+            "A mechanic."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What will the woman do next?",
+          "choices": [
+            "Fix her boat.",
+            "Talk to the man's brother.",
+            "Buy some coffee beans."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "11–13",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hey, Alexis. Great to see you! Ready for a bit of skating?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yeah, but I haven't been skating for ages, Martha."
+        },
+        {
+          "speaker": "B",
+          "text": "Me neither, but I'm a natural when it comes to sports. So, what's in your bag?"
+        },
+        {
+          "speaker": "A",
+          "text": "A few things—a hat, gloves, a jacket, the usual skating safety equipment."
+        },
+        {
+          "speaker": "B",
+          "text": "We're only going around the park."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, you never know."
+        },
+        {
+          "speaker": "B",
+          "text": "I don't bother with hats and gloves or that sort of things. I find it gets in the way."
+        },
+        {
+          "speaker": "A",
+          "text": "Don't you worry about getting hurt?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, I love adventures. Just the other day, I went climbing on this climbing wall, and I didn't even use safety equipment. If I get hurt, I just ignore the pain."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I am not that brave."
+        },
+        {
+          "speaker": "B",
+          "text": "Hey, come on. Let's get going."
+        },
+        {
+          "speaker": "A",
+          "text": "Wait a second. I need to get my equipment on."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What does the woman think of herself?",
+          "choices": [
+            "A skilled coach.",
+            "A reliable teammate.",
+            "A talented sportswoman."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "Why is the man going here with equipment?",
+          "choices": [
+            "To climb the wall.",
+            "To protect himself.",
+            "To share with the woman."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "How can the man be described?",
+          "choices": [
+            "Careful.",
+            "Generous.",
+            "Brave."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "14–17",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hello, Claudia. Do you remember me?"
+        },
+        {
+          "speaker": "B",
+          "text": "Of course. Hello, Chris. You look well."
+        },
+        {
+          "speaker": "A",
+          "text": "It must be eight years since you left school."
+        },
+        {
+          "speaker": "B",
+          "text": "That's right. You were four years below me. I was in the same year as your older sister, Stephanie."
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, you two were very close."
+        },
+        {
+          "speaker": "B",
+          "text": "Is Stephanie here for the 50-year celebration of our school?"
+        },
+        {
+          "speaker": "A",
+          "text": "No, she is in Denmark for business."
+        },
+        {
+          "speaker": "B",
+          "text": "What are you doing now?"
+        },
+        {
+          "speaker": "A",
+          "text": "After school, I got a place at university and I am majoring in business studies."
+        },
+        {
+          "speaker": "B",
+          "text": "That sounds interesting. I got a job as an interpreter."
+        },
+        {
+          "speaker": "A",
+          "text": "What languages do you speak?"
+        },
+        {
+          "speaker": "B",
+          "text": "Apart from English, I speak French and German."
+        },
+        {
+          "speaker": "A",
+          "text": "I didn't get on well with my French teacher here at school, so I dropped the subject at the end of my fifth year."
+        },
+        {
+          "speaker": "B",
+          "text": "Where do you study?"
+        },
+        {
+          "speaker": "A",
+          "text": "In London. I enjoy living in London."
+        },
+        {
+          "speaker": "B",
+          "text": "I sometimes travel to different parts of Britain with my boss to do interpreting for him. Next week, he has a conference in London."
+        },
+        {
+          "speaker": "A",
+          "text": "Will you have time to call and visit me while you're in the area?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I'd love to."
+        },
+        {
+          "speaker": "A",
+          "text": "I'll give you my phone number. Ring me in the evening."
+        },
+        {
+          "speaker": "B",
+          "text": "Thank you. We'll be able to have more time to catch up."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "How long has it been since the woman left school?",
+          "choices": [
+            "4 years.",
+            "5 years.",
+            "8 years."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "Where does the man know about the woman?",
+          "choices": [
+            "From his sister.",
+            "From a meeting.",
+            "From his teacher."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What is the woman going to do next week in London?",
+          "choices": [
+            "Visit her old friend.",
+            "Give a presentation.",
+            "Interpret for her boss."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "What is the relationship between the speakers?",
+          "choices": [
+            "Schoolmates.",
+            "Teacher and student.",
+            "Boss and employee."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "18–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Welcome aboard our city tour bus. First, let me tell you about the tour. We're going to travel through the most historic parts of the city for about an hour, with lots of chances for you to take photos or just enjoy the wonderful buildings like the City Hall and the Royal Theater. Then, we'll drop you off at the museum. You have about two hours there. At 11:30, we'll start for our next destination—the Stanley Market. You may buy some fruit and cheese from the marketplace and have a light meal in the park nearby. But please, please, please come back on time at 1:30 p.m. We can't wait for any latecomers. Now, I'll give you some instructions on safety."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "What is the first destination of the tour?",
+          "choices": [
+            "The museum.",
+            "The City Hall.",
+            "The park."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "What time will they leave for the Stanley Market?",
+          "choices": [
+            "At 9:30 a.m.",
+            "At 11:30 a.m.",
+            "At 1:30 p.m."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "What is the speaker talking about next?",
+          "choices": [
+            "Safety information.",
+            "The gathering time.",
+            "Meal plans."
+          ],
+          "score": 1.5
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

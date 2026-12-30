@@ -1,0 +1,1110 @@
+{
+  "year": 2019,
+  "paper": "上海秋考",
+  "category": "主目录",
+  "status": "部分题组",
+  "missing": "阅读 B（60–62）、听力 · Section A · 第2段（2）、听力 · Section A · 第10段（10）、听力 · Section B · 第12段（14–16）",
+  "evidence": "公开项目题文",
+  "items": 68,
+  "listeningStatus": "可读 10 组听力原文，以本页已列材料为准",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · Section A · 第1段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is there a new bookstore on Fuzhou Road?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, it's got very good novels of the 20th century."
+        },
+        {
+          "speaker": "N",
+          "text": "What are the speakers mainly talking about?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Good novels.",
+            "The 20th? century.",
+            "A newly opened bookstore.",
+            "Fuzhou Road."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · Section A · 第3段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Which team are you going to support?"
+        },
+        {
+          "speaker": "B",
+          "text": "You're not going to talk about football again, are you? That's it."
+        },
+        {
+          "speaker": "N",
+          "text": "How does the woman feel about discussing football?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Excited.",
+            "Interested.",
+            "Happy.",
+            "Annoying."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · Section A · 第4段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Mary is not in the company. Has she returned from Xi'an yet?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, but before she went to Chengdu yesterday, she had been home for only one day."
+        },
+        {
+          "speaker": "N",
+          "text": "Where is Mary now?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "Listen and choose.",
+          "choices": [
+            "In Xi'an.",
+            "In Chengdu.",
+            "In the company.",
+            "At home."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · Section A · 第5段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What? Steven is drinking orange juice."
+        },
+        {
+          "speaker": "B",
+          "text": "You can't believe it. Now, he's careful about what he eats and takes regular exercise."
+        },
+        {
+          "speaker": "N",
+          "text": "What does the woman imply about Steven?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "Listen and choose.",
+          "choices": [
+            "He is too careful about what he eats.",
+            "He didn't take exercise before.",
+            "He had a healthy diet before.",
+            "He is leading a healthier life now."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6",
+      "section": "听力 · Section A · 第6段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I've moved the flower into the garden and watered it every day. How come it is still not doing well?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, why not add some fertilizer? Maybe that'll help."
+        },
+        {
+          "speaker": "N",
+          "text": "According to the woman, what may the flower need?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Nutrition.",
+            "Mud.",
+            "Pesticides.",
+            "Water."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "7",
+      "section": "听力 · Section A · 第7段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Wow, you won the first prize in the writing contest. You haven't taken any courses on reading and writing."
+        },
+        {
+          "speaker": "B",
+          "text": "But I've been keeping a diary since childhood."
+        },
+        {
+          "speaker": "N",
+          "text": "According to the woman, what helped her win the contest?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "Listen and choose.",
+          "choices": [
+            "The habit of learning.",
+            "Taking part in the writing contest.",
+            "Practising writing.",
+            "Taking courses on reading and writing."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "8",
+      "section": "听力 · Section A · 第8段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You like tennis so much. Why not take some lessons? They start next week."
+        },
+        {
+          "speaker": "B",
+          "text": "How am I going to fit that into my crowded schedule?"
+        },
+        {
+          "speaker": "N",
+          "text": "What does the woman mean?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "Listen and choose.",
+          "choices": [
+            "She finds the tennis court crowded.",
+            "She likes tennis.",
+            "She is going to fit tennis lessons into her schedule.",
+            "She is too busy to take tennis lessons."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "9",
+      "section": "听力 · Section A · 第9段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Walk to the park? You must be kidding! It takes only five minutes to drive there."
+        },
+        {
+          "speaker": "A",
+          "text": "If I had remembered to charge my car."
+        },
+        {
+          "speaker": "N",
+          "text": "What can be learned about the man?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "Listen and choose.",
+          "choices": [
+            "He forgot to repair his car.",
+            "He forgot to charge his car battery.",
+            "He forgot to refuel his car.",
+            "He walked to the park because it is nearby."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "11–13",
+      "section": "听力 · Section B · 第11段",
+      "task": "听力",
+      "stem": "Listen to the passage twice and the questions once. Choose the best answer to each question you hear.",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "It's common for you, nonfiction writers, to go forth into an area you know little about. You may worry that you are not qualified to bring the story back. I feel that anxiety every time I start a new project. I felt it when I went to Bradenton to write my baseball book “Spring training.” Although I've been a baseball fan all my life, I had never done any sports reporting; never interviewed a professional athlete. Any of the men I approached with a notebook could have asked, “What else have you written about baseball?” But nobody did. They didn't ask, because I was sincere. It was obvious to those men that I really wanted to know how they did their work. Remember this. When you enter a new area and need a shot of confidence, what matters is how you do it. Also remember that your assignment may not be as narrow as you think. Often it will turn out to touch some unexpected corner of your experience or your education, enabling you to broaden the story with strength of your own. Every such production of the unfamiliar will reduce your fear."
+        },
+        {
+          "speaker": "N",
+          "text": "According to the speaker, when may non-fiction writers feel worried?"
+        },
+        {
+          "speaker": "N",
+          "text": "Why did nobody in Bradenton care about what the speaker had written before?"
+        },
+        {
+          "speaker": "N",
+          "text": "According to the speaker, how does non-fiction writers' experience or education benefit them?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "Listen and choose.",
+          "choices": [
+            "When they meet strangers.",
+            "When they start a new project.",
+            "When they interview professionals.",
+            "When they enter unknown areas."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Because he was a nonfiction writer.",
+            "Because he was sincere.",
+            "Because he was not qualified to write such a kind of book.",
+            "Because he had a note book with him."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "Listen and choose.",
+          "choices": [
+            "By producing the unfamiliar to reduce fear.",
+            "By having strength to broaden their stories.",
+            "By taking these advantages to enrich their writing.",
+            "By doing assignment to gain confidence."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "no": "17–20",
+      "section": "听力 · Section B · 第13段",
+      "task": "听力",
+      "stem": "Listen to the conversation twice and the questions once. Choose the best answer to each question you hear.",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hello. Peter. I heard you worked in a remote village last month."
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, as a volunteer teaching in a primary school in southeastern China."
+        },
+        {
+          "speaker": "B",
+          "text": "A good choice for the summer vacation."
+        },
+        {
+          "speaker": "A",
+          "text": "For me, it's not only a choice, but a responsibility."
+        },
+        {
+          "speaker": "B",
+          "text": "You're right. What can a volunteer generally do?"
+        },
+        {
+          "speaker": "A",
+          "text": "Many things, like creating a change in the surroundings, providing shelter and food to the needy ones."
+        },
+        {
+          "speaker": "B",
+          "text": "So you mean volunteering is not just donating cash or things?"
+        },
+        {
+          "speaker": "A",
+          "text": "Right! We prefer to call that charity."
+        },
+        {
+          "speaker": "B",
+          "text": "How did you come up with the idea of volunteering?"
+        },
+        {
+          "speaker": "A",
+          "text": "It was my father. He used to supervise a volunteer program in a non-profit art gallery."
+        },
+        {
+          "speaker": "B",
+          "text": "Was it a full-time job for him?"
+        },
+        {
+          "speaker": "A",
+          "text": "No, in fact, a part time job. He went to the gallery nearly every weekend."
+        },
+        {
+          "speaker": "B",
+          "text": "Wow, this requires great passion."
+        },
+        {
+          "speaker": "A",
+          "text": "Sure. The best way to volunteer is to get involved in activities we are passionate about."
+        },
+        {
+          "speaker": "B",
+          "text": "Have you had any difficulties as a volunteer?"
+        },
+        {
+          "speaker": "A",
+          "text": "Definitely! Lack of respect, acknowledgement, and lack of funds now and then."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, my! Many obstacles!"
+        },
+        {
+          "speaker": "A",
+          "text": "So the most important spirit is perseverance."
+        },
+        {
+          "speaker": "B",
+          "text": "I'd like to join you someday."
+        },
+        {
+          "speaker": "A",
+          "text": "Any time."
+        },
+        {
+          "speaker": "N",
+          "text": "What are the two speakers mainly talking about?"
+        },
+        {
+          "speaker": "N",
+          "text": "What volunteer service did the man's father do?"
+        },
+        {
+          "speaker": "N",
+          "text": "What does the man think is the best way to volunteer?"
+        },
+        {
+          "speaker": "N",
+          "text": "According to the man, which of the following is the most important for a volunteer?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Teaching in a remote village.",
+            "A volunteer experience.",
+            "A part time job.",
+            "Perseverance."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "Listen and choose.",
+          "choices": [
+            "His father supervised a non-profit art gallery volunteer programme.",
+            "His father used to donate cash to a non-profit art gallery.",
+            "His father was involved in all the activities in the art gallery.",
+            "His father devoted all his time to the charity activities in the gallery."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "Listen and choose.",
+          "choices": [
+            "To donate cash and things to people who need them.",
+            "To get involved in activities you are passionate about.",
+            "To take part in the charity activities.",
+            "To volunteer to work in a charity group."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Passion.",
+            "Funds.",
+            "Perseverance.",
+            "Acknowledgement."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "no": "21–30",
+      "section": "语法填空",
+      "task": "语法填空",
+      "stem": "Directions: After reading the passage below, fill in the blanks to make the passage coherent and grammatically correct. For the blanks with a given word, fill in each blank with the proper form of the given word. For the other blanks, use the number of words indicated for each blank. If no number is given, use one word.",
+      "score": 10,
+      "passage": "Millions of Baby Olive Ridley Turtles Emerge in Orissa\nNature is full of wonders. In [[Q21]] is one of the most breathtaking sights in nature, millions of baby Ridley turtles broke out of their eggshells under the sand at one of their mass nesting grounds in coastal Orissa. The baby turtles started their journey towards the Bay of Bengal [[Q22]] they emerged from their nest in the southern district of Ganjam, about 175 km from Bhubaneshwar.\nOrissa is the home to three mass nesting sites of the Olive Ridley turtles, a species [[Q23]] with extinction, and one of the sites, Gahirmatha, [[Q24]] around 70 to 80 million turtles lay eggs on the beach every year, is considered one of the world's largest nesting sites.\nThe female turtles drag [[Q25]] up the beach from the sea, dig a nest, lay at least one hundred eggs, cover and conceal their eggs and nest, and then return to the sea. The females never visit the nest again to take care of the eggs that [[Q26]] in the warm sand.\nThe baby turtles emerge from the eggs after 45-60 days, then the babies grow without their mother, which is a rare phenomenon in nature. Interestingly, it is on the same beach where they were born [[Q27]] the females lay their eggs.\nIn the recent years, sea erosion has led to many turtles' nests [[Q28]] or destroyed. Also, some fierce animals such as dogs and birds [[Q29]] the number of nesting turtles. And of course man has also had a negative impact [[Q30]] using engine powered fishing boats near the turtles' nesting grounds.",
+      "parts": [
+        {
+          "key": "Q21",
+          "number": "21",
+          "score": 1,
+          "stem": "无提示词"
+        },
+        {
+          "key": "Q22",
+          "number": "22",
+          "score": 1,
+          "stem": "无提示词，填3个词"
+        },
+        {
+          "key": "Q23",
+          "number": "23",
+          "score": 1,
+          "stem": "threaten"
+        },
+        {
+          "key": "Q24",
+          "number": "24",
+          "score": 1,
+          "stem": "无提示词"
+        },
+        {
+          "key": "Q25",
+          "number": "25",
+          "score": 1,
+          "stem": "无提示词"
+        },
+        {
+          "key": "Q26",
+          "number": "26",
+          "score": 1,
+          "stem": "deposit"
+        },
+        {
+          "key": "Q27",
+          "number": "27",
+          "score": 1,
+          "stem": "无提示词"
+        },
+        {
+          "key": "Q28",
+          "number": "28",
+          "score": 1,
+          "stem": "damage"
+        },
+        {
+          "key": "Q29",
+          "number": "29",
+          "score": 1,
+          "stem": "reduce"
+        },
+        {
+          "key": "Q30",
+          "number": "30",
+          "score": 1,
+          "stem": "无提示词"
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "no": "31–40",
+      "section": "选词填空",
+      "task": "匹配",
+      "stem": "Directions: Fill in each blank with a proper word chosen from the box. Each word can be used only once. Note that there is one word more than you need.\nA. counting    B. determined    C. distraction    D. environmental\nE. focus    F. moderate    G. naturally    H. performing\nI. worsening    J. comprehensively    K. modified",
+      "score": 10,
+      "passage": "Myopia, or short-sightedness, is a condition in which distant objects appear blurred, but closer objects can usually be seen in sharp focus. Its biological basis is an eye that, during childhood, has grown too long for its optical power. The focal plane for images of distant objects ends up in front of the retina, causing out-of-(a) ________ perception.\nMyopia was once regarded as almost totally genetically (b) ________. But its prevalence has increased spectacularly in urban mainland China, Hong Kong, Taiwan, Singapore, Japan and South Korea, where 80-90% of those completing high school are now short-sighted. This is up from 20-30% only two generations ago. Since gene pools do not change that fast, these massive changes must be due to (c) ________ change. In 2005, we (d) ________ reviewed the research on myopia and found a correlation with education. (This was not a particularly novel insight; such a link was postulated as far back as Kepler in 1604.) We found locations with a high prevalence of myopia were all top performers in surveys of international educational outcomes.\nFortunately, not all high-(e) ________ locations, Australia among them, showed a high prevalence of myopia. This shows that high educational outcomes do not necessarily lead to myopia. We also hypothesized that all human population groups had a tendency to develop myopia under particular environmental conditions. Indeed, North America and Europe have seen growing rates of myopia, although they are still nowhere near as high as in East and Southeast Asia.\nA common cutoff for high myopia is -5 diopters. This means vision is blurred beyond 20cm from the eyes. Such severe or high myopia increases with age and can lead to visual impairment that can't be corrected. The prevalence of high myopia has now reached 20% in young adults in East and Southeast Asia, which foreshadows major increases in visual (f) ________ and blindness as these young adults age. So prevention of myopia has become crucial, particularly for East and Southeast Asia.\nAustralia has (g) ________ low levels of myopia with a lifestyle that emphasizes outdoor activities. Young children report spending two to three hours a day outside, not (h) ________ time outdoors at school. However, there are formidable barriers to achieving this benchmark in locations where spending time outdoors is seen as a (i) ________ from study. Policy responses must therefore also aim to slow the progression of myopia, the phenomenon in which mild to (j) ________ myopia becomes more severe during childhood. There is currently controversy over whether time outdoors slows progression, but strong seasonal effects on progression suggest that it may.",
+      "parts": [
+        {
+          "key": "Q31",
+          "number": "31",
+          "score": 1,
+          "stem": "(a) 空"
+        },
+        {
+          "key": "Q32",
+          "number": "32",
+          "score": 1,
+          "stem": "(b) 空"
+        },
+        {
+          "key": "Q33",
+          "number": "33",
+          "score": 1,
+          "stem": "(c) 空"
+        },
+        {
+          "key": "Q34",
+          "number": "34",
+          "score": 1,
+          "stem": "(d) 空"
+        },
+        {
+          "key": "Q35",
+          "number": "35",
+          "score": 1,
+          "stem": "(e) 空"
+        },
+        {
+          "key": "Q36",
+          "number": "36",
+          "score": 1,
+          "stem": "(f) 空"
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "score": 1,
+          "stem": "(g) 空"
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "score": 1,
+          "stem": "(h) 空"
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "score": 1,
+          "stem": "(i) 空"
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "score": 1,
+          "stem": "(j) 空"
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "no": "41–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "Directions: For each blank in the following passage there are four words or phrases marked A, B, C and D. Fill in each blank with the word or phrase that best fits the context.",
+      "score": 15,
+      "passage": "We're told that writing is dying. Typing on keyboards and screens [[Q41]] written communication today. Learning cursive, joined-up handwriting was once [[Q42]] in schools. But now, not so much. Countries such as Finland have dropped joined-up handwriting lessons in schools [[Q43]] typing courses. And in the US, the requirement to learn cursive has been left out of core standards since 2013. A few US states still place value on formative cursive education, such as Arizona, but they're not the [[Q44]].\nSome experts point out that writing lessons can have indirect [[Q45]]. Anne Trubek, author of The History and Uncertain Future of Handwriting, argues that such lessons can reinforce a skill called automaticity. That's when you've perfected a task, and can do it almost without thinking, [[Q46]] you extra mental bandwidth to think about or do other things while you're doing the task. In this sense, Trubek likens handwriting to [[Q47]].\n“Once you have driven for a while, you don't [[Q48]] think 'Step on gas now' [or] 'Turn the steering wheel a bit',” she explains. “You just do it. That's what we want children to [[Q49]] when learning to write. You and I don't think ‘now make a loop going up for the l’ or ‘now look for the letter r on the keyboard.’” Trubek has written many essays and books on handwriting, and she doesn't believe it will die out for a very long time, “if ever”. But she believes students are learning automaticity faster with keyboards than with handwriting: students are learning how to type without looking at the keys at [[Q50]] ages, and to type faster than they could write, granting them extra time to think about word choice or sentence structure. In a piece penned (if you'll pardon the expression) for the New York Times last year, Trubek argued that due to the improved automaticity of keyboards, today's children may well become better communicators in text as [[Q51]] takes up less of their education. This is a(n) [[Q52]] that has attracted both criticism and support.\nShe explains that two of the most common arguments she hears from detractors regarding the decline of handwriting is that not [[Q53]] it will result in a “loss of history” and a “loss of personal touch”.\nOn the former she [[Q54]] that 95% of handwritten manuscripts can't be read by the average person anyway — “that's why we have paleographers,” she explains, paleography being the study of ancient styles of writing — while the latter refers to the warm [[Q55]] we give to handwritten personal notes, such as thank-you cards. Some educators seem to agree, at least to an extent.",
+      "parts": [
+        {
+          "key": "Q41",
+          "number": "41",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "abandons",
+            "dominates",
+            "enters",
+            "absorbs"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "compulsory",
+            "opposite",
+            "crucial",
+            "relevant"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "in want of",
+            "in case of",
+            "in favour of",
+            "in addition to"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "quantity",
+            "minimum",
+            "quality",
+            "majority"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "responsibility",
+            "benefits",
+            "resources",
+            "structure"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "granting",
+            "getting",
+            "bringing",
+            "coming"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "sleeping",
+            "driving",
+            "reviewing",
+            "operating"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "eventually",
+            "constantly",
+            "equivalently",
+            "consciously"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "adopt",
+            "reach",
+            "acquire",
+            "activate"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "slower",
+            "later",
+            "faster",
+            "earlier"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "handwriting",
+            "adding",
+            "forming",
+            "understanding"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "trust",
+            "look",
+            "view",
+            "smile"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "containing",
+            "spreading",
+            "choosing",
+            "protecting"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "commits",
+            "counters",
+            "completes",
+            "composes"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "associations",
+            "resources",
+            "procedures",
+            "interactions"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "no": "56–59",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "Directions: Read the following passage. Each question or unfinished statement has four choices marked A, B, C and D. Choose the one that fits best according to the information given in the passage you have just read.",
+      "score": 8,
+      "passage": "All I had to do for the two dollars was clean her house for a few hours after school. It was a beautiful house, too, with a plastic-covered sofa and chairs, wall-to-wall blue-and-white carpeting, a white enamel stove, a washing machine and a dryer — things that were common in her neighborhood, absent in mine. In the middle of the war, she had butter, sugar, steaks, and seam-up-the-back stockings.\nI knew how to scrub floors on my knees and how to wash clothes in our zinc tub, but I had never seen a Hoover vacuum cleaner or an iron that wasn't heated by fire.\nPart of my pride in working for her was earning money I could squander (浪费) : on movies, candy, paddleballs, jacks, ice-cream cones. But a larger part of my pride was based on the fact that I gave half my wages to my mother, which meant that some of my earnings were used for real things — an insurance-policy payment or what was owed to the milkman or the iceman. The pleasure of being necessary to my parents was profound. I was not like the children in folktales: burdensome mouths to feed, nuisances to be corrected, problems so severe that they were abandoned to the forest. I had a status that doing routine chores in my house did not provide — and it earned me a slow smile, an approving nod from an adult. Confirmations that I was adultlike, not childlike.\nIn those days, the forties, children were not just loved or liked; they were needed. They could earn money; they could care for children younger than themselves; they could work the farm, take care of the herd, run errands(差事), and much more. I suspect that children aren't needed in that way now. They are loved, doted on, protected, and helped. Fine, and yet...\nLittle by little, I got better at cleaning her house — good enough to be given more to do, much more. I was ordered to carry bookcases upstairs and, once, to move a piano from one side of a room to the other. I fell carrying the bookcases. And after pushing the piano my arms and legs hurt so badly. I wanted to refuse, or at least to complain, but I was afraid she would fire me, and I would lose the freedom the dollar gave me, as well as the standing I had at home — although both were slowly being eroded. She began to offer me her clothes, for a price. Impressed by these worn things, which looked simply gorgeous to a little girl who had only two dresses to wear to school, I bought a few. Until my mother asked me if I really wanted to work for castoffs. So I learned to say \"No, thank you\" to a faded sweater offered for a quarter of a week's pay.\nStill, I had trouble summoning ( 鼓起) the courage to discuss or object to the increasing demands she made. And I knew that if I told my mother how unhappy I was she would tell me to quit. Then one day, alone in the kitchen with my father, I let drop a few whines about the job. I gave him details, examples of what troubled me, yet although he listened intently, I saw no sympathy in his eyes. No \"Oh, you poor little thing. \" Perhaps he understood that what I wanted was a solution to the job, not an escape from it. In any case, he put down his cup of coffee and said, “Listen. You don't live there. You live here. With your people. Go to work. Get your money. And come on home.\"\nThat was what he said. This was what I heard:\nWhatever the work is, do it well — not for the boss but for yourself.\nYou make the job; it doesn't make you.\nYour real life is with us, your family.\nYou are not the work you do; you are the person you are.\nI have worked for all sorts of people since then, geniuses and morons, quick-witted and dull, big-hearted and narrow. I've had many kinds of jobs, but since that conversation with my father I have never considered the level of labor to be the measure of myself, and I have never placed the security of a job above the value of home.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "score": 2,
+          "stem": "What can we learn about the author is different from other children?",
+          "choices": [
+            "She needs to be supported like others.",
+            "She made a mistake and needed to be corrected.",
+            "She often does daily chores at home.",
+            "She's too childish for comparison."
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "score": 2,
+          "stem": "According to the article, which of the following is correct about children in the 1940s like the author?",
+          "choices": [
+            "They just want to be popular, loved and liked.",
+            "They only take great pains to earn more money.",
+            "They can do all kinds of daily work, such as caring for children and so on.",
+            "They are no longer needed except for being spoiled by adults."
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "score": 2,
+          "stem": "What did the author's father make her understand?",
+          "choices": [
+            "Don't escape from difficulties at work.",
+            "Whatever decision she made, her father would support her.",
+            "Convey her dissatisfaction with her work.",
+            "Make a distinction between work and life."
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "score": 2,
+          "stem": "Which of the following corresponds to the author's views on work?",
+          "choices": [
+            "Don't regard work achievement as a criterion for evaluating oneself.",
+            "Hard work is a struggle for a better future in your limited life.",
+            "Work is to follow the footsteps of the boss.",
+            "Work safety should be more important than family value."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "no": "63–66",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "Directions: Read the following passage. Each question or unfinished statement has four choices marked A, B, C and D. Choose the one that fits best according to the information given in the passage you have just read.",
+      "score": 8,
+      "passage": "Artificial light is often seen as a sign of progress: the march of civilization shines a light in the dark; it takes back the night; it illuminates. But a chorus of scientists and advocates argues that unnaturally bright nights are bad not just for astronomers but also for nocturnal (夜间活动的) animals and even for human health.\nNow research shows the night is getting even brighter. From 2012 to 2016 the earth's artificially lit area expanded by an estimated 2.2 percent a year (map), according to a study published last November in Science Advances. Even that increase may understate the problem, however. The measurement excludes light from most of the energy-efficient LED lamps that have been replacing sodium-vapor technology in cities all over the world, says lead study author Christopher Kyba, a postdoctoral researcher at the German Research Center for Geosciences in Potsdam.\nThe new data came from a NASA satellite instrument called the Visible Infrared Imaging Radiometer Suite (VIIRS). It can measure long wavelengths of light, such as those produced by traditional yellow-and-orange sodium-vapor street lamps. But VIIRS cannot see the short-wavelength blue light produced by white LEDs. This light has been shown to disrupt human sleep cycles and nocturnal animals' behavior.\nCredit: Mapping Specialists; Source: “Artificially Lit Surface of Earth at Night Increasing in Radiance and Extent,” by Christopher C. M. Kyba et al., in Science Advances, Vol. 3, No. 11, Article No. E1701528; November 22, 2017.\nThe team believes the ongoing switch to LEDs caused already bright countries such as Italy, the Netherlands, Spain and the U.S. to register as having stable levels of illumination in the VIIRS data. In contrast, most nations in South America, Africa and Asia brightened, suggesting increases in the use of traditional lighting. Australia actually appeared to lose lit area—but the researchers say that is because wildfires skewed the data.\n“The fact that VIIRS finds an increase (in many countries), despite its blindness in the part of the spectrum that increased more, is very sad,” says Fabio Falchi, a researcher at Italy's Light Pollution Science and Technology Institute, who did not participate in the study. In 2016 Falchi, along with Kyba and several other members of his research team, published a global atlas of artificial lighting that showed one third of the world's population currently lives under skies too bright to see the Milky Way at night.\nThe data also cast doubt on the idea that the LED lighting revolution will lead to energy cost savings. Between 2012 and 2016 the median nation pumped out 15 percent more long-wavelength light as its GDP increased by 13 percent. And overall, countries' total light production correlated with their GDP. In other words, Kyba says, “we buy as much light as we are willing to spend money on.”",
+      "parts": [
+        {
+          "key": "Q63",
+          "number": "63",
+          "score": 2,
+          "stem": "Which is not true about the spread of lit areas?",
+          "choices": [
+            "Lit area expanded by an estimated 2.2 percent a year.",
+            "Artificial light is often seen as a sign of progress.",
+            "The increase in GDP is due to the increase in light.",
+            "It is bad for nocturnal animals and even for human health."
+          ]
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "score": 2,
+          "stem": "What is the function of VIIRS according to the article?",
+          "choices": [
+            "It can taking pictures of the Earth to solve problems.",
+            "It can record and analyse long wavelengths of light.",
+            "It is a NASA satellite around the earth.",
+            "It can find the light that is bad for human sleep cycles."
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "score": 2,
+          "stem": "According to the article, what we can know about the LEDs?",
+          "choices": [
+            "Unnaturally LED lights are bad for people.",
+            "It is a sign of civilization in modern society.",
+            "VIIRS can see the light produced by white LEDs.",
+            "Artificially lit surface of Earth increasing because of LEDs."
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "score": 2,
+          "stem": "The author writes this article to __________.",
+          "choices": [
+            "show the night is getting even brighter",
+            "tell people that VIIRS measure long wavelengths of light",
+            "complain that the Milky Way is not visible at night",
+            "attempt to arouse people's awareness of light pollution"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 20,
+      "no": "67–70",
+      "section": "六选四",
+      "task": "匹配",
+      "stem": "Directions: Read the following passage. Fill in each blank with a proper sentence given in the box. Each sentence can be used only once. Note that there are two more sentences than you need.\nA. It means that different team is accessible to you.\nB. Belonging to your favorite team stimulates your confidence.\nC. That identity is first and foremost.\nD. The more we follow a team, the deeper the bond becomes.\nE. In that sense, your favorite team can serve the same purpose as church and family: Fostering a sense of belonging.\nF. This refers to the inclination by fans to distance themselves from their team after a defeat.",
+      "score": 8,
+      "passage": "“Our research has shown that the No.1 reason people become fans is that it's your connection to your first community,” said Adam Earnhardt, chairman of the communications department at Youngstown State University and co-author of “Sports Fans, Identity and Socialization: Exploring the Fandemonium.” I don't care if a Seattle fan moves to China, he or she carries with them their love for the sports teams, he said. “(a) ________”\n(b) ________ And when a team begins to catch fire, as with, say, the Mariners in '95 or the Seahawks of recent vintage, well, it's easy to get swept up in the wave.\n“It's phenomenal,” said Simons. “We have this ability to understand other people so remarkably that their victories literally become ours. Our testosterone literally responds to their victory. (c) ________ They're us, and competing on a literal level as us — a little extension of us.”\nProfessor Robert Cialdini at Arizona State University came up with the term BIRG — Basking In Reflected Glory — to describe the intense pride fans feel when their teams succeed. It can be used as a verb, as in, “Seahawks' fans are currently BIRGing up a storm.” The counterpoint, as coined by researchers C. R. Snyder, MaryAnne Lassergard and Carol E. Ford, is the concept of CORFing — Cutting Off Reflected Failure. (d) ________ We've all heard it in action: We won, but they lost.\nThis leads into another concept, that of cognitive bias, also known as confirmation bias, which causes fans to help explain away defeats by blaming outside factors, such as referees. I'm sure it would also help explain why Seahawks fans rallied around Richard Sherman after his postgame interview, rationalizing behavior that was widely criticized by many fans with no vested interest. It could also explain the notion, of “eustress,” invented by endocrinologist Hans Selye to refer to a combination of euphoria and stress, such as that resulting from watching tense sporting events. Indeed, it's much of the appeal.",
+      "parts": [
+        {
+          "key": "Q67",
+          "number": "67",
+          "score": 2,
+          "stem": "(a) 空"
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "score": 2,
+          "stem": "(b) 空"
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "score": 2,
+          "stem": "(c) 空"
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "score": 2,
+          "stem": "(d) 空"
+        }
+      ]
+    },
+    {
+      "order": 21,
+      "no": "71",
+      "section": "概要写作",
+      "task": "概要写作",
+      "stem": "Directions: Read the following passage. Summarize the main idea and the main point(s) of the passage in no more than 60 words. Use your own words as far as possible.",
+      "score": 10,
+      "passage": "It's undeniable: Being among the first to try out a new piece of technology is cool. There's the excitement of doing what has never been done before—the feeling that you're living in the future. And when you're the sole member of your social circle with the latest hot gadget, people stare in fascination. They ask you questions. They see you as the holder of powerful, secret knowledge—for a little while, until the next big thing comes along. People tend to underestimate the costs of this temporary coolness, which they pay in more ways than one. Don't fall into the early adopter trap. Don't join the first wave of consumers who invest in the latest media-hyped hardware; instead, wait and see.\nTo put it frankly, early adoption is a bad investment. First, the earliest versions of devices are not only expensive, they are also the most expensive that those devices will ever be. Companies are presumably attempting to recover the cost of production as fast as they can, and they know that there are serious tech-lovers who will pay a great deal to be first. Once the revenues from early adopters' purchases are safely in their hands, they can cut the price and shift to the next marketing phase: selling the product to everyone else. This is why the cost of the original iPhone dropped about U.S. ＄200 only eight months after its release. Plus, electronics hardly ever become more expensive because intense competition in the industry puts downward pressure on prices over time. Prices of gadgets will fall shortly after release, and they will likely keep falling. Many new TV models drop significantly in price as little as ten days after hitting the market. Further, electronics rapidly depreciate because they become obsolete ( 废弃的) so quickly. This means that early adopters pay the maximum price for an item that does not hold onto its value. The resale price of a cell phone or laptop can drop by fifty percent within just a few months.\nSpeaking of becoming obsolete, those who are first to leap into a new technology risk wasting money and time on something that will never catch on. Another good reason to resist the early-adoption temptation is that the first version of a product typically has defects that cost a lot in time and frustration. Such problems are so common with new technology that early adopters are basically unpaid beta testers and troubleshooters. Unless this sounds to you like a fun way to spend your time, don't be among the first users. If you wait to learn what the problems are with a new electronic gadget, you can look forward to a smoother experience—or choose a less troublesome product.",
+      "parts": [
+        {
+          "key": "Q71",
+          "number": "71",
+          "score": 10,
+          "stem": "按要求完成概要。"
+        }
+      ]
+    },
+    {
+      "order": 22,
+      "no": "72",
+      "section": "翻译",
+      "task": "翻译",
+      "stem": "Directions: Translate the following sentence into English, using the word(s) given in brackets.",
+      "score": 3,
+      "passage": "爷爷有点耳背，对他耐心一点。（patient）",
+      "parts": [
+        {
+          "key": "Q72",
+          "number": "72",
+          "score": 3,
+          "stem": "按所给提示完成翻译。"
+        }
+      ]
+    },
+    {
+      "order": 23,
+      "no": "73",
+      "section": "翻译",
+      "task": "翻译",
+      "stem": "Directions: Translate the following sentence into English, using the word(s) given in brackets.",
+      "score": 3,
+      "passage": "和学生时代的他相比，那名士兵简直判若两人！（How）",
+      "parts": [
+        {
+          "key": "Q73",
+          "number": "73",
+          "score": 3,
+          "stem": "按所给提示完成翻译。"
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "no": "74",
+      "section": "翻译",
+      "task": "翻译",
+      "stem": "Directions: Translate the following sentence into English, using the word(s) given in brackets.",
+      "score": 4,
+      "passage": "随着体力逐渐恢复正常，那名业余自行车手的夺冠之梦不再遥不可及。（normal）",
+      "parts": [
+        {
+          "key": "Q74",
+          "number": "74",
+          "score": 4,
+          "stem": "按所给提示完成翻译。"
+        }
+      ]
+    },
+    {
+      "order": 25,
+      "no": "75",
+      "section": "翻译",
+      "task": "翻译",
+      "stem": "Directions: Translate the following sentence into English, using the word(s) given in brackets.",
+      "score": 5,
+      "passage": "值得一提的是，在王老师影响下，她的同事们更关注孩子们的努力，而不是他们的成绩。（as…as…）",
+      "parts": [
+        {
+          "key": "Q75",
+          "number": "75",
+          "score": 5,
+          "stem": "按所给提示完成翻译。"
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "no": "76",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "Directions: Write an English composition in 120-150 words according to the instructions given below in Chinese.\n假如你是李敏，在一本英文旅游杂志上，你发现了这样一条信息:某古城景区对当地人收费5美元，对外国人收费15美元，针对这一情况，请你以李敏的口吻给该杂志编辑写一封信，具体要求如下：\n1. 介绍一下你在杂志上看到的内容;\n2. 自己针对此事的态度以及理由。",
+      "score": 25,
+      "parts": [
+        {
+          "key": "Q76",
+          "number": "76",
+          "score": 25,
+          "stem": "按要求完成写作。"
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

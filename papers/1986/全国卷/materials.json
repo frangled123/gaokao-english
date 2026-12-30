@@ -1,0 +1,1267 @@
+{
+  "year": 1986,
+  "paper": "全国卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "国家教育委员会考试管理中心编1952–1993 英语汇编，印刷页 134–145",
+  "items": 95,
+  "listeningStatus": "不要求随卷听力",
+  "listeningGroups": 0,
+  "groups": [
+    {
+      "order": 1,
+      "no": "一、1–10",
+      "section": "单词辨音",
+      "task": "语音",
+      "stem": "从下列 15 个单词中选出 10 个词，按划线部分字母的读音，分别写在相应的音标后面。抄词如拼错，不给分。〔〕表示划线范围。\n例：[i:] m〔ee〕t　[t] mea〔t〕\nn〔a〕tural　〔o〕ptimism　th〔ough〕t\ntr〔ai〕n　m〔ea〕sure　invi〔s〕ible\nc〔o〕ntrary　poll〔u〕tion　tenni〔s〕\nc〔ou〕ntry　b〔ou〕ndless　ma〔ch〕ine\nFr〔a〕nce　b〔u〕llet　〔ch〕aracter\n音标顺序如下。\n{{table}}",
+      "table": [
+        [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "[e]",
+          "[æ]",
+          "[ei]",
+          "{{media:001}}",
+          "{{media:002}}",
+          "[u:]",
+          "[au]",
+          "[z]",
+          "{{media:003}}",
+          "[k]"
+        ]
+      ],
+      "score": 5.0,
+      "parts": [
+        {
+          "key": "P01",
+          "number": "P01",
+          "stem": "第 1 个音标　________",
+          "score": 0.5
+        },
+        {
+          "key": "P02",
+          "number": "P02",
+          "stem": "第 2 个音标　________",
+          "score": 0.5
+        },
+        {
+          "key": "P03",
+          "number": "P03",
+          "stem": "第 3 个音标　________",
+          "score": 0.5
+        },
+        {
+          "key": "P04",
+          "number": "P04",
+          "stem": "第 4 个音标　________",
+          "score": 0.5
+        },
+        {
+          "key": "P05",
+          "number": "P05",
+          "stem": "第 5 个音标　________",
+          "score": 0.5
+        },
+        {
+          "key": "P06",
+          "number": "P06",
+          "stem": "第 6 个音标　________",
+          "score": 0.5
+        },
+        {
+          "key": "P07",
+          "number": "P07",
+          "stem": "第 7 个音标　________",
+          "score": 0.5
+        },
+        {
+          "key": "P08",
+          "number": "P08",
+          "stem": "第 8 个音标　________",
+          "score": 0.5
+        },
+        {
+          "key": "P09",
+          "number": "P09",
+          "stem": "第 9 个音标　________",
+          "score": 0.5
+        },
+        {
+          "key": "P10",
+          "number": "P10",
+          "stem": "第 10 个音标　________",
+          "score": 0.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "二、1",
+      "section": "词语释义",
+      "task": "词汇运用",
+      "stem": "从四个答案中选出一个意思与划线部分相同或相近的答案。对原文不得作任何改动。〔〕表示划线范围。\n例：(D) He 〔passed〕 the exam.\nA. missed　B. failed　C. took part in　D. succeeded in",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "She 〔selected〕 a blue coat for her son.",
+          "score": 1,
+          "choices": [
+            "bought",
+            "made",
+            "chose",
+            "wanted"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "二、2",
+      "section": "词语释义",
+      "task": "词汇运用",
+      "stem": "从四个答案中选出一个意思与划线部分相同或相近的答案。对原文不得作任何改动。〔〕表示划线范围。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "The young man was 〔anxious〕 to help the stranger.",
+          "score": 1,
+          "choices": [
+            "worried",
+            "glad",
+            "eager",
+            "sorry"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "二、3",
+      "section": "词语释义",
+      "task": "词汇运用",
+      "stem": "从四个答案中选出一个意思与划线部分相同或相近的答案。对原文不得作任何改动。〔〕表示划线范围。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "The third blind man happened to take hold of the elephant’s 〔trunk〕.",
+          "score": 1,
+          "choices": [
+            "body",
+            "main part",
+            "tooth",
+            "nose"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "二、4",
+      "section": "词语释义",
+      "task": "词汇运用",
+      "stem": "从四个答案中选出一个意思与划线部分相同或相近的答案。对原文不得作任何改动。〔〕表示划线范围。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "You should go and help him 〔immediately〕.",
+          "score": 1,
+          "choices": [
+            "at once",
+            "at last",
+            "in the future",
+            "later on"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "二、5",
+      "section": "词语释义",
+      "task": "词汇运用",
+      "stem": "从四个答案中选出一个意思与划线部分相同或相近的答案。对原文不得作任何改动。〔〕表示划线范围。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "He spoke about the 〔effects〕 of the war.",
+          "score": 1,
+          "choices": [
+            "causes",
+            "results",
+            "efforts",
+            "sufferings"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "二、6",
+      "section": "词语释义",
+      "task": "词汇运用",
+      "stem": "从四个答案中选出一个意思与划线部分相同或相近的答案。对原文不得作任何改动。〔〕表示划线范围。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "It rained 〔day and night〕.",
+          "score": 1,
+          "choices": [
+            "for days without stopping",
+            "twenty-four hours",
+            "from day to day",
+            "one whole day"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "二、7",
+      "section": "词语释义",
+      "task": "词汇运用",
+      "stem": "从四个答案中选出一个意思与划线部分相同或相近的答案。对原文不得作任何改动。〔〕表示划线范围。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "In winter, the sun’s rays strike the earth 〔at a slant〕.",
+          "score": 1,
+          "choices": [
+            "directly",
+            "indirectly",
+            "overhead",
+            "at an angle"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "二、8",
+      "section": "词语释义",
+      "task": "词汇运用",
+      "stem": "从四个答案中选出一个意思与划线部分相同或相近的答案。对原文不得作任何改动。〔〕表示划线范围。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "His mother died when he was five, and 〔before long〕 his father was killed in a battle.",
+          "score": 1,
+          "choices": [
+            "many years later",
+            "after a short period of time",
+            "then",
+            "in the meantime"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "三、1",
+      "section": "选择答案",
+      "task": "综合运用",
+      "stem": "从四个答案中选出一个正确答案。对原文不得作任何改动。\n例：(D) He comes late sometimes, ______?\nA. is he　B. isn’t he　C. comes he　D. doesn’t he",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "______ turn green in spring.",
+          "score": 1,
+          "choices": [
+            "Leaf",
+            "Leafs",
+            "Leave",
+            "Leaves"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "三、2",
+      "section": "选择答案",
+      "task": "综合运用",
+      "stem": "从四个答案中选出一个正确答案。对原文不得作任何改动。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "I asked him for some oil, but he hadn’t ______.",
+          "score": 1,
+          "choices": [
+            "any",
+            "some",
+            "no",
+            "anything"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "no": "三、3",
+      "section": "选择答案",
+      "task": "综合运用",
+      "stem": "从四个答案中选出一个正确答案。对原文不得作任何改动。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "—Are the two answers correct? —No, ______ correct.",
+          "score": 1,
+          "choices": [
+            "no one is",
+            "both are not",
+            "neither is",
+            "either is not"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "no": "三、4",
+      "section": "选择答案",
+      "task": "综合运用",
+      "stem": "从四个答案中选出一个正确答案。对原文不得作任何改动。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "Which do you think tastes ______, the chicken or the fish?",
+          "score": 1,
+          "choices": [
+            "well",
+            "good",
+            "better",
+            "best"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "no": "三、5",
+      "section": "选择答案",
+      "task": "综合运用",
+      "stem": "从四个答案中选出一个正确答案。对原文不得作任何改动。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "______ his wife, his daughter also went to see him.",
+          "score": 1,
+          "choices": [
+            "Beside",
+            "Besides",
+            "Except",
+            "Except for"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "no": "三、6",
+      "section": "选择答案",
+      "task": "综合运用",
+      "stem": "从四个答案中选出一个正确答案。对原文不得作任何改动。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "This is a photo of the power station that ______ in my home town.",
+          "score": 1,
+          "choices": [
+            "has set up",
+            "has been set up",
+            "was set up",
+            "is set up"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "no": "三、7",
+      "section": "选择答案",
+      "task": "综合运用",
+      "stem": "从四个答案中选出一个正确答案。对原文不得作任何改动。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "I thought you ______ like something to read, so I have brought you some books.",
+          "score": 1,
+          "choices": [
+            "may",
+            "might",
+            "could",
+            "must"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "no": "三、8",
+      "section": "选择答案",
+      "task": "综合运用",
+      "stem": "从四个答案中选出一个正确答案。对原文不得作任何改动。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "Tell him ______ the window.",
+          "score": 1,
+          "choices": [
+            "to shut not",
+            "not to shut",
+            "to not shut",
+            "not shut"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "no": "三、9",
+      "section": "选择答案",
+      "task": "综合运用",
+      "stem": "从四个答案中选出一个正确答案。对原文不得作任何改动。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "The next morning she found the man ______ in bed, dead.",
+          "score": 1,
+          "choices": [
+            "lying",
+            "lie",
+            "lay",
+            "laying"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "no": "三、10",
+      "section": "选择答案",
+      "task": "综合运用",
+      "stem": "从四个答案中选出一个正确答案。对原文不得作任何改动。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "If she had worked harder, she ______.",
+          "score": 1,
+          "choices": [
+            "would succeed",
+            "had succeeded",
+            "should succeed",
+            "would have succeeded"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 20,
+      "no": "三、11",
+      "section": "选择答案",
+      "task": "综合运用",
+      "stem": "从四个答案中选出一个正确答案。对原文不得作任何改动。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "Can you tell me ______ the railway station?",
+          "score": 1,
+          "choices": [
+            "how I can get to",
+            "how can I get to",
+            "where I can get to",
+            "where can I get to"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 21,
+      "no": "三、12",
+      "section": "选择答案",
+      "task": "综合运用",
+      "stem": "从四个答案中选出一个正确答案。对原文不得作任何改动。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "I’ll go with you as soon as I ______ my work.",
+          "score": 1,
+          "choices": [
+            "will finish",
+            "shall finish",
+            "finish",
+            "finished"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 22,
+      "no": "三、13",
+      "section": "选择答案",
+      "task": "综合运用",
+      "stem": "从四个答案中选出一个正确答案。对原文不得作任何改动。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "When you read the book, you’d better make a mark ______ you have any questions.",
+          "score": 1,
+          "choices": [
+            "at which",
+            "at where",
+            "the place where",
+            "where"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 23,
+      "no": "三、14",
+      "section": "选择答案",
+      "task": "综合运用",
+      "stem": "从四个答案中选出一个正确答案。对原文不得作任何改动。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "Nobody but Jane ______ the secret.",
+          "score": 1,
+          "choices": [
+            "know",
+            "knows",
+            "have known",
+            "is known"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "no": "三、15",
+      "section": "选择答案",
+      "task": "综合运用",
+      "stem": "从四个答案中选出一个正确答案。对原文不得作任何改动。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "As soon as he entered the room, he took ______ his cap and sat down.",
+          "score": 1,
+          "choices": [
+            "off",
+            "out",
+            "away",
+            "down"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 25,
+      "no": "三、16",
+      "section": "选择答案",
+      "task": "综合运用",
+      "stem": "从四个答案中选出一个正确答案。对原文不得作任何改动。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "—What are you doing? —I’m looking ______ the children. They should be back for lunch now.",
+          "score": 1,
+          "choices": [
+            "after",
+            "at",
+            "for",
+            "up"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "no": "三、17",
+      "section": "选择答案",
+      "task": "综合运用",
+      "stem": "从四个答案中选出一个正确答案。对原文不得作任何改动。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "Only one of these books is ______.",
+          "score": 1,
+          "choices": [
+            "worth to read",
+            "worth being read",
+            "worth of reading",
+            "worth reading"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "四、1–10",
+      "section": "动词填空",
+      "task": "语法填空",
+      "stem": "根据短文的意思，用括号内动词的正确形式填入空格，有的地方要加上助动词。对原文不得作任何改动。",
+      "score": 10,
+      "passage": "Thousands of years ago, the Egyptians believed strongly in life after death. They thought a person [[Q01]] his body in an after life. Therefore they treated the dead body with spices（香料）and oil and then wrapped it in cloth. The [[Q02]] body was then put in a tomb. A body [[Q03]] in such a way [[Q04]] a mummy.\n\nThe ancient Egyptian kings used to build pyramids as tombs, as they believed that the pyramids [[Q05]] them find life after death. These pyramids [[Q06]] famous as one of the Seven Wonders（奇迹）of the Ancient World.\n\nOne of the strangest things about these pyramids [[Q07]] that they were built without [[Q08]] our modern machines to carry or lift the huge stones.\n\nHave you ever seen a pyramid? Someday if you [[Q09]] a chance, you ought to go and see the pyramids. You [[Q10]] them.",
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "need",
+          "score": 1
+        },
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "wrap",
+          "score": 1
+        },
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "treat",
+          "score": 1
+        },
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "call",
+          "score": 1
+        },
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "help",
+          "score": 1
+        },
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "become",
+          "score": 1
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "be",
+          "score": 1
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "use",
+          "score": 1
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "have",
+          "score": 1
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "never, forget",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "五、1–20",
+      "section": "综合填空",
+      "task": "语法填空",
+      "stem": "根据短文的意思，从下面的表中选择适当的词，用正确的形式填入空格。每个词只准用一次。对原文不得作任何改动。\na　an　the　and　but　how　that\nso　what　when　until　after　before　behind\ntheir　them　such　turn　crawl　jump　flee\nshout　frighten　quickly　suddenly　immediately",
+      "score": 20,
+      "passage": "One day a mother rat and her babies were out in an open field. They were playing and having a good time when [[Q01]] a hungry cat came! It hid [[Q02]] a big tree and then [[Q03]] forward through the tall grass [[Q04]] it could almost hear them talk.\n\n[[Q05]] the mother rat and her babies knew [[Q06]] had happened, the cat [[Q07]] from its hiding-place and started to run [[Q08]] them.\n\nThe mother rat and her babies all [[Q09]] at once. They hurried towards [[Q10]] home, which was under a pile of large stones. [[Q11]] the baby rats were [[Q12]] scared that they could not run very [[Q13]]. Closer and closer the cat came. In no time the cat would be upon [[Q14]]. What was to be done?\n\nThe mother rat stopped running, [[Q15]] round and faced the cat, [[Q16]], “Bow! Wow! Bowwow!” just like [[Q17]] angry dog. The cat was so surprised and [[Q18]] that it ran away.\n\nThe mother rat turned to her babies, “Now you see [[Q19]] important it is to learn [[Q20]] second language!”",
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "无提示词",
+          "score": 1
+        },
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "无提示词",
+          "score": 1
+        },
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "无提示词",
+          "score": 1
+        },
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "无提示词",
+          "score": 1
+        },
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "无提示词",
+          "score": 1
+        },
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "无提示词",
+          "score": 1
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "无提示词",
+          "score": 1
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "无提示词",
+          "score": 1
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "无提示词",
+          "score": 1
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "无提示词",
+          "score": 1
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "无提示词",
+          "score": 1
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "无提示词",
+          "score": 1
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "无提示词",
+          "score": 1
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "无提示词",
+          "score": 1
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "无提示词",
+          "score": 1
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "无提示词",
+          "score": 1
+        },
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "无提示词",
+          "score": 1
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "无提示词",
+          "score": 1
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "无提示词",
+          "score": 1
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "无提示词",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "六、Ⅰ（1–3）",
+      "section": "阅读理解",
+      "task": "阅读理解",
+      "stem": "阅读下面短文，然后根据短文内容回答问题。从每小题的四个答案中选出一个正确答案。对原文不得作任何改动。",
+      "score": 6,
+      "passage": "Mrs Turner’s telephone number was 3463; the number of the cinema in her town was 3464. People often made a mistake and telephoned her when they actually wanted the cinema.\n\nOne evening the telephone bell rang and Mrs Turner answered it. A tired man’s voice came over the phone: “At what time does your last film begin?”\n\n“I’m sorry,” said Mrs Turner, “but you have the wrong number. This is not the cinema.”\n\n“Oh, it began twenty minutes ago,” said the man. “I’m sorry about that. Well, good-bye.”\n\nMrs Turner was very surprised, so she told her husband. He laughed and said, “No, that wasn’t a mistake. The man’s wife wanted to go to the cinema, but he was feeling tired, so he telephoned the cinema. His wife heard him, but she didn’t hear you. Now they will stay at home this evening, and the husband will be happy!”",
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "When the tired man telephoned Mrs Turner by mistake, she was ______ and answered that it was not the cinema.",
+          "score": 2,
+          "choices": [
+            "angry",
+            "surprised",
+            "pleased",
+            "not at all surprised"
+          ]
+        },
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "Mrs Turner was astonished because the tired man ______.",
+          "score": 2,
+          "choices": [
+            "wanted the cinema but called a wrong number",
+            "said something that had nothing to do with her answer",
+            "asked her a silly question which she refused to answer",
+            "was angry with himself for having made a mistake"
+          ]
+        },
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "According to the text, which of the following is correct?",
+          "score": 2,
+          "choices": [
+            "The man wanted to go to the cinema, but his wife didn’t.",
+            "The man’s wife wanted to go to the cinema, but he didn’t.",
+            "Both the man and his wife wanted to go to the cinema.",
+            "Neither the man nor his wife wanted to go to the cinema."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "六、Ⅱ（4–8）",
+      "section": "阅读理解",
+      "task": "阅读理解",
+      "stem": "阅读下面短文，然后根据短文内容回答问题。从每小题的四个答案中选出一个正确答案。对原文不得作任何改动。",
+      "score": 10,
+      "passage": "Mr and Mrs Smith had always spent their summer holidays in New Jersey in the past, staying in a small inn（旅店）at the foot of a hill. One year, however, Mr Smith made a lot of money in his business, so they decided to go to London and stay at a really good hotel while they went touring around that famous city.\n\nThey flew to London and arrived at their hotel late one evening. They expected that they would have to go to bed hungry, because in that small inn in New Jersey, no meals were served after seven. They were therefore surprised when the man who received them in the hall asked whether they would take dinner there that night.\n\n“Are you still serving dinner?” asked Mr Smith.\n\n“Yes, certainly, sir,” answered the man. “We serve it until half past nine.”\n\n“What are the times of meals then?” asked Mr Smith.\n\n“Well, sir,” answered the man, “We serve breakfast from seven to half past eleven in the morning, lunch from twelve to three in the afternoon, tea from four to five, and dinner from six to half past nine.”\n\n“But that hardly leaves any time for us to see the sights of London!” said Mrs Smith.",
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "Mr and Mrs Smith ______ in the past.",
+          "score": 2,
+          "choices": [
+            "had often stayed in a big hotel in New Jersey",
+            "had travelled to many places",
+            "had often stayed in a small inn",
+            "had made a lot of money"
+          ]
+        },
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "They decided to go to a really good hotel because ______.",
+          "score": 2,
+          "choices": [
+            "it was famous",
+            "it was difficult to find a cheap hotel",
+            "it was near many interesting places",
+            "they now had enough money"
+          ]
+        },
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "When they arrived at the hotel, they found ______.",
+          "score": 2,
+          "choices": [
+            "no meals were served after seven",
+            "dinner was still being served",
+            "their plane had arrived too late",
+            "they had to go to bed hungry"
+          ]
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "When the man told them the times of meals at the hotel, Mrs Smith felt ______.",
+          "score": 2,
+          "choices": [
+            "disappointed",
+            "excited",
+            "delighted",
+            "satisfied"
+          ]
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "Mrs Smith ______.",
+          "score": 2,
+          "choices": [
+            "thought she would have plenty of time to see the sights",
+            "was afraid they would have no time to tour around London",
+            "thought the hotel was not as good as the small inn",
+            "thought the hotel was much better than the small inn for its good meals"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "六、Ⅲ（9–15）",
+      "section": "阅读理解",
+      "task": "阅读理解",
+      "stem": "阅读下面短文，然后根据短文内容回答问题。从每小题的四个答案中选出一个正确答案。对原文不得作任何改动。",
+      "score": 14,
+      "passage": "It is natural that young people are often uncomfortable（不自在）when they are with their parents. They say that their parents don’t understand them. They often think that their parents are out of touch with modern ways; that they are too serious and too strict with their children; and that they seldom give their children a free hand.\n\nIt is true that parents often find it difficult to win their children’s trust and they tend to forget how they themselves felt when young.\n\nFor example, young people like to act on the spot without much thinking. It is one of their ways to show that they have grown up and they can face any difficult situation. Older people worry more easily. Most of them plan things ahead, at least in the back of their minds, and do not like their plans to be upset（扰乱）by something unexpected.\n\nWhen you want your parents to let you do something, you will have better success if you ask before you really start doing it.\n\nYoung people often make their parents angry with their choices in clothes, in entertainment and in music. But they do not mean to cause any trouble; it is just that they feel cut off from the older people’s world, into which they have not yet been accepted. That’s why young people want to make a new culture（文化）of their own. And if their parents do not like their music or entertainment or clothes or their way of speech, this will make the young people extremely happy.\n\nSometimes you are so proud of yourself that you do not want your parents to say “yes” to what you do. All you want is to be left alone and do what you like. It is natural enough, after being a child for so many years, when you were completely under your parents’ control.\n\nIf you plan to control your life, you’d better win your parents over and try to get them to understand you. If your parents see that you have a high sense of responsibility（责任）, they will certainly give you the right to do what you want to do.",
+      "parts": [
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "______ are to blame（受到责备）for the quarrels between parents and their children, according to this article.",
+          "score": 2,
+          "choices": [
+            "Parents",
+            "Young people",
+            "Neither parents nor their children",
+            "Both parents and their children"
+          ]
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "This article is particularly written for ______.",
+          "score": 2,
+          "choices": [
+            "parents",
+            "both parents and their children",
+            "young people",
+            "teachers"
+          ]
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "According to the text, young people tend to ______.",
+          "score": 2,
+          "choices": [
+            "ask for advice before they really start to do anything",
+            "do things without thinking carefully ahead",
+            "be very strict with themselves",
+            "think in the same way as their parents do"
+          ]
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "Older people tend to ______.",
+          "score": 2,
+          "choices": [
+            "remember how they themselves felt when they were young",
+            "act on the spot without thinking very carefully",
+            "plan things before they act",
+            "ask for advice from others"
+          ]
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "Young people like to have clothes, entertainment and music in their own way, because ______.",
+          "score": 2,
+          "choices": [
+            "they want to make their parents angry",
+            "they try to get their parents into trouble",
+            "they want to try on something new and look different from the older people",
+            "they know they are cleverer than the older people"
+          ]
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "According to the text, young people want to make a new culture of their own, because ______.",
+          "score": 2,
+          "choices": [
+            "they don’t feel they belong to the world of the older people",
+            "they do not want to get into trouble",
+            "they feel they are cleverer than the older people",
+            "they want to show they have grown up"
+          ]
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "If a young man plans to control his own life, it’s better for him to ______.",
+          "score": 2,
+          "choices": [
+            "do everything according to his own wish",
+            "do everything the way his parents do",
+            "do everything under his parents’ control",
+            "do everything with a high sense of responsibility"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "七、1–5",
+      "section": "补全对话",
+      "task": "语法填空",
+      "stem": "假设你是售货员。有个名叫李培的顾客来书店，花了一元钱买了两本《怎样保护视力》的书。下面是买书时的一段对话。请把你所说的五句话补全。打问号的，必须用疑问句，打句号的，必须用陈述句。",
+      "score": 10,
+      "passage": "At the Bookstore\n\nAssistant: [[Q01]]?\nLi Pei: Have you got anything that tells people how to take care of their eyes?\nAssistant: Yes. [[Q02]]?\nLi Pei: Good. How much is it?\nAssistant: [[Q03]].\nLi Pei: That’s cheap enough.\nAssistant: [[Q04]]?\nLi Pei: I’ll take two copies. How much is that?\nAssistant: [[Q05]].\nLi Pei: Here’s five yuan.\nAssistant: Thank you. Here’s your change—four yuan.",
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "无提示词",
+          "score": 2
+        },
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "无提示词",
+          "score": 2
+        },
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "无提示词",
+          "score": 2
+        },
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "无提示词",
+          "score": 2
+        },
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "无提示词",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "附加题、Ⅰ1–6、Ⅱ7–10",
+      "section": "附加题 · 选择答案",
+      "task": "词汇运用",
+      "stem": "本题成绩供参考用，不计入总分。Ⅰ. 从四个答案中，选出一个与句子划线部分的意思相符的答案。对原文不得作任何改动。〔〕表示划线范围。\n例：(C) I’m sure I locked the door, but, 〔all the same〕, I think I’ll go and check.\nA. 同时　B. 没有差别　C. 还是　D. 完全一样",
+      "score": 0,
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "He is saving up for 〔a rainy day〕.",
+          "score": 0,
+          "choices": [
+            "下雨天",
+            "雨季",
+            "困难的日子",
+            "渺茫的将来"
+          ]
+        },
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "He had a large family to support and his wages were low; however, he managed 〔to make both ends meet〕.",
+          "score": 0,
+          "choices": [
+            "量入为出",
+            "顾此失彼",
+            "两全其美",
+            "皆大欢喜"
+          ]
+        },
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "It finally 〔came home to him〕 that he had married a depraved（堕落的）woman.",
+          "score": 0,
+          "choices": [
+            "回到他家中",
+            "落在他头上",
+            "他明白过来",
+            "他罪有应得"
+          ]
+        },
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "He was a poor teacher who earned（赚）very little money. Luckily his wife was a good housekeeper（管家）who knew how 〔to make a little money go a long way〕.",
+          "score": 0,
+          "choices": [
+            "少花路费而能去很远的地方",
+            "花好大力气才能赚到一点点钱",
+            "精打细算，细水长流",
+            "为了省钱，多跑些路"
+          ]
+        },
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "I don’t know why children always 〔take to him〕. Perhaps it’s because he is such an excellent story-teller.",
+          "score": 0,
+          "choices": [
+            "长得象他",
+            "喜欢他",
+            "听他话",
+            "跟他学"
+          ]
+        },
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "When we studied the new theory more carefully we discovered that it just 〔didn’t hold water〕.",
+          "score": 0,
+          "choices": [
+            "不好理解",
+            "站不住脚",
+            "不联系实际",
+            "不能装水"
+          ]
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "Ⅱ. 在每小题的四个单词、短语或句子中，有一个和其他三个不属于同一范畴。选出这个选项。例：(D) A. brave　B. clever　C. honest　D. lazy",
+          "score": 0,
+          "choices": [
+            "friendly",
+            "quickly",
+            "proudly",
+            "eagerly"
+          ]
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "选出不同类的一项。",
+          "score": 0,
+          "choices": [
+            "France",
+            "Sweden",
+            "India",
+            "Switzerland"
+          ]
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "选出不同类的一项。",
+          "score": 0,
+          "choices": [
+            "an honest man",
+            "an angry elephant",
+            "a clever dog",
+            "a stupid donkey"
+          ]
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "选出不同类的一项。",
+          "score": 0,
+          "choices": [
+            "I’m so sorry.",
+            "Please help yourself.",
+            "I beg your pardon.",
+            "Please excuse me."
+          ]
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "001": {
+      "web": "figures/001.svg",
+      "print": "figures/001.pdf"
+    },
+    "002": {
+      "web": "figures/002.svg",
+      "print": "figures/002.pdf"
+    },
+    "003": {
+      "web": "figures/003.svg",
+      "print": "figures/003.pdf"
+    }
+  },
+  "figureHashes": {
+    "figures/001.svg": "74ee49c94b7df394a3fc36216d724194f9e0aa03d48ba19c16d8fa1bf790343f",
+    "figures/001.pdf": "ed7d7837335c7f1776282be0ee73da6c0b45b665c57ba310a915a01ae4f63137",
+    "figures/002.svg": "128b7c6e1f0b0e8d3d2c129648dfcbfb00914635da452698fab25deda0e23c85",
+    "figures/002.pdf": "18ab2e4a49914bed21e17d3c93cb29e80cd2de663e9c220faa84db6582daa6a1",
+    "figures/003.svg": "c12f5ee812a618dacae7621fb35d667f32defe73ee578ea534d1d119bdddd2f0",
+    "figures/003.pdf": "fd8cbf4b7b45a143b4d461dc03c32d7ef30b401495b8460b41c53af5ea66ed40"
+  }
+}

@@ -1,0 +1,1542 @@
+{
+  "year": 2007,
+  "paper": "湖南卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "同期媒体分题原图，1–86 题",
+  "items": 86,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Those plane tickets on Tuesday are so expensive. Can't you find anything better before Friday?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, if we want cheaper tickets, we have to leave on Thursday."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "When will the two speakers leave if they get cheaper tickets?",
+          "choices": [
+            "On Tuesday.",
+            "On Thursday.",
+            "On Friday."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Oh, my goodness. You must have left the book in the taxi. It's a very good book, you know."
+        },
+        {
+          "speaker": "A",
+          "text": "But I tell you I didn't take it. I remember clearly. Did you put it in our bedroom? Err, yes, on your dressing table."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What is the probable relationship between the two speakers?",
+          "choices": [
+            "Husband and wife.",
+            "Passenger and driver.",
+            "Salesgirl and customer."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Congratulations! I've heard that you did an excellent job on your composition."
+        },
+        {
+          "speaker": "A",
+          "text": "Thanks. I've put a lot of time into it."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What does the man imply?",
+          "choices": [
+            "He got help from the woman.",
+            "He needed more time to study.",
+            "He worked hard for his composition."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Susan, shall we go to the zoo tomorrow?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I'd love to, but I have to save the morning for an important e-mail. It's a big deal. I must make a reply and in the afternoon I will see Lisa off."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What will the woman do in the morning?",
+          "choices": [
+            "See Lisa off.",
+            "Go to the zoo.",
+            "Deal with an e-mail."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Do you know the phone number of Star Travel? I want to get some information about a bus trip across the States."
+        },
+        {
+          "speaker": "A",
+          "text": "You don't have to make a phone call. Right here in our office, we have maps, bus schedules and even a list of inexpensive hotels. They're for students, you know."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "Where does this conversation most probably take place?",
+          "choices": [
+            "In a bus.",
+            "In an office.",
+            "In a phone box."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Golden Pond Restaurant, may I help you?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, you serve beef, don't you?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure."
+        },
+        {
+          "speaker": "A",
+          "text": "What time do you open for dinner?"
+        },
+        {
+          "speaker": "B",
+          "text": "At 5:30."
+        },
+        {
+          "speaker": "A",
+          "text": "That's great. I hate to eat late and... Oh, yes, are you next to the Black Forest Restaurant?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, we are. By the way, we require a jacket and tie for gentlemen."
+        },
+        {
+          "speaker": "A",
+          "text": "Jacket and tie? Never mind. I'll go to Moon River Restaurant."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Where will the man have his dinner?",
+          "choices": [
+            "At Golden Pond Restaurant.",
+            "At Black Forest Restaurant.",
+            "At Moon River Restaurant."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What do we know about the man?",
+          "choices": [
+            "He wants to eat beef.",
+            "He likes to have dinner late.",
+            "He prefers to wear a jacket and tie."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–10",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I'm trying to get on Flight FA 3036. Am I on time?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not exactly. It's 3:20 now. But luckily for you, that flight's been delayed."
+        },
+        {
+          "speaker": "A",
+          "text": "I never thought I'd be happy about a delay, but hey, that's great news."
+        },
+        {
+          "speaker": "B",
+          "text": "Okay, just let me check your luggage and your tickets please?"
+        },
+        {
+          "speaker": "A",
+          "text": "Here you are. Which gate do I leave from?"
+        },
+        {
+          "speaker": "B",
+          "text": "Gate 38, but I'm sorry to tell you that it's been changed to Gate 5 and your plane is taking off in 20 minutes."
+        },
+        {
+          "speaker": "A",
+          "text": "Whoops, I have to run with my two kids."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "How does the man feel about the delay of his flight?",
+          "choices": [
+            "Calm.",
+            "Glad.",
+            "Angry."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "Which is the right boarding gate for the man?",
+          "choices": [
+            "Gate 5.",
+            "Gate 20.",
+            "Gate 38."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "When will the plane probably take off?",
+          "choices": [
+            "At 3:30 p.m.",
+            "At 3:40 p.m.",
+            "At 3:50 p.m."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "11–13",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Welcome to our program “Eco-tour”. Today, we are honored to invite Hannah to be our special guest. Welcome, Hannah."
+        },
+        {
+          "speaker": "B",
+          "text": "Thanks. Today I'm going to suggest some eco-tours to you."
+        },
+        {
+          "speaker": "A",
+          "text": "Okay. First, can you tell us what countries are well-known for eco-tours?"
+        },
+        {
+          "speaker": "B",
+          "text": "Actually there are lots of countries. For example, Brazil, Australia and China are some of the popular places nowadays."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, what can tourists do in these countries?"
+        },
+        {
+          "speaker": "B",
+          "text": "Quite a lot of activities. For example, we can go dolphin watching in China and river rafting in Australia."
+        },
+        {
+          "speaker": "A",
+          "text": "River rafting, terrific!"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, we can also go mountain climbing in Brazil or bird-watching in the USA."
+        },
+        {
+          "speaker": "A",
+          "text": "Wow, it sounds great, Hannah. Thanks for your kind introduction."
+        },
+        {
+          "speaker": "B",
+          "text": "You're welcome."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What are the two speakers mainly talking about?",
+          "choices": [
+            "Eco-tours.",
+            "Popular sports.",
+            "Famous countries."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "Which activity in the USA is introduced in the dialogue?",
+          "choices": [
+            "Mountain-climbing.",
+            "River-rafting.",
+            "Bird-watching."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "How many countries are mentioned in the dialogue?",
+          "choices": [
+            "Three.",
+            "Four.",
+            "Five."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "14–17",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Oh, I finished my report finally. How about your paper?"
+        },
+        {
+          "speaker": "A",
+          "text": "Done. But I'm waiting for an important call. By the way, are you going to the cafe? Can you bring me something to eat?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure. What would you like?"
+        },
+        {
+          "speaker": "A",
+          "text": "Hmm... I think I'll have a chicken sandwich."
+        },
+        {
+          "speaker": "B",
+          "text": "Okay, a chicken sandwich. Anything else?"
+        },
+        {
+          "speaker": "A",
+          "text": "Soup would be good. Yes, bring me tomato soup, and a salad and a chicken sandwich."
+        },
+        {
+          "speaker": "B",
+          "text": "Fine, tomato soup, salad and a chicken sandwich. A piece of pie for dessert?"
+        },
+        {
+          "speaker": "A",
+          "text": "No, but you know I love cakes most. Bring me three cakes and some cookies too."
+        },
+        {
+          "speaker": "B",
+          "text": "Cakes and cookies?"
+        },
+        {
+          "speaker": "A",
+          "text": "Right. That's too much. Forget cookies. Just bring me the cakes and a glass of milk and some coffee and..."
+        },
+        {
+          "speaker": "B",
+          "text": "Still more? Why don't I just bring back the whole cafe!"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "Why does the man ask the woman for help?",
+          "choices": [
+            "He has to read a report.",
+            "He has to write a paper.",
+            "He has to wait for a call."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What does the man ask the woman to do?",
+          "choices": [
+            "Buy some food.",
+            "Make tomato soup.",
+            "Bring back the café."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "Which of the following is suggested by the woman?",
+          "choices": [
+            "A pie.",
+            "A salad.",
+            "A sandwich."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "What does the woman think of the man?",
+          "choices": [
+            "Lazy.",
+            "Greedy.",
+            "Curious."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "18–20",
+      "section": "听力 · 第三节",
+      "task": "听力",
+      "stem": "请听下面一段材料，根据所听到的内容补全表格，每空不超过三个单词。\n{{table}}",
+      "table": [
+        [
+          {
+            "text": "Greenwood (a) ______",
+            "colspan": 1
+          }
+        ],
+        [
+          "To: Students of Grades (b) ______"
+        ],
+        [
+          "For: Two weeks"
+        ],
+        [
+          "Study and play with top artists!"
+        ],
+        [
+          "(c) ______ every night!"
+        ],
+        [
+          "Enjoy your life in green woods!"
+        ]
+      ],
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Hello, everyone. Welcome to Enjoy Your Life again. I'm Chris. Today we'll introduce a special camp to you for a summer vacation and for a love of music. Okay, now, let me bring it to you. Greenwood, a magical music camp for the young. It's open to boys and girls of grades three to seven. Students of all abilities will get together for two weeks and will study and play with top music artists each day. We'll experience rap music, blues, country music and much, much more. Just imagine a music camp with wonderful concerts every night. Come and share the music experience in Greenwood. Fantastic and exciting, isn't it? Here is really a big chance for all music fans. Are you ready to join us? Greenwood, a dream land for all of us. Come and enjoy your life. I'm Chris. See you tomorrow."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "(a) Greenwood",
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "(b) Grades",
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "(c) every night",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q21",
+          "number": "21",
+          "stem": "Reality is not the way you wish things to be, nor the way they appear to be, ______ the way they actually are.",
+          "score": 1,
+          "choices": [
+            "as",
+            "or",
+            "but",
+            "and"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q22",
+          "number": "22",
+          "stem": "______ the silence of the pauses, we could hear each other’s breathing and could almost hear our own heartbeats.",
+          "score": 1,
+          "choices": [
+            "In",
+            "For",
+            "Under",
+            "Between"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q23",
+          "number": "23",
+          "stem": "Polar bears live mostly on ______ sea ice, which they use as ______ platform for hunting seals.",
+          "score": 1,
+          "choices": [
+            "a; a",
+            "a; the",
+            "不填; a",
+            "the; 不填"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q24",
+          "number": "24",
+          "stem": "The biggest problem for most plants, which ______ just get up and run away when threatened, is that animals like to eat them.",
+          "score": 1,
+          "choices": [
+            "shan’t",
+            "can’t",
+            "needn’t",
+            "mustn’t"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q25",
+          "number": "25",
+          "stem": "As the years passed, many occasions—birthdays, awards, graduations—______ with Dad’s flowers.",
+          "score": 1,
+          "choices": [
+            "are marked",
+            "were marked",
+            "have marked",
+            "had marked"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q26",
+          "number": "26",
+          "stem": "It’s hard for him playing against me. I’ve got nothing to play for, but for him, he needs to win so ______.",
+          "score": 1,
+          "choices": [
+            "far",
+            "well",
+            "little",
+            "badly"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q27",
+          "number": "27",
+          "stem": "To save class time, our teacher has ______ students do half of the exercises in class and complete the other half for our homework.",
+          "score": 1,
+          "choices": [
+            "us",
+            "we",
+            "our",
+            "ours"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q28",
+          "number": "28",
+          "stem": "Having checked the doors were closed, and ______ all the lights were off, the boy opened the door to his bedroom.",
+          "score": 1,
+          "choices": [
+            "why",
+            "that",
+            "when",
+            "where"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q29",
+          "number": "29",
+          "stem": "As the light turned green, I stood for a moment, not ______, and asked myself what I was going to do.",
+          "score": 1,
+          "choices": [
+            "moved",
+            "moving",
+            "to move",
+            "being moved"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q30",
+          "number": "30",
+          "stem": "We live day by day, but in the great things, the time of days and weeks ______ so small that a day is unimportant.",
+          "score": 1,
+          "choices": [
+            "is",
+            "are",
+            "has been",
+            "have been"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q31",
+          "number": "31",
+          "stem": "Cathy is taking notes of the grammatical rules in class at Sunshine School, where she ______ English for a year.",
+          "score": 1,
+          "choices": [
+            "studies",
+            "studied",
+            "is studying",
+            "has been studying"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q32",
+          "number": "32",
+          "stem": "By serving others, a person focuses on someone other than himself or herself, ______ can be very eye-opening and rewarding.",
+          "score": 1,
+          "choices": [
+            "who",
+            "which",
+            "what",
+            "that"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q33",
+          "number": "33",
+          "stem": "Most birds find it safe to sleep in the trees, but ______ they have eggs or young chicks, they don’t use a nest.",
+          "score": 1,
+          "choices": [
+            "why",
+            "how",
+            "unless",
+            "where"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q34",
+          "number": "34",
+          "stem": "“Things ______ never come again!” I couldn’t help talking to myself.",
+          "score": 1,
+          "choices": [
+            "lost",
+            "losing",
+            "to lost",
+            "have lost"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q35",
+          "number": "35",
+          "stem": "There is an old proverb, “Love me, love my dog.” But there is ______ wisdom in this: “Love me, love my book.”",
+          "score": 1,
+          "choices": [
+            "some",
+            "much",
+            "more",
+            "most"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36–55",
+      "section": "第二部分 英语知识运用 第二节 完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，掌握其大意，然后从各题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 30.0,
+      "passage": "When I was young, my parents ran a snack bar in our small town.\nOne evening in early April, my mother told me to fill in at the snack bar [[Q36]] a worker who had the flu. I told her I would mess it up, [[Q37]] I had never worked at the bar before. I [[Q38]] that instead of making money, I would end up owing it.\n“You can do it,” said my mother, “[[Q39]], you won’t get much business until lunch.”\n“But I’ll never remember the orders, and I’m no good [[Q40]] money. Please, Mom, don’t [[Q41]] me.”\n“Then I’ll help you,” she said.\nI shrugged my shoulders. I thought my mother’s [[Q42]] was a bad one, but I [[Q43]].\nWhen I got to the bar the next day, I found my mother was [[Q44]]. Because the weather that day was rainy and cold, people wanted hot snacks and drinks. [[Q45]], I was really slow at taking the orders and making change. The line of people grew, and everybody seemed [[Q46]]. I was so nervous that my hands shook, and I [[Q47]] a cup into pieces. What a mess! Then my mother came to [[Q48]] me, and she also showed me how to make [[Q49]]. If someone gave me $5 for something that cost $3.25, I handed over [[Q50]] quarters and a dollar and said, “75 cents makes four dollars, plus one dollar makes five.” Things went more [[Q51]] after that.\nBy the end of the day, I could remember orders, [[Q52]] the bill, and make change quickly with a smile. I was even a little [[Q53]] when the sun came out and dried up business. My mother said she was proud of me, and when she [[Q54]] that I work at the snack bar again next year, I did not even shrug. I was too busy [[Q55]] the restaurant I would open one day.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "to",
+            "for",
+            "after",
+            "over"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "because",
+            "though",
+            "until",
+            "while"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "promised",
+            "noticed",
+            "worried",
+            "hoped"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "Therefore",
+            "However",
+            "Besides",
+            "Yet"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "of",
+            "on",
+            "about",
+            "with"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "blame",
+            "fool",
+            "frighten",
+            "make"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "idea",
+            "bar",
+            "day",
+            "answer"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "guessed",
+            "obeyed",
+            "begged",
+            "admitted"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "angry",
+            "sad",
+            "wrong",
+            "ashamed"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "At least",
+            "At last",
+            "At most",
+            "At first"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "surprised",
+            "impolite",
+            "pleased",
+            "impatient"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "damaged",
+            "destroyed",
+            "broke",
+            "ruined"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "scold",
+            "help",
+            "beat",
+            "save"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "money",
+            "lunch",
+            "coffee",
+            "change"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "two",
+            "three",
+            "four",
+            "five"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "smoothly",
+            "fairly",
+            "simply",
+            "conveniently"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "turn in",
+            "count out",
+            "take over",
+            "add up"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "discouraged",
+            "disturbed",
+            "disappointed",
+            "distrusted"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "thought",
+            "stated",
+            "announced",
+            "suggested"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "imagining",
+            "preparing",
+            "examining",
+            "describing"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "56–59",
+      "section": "第三部分 阅读理解 第一节 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。\n{{table}}",
+      "table": [
+        [
+          "{{media:001}}"
+        ]
+      ],
+      "score": 8,
+      "passage": "In June, 2007, a group of students from eight high schools in Winnipeg, the capital of Canada’s Manitoba province, will begin test-launching（试发射） a satellite the size of a Rubik’s cube.\nThe one-kilogram Win-Cube satellite, named for its home city and its shape, will be put into low orbit. Once in space, it can perform for a few months or up to several years, communicating information that could help find the early signs of earthquakes.\nThere are 80 similar satellite projects worldwide, but this is the first high-school based program of its kind in Canada. 30 Manitoba high school students are having a hand in designing and building the satellite, in cooperation with aerospace（航空航天的） experts and 10 students from the University of Manitoba, and with support from two other organizations.\nThe Win-Cube project is not something that goes on a piece of paper; it is real-world engineering, allowing high school students to have an opportunity to learn more about the exciting world of engineering through their participation in this challenging program. It is also taken as a wonderful example of the unique partnerships within Manitoba. Designing, building and launching a satellite with high-school participation will bring this world-class educational project into reality and Manitoba closer to space.\n“These Manitoba high school students deserve congratulations for their enthusiasm, innovation（创新）, and a strong love for discovery,” said Education, Citizenship and Youth Minister Peter Bjornson. “We want to make science more relevant（相关的）, interesting and attractive to high school students by showing them how classroom studies can relate to practical experience in the workplace or, in this case, in space,” Bjornson added.\nThe Win-Cube program is mainly aimed at inspiring a strong desire for discovery on the part of the students. It also shows Manitoba’s devotion to research and innovation and the development of a skilled workforce—all important drivers of knowledge-based economic growth.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "According to the passage, the Win-Cube satellite is ______.",
+          "score": 2,
+          "choices": [
+            "named after Manitoba and its shape",
+            "intended for international communication",
+            "designed like a Rubik’s cube both in shape and size",
+            "challenged by university students around the world"
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "According to Mr. Bjornson, ______.",
+          "score": 2,
+          "choices": [
+            "those Manitoba high school students are worth praising",
+            "the study of space can be practically made in classrooms",
+            "Manitoba high schools are famous for the study of space",
+            "scientific research is too far away from high school students"
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "The primary purpose of the project is to ______.",
+          "score": 2,
+          "choices": [
+            "find the early signs of earthquakes",
+            "relate studies to practical experience",
+            "help high school students study real-world engineering",
+            "inspire a strong desire for discovery among the students"
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "The best title for this passage may be ______.",
+          "score": 2,
+          "choices": [
+            "Manitoba School",
+            "Win-Cube Program",
+            "Space Co-operation",
+            "Satellite Launching"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "60–63",
+      "section": "第三部分 阅读理解 第一节 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。\n{{table}}",
+      "table": [
+        [
+          "{{media:002}}"
+        ]
+      ],
+      "score": 8,
+      "passage": "Welcome to my Message Board!\nSubject: Slimming down classics?\nMr. Handsome\n2007-5-12\n8:24 AM\nOrion Books, which decides there is a market in creating cut-down classics（经典著作）, is slimming down some novels by such great writers as L. Tolstoy, M. Mitchell and C. Bronte. Now, each of them has been whittled down to about 400 pages by cutting 30 to 40 per cent of the original, with words, sentences, paragraphs and, in a few cases, chapters removed. The first six shortened editions, all priced at £6.99 and advertised as great reads “in half the time”, will go on sale next month, with plans for 50 to 100 more to follow. The publishing house believes that modern readers will welcome the shorter versions.\nMr. Edwards\n2007-5-12\n9:40 AM\nWell, I’m publisher of Orion Group. Thanks for your attention, Mr. Handsome.\nI must say, the idea developed from a game of “shame” in my office. Each of us was required to confess（承认） to the most embarrassing blanks in his or her reading. I admitted that I had never read Anna Karenina and tried but failed to get through Gone with the Wind several times. One of my colleagues acknowledged skipping（跳读） Jane Eyre. We realized that life is too short to read all the books you want to and we never were going to read these ones.\nAs a leading publishing house, we are trying to make classics convenient for readers but it’s not as if we’re withdrawing the original versions. They are still there if you want to read them.\nMs. Weir\n2007-5-12\n11:35 AM\nI’m director of the online bookclub www.lovereading.co.uk.\nMr. Edwards, I think your shortened editions is a breath of fresh air. I’m guilty of never having read Anna Karenina, because it’s just so long. I’d much rather read two 300-page books than one 600-page book. I am looking forward to more shortened classics!\nMr. Crockatt\n2007-5-12\n4:38 PM\nI’m from the London independent bookshop Crockatt & Powell.\nIn my opinion, the practice is completely ridiculous. How can you edit the classics? I’m afraid reading some of these books is hard work, and that is why you have to develop as a reader. If people don’t have time to read Anna Karenina, then fine. But don’t read a shortened version and kid yourself it’s the real thing.",
+      "parts": [
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "According to the message board, Orion Books ______.",
+          "score": 2,
+          "choices": [
+            "opposes the reading of original classics",
+            "is embarrassed for cutting down classics",
+            "thinks cut-down classics have a bright future",
+            "is cautious in its decision to cut down classics"
+          ]
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "In Mr. Edwards’ opinion, Orion Group is shortening classics to ______.",
+          "score": 2,
+          "choices": [
+            "make them easier to read",
+            "meet a large demand in the market",
+            "increase the sales of literary books",
+            "compete with their original versions"
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "By describing the shortened classics as “a breath of fresh air”, Ms. Weir ______.",
+          "score": 2,
+          "choices": [
+            "speaks highly of the cut-down classics",
+            "shows her love for original classics",
+            "feels guilty of not reading the classics",
+            "disapproves of shortening the classics"
+          ]
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "Mr. Crockatt seems to imply that ______.",
+          "score": 2,
+          "choices": [
+            "reading the classic works is a confusing attempt",
+            "shortening the classics does harm to the original",
+            "publishing the cut-down classics is a difficult job",
+            "editing the classic works satisfies children’s needs"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "64–68",
+      "section": "第三部分 阅读理解 第一节 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。〔〕表示划线范围。",
+      "score": 10,
+      "passage": "Photos that you might have found down the back of your sofa are now big business!\nIn 2005, the American artist Richard Prince’s photograph of a photograph, Untitled (Cowboy), was sold for $1,248,000.\nPrince is certainly not the only contemporary artist to have worked with so-called “found photographs”—a loose term given to everything from discarded（丢弃的） prints discovered in a junk shop to old advertisements or amateur photographs from a stranger’s family album. The German artist Joachim Schmid, who believes “basically everything is worth looking at”, has gathered discarded photographs, postcards and newspaper images since 1982. In his on-going project, Archiv, he groups photographs of family life according to themes: people with dogs; teams; new cars; dinner with the family; and so on.\nLike Schmid, the editors of several self-published art magazines also champion（捍卫） found photographs. One of 〔them〕, called simply Found, was born one snowy night in Chicago, when Davy Rothbard returned to his car to find under his wiper（雨刷） an angry note intended for someone else: “Why’s your car HERE at HER place?” The note became the starting point for Rothbard’s addictive publication, which features found photographs sent in by readers, such as a poster discovered in your drawer.\nThe whole found-photograph phenomenon has raised some questions. Perhaps one of the most difficult is: can these images really be considered as art? And if so, whose art? Yet found photographs produced by artists, such as Richard Prince, may raise endless possibilities. What was the cowboy in Prince’s Untitled doing? Was he riding his horse hurriedly to meet someone? Or how did Prince create this photograph? It’s anyone’s guess. In addition, as we imagine the back-story to the people in the found photographs artists, like Schmid, have collated（整理）, we also turn toward our own photographic albums. Why is memory so important to us? Why do we all seek to freeze in time the faces of our children, our parents, our lovers, and ourselves? Will they mean anything to anyone after we’ve gone?\nIn the absence of established facts, the vast collections of found photographs give our minds an opportunity to wander freely. That, above all, is why they are so fascinating.",
+      "parts": [
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "The first paragraph of the passage is used to ______.",
+          "score": 2,
+          "choices": [
+            "remind readers of found photographs",
+            "advise readers to start a new kind of business",
+            "ask readers to find photographs behind sofas",
+            "show readers the value of found photographs"
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "According to the passage, Joachim Schmid ______.",
+          "score": 2,
+          "choices": [
+            "is fond of collecting family life photographs",
+            "found a complaining note under his car wiper",
+            "is working for several self-published magazines",
+            "wondered at the artistic nature of found photographs"
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "The underlined word “them” in Para 4 refers to ______.",
+          "score": 2,
+          "choices": [
+            "the readers",
+            "the editors",
+            "the found photographs",
+            "the self-published magazines"
+          ]
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "By asking a series of questions in Para 5, the author mainly intends to indicate that ______.",
+          "score": 2,
+          "choices": [
+            "memory of the past is very important to people",
+            "found photographs allow people to think freely",
+            "the back-story of found photographs is puzzling",
+            "the real value of found photographs is questionable"
+          ]
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "The author’s attitude towards found photographs can be described as ______.",
+          "score": 2,
+          "choices": [
+            "critical",
+            "doubtful",
+            "optimistic",
+            "satisfied"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "69–72",
+      "section": "第三部分 阅读理解 第一节 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 8,
+      "passage": "One of our biggest fears nowadays is that our kids might some day get lost in a “sea of technology” rather than experiencing the natural world. Fear-producing TV and computer games are leading to a serious disconnect between kids and the great outdoors, which will change the wild places of the world, its creatures and human health for the worse, unless adults get working on child’s play.\nEach of us has a place in nature we go sometimes, even if it was torn down. We cannot be the last generation to have that place. At this rate, kids who miss the sense of wonder outdoors will not grow up to be protectors of natural landscapes. “If the decline in parks use continues across North America, who will defend parks against encroachment（蚕食）?” asks Richard Louv, author of Last Child in the Woods.\nWithout having a nature experience, kids can turn out just fine, but they are missing out a huge enrichment of their lives. That applies to everything from their physical health and mental health, to stress levels, creativity and cognitive（认知的） skills. Experts predict modern kids will have poorer health than their parents—and they say a lack of outside play is surely part of it; research suggests that kids do better academically in schools with a nature component and that play in nature fosters（培养） leadership by the smartest, not by the toughest. Even a tiny outdoor experience can create wonder in a child. The three-year-old turning over his first rock realizes he is not alone in the world. A clump of trees on the roadside can be the whole universe in his eyes. We really need to value that more.\nKids are not to blame. They are over-protected and frightened. It is dangerous out there from time to time, but repetitive stress from computers is replacing breaking an arm as a childhood rite（仪式） of passage.\nEveryone, from developers, to schools and outdoorsy citizens, should help regain for our kids some of the freedom and joy of exploring, taking friendship in fields and woods that cement（增强） love, respect and need for landscape. As parents, we should devote some of our energies to taking our kids into nature. This could yet be our greatest cause.",
+      "parts": [
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "The main idea of Paragraph 2 is that ______.",
+          "score": 2,
+          "choices": [
+            "kids are missing the sense of wonder outdoors",
+            "parks are in danger of being gradually encroached",
+            "Richard Louv is the author of Last Child in the Woods",
+            "children are expected to develop into protectors of nature"
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "According to the passage, children without experiencing nature will ______.",
+          "score": 2,
+          "choices": [
+            "keep a high sense of wonder",
+            "be over-protected by their parents",
+            "be less healthy both physically and mentally",
+            "change wild places and creatures for the better"
+          ]
+        },
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "According to the author, children’s breaking an arm is ______.",
+          "score": 2,
+          "choices": [
+            "the fault on the part of their parents",
+            "the natural experience in their growing up",
+            "the result of their own carelessness in play",
+            "the effect of their repetitive stress from computers"
+          ]
+        },
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "In writing this passage, the author mainly intends to ______.",
+          "score": 2,
+          "choices": [
+            "blame children for getting lost in computer games",
+            "encourage children to protect parks from encroachment",
+            "show his concern about children’s lack of experience in nature",
+            "inspire children to keep the sense of wonder about things around"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "73–75",
+      "section": "第三部分 阅读理解 第二节 简答题",
+      "task": "阅读理解",
+      "stem": "阅读下面短文，根据各小题的具体要求，简要回答问题。〔〕表示划线范围。\n{{table}}",
+      "table": [
+        [
+          "{{media:003}}"
+        ]
+      ],
+      "score": 6,
+      "passage": "The north magnetic pole（磁极） is no longer a resident of Canada. It has drifted across the Canadian Arctic and is now 〔angling〕 toward Siberia.\nNot to be confused with the geographic North Pole—the northern extremity of the Earth’s axis（地轴）, the north magnetic pole (where the Earth’s magnetic field is directed downward) is moving due to natural changes in the Earth’s magnetic field, a process that originates about 3,000 kilometers below our feet, in the outer core（核心） of the planet. But scientists are now noticing that the magnetic pole has picked up its pace.\nOver the past century, the pole has been migrating at an average speed of 10 kilometers per year, says Larry Newitt, head of Geomagnetic Laboratory at Natural Resources Canada in Ottawa. Since the 1970s, this speed has increased to about 50 kilometers per year.\nScientists are wondering why the speed is increasing, says Newitt. One hypothesis（假说） relates it to “magnetic jerks”, sudden shifts（变化） in the rate of change of the magnetic field. There have been three jerks in the past four decades, each one correlating to an increase in speed.\nIf the north magnetic pole continues at its current rate, it could reach Siberia by 2056.\n“For most of recorded history, the pole has been a part of Canada, and now it’s not,” says Newitt. “It may be a blow to our collective psyche, but other than that, it doesn’t have a major effect on most people’s existence.”",
+      "parts": [
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "73. Find in the passage a word closest in meaning to the underlined word “angling”.",
+          "score": 2
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "What could happen to the north magnetic pole by the middle of the 21st century?（回答词数不超过8个）",
+          "score": 2
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "What is the main idea of the passage?（回答词数不超过8个）",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "76–85",
+      "section": "第四部分 书面表达 第一节 填空",
+      "task": "阅读理解",
+      "stem": "阅读下面短文，根据所读内容在图中各空填上适当的单词或短语。每空不超过3个单词。图中字母仅用于标识空位。\n{{table}}",
+      "table": [
+        [
+          "{{media:004}}"
+        ]
+      ],
+      "score": 10,
+      "passage": "Host family accommodation, or living with host families, remains popular among language travel students for its unique advantages. These days, host families are trying to offer more in terms of quality, for they still have something to worry about.\nHost family accommodation is often seen as the number-one choice for its advantages in language study, cultural communication and cost of living. Staying alongside host families enables students to get enough practice for the short time of their studying so that their language acquisition is likely to become faster. Living in host families also has the advantage for students of being able to spend a lot of time communicating with their “host parents”, and get to know the local way of life, people and culture. Another advantage is that host family accommodation can sometimes be the least expensive. It attracts students for it ensures them a family type of living at a low cost.\nThe advantages, however, have not prevented host families from worrying. On one hand, some host families are losing their unique selling point. The problem is that the majority of hosts in big cities, now generally single and young, have less time available for students but the selling point for host family accommodation is communication practice. On the other hand, students’ expectations have risen. They are becoming more demanding and asking for more than ever from their accommodation, as they come mainly from high socio-economic groups in their own countries.\nTo get out of the difficult situation, host families are now making efforts to improve the quality of service. They are trying to make living conditions better, including broadband Internet service, private bathroom, and access to plenty of hot water for long showers. They are also providing students with structured family activities.\nIt is believed that host family accommodation will keep the popularity vote with language travel students.",
+      "parts": [
+        {
+          "key": "Q76",
+          "number": "76",
+          "stem": "图中 A 处",
+          "score": 1
+        },
+        {
+          "key": "Q77",
+          "number": "77",
+          "stem": "图中 B 处",
+          "score": 1
+        },
+        {
+          "key": "Q78",
+          "number": "78",
+          "stem": "图中 C 处",
+          "score": 1
+        },
+        {
+          "key": "Q79",
+          "number": "79",
+          "stem": "图中 D 处",
+          "score": 1
+        },
+        {
+          "key": "Q80",
+          "number": "80",
+          "stem": "图中 E 处",
+          "score": 1
+        },
+        {
+          "key": "Q81",
+          "number": "81",
+          "stem": "图中 F 处",
+          "score": 1
+        },
+        {
+          "key": "Q82",
+          "number": "82",
+          "stem": "图中 G 处",
+          "score": 1
+        },
+        {
+          "key": "Q83",
+          "number": "83",
+          "stem": "图中 H 处",
+          "score": 1
+        },
+        {
+          "key": "Q84",
+          "number": "84",
+          "stem": "图中 I 处",
+          "score": 1
+        },
+        {
+          "key": "Q85",
+          "number": "85",
+          "stem": "图中 J 处",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "第四部分 第二节",
+      "section": "第四部分 书面表达 第二节 写作",
+      "task": "书面表达",
+      "stem": "假设你叫王平，李华是你的同窗好友，请你根据下列要点，用英文给李华写一篇毕业留言。\n要点：\n1．简要表述李华在你心目中的印象；\n2．用一到两个相关的事例进行具体描述；\n3．对李华表示美好的祝愿。\n注意：\n1．内容积极向上，语意连贯，结构完整。词数 120 左右。\n2．不能写成诗歌形式，不能使用真实姓名和学校名称。",
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "请按要求写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "001": {
+      "web": "figures/001.svg",
+      "print": "figures/001.pdf"
+    },
+    "002": {
+      "web": "figures/002.svg",
+      "print": "figures/002.pdf"
+    },
+    "003": {
+      "web": "figures/003.svg",
+      "print": "figures/003.pdf"
+    },
+    "004": {
+      "web": "figures/004.svg",
+      "print": "figures/004.pdf"
+    }
+  },
+  "figureHashes": {
+    "figures/001.svg": "c2f2405139ec49409ca5d51b163980f1cb86dd78b591902d1afb7165f949681b",
+    "figures/001.pdf": "96dbf7340f3525a2f40f136e92772c6f342b84da764afb0941e350de0844cbac",
+    "figures/002.svg": "5c2010e2e2eace2a90aa35895fc8cb823e565c3b3ae2c626eba08ff1b9897aa0",
+    "figures/002.pdf": "387ee35d9c62161f54d31862bf9a93ab23bbcf5ff4181f37898db8c49e34f51e",
+    "figures/003.svg": "eab626fa920bdc8a0a41404c7ecb06294e25f18f9d5957bbaacb62b54be96632",
+    "figures/003.pdf": "33e41e515e34591d74d34c5b9cb19e1ff561523fa003ace98663e6443df8e574",
+    "figures/004.svg": "11113996cccbe69449c5bb91fba2e3258e712eec2a89b3f2e1fd82b596b7b6a6",
+    "figures/004.pdf": "83a4c08136170245d7be2f1496a07749fad34b4ccbb005b8abe5eb766038bf89"
+  }
+}

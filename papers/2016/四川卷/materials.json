@@ -1,0 +1,1143 @@
+{
+  "year": 2016,
+  "paper": "四川卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "人民网于 2016 年 6 月 9 日刊登的四川英语试卷及参考答案图",
+  "items": 72,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Lucy, would you like to have lunch with me tomorrow?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, I'd really love to, but I have an appointment with my dentist at 11:30. Thanks for inviting me."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What will Lucy do at 11:30 tomorrow?",
+          "choices": [
+            "Go out for lunch.",
+            "See her dentist.",
+            "Visit a friend."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Peter, how is the weather now? Is it still raining?"
+        },
+        {
+          "speaker": "A",
+          "text": "No, but there's still lots of clouds. The weatherman said the sun wouldn't come out until next week."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What is the weather like now?",
+          "choices": [
+            "It's sunny.",
+            "It's rainy.",
+            "It's cloudy."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I'm sorry I was late for class today, Dr. Simpson."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I'll let it go this time. But you saw it disturbed the rest of the class."
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, I realized that. I won't let it happen again."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "Why does the man talk to Dr. Simpson?",
+          "choices": [
+            "To make an apology.",
+            "To ask for help.",
+            "To discuss his studies."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hi, Mike. Listen, I'm coming back this afternoon, and I'll take a bus from the railway station. So, you don't need to come and pick me up."
+        },
+        {
+          "speaker": "A",
+          "text": "OK, take care, and see you soon."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "How will the woman get back from the railway station?",
+          "choices": [
+            "By train.",
+            "By car.",
+            "By bus."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Jenny, there's an opening for an assistant manager in our company. You should give it a try."
+        },
+        {
+          "speaker": "B",
+          "text": "Thank you George, but I've decided to travel a bit before finding another job."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What does Jenny decide to do first?",
+          "choices": [
+            "Look for a job.",
+            "Go on a trip.",
+            "Get an assistant."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "By the way, do you know what time it is?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, it's a quarter to two."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, I've got to go."
+        },
+        {
+          "speaker": "B",
+          "text": "See Linda in the library?"
+        },
+        {
+          "speaker": "A",
+          "text": "No. Actually I'm going to meet with Professor Smith at ten past two. You may continue our project discussion with Michael."
+        },
+        {
+          "speaker": "B",
+          "text": "All right."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "What time is it now?",
+          "choices": [
+            "1:45.",
+            "2:10.",
+            "2:15."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What will the man do?",
+          "choices": [
+            "Work on a project.",
+            "See Linda in the library.",
+            "Meet with Professor Smith."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–10",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Harry, guess what? I've just received an email from Pamela. She and Peter are coming down to see us this weekend."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, that's good news! We haven't seen them for ages."
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah. The last time we met them was at our wedding three years ago."
+        },
+        {
+          "speaker": "A",
+          "text": "Did Pamela mention how long they'll stay?"
+        },
+        {
+          "speaker": "B",
+          "text": "About one week."
+        },
+        {
+          "speaker": "A",
+          "text": "Great! I can't wait to show them around our new house."
+        },
+        {
+          "speaker": "B",
+          "text": "Me too. We haven't had any guests since we moved in here. If the weather is fine, we can have a barbecue in the garden."
+        },
+        {
+          "speaker": "A",
+          "text": "Good idea. I'll go to the market tomorrow to buy all the things we'll need."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What are the speakers talking about?",
+          "choices": [
+            "Having guests this weekend.",
+            "Going out for sightseeing.",
+            "Moving into a new house."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What is the relationship between the speakers?",
+          "choices": [
+            "Neighbors.",
+            "Husband and wife.",
+            "Host and visitor."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What will the man do tomorrow?",
+          "choices": [
+            "Work in his garden.",
+            "Have a barbecue.",
+            "Do some shopping."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "11–13",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hello, everyone. Welcome to our program. Today, we are fortunate to have a special guest with us. Some of you may have heard of him before. He's an artist. His works have received many prizes and have been shown in over one hundred exhibitions across the country — Los Angeles, New York, Philadelphia, to name just a few. His name is Chris Cucksy. So Chris, tell us a bit about yourself."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I was born in Springfield, Missouri, and grew up in Kansas. I didn't come from a family with wealth or position, but I did manage to get a master's degree in fine arts."
+        },
+        {
+          "speaker": "B",
+          "text": "When did you first start to make art? And what was the turning point in your life that made you an artist?"
+        },
+        {
+          "speaker": "A",
+          "text": "I always liked drawing as early as I can remember, so right from then, I knew what I was going to be: an artist."
+        },
+        {
+          "speaker": "B",
+          "text": "What is it that always inspires you to create?"
+        },
+        {
+          "speaker": "A",
+          "text": "Nature is the biggest inspiration. I'm always inspired by things of beauty and harmony."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "Where was the man born?",
+          "choices": [
+            "In Philadelphia.",
+            "In Springfield.",
+            "In Kansas."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What did the man like doing when he was a child?",
+          "choices": [
+            "Drawing.",
+            "Traveling.",
+            "Reading."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What inspires the man most in his work?",
+          "choices": [
+            "Education.",
+            "Family love.",
+            "Nature."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "14–17",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You must be pretty excited about your trip to Europe, Dorothy. When are you leaving?"
+        },
+        {
+          "speaker": "B",
+          "text": "In just two weeks, and I am excited. I've been looking forward to this training program for a long time. But there are still a few things I need to do before I go."
+        },
+        {
+          "speaker": "A",
+          "text": "Like what?"
+        },
+        {
+          "speaker": "B",
+          "text": "Like renewing my passport and figuring out what to do with my apartment while I'm gone."
+        },
+        {
+          "speaker": "A",
+          "text": "You are not going to give it up, are you?"
+        },
+        {
+          "speaker": "B",
+          "text": "No way! I'll never find another apartment like it around here. But I don't like the idea of paying three months for an empty apartment, either. So, I'm looking for someone to take it while I'm away."
+        },
+        {
+          "speaker": "A",
+          "text": "Um, let me think. Oh, I know just a person. An old colleague of mine, Jim Thomas. He is coming here to do some research this summer, from June to August."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, that's exactly when I'll be away!"
+        },
+        {
+          "speaker": "A",
+          "text": "Tell you what: I'll be calling Jim late this week anyway, so I'll mention it to him."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, thanks, Bill."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "Why is Dorothy going to Europe?",
+          "choices": [
+            "To attend a training program.",
+            "To carry out some research.",
+            "To take a vacation."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "How long will Dorothy stay in Europe?",
+          "choices": [
+            "A few days.",
+            "Two weeks.",
+            "Three months."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What does Dorothy think of her apartment?",
+          "choices": [
+            "It's expensive.",
+            "It's satisfactory.",
+            "It's inconvenient."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "What does Bill offer to do for Dorothy?",
+          "choices": [
+            "Recommend her apartment.",
+            "Find a new apartment.",
+            "Take care of her apartment."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "18–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "I hope I've given you a clear idea of the schedule for your London weekend. And, before I finish, let me just give you some advice which should make your stay more enjoyable. Firstly, please do remember to put on some comfortable shoes. London is a big place, and whatever you do, you'll find yourself doing quite a lot of walking. So, comfortable shoes are really necessary. And secondly, let me ask you to please look after your money. Keep it safe at all times, and then you will not have any unpleasant accident, which could ruin your whole weekend. You'll find a copy of your weekend's schedule in your room. Take a look at it, and make sure you're clear about everything. Well, that's all from me for now. Go and leave your luggage in your rooms. I'll be seeing you here again in fifteen minutes. Goodbye for now!"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "What are the tourists advised to do when touring London?",
+          "choices": [
+            "Take their tour schedule.",
+            "Watch out for the traffic.",
+            "Wear comfortable shoes."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "What will the tourists do in fifteen minutes?",
+          "choices": [
+            "Meet the speaker.",
+            "Go to their rooms.",
+            "Change some money."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "Where probably is the speaker?",
+          "choices": [
+            "In a park.",
+            "In a hotel.",
+            "In a shopping centre."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21–23",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 6,
+      "passage": "Basketball Statistician Help Wanted\nThe Athletic Department is looking for students to help assist staff during the Fall 2016, Winter 2016-17 and Spring 2017 semesters. Students in this position will be keeping live statistics during basketball games. Students must meet all of the following requirements:\n• Good computer skills\n• Available evenings and weekends\n• Knowing basketball rules and statistics\nStudents interested in working for the Athletic Department should contact the Athletic Coordinator at their respective (各自的) campuses.\n• TP/SS Athletic Coordinator, Michael Simone, 240-567-1308\n• Rockville Athletic Coordinator, Jorge Zuniga, 240-567-7589\n• Springfield Athletic Coordinator, Gary Miller, 240-567-2273\n• Germantown Athletic Coordinator, Gauri Chavan, 240-567-6915",
+      "parts": [
+        {
+          "key": "Q21",
+          "number": "21",
+          "stem": "When will the job start?",
+          "score": 2,
+          "choices": [
+            "In May 2016.",
+            "In May 2017.",
+            "In September 2016.",
+            "In September 2017."
+          ]
+        },
+        {
+          "key": "Q22",
+          "number": "22",
+          "stem": "Who is more likely to get the job?",
+          "score": 2,
+          "choices": [
+            "Sam, English major, member of the college basketball team.",
+            "Judy, IT staff with night classes, children’s basketball team coach.",
+            "Ted, computer major, basketball fan, free on evenings and weekends.",
+            "Molly, part-time programmer, high school basketball player, new mother."
+          ]
+        },
+        {
+          "key": "Q23",
+          "number": "23",
+          "stem": "Whom should you contact if you want to apply for the job in Rockville?",
+          "score": 2,
+          "choices": [
+            "Michael.",
+            "Jorge.",
+            "Gauri.",
+            "Gary."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "no": "24–27",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "If you could have one superpower, what would it be?\nDreaming about whether you would want to read minds, see through walls, or have superhuman strength may sound silly, but it actually gets to the heart of what really matters in your life.\nEvery day in our work, we are inspired by the people we meet doing extraordinary things to improve the world.\nThey have a different kind of superpower that all of us possess: the power to make a difference in the lives of others.\nWe’re not saying that everyone needs to contribute their lives to the poor. Your lives are busy enough doing homework, playing sports, making friends, seeking after your dreams. But we do think that you can live a more powerful life when you devote some of your time and energy to something much larger than yourself. Find an issue you are interested in and learn more. Volunteer or, if you can, contribute a little money to a cause. Whatever you do, don’t be a bystander. Get involved. You may have the opportunity to make your biggest difference when you’re older. But why not start now?\nOur own experience working together on health, development, and energy the last twenty years has been one of the most rewarding parts of our lives. It has changed who we are and continues to fuel our optimism about how much the lives of the poorest people will improve in the years ahead.",
+      "parts": [
+        {
+          "key": "Q24",
+          "number": "24",
+          "stem": "What does the underlined part “what really matters in your life” in Paragraph 2 refer to?",
+          "score": 2,
+          "choices": [
+            "Your life style.",
+            "Your life value.",
+            "Your trouble in life.",
+            "Your life experience."
+          ]
+        },
+        {
+          "key": "Q25",
+          "number": "25",
+          "stem": "Why does the author say they are inspired every day?",
+          "score": 2,
+          "choices": [
+            "They possess different kinds of superpowers.",
+            "They have got the power to change the world.",
+            "Some people around them are making the world better.",
+            "There are many powerful people in their life and work."
+          ]
+        },
+        {
+          "key": "Q26",
+          "number": "26",
+          "stem": "What does the author stress in Paragraph 5?",
+          "score": 2,
+          "choices": [
+            "Learning more and contributing more to a cause.",
+            "Rising above self and acting to help others.",
+            "Working hard to get a bigger opportunity.",
+            "Trying your best to help the poor."
+          ]
+        },
+        {
+          "key": "Q27",
+          "number": "27",
+          "stem": "What can be inferred from the last paragraph?",
+          "score": 2,
+          "choices": [
+            "The author believes the lives of the poorest will get better.",
+            "Much more progress will be made in the near future.",
+            "The work on health is the most valuable experience.",
+            "People’s efforts have been materially rewarded."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "no": "28–31",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "In the depths of the French Guianese rainforest, there still remain unusual groups of indigenous (土著的) people. Surprisingly, these people live largely by their own laws and their own social customs. And yet, people in this area are in fact French citizens because it has been a colony (殖民地) of the French Republic since 1946. In theory, they should live by the French law. However, their remote locations mean that the French law is often ignored or unknown, thus making them into an interesting area of “lawlessness” in the world.\nThe lives of these people have finally been recorded thanks to the efforts of a Frenchman from Paris called Gin. Gin spent five months in early 2015 exploring the most remote corners of this area, which sits on the edge of the Amazon rainforest, with half its population of only 250,000 living in its capital, Cayenne.\n“I have a special love for the French Guianese people. I have worked there on and off for almost ten years,” says Gin. “I’ve been able to keep firm friendships with them. Thus I have been allowed to gain access to their living environment. I don’t see it as a lawless land. But rather I see it as an area of freedom.”\n“I wanted to show the audience a photographic record touching upon the uncivilized life,” continues Gin. “I prefer to work in black and white, which allows me to show different specific worlds more clearly.”\nHis black-and-white pictures present a world almost lost in time. These pictures show people seemingly pushed into a world that they were unprepared for. These local citizens now have to balance their traditional self-supporting hunting lifestyle with the lifestyle offered by the modern French Republic, which brings with it not only necessary state welfare, but also alcoholism, betrayal and even suicide.",
+      "parts": [
+        {
+          "key": "Q28",
+          "number": "28",
+          "stem": "Why does the author feel surprised about the indigenous people in French Guiana?",
+          "score": 2,
+          "choices": [
+            "They seldom follow the French law.",
+            "They often ignore the Guianese law.",
+            "They are separated from the modern world.",
+            "They are both Guianese and French citizens."
+          ]
+        },
+        {
+          "key": "Q29",
+          "number": "29",
+          "stem": "Gin introduces the special world of the indigenous Guianese as _________.",
+          "score": 2,
+          "choices": [
+            "a tour guide",
+            "a geographer",
+            "a film director",
+            "a photographer"
+          ]
+        },
+        {
+          "key": "Q30",
+          "number": "30",
+          "stem": "What is Gin’s attitude towards the lives of the indigenous Guianese?",
+          "score": 2,
+          "choices": [
+            "Cautious.",
+            "Doubtful.",
+            "Uninterested.",
+            "Appreciative."
+          ]
+        },
+        {
+          "key": "Q31",
+          "number": "31",
+          "stem": "What does the underlined word “it” in the last paragraph refer to?",
+          "score": 2,
+          "choices": [
+            "The modern French lifestyle.",
+            "The self-supporting hunting.",
+            "The uncivilized world.",
+            "The French Republic."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "no": "32–35",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "A warm drink of milk before bed has long been the best choice for those wanting a good night’s sleep. But now a study has found it really does help people nod off—if it is milked from a cow at night.\nResearchers have discovered that “night milk” contains more melatonin (褪黑激素), which has been proven to help people feel sleepy and reduce anxiety.\nThe study, by researchers from Seoul, South Korea, involved mice being fed with dried milk powder made from cows milked both during the day and at night.\nThose given night milk, which contained 10 times the amount of melatonin, were less active and less anxious than those fed with the milk collected during daytime, according to the study published in The Journal of Medicinal Food.\nNight milk quickened the start of sleep and caused the mice to sleep longer.\nWhile the effect of cows milk harvested at different time has not been tested on humans up to now, taking melatonin drugs has been suggested to those who are struggling to fall asleep at night.\nPrevious studies have also indicated that milk can be excellent for helping sleep because of the calcium content, which helps people to relax.\nMilk is also sugar-free and additive-free with nutritionists recommending skimmed milk as the best choice before bed as it is the least fattening. The more fat you take in before bedtime, the greater burden you will put on your body at night.",
+      "parts": [
+        {
+          "key": "Q32",
+          "number": "32",
+          "stem": "According to the text, the mice fed with daytime milk ________.",
+          "score": 2,
+          "choices": [
+            "started sleep more easily",
+            "were more anxious",
+            "were less active",
+            "woke up later"
+          ]
+        },
+        {
+          "key": "Q33",
+          "number": "33",
+          "stem": "Which of the following is true of melatonin according to the text?",
+          "score": 2,
+          "choices": [
+            "It’s been tested on mice for ten times.",
+            "It can make people more energetic.",
+            "It exists in milk in great amount.",
+            "It’s used in sleeping drugs."
+          ]
+        },
+        {
+          "key": "Q34",
+          "number": "34",
+          "stem": "What can be a suitable title for the text?",
+          "score": 2,
+          "choices": [
+            "Night Milk and Sleep",
+            "Fat, Sugar and Health",
+            "An Experiment on Mice",
+            "Milk Drinking and Health"
+          ]
+        },
+        {
+          "key": "Q35",
+          "number": "35",
+          "stem": "How does the author support the theme of the text?",
+          "score": 2,
+          "choices": [
+            "By giving examples.",
+            "By stating arguments.",
+            "By explaining statistical data.",
+            "By providing research results."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "no": "36–40",
+      "section": "七选五",
+      "task": "七选五",
+      "stem": "根据短文内容，从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。\nA. However, women, on average, live longer.\nB. The biological factor plays an important part.\nC. Women are also helped by their female genes.\nD. The female hormones also protect the body in another way.\nE. Recent research seems to support both of these possibilities.\nF. Therefore, women are more healthy than men and can live a better life.\nG. Hormones are chemicals which are produced by the body to control various body functions.",
+      "score": 10,
+      "passage": "Both men and women are living longer these days in industrialized countries. [[Q36]] In general, they can expect to live six or seven years more than men. One reason for this is biological.\nOne important biological factor that helps women live longer is the difference in hormones between men and women. [[Q37]] Between the ages of about 12 and 50, women produce hormones that are involved in fertility (生育能力). These hormones also have a positive effect on the heart and blood flow. In fact, women are less likely to have high blood pressure or to die from heart attacks.\n[[Q38]] They help the body defend itself against some kinds of infections. This means that women generally get sick less often and less seriously than men. The common cold is a good example: women, on average, get fewer colds than men.\n[[Q39]] Scientists are still not exactly sure how genes influence aging, but they believe that they do. Some think that a woman’s body cells have a tendency (倾向) to age more slowly than a man’s. Others think that a man’s body cells have a tendency to age more quickly. [[Q40]]",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "no": "41–60",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 30.0,
+      "passage": "Lainey finished third grade. She had good grades and could read [[Q41]] grade level, but she did not like to read. On a family car trip, her Aunt Dede pulled out a copy of Harry Potter, as a surprise for her [[Q42]]. But Lainey took one look at it, [[Q43]] her eyes, and said, “Borrrring!”\nAunt Dede, a teacher, had read the book to her students, and they loved it. [[Q44]] the youngest children in the class were [[Q45]] by the story. They [[Q46]] with great interest, and then [[Q47]] joined in grand conversations about Harry’s adventures.\n“How can you say it’s [[Q48]]? Have you read it?” asked Aunt Dede.\n“No, it’s too long and it doesn’t have any [[Q49]],” complained Lainey.\n“Oh, that’s where you are [[Q50]]; there are lots of pictures. Every page is full of pictures; you just have to read the words to [[Q51]] them. It’s like magic.”\n“Nice try, Aunt Dede,” Lainey replied [[Q52]] from the back seat.\nAnother [[Q53]] was in order. “Well, if you don’t want to read it, give it [[Q54]]. Maybe your mom would [[Q55]] hearing the story.” The book sailed through the air to Aunt Dede and she began to read it aloud. By the end of the first chapter, [[Q56]] were coming from the back seat: “Please read a little [[Q57]].”\nLainey is an example of an [[Q58]] reader. As shown here, Lainey can become [[Q59]] about reading when [[Q60]] with literature on topics that interest her, and when the people around her model involvement in the reading process.",
+      "parts": [
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "within",
+            "on",
+            "to",
+            "above"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "daughter",
+            "niece",
+            "student",
+            "friend"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "opened",
+            "dried",
+            "rolled",
+            "shaded"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "Even",
+            "Still",
+            "Just",
+            "Yet"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "surprised",
+            "annoyed",
+            "puzzled",
+            "attracted"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "read",
+            "told",
+            "listened",
+            "wrote"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "suspectedly",
+            "anxiously",
+            "calmly",
+            "enthusiastically"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "amazing",
+            "boring",
+            "ridiculous",
+            "humorous"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "pictures",
+            "stories",
+            "adventures",
+            "conversations"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "crazy",
+            "foolish",
+            "wrong",
+            "different"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "see",
+            "match",
+            "show",
+            "recognize"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "sourly",
+            "patiently",
+            "eagerly",
+            "shyly"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "idea",
+            "try",
+            "belief",
+            "behavior"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "away",
+            "out",
+            "in",
+            "back"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "enjoy",
+            "admit",
+            "mind",
+            "finish"
+          ]
+        },
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "decisions",
+            "requests",
+            "comments",
+            "promises"
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "more clearly",
+            "longer",
+            "louder",
+            "more carefully"
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "unpleasant",
+            "innocent",
+            "unwilling",
+            "independent"
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "astonished",
+            "worried",
+            "confused",
+            "excited"
+          ]
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "presented",
+            "concerned",
+            "disturbed",
+            "replaced"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "no": "61–70",
+      "section": "语法填空",
+      "task": "语法填空",
+      "stem": "阅读下面短文，在空白处填入 1 个适当的单词或括号内单词的正确形式。",
+      "score": 15.0,
+      "passage": "The giant panda [[Q61]] by people throughout the world. Chinese scientists [[Q62]] had a chance to study a wild female panda with a newborn baby. She was a very [[Q63]] mother. For 25 days, she never left her baby, not even to find something [[Q64]]! She would not let any other pandas come near. She licked the baby constantly to keep it clean. Any smell might attract natural [[Q65]] that would try to eat the little panda. The mother held the baby in her front paws much the way a human does. [[Q66]] it cried, she rocked it back and forth and gave it little comforting pats. The mother continued to care for the young panda [[Q67]] more than two years. By that time, the panda no longer needed [[Q68]] mother for food. However, it stayed with her and learned about the ways of the forest. Then, after two and a half years, the mother [[Q69]] the young panda away. It was time for her to have a new baby, [[Q70]] it was also time for the young panda to be independent.",
+      "parts": [
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "love",
+          "score": 1.5
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "recent",
+          "score": 1.5
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "care",
+          "score": 1.5
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "eat",
+          "score": 1.5
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "enemy",
+          "score": 1.5
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "it",
+          "score": 1.5
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "drive",
+          "score": 1.5
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "无提示词",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "no": "第四部分第一节",
+      "section": "短文改错",
+      "task": "综合运用",
+      "stem": "假定英语课上老师要求同桌之间交换修改作文，请你修改你同桌写的以下作文。文中共有 10 处语言错误，每句中最多有两处。每处错误仅涉及一个单词的增加、删除或修改。\n增加：在缺词处加一个漏字符号（^），并在其下面写出该加的词。\n删除：把多余的词用斜线（＼）划掉。\n修改：在错的词下画一横线，并在该词下面写出修改后的词。\n注意：\n1. 每处错误及其修改均仅限一词；\n2. 只允许修改 10 处，多者（从第 11 处起）不计分。",
+      "score": 10,
+      "passage": "It is Mother’s Day today. Though it’s a western festival, it’s popular in China now.\nMom has a full-time job, so she has to do most of the houseworks. She is a great mother. Both Dad or I planned to do something on Mother’s Day. We get up early in the morning. Dad cleaned the house, and then went on shopping. When he came back, I found a bunch of flowers in her hand. I asked Mom to stay in the sitting room and I cooked in kitchen. The dishes what I cooked were Mom’s favoritest. At dinner, we said to her, “Happy Mother’s Day!” Mom was grateful and moving.",
+      "parts": [
+        {
+          "key": "Edit",
+          "number": "1",
+          "stem": "按要求修改原文中的十处错误。",
+          "score": 10
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "no": "第四部分第二节",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "某中学生英文报正举办“The Season I Like Best”的征文活动。请用英文写一篇短文投稿，内容包括：\n1. 你最喜欢的季节；\n2. 你喜欢该季节的两条理由（如气候、景色、活动、感受……）。\n注意：\n1. 词数 100 左右；\n2. 题目已为你写好；\n3. 行文连贯，语篇完整；\n4. 文中不得透露个人真实信息。\nThe Season I Like Best\n________",
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

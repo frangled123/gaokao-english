@@ -1,0 +1,1396 @@
+{
+  "year": 2003,
+  "paper": "北京卷",
+  "category": "主目录",
+  "status": "部分题组",
+  "missing": "听力 · 第9段（15–17）",
+  "evidence": "同期媒体所载原卷图，新浪教育",
+  "items": 74,
+  "listeningStatus": "可读 9 组听力原文，以本页已列材料为准",
+  "listeningGroups": 9,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Excuse me, can you tell me the time?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, it's 10 o'clock."
+        },
+        {
+          "speaker": "A",
+          "text": "Thank you."
+        },
+        {
+          "speaker": "B",
+          "text": "You're welcome."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What time is it?",
+          "choices": [
+            "8.",
+            "9.",
+            "10."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hello, Mrs. Tailor, is Peter there?"
+        },
+        {
+          "speaker": "B",
+          "text": "No. He is out on his bicycle at the moment."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh! Can he go swimming this afternoon?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sorry, Jack. He's got a basketball match this afternoon."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What is Peter going to do this afternoon?",
+          "choices": [
+            "Play basketball.",
+            "Ride a bicycle.",
+            "Go swimming."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Can I help you?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, I'd like a pound of oranges, please."
+        },
+        {
+          "speaker": "B",
+          "text": "Do you want the ones at 20 pence, 25 pence or 30 pence?"
+        },
+        {
+          "speaker": "A",
+          "text": "The ones at 30 pence, please."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "How much is the man going to pay?",
+          "choices": [
+            "20 pence.",
+            "25 pence.",
+            "30 pence."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you going to take the train to New York?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, we've booked the tickets. We wanted to drive up there but we've been having problems with the car and we can't afford to fly."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "How will the woman travel to New York?",
+          "choices": [
+            "By car.",
+            "By train.",
+            "By plane."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Paul."
+        },
+        {
+          "speaker": "A",
+          "text": "Yes?"
+        },
+        {
+          "speaker": "B",
+          "text": "Pass me the sugar, will you? I can't bear coffee without it."
+        },
+        {
+          "speaker": "A",
+          "text": "Sure. Here you are."
+        },
+        {
+          "speaker": "B",
+          "text": "Thank you."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What is the woman doing?",
+          "choices": [
+            "Making a suggestion.",
+            "Asking for help.",
+            "Offering advice."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–8",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hello, Julie. Have you been to the new sports center yet?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not yet, Peter. Where is it?"
+        },
+        {
+          "speaker": "A",
+          "text": "On Hill Road, you know, near Mill Street, behind the station."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, is it good?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, it's great. You can do a lot of sports. I played table tennis last Thursday and watched the basketball match there, too."
+        },
+        {
+          "speaker": "B",
+          "text": "What about swimming?"
+        },
+        {
+          "speaker": "A",
+          "text": "There is a very good swimming pool there, too. Do you want to go with me next week?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure. Any day except Wednesday."
+        },
+        {
+          "speaker": "A",
+          "text": "Well. Why don't we go on Friday? Then we can stay late."
+        },
+        {
+          "speaker": "B",
+          "text": "Ok. Let's meet after school."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Where is the new sports center?",
+          "choices": [
+            "On Hill Road.",
+            "On Mill Street.",
+            "On Station Road."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What sport did the man do last week?",
+          "choices": [
+            "Swimming.",
+            "Basketball.",
+            "Table tennis."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "When will they go to the sports center?",
+          "choices": [
+            "On Friday.",
+            "On Thursday.",
+            "On Wednesday."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "9–11",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "On Saturday evening, there is a talk by a well-known American writer, Sarah Jones. You may have read her latest novel. It's in all the bookshops at the moment. Well, she is giving a talk at 8 p.m. on Saturday evening in the library. That's the building next to Allen Hall, the English Department Building. Miss Jones has just returned from Africa and will talk about all her experiences there. She traveled through 3 different countries and met lots of interesting people. Now, I'd like to remind you that the talk is for everyone, not just for the fourth-year students. I'm sure the talk will be very interesting and hope you all have a great time."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "Where can you hear the talk by the American writer?",
+          "choices": [
+            "At the bookshop.",
+            "In the library.",
+            "In Allen Hall."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What is the talk about?",
+          "choices": [
+            "The writer's latest novel.",
+            "The writer's success story.",
+            "The writer's recent journey."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "Who is the man speaking to?",
+          "choices": [
+            "Students.",
+            "Teachers.",
+            "Club members."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "12–14",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "My office is at Chicago International Airport. But I spend 60% of my time in the air. I teach airhostesses and help them with any problems. My hours are usually from 8 am to 4 pm, but sometimes I work from 1 pm to 9 pm. At work, the first thing I do is to check plane times on my computer and then I speak with some of the airhostesses. Sometimes I go on a long flight to check how hostesses are doing. That's my favorite part of job. But I like office work, too. Traveling can be hard work. When I get back from a long journey, all I can do is eat something and then go to bed. I don't earn much money, but I'm happy with the United Airlines and want to stay there and continue to travel."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "Where does the woman do most of her work?",
+          "choices": [
+            "In planes.",
+            "In the office.",
+            "At the airport."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What does the woman do at the beginning of each workday?",
+          "choices": [
+            "Talk to air-hostesses.",
+            "Check the computers.",
+            "Get flight information."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What does the woman want to do?",
+          "choices": [
+            "Stop traveling.",
+            "Earn more money.",
+            "Stay in the same job."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "18–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I understand how you feel, sir. But there simply isn't any room. The person who took your booking must have forgotten to write it down. I'm afraid it was just a mistake. He is new, you see."
+        },
+        {
+          "speaker": "A",
+          "text": "Just a mistake? Do you realize that I've invited some very important people to dinner? That mistake could make me lose an important business partner."
+        },
+        {
+          "speaker": "B",
+          "text": "I'm sorry, sir. I suggest you call them and explain the problem. I'm sure you'll find several other very good restaurants around here."
+        },
+        {
+          "speaker": "A",
+          "text": "I can't get in touch with them now. They are probably on their way at this very minute. Surely you could fit one more table in."
+        },
+        {
+          "speaker": "B",
+          "text": "Not unless you'd like me to put you in the hall, sir."
+        },
+        {
+          "speaker": "A",
+          "text": "Well. Ok. That's better than nothing."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "Why is the man angry with the woman?",
+          "choices": [
+            "She hasn't kept a place for him.",
+            "She hasn't got any idea who he is.",
+            "She hasn't given him a phone call."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "How is the problem solved?",
+          "choices": [
+            "The woman helps the man find another room.",
+            "The man calls to tell his friends not to come.",
+            "The woman manages to get the man a table."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "What does the man do?",
+          "choices": [
+            "He's a businessman.",
+            "He's the head waiter.",
+            "He's a policeman."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。\n例：It’s so nice to hear from her again. ______, we last met more than thirty years ago.\nA. What’s more　B. That’s to say　C. In other words　D. Believe it or not\n答案是 D。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q21",
+          "number": "21",
+          "stem": "The teacher asked us ______ so much noise.",
+          "score": 1,
+          "choices": [
+            "don’t make",
+            "not make",
+            "not making",
+            "not to make"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q22",
+          "number": "22",
+          "stem": "At this time tomorrow ______ over the Atlantic.",
+          "score": 1,
+          "choices": [
+            "we’re going to fly",
+            "we’ll be flying",
+            "we’ll fly",
+            "we’re to fly"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q23",
+          "number": "23",
+          "stem": "Don’t mention that at the beginning of the story, or it may ______ the shocking ending.",
+          "score": 1,
+          "choices": [
+            "give away",
+            "give out",
+            "give up",
+            "give off"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q24",
+          "number": "24",
+          "stem": "York, ______ last year, is a nice old city.",
+          "score": 1,
+          "choices": [
+            "that I visited",
+            "which I visited",
+            "where I visited",
+            "in which I visited"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q25",
+          "number": "25",
+          "stem": "—______ David and Vicky ______ married?\n—For about three years.",
+          "score": 1,
+          "choices": [
+            "How long were … being",
+            "How long have … got",
+            "How long have … been",
+            "How long did … get"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q26",
+          "number": "26",
+          "stem": "The news came as no surprise to me. I ______ for some time that the factory was going to shut down.",
+          "score": 1,
+          "choices": [
+            "had known",
+            "knew",
+            "have known",
+            "know"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q27",
+          "number": "27",
+          "stem": "—I hear they aren’t pleased with the house you’ve chosen for them.\n—Well, ______ could they live in such comfort?",
+          "score": 1,
+          "choices": [
+            "where else",
+            "what else",
+            "how",
+            "why"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q28",
+          "number": "28",
+          "stem": "______ time, he’ll make a first-class tennis player.",
+          "score": 1,
+          "choices": [
+            "Having given",
+            "To give",
+            "Giving",
+            "Given"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q29",
+          "number": "29",
+          "stem": "—I’m sorry I stepped outside for a smoke. I was very tired.\n—There is no ______ for this while you are on duty.",
+          "score": 1,
+          "choices": [
+            "reason",
+            "excuse",
+            "cause",
+            "explanation"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q30",
+          "number": "30",
+          "stem": "He made a mistake, but then he corrected the situation ______ it got worse.",
+          "score": 1,
+          "choices": [
+            "until",
+            "when",
+            "before",
+            "as"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q31",
+          "number": "31",
+          "stem": "______ I know the money is safe, I shall not worry about it.",
+          "score": 1,
+          "choices": [
+            "Even though",
+            "Unless",
+            "As long as",
+            "While"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q32",
+          "number": "32",
+          "stem": "Our neighbor has ______ ours.",
+          "score": 1,
+          "choices": [
+            "as a big house as",
+            "as big a house as",
+            "the same big house as",
+            "a house the same big as"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q33",
+          "number": "33",
+          "stem": "They had a pleasant chat ______ a cup of coffee.",
+          "score": 1,
+          "choices": [
+            "for",
+            "with",
+            "during",
+            "over"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q34",
+          "number": "34",
+          "stem": "He did it ______ it took me.",
+          "score": 1,
+          "choices": [
+            "one-third a time",
+            "one-third time",
+            "the one-third time",
+            "one-third the time"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q35",
+          "number": "35",
+          "stem": "Come and see me whenever ______.",
+          "score": 1,
+          "choices": [
+            "you are convenient",
+            "you will be convenient",
+            "it is convenient to you",
+            "it will be convenient to you"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36–55",
+      "section": "第二部分 英语知识运用 第二节 完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，掌握其大意，然后从各题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 30.0,
+      "passage": "My First Job\n\nI was six when I joined my father and two elder brothers at sunrise in the fields of Eufaula, Okla. [[Q36]] the time I was eight I was helping Dad fix up old furniture. He gave me a cent for every nail I [[Q37]] out of old boards.\nI got my first [[Q38]] job, at JM’s Restaurant in town, when I was 12. My main responsibilities（职责） were [[Q39]] tables and washing dishes, [[Q40]] sometimes I helped cook.\nEvery day after school I would [[Q41]] to JM’s and work until ten. Even on Saturdays I [[Q42]] from two until eleven. At that age it was difficult going to work and [[Q43]] my friends run off to swim or play. I didn’t necessarily like work, but I loved what working [[Q44]] me to have. Because of my [[Q45]] I was always the one buying when my friends and I went to the local Tastee Freez. This made me [[Q46]].\nWord that I was trustworthy and hard-working [[Q47]] around town. A local clothing store offered me credit（赊账） [[Q48]] I was only in seventh grade. I immediately [[Q49]] a $68 sports coat and a $22 pair of shoes. I was [[Q50]] only 65 cents an hour, and I already owed the storekeeper $90! So I learned [[Q51]] the danger of easy credit. I paid it [[Q52]] as soon as I could.\nMy first job taught me self-control, responsibility and brought me a [[Q53]] of personal satisfaction few of my friends had experienced. As my father, [[Q54]] worked three jobs, once told me, “If you [[Q55]] sacrifice（奉献） and responsibility, there are not many things in life you can’t have.” How right he was.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "Before",
+            "Within",
+            "From",
+            "By"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "pulled",
+            "put",
+            "picked",
+            "pressed"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "usual",
+            "real",
+            "main",
+            "particular"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "sweeping",
+            "packing",
+            "clearing",
+            "emptying"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "or",
+            "so",
+            "but",
+            "even"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "head",
+            "turn",
+            "change",
+            "move"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "studied",
+            "worked",
+            "played",
+            "slept"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "helping",
+            "having",
+            "watching",
+            "letting"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "asked",
+            "told",
+            "promised",
+            "allowed"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "study",
+            "power",
+            "age",
+            "job"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "proud",
+            "friendly",
+            "lucky",
+            "hopeful"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "ran",
+            "got",
+            "flew",
+            "carried"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "although",
+            "while",
+            "if",
+            "since"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "sold",
+            "borrowed",
+            "charged",
+            "wore"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "keeping",
+            "making",
+            "paying",
+            "taking"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "gradually",
+            "greatly",
+            "hardly",
+            "early"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "out",
+            "over",
+            "away",
+            "off"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "point",
+            "level",
+            "part",
+            "sign"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "he",
+            "that",
+            "who",
+            "whoever"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "understand",
+            "demand",
+            "offer",
+            "fear"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "56–57",
+      "section": "第三部分 阅读理解 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C、D 四个选项中，选出最佳选项。\n{{media:001}}",
+      "score": 4,
+      "passage": "A newspaper in Helsinki, Finland, recently published a cartoon of a baby with a mobile phone, telling his parents that his diaper（尿布） needed changing. But it’s hardly a joke. Helsinki is home to Nokia, the mobile-phone maker. It’s one of the most “mobile” cities in the world: About 92 percent of its households have at least one mobile phone. And the kids start young.\n“A relatively normal age to get a mobile phone is now 7,” says Jan Virkki, marketing manager for a mobile-phone company. Among the second graders at the Kulosaari Elementary School, the most popular object of desire this year is not a Barbie or a Gameboy. It is a Nokia mobile phone with a picture of their own choice on the screen.\n“One of the first things we discuss when school starts is the rules for mobile phones,” says Tiia Korppi, a teacher. Among the rules: You have to put it away out of sight. You cannot turn it on. You cannot send text messages to your friends, or play amusing tunes（令人发笑的曲调） in class, or call your parents or call for a pizza during history.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "The author uses the newspaper cartoon to show that ______.",
+          "score": 2,
+          "choices": [
+            "he is good at telling jokes",
+            "he cares much for children",
+            "mobile phones are toys for new-born babies",
+            "mobile phones are widely used in Finland"
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "The passage is mainly about ______.",
+          "score": 2,
+          "choices": [
+            "different uses of mobile phones",
+            "a successful mobile-phone maker",
+            "effects of mobile phones on children",
+            "school rules for the use of mobile phones"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "58–60",
+      "section": "第三部分 阅读理解 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C、D 四个选项中，选出最佳选项。",
+      "score": 6,
+      "passage": "If you dream of going someplace warm to escape the cold winter weather, a trip to a recently discovered planet would certainly warm you right up. The planet, named OGLE-TR-56b, has temperatures of more than 3,000°F. “This is the hottest planet we know about,” says Dr. Dimitar Sasselov, a scientist who led the discovery team. “It is hot enough to have an iron fog and to rain hot iron droplets（细沫）.”\nThe new planet is 30 times farther away than any planet discovered by scientists before. It is in the Milky Way（银河） but it is not in our solar（太阳的） system. The new planet moves around a star much like our sun, however. Scientists discovered the planet by using a new planet-searching method, called “transit technique.” They were able to catch sight of the planet when it moved in front of its star, causing the star’s light to dim（变暗）. Scientists compare the method to discovering the shadow of a bee flying in front of a searchlight 200 miles away. “We believe the door has been opened wide to go and discover planets like Earth,” says Sasselov.",
+      "parts": [
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "We can infer from the passage that ______.",
+          "score": 2,
+          "choices": [
+            "there is iron on the new planet",
+            "we could go to the new planet in winter",
+            "the star could block our view of the new planet",
+            "scientists are studying the weather on the new planet"
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "The “transit technique” can ______.",
+          "score": 2,
+          "choices": [
+            "help dim the light of a star",
+            "help scientists with a searchlight",
+            "help discover a bee on a planet",
+            "help find a planet moving before its star"
+          ]
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "Which is the best title for the passage?",
+          "score": 2,
+          "choices": [
+            "New Planet-searching Technique",
+            "New Distant Discovery",
+            "Space Searching",
+            "Dream Planet"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "61–65",
+      "section": "第三部分 阅读理解 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C、D 四个选项中，选出最佳选项。〔〕表示划线范围。\n{{table}}",
+      "table": [
+        [
+          "{{media:002}}"
+        ]
+      ],
+      "score": 10,
+      "passage": "Elephants don’t forget—at least, female（雌性的） elephants don’t. Elephant families are matriarchal. And the social knowledge gained by the oldest females is the key to a family group’s survival（生存）, according to a study published in April by Karen McComb, a biologist at Sussex University in England.\nElephants announce their presence by making a deep, long sound, a practice referred to as contact calling（联络呼叫）. An unfamiliar call may mean that an elephant from outside the family group is nearby. A stranger can cause trouble, interrupting feeding or disturbing the young. So an elephant 〔matriarch〕 signals the family to gather around her; then they all lift their trunks in the air to smell the unfamiliar caller. False alarms can disturb the group and take time and energy away from feeding, so survival may depend in part on getting it right.\nWorking with Cynthia Moss, who founded the Amboseli Elephant Research Project in Kenya 30 years ago, McComb tested the social knowledge of 21 Amboseli elephant families with matriarchs 27 to 67 years old. She played recordings of contact calls to each family and found that the oldest matriarchs were much better at picking out unfamiliar calls. In fact, a group with a matriarch in her fifties was several thousand times more likely to form into a group upon hearing an unfamiliar contact call than when hearing a familiar call. However, families with younger matriarchs were less than twice as likely to gather together upon hearing an unfamiliar contact call as compared with a familiar call. And they gathered together a lot. Moreover, the social knowledge of older matriarchs translated into favourable results: Families with older matriarchs produced more baby elephants in each female-reproductive year.\nThis finding shows how difficult it is to protect the oldest members of elephant families. As elephants age, they continue to grow larger, as do their much wanted tusks（象牙）. So the older—and wiser—a matriarch is, the greater the chance she will be killed. About 800,000 elephants have been killed by people in the past 20 years.",
+      "parts": [
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "What does the underlined word “matriarch” mean?",
+          "score": 2,
+          "choices": [
+            "An old member of an elephant family.",
+            "A female head of an elephant family.",
+            "A wise elephant.",
+            "A large elephant."
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "When do elephants form into a group?",
+          "score": 2,
+          "choices": [
+            "When they are feeding the young.",
+            "When they see a familiar elephant.",
+            "When they are giving birth to baby elephants.",
+            "When the leading elephant gives out a warning."
+          ]
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "The research with recordings of contact calls shows ______.",
+          "score": 2,
+          "choices": [
+            "how fast elephants form into groups",
+            "how important the age of a leading elephant is",
+            "how frightened elephants are when hearing a strange call",
+            "how frequently old elephants call other members of the family"
+          ]
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "The older a female elephant is, ______.",
+          "score": 2,
+          "choices": [
+            "the stronger she will be",
+            "the poorer memory she will have",
+            "the more useless her tusks will be",
+            "the more likely she will be killed"
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "We can infer from the passage that elephants may ______.",
+          "score": 2,
+          "choices": [
+            "run into other elephant families",
+            "give wrong warnings to their mothers",
+            "run away upon hearing a strange sound",
+            "produce more babies by gathering together more often"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "66–70",
+      "section": "第三部分 阅读理解 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C、D 四个选项中，选出最佳选项。",
+      "score": 10,
+      "passage": "If there is no difference in general intelligence（智力） between boys and girls, what can explain girls’ poor performance in science and mathematics?\nIt seems to be that their treatment at school is a direct cause. Mathematics and science are seen as subjects mainly for boys, and therefore, as girls become teenagers, they are less likely to take them. Interestingly, both boys and girls often regard the subjects for boys as more difficult. Yet it has been suggested that girls do not take mathematics courses, not because they are difficult, but for social reasons. Girls do not want to be in open competition with boys because they are afraid to appear less feminine（女性的） and attractive.\nHowever, if we examine the performance of boys and girls who have taken mathematics courses, there are still more high-achieving boys than there are girls. This difference appears to be world-wide. Biological explanations have been offered for this, but there are other explanations too.\nPerhaps the difference which comes out during the teenage years has its roots in much earlier experiences. From their first days in kindergarten, boys are encouraged to work on their own and to complete tasks. Facts show that outstanding（杰出的） mathematicians and scientists have not had teachers who supplied answers.\nBesides, there can be little doubt that teachers of mathematics and science expect their boy students to do better at these subjects than their girl students. They even appear to encourage the difference between boys and girls. They spend more time with the boy students, giving them more time to answer questions and working harder to get correct answers from them. They are more likely to call on boys for answers and to allow them to take the lead in classroom discussion. They also praise boys more frequently. All of this seems to encourage boys to work harder in science and mathematics and to give them confidence（信心） that they are able to succeed.\nSuch a way of teaching is not likely to encourage girls to take many mathematics and science courses, nor is it likely to support girls who do. When it comes to these subjects it seems certain that school widens the difference between boys and girls.",
+      "parts": [
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "Girls are likely to think that ______.",
+          "score": 2,
+          "choices": [
+            "science courses are for both boys and girls",
+            "science courses make them more popular",
+            "science courses make them successful",
+            "science courses are difficult for them"
+          ]
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "The text mainly discusses ______ reasons for the difference between boys and girls in scientific achievements.",
+          "score": 2,
+          "choices": [
+            "biological",
+            "historical",
+            "social",
+            "personal"
+          ]
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "What are boys usually encouraged to do at school?",
+          "score": 2,
+          "choices": [
+            "To get help with their homework.",
+            "To play the leading role in class.",
+            "To work with girl students in class.",
+            "To learn to take care of others."
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "What does the passage say about great mathematicians?",
+          "score": 2,
+          "choices": [
+            "Their teachers did not supply answers to them.",
+            "They started learning mathematics at an earlier age.",
+            "They showed mathematical abilities in their teenage years.",
+            "Their success resulted from their strong interest in mathematics."
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "The author would probably agree that ______.",
+          "score": 2,
+          "choices": [
+            "boys and girls learn in the same way",
+            "boys and girls are equal in general intelligence",
+            "girls are more confident in themselves than before",
+            "girls should take fewer science courses than boys"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "71–75",
+      "section": "第三部分 阅读理解 E",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C、D 四个选项中，选出最佳选项。〔〕表示划线范围。",
+      "score": 10,
+      "passage": "Native Tongue\n\nAt first Kate thought the Romanian girl could not speak and understand English. Nadia would not reply to anything Kate said. Kate was in charge of showing Nadia around on her first day at Buckminster Grade School. Kate could not figure out why the school had put Nadia in a class where she could not understand what people were saying.\n“Why did they do this?” Kate wondered aloud. “I mean, you can’t learn if you can’t understand the teacher.”\nNadia’s voice was a whisper. “I understand English. I will learn.” Nadia’s English was perfect.\nKate was 〔perplexed〕. She couldn’t understand why Nadia did not like to speak. Then she realized that moving to a new country probably wasn’t the easiest thing to do. There were hundreds of unfamiliar and unusual things to learn—all at the same time.\n“There’re a lot of new things to learn, huh?” said Kate.\nNadia nodded rapidly. In a quiet voice she replied, “Many things people say, I do not understand. I have been speaking English and Romanian all my life, but I do not know what some children are saying. For example, yesterday a boy asked if I could help him find the USB port on a thin black box he was carrying. Isn’t a port a place for ships? It made no sense to me.”\n“Don’t worry,” said Kate. “You’ll figure everything out in time. You see, that thin black box was a computer. A USB port is a place where you can connect other machines to a computer.”\nNadia and Kate were quiet after that. They took notes while the teacher gave a maths lesson. To Kate’s surprise, Nadia put up her hand and offered to answer questions at the blackboard.\nNadia handled every question the teacher gave her. Some of the questions were really difficult, and no one understood what was going on except Nadia and the teacher. When the teacher said that Nadia answered everything correctly, the whole class clapped their hands.\nNadia was smiling when she sat back down next to Kate. “Some things,” she said in a normal voice, “are the same all over the world.”",
+      "parts": [
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "At the beginning of Nadia’s first day at school, she was ______.",
+          "score": 2,
+          "choices": [
+            "disappointed",
+            "helpful",
+            "lively",
+            "shy"
+          ]
+        },
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "The underlined word “perplexed” probably means ______.",
+          "score": 2,
+          "choices": [
+            "puzzled",
+            "angry",
+            "shocked",
+            "serious"
+          ]
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "We can infer from the passage that ______.",
+          "score": 2,
+          "choices": [
+            "Nadia did not like Kate",
+            "Nadia had lived by the sea before",
+            "Nadia had never seen a computer before",
+            "Nadia spoke in a soft voice out of politeness"
+          ]
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "Which of the following statements is true?",
+          "score": 2,
+          "choices": [
+            "Nadia was better at maths than other students.",
+            "Nadia found some of the maths questions difficult.",
+            "Nadia was encouraged to answer questions in class.",
+            "Nadia understood the maths teacher better than other teachers."
+          ]
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "What is the message of the story?",
+          "score": 2,
+          "choices": [
+            "Talking about something familiar gives you confidence in communication.",
+            "Answering questions in class makes you better understood by classmates.",
+            "Language plays an important role in communication between cultures.",
+            "Mathematics helps to improve communication between cultures."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "第四部分 第一节",
+      "section": "第四部分 书面表达 第一节 情景作文",
+      "task": "书面表达",
+      "stem": "北京市将举办主题为“Protecting Mother Earth”的中学生英语作文竞赛，你准备根据下列四幅图画写一篇“Story of a Tree”的英语小故事参赛。\n注意：\n1．词数 100 左右。\n2．开头已为你写好。\n{{table}}\nStory of a Tree\nOnce there was a family living in a cabin（小木屋）under a huge tree.",
+      "table": [
+        [
+          "{{media:003}}"
+        ]
+      ],
+      "score": 20,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "请按要求写作。",
+          "score": 20
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "第四部分 第二节",
+      "section": "第四部分 书面表达 第二节 开放作文",
+      "task": "书面表达",
+      "stem": "根据下面提供的情景，写一段接续文字。词数不少于 30。\nYou are talking with one of your close friends about your plans for the summer vacation. You say to him, “I’m going to enjoy myself in the vacation.” He asks, “What exactly are you going to do to have fun?”\nYou tell him what you want to do to make your vacation great fun. Be sure to use one or more examples to show what you mean.",
+      "score": 15,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "请按要求写作。",
+          "score": 15
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "001": {
+      "web": "figures/001.svg",
+      "print": "figures/001.pdf"
+    },
+    "002": {
+      "web": "figures/002.svg",
+      "print": "figures/002.pdf"
+    },
+    "003": {
+      "web": "figures/003.svg",
+      "print": "figures/003.pdf"
+    }
+  },
+  "figureHashes": {
+    "figures/001.svg": "395a35b28e362a7177295ccd297baeecd06fa7c435fb5ae742a1bbf1eac7b4f8",
+    "figures/001.pdf": "bd2e122c6555d29c69b31e3813f8c47574074f3499092cda3cfcdc15742af82b",
+    "figures/002.svg": "9da1a55783a8bc3b41d93832922e36db469cd4381b3b934ce075bf21404dae02",
+    "figures/002.pdf": "287417c37f105095a00ec1d46d89ca7b9320f67aca2215763dbf24f54321dcff",
+    "figures/003.svg": "bd19661bcc0ded002c983ff2c5108edbc55334af8baf2c3c5063f175a31a8fe5",
+    "figures/003.pdf": "c85c36b73a8273fc5e39ebf094b0b2bf97e557ec887e892f30036fc911b410c4"
+  }
+}

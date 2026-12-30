@@ -1,0 +1,400 @@
+{
+  "year": 2018,
+  "paper": "天津 2018 A",
+  "category": "分场",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "按场次与适用地区对照，见分场及卷型另核表",
+  "items": 15,
+  "listeningStatus": "可读 8 组听力原文",
+  "listeningGroups": 8,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Can I help you?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, I'm looking for a sweater, medium size."
+        },
+        {
+          "speaker": "B",
+          "text": "Let's see. Here's a nice white one and also a red one. What do you think?"
+        },
+        {
+          "speaker": "A",
+          "text": "I think I'd rather have it in blue."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "Which color does the man prefer?",
+          "choices": [
+            "Blue.",
+            "Red.",
+            "White."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Could you have my car ready at 5 o'clock, please?"
+        },
+        {
+          "speaker": "A",
+          "text": "Sure, the damage is slight."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "Where does this conversation probably take place?",
+          "choices": [
+            "At a repair shop.",
+            "At a gas station.",
+            "In a parking lot."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is it still raining outside?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, but the wind is still blowing."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What do we know from this conversation?",
+          "choices": [
+            "The wind has stopped.",
+            "The rain has stopped.",
+            "It is still raining."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Paul says he doesn't like television."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, but he spends a lot of time watching it, doesn't he?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What does the woman tell us about Paul?",
+          "choices": [
+            "He spends too much money.",
+            "He likes expensive watches.",
+            "He really does like television."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hi, I haven't seen you around here before. Have you worked here long?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, I've only been here a few months. I work in the HR department."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, I'm in Sales."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What is the most probable relationship between the speakers?",
+          "choices": [
+            "Schoolmates.",
+            "Colleagues.",
+            "Partners."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–8",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Good morning. I wonder if you could help me. I'd like some information about holidays in Florida."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, certainly. It's a very popular place. When are you considering going?"
+        },
+        {
+          "speaker": "A",
+          "text": "The first two weeks in July. Do you happen to have any information about the beaches, towns, and restaurants?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, it's all contained in this guide book. It lists all the tours we offer and gives details about hotels, food, and entertainment. Perhaps you'd like to think it over, and then contact us again."
+        },
+        {
+          "speaker": "A",
+          "text": "Right. That seems the best idea. Oh, could you also tell me what the sports facilities are like in Florida? My wife and I are both keen on sports, and we want to make sure we can keep active during the holiday."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, sure. There are opportunities for swimming, water skiing and sailing. There are also tennis courts and golf courses. Do you have other sports in mind?"
+        },
+        {
+          "speaker": "A",
+          "text": "No, that's fine. We wanted to know mainly about water sports. Right, thank you. Now get in touch with you in a few days."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Why does the man want to go to Florida?",
+          "choices": [
+            "To have a holiday.",
+            "To attend a sports meet.",
+            "To get some information."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What sport is the man probably interested in?",
+          "choices": [
+            "Golf.",
+            "Tennis.",
+            "Sailing."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "Where does the conversation probably take place?",
+          "choices": [
+            "In a bookstore.",
+            "In a sports center.",
+            "In a travel agency."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "9–11",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hi, Jeff. Have you been to the art room today?"
+        },
+        {
+          "speaker": "A",
+          "text": "No. Why?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, Mr. Jennings hung up a notice about a big project that's going on downtown. They're going to make a painting on the entire wall of a building."
+        },
+        {
+          "speaker": "A",
+          "text": "Where?"
+        },
+        {
+          "speaker": "B",
+          "text": "It's that big wall on the side of the public library. And students from this school are going to do the whole thing, create a design, and paint it and everything. I wish I could be a part of it, but I'm too busy."
+        },
+        {
+          "speaker": "A",
+          "text": "Cool. I'd love to help. Imagine everyone in town walking past that wall and seeing my art work every day."
+        },
+        {
+          "speaker": "B",
+          "text": "I thought you'd be interested. They want it to be about nature."
+        },
+        {
+          "speaker": "A",
+          "text": "This could be so much fun."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, maybe you should go to the art room first to get more information from Mr. Jennings."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, yeah, a good idea. Thanks for letting me know, Lisa. Now I'll go there right away."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What are the speakers mainly talking about?",
+          "choices": [
+            "An art project.",
+            "Art homework.",
+            "A famous painting."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "How does the man feel about the woman's message?",
+          "choices": [
+            "Excited.",
+            "Confused.",
+            "Disappointed."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "Why is the man going to the art room?",
+          "choices": [
+            "To talk to the teacher.",
+            "To see a new painting.",
+            "To sign up for a class trip."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "12–15",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Hello, everyone. Welcome to the campus. This morning, there will be a short tour of the university before we head to the administration building to register. I've been selected to be your tour guide because I've been a student on this campus for three years and I know it well. The first stop of our tour is the library. As you can see, it's a large library with over 100,000 books, journals, newspapers and magazines from around the world. The library is open seven days a week from eight a.m. to midnight. From the library we'll move on to the student center, where you can find a book store, a post office, a bank, a theater, a coffee shop and a travel agency. The student center is to provide services and entertainment for students. The final stop of our tour is the administration building. In this area, you will find the lecture hall where you can register. Well, the next item on your agenda is to register. Good luck!"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "Who is the speaker?",
+          "choices": [
+            "A librarian.",
+            "An officer.",
+            "A student."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What is the function of the Student Center?",
+          "choices": [
+            "To offer job opportunities.",
+            "To assist students to register.",
+            "To provide services and amusement."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "Where will the students register?",
+          "choices": [
+            "In the library.",
+            "In the lecture hall.",
+            "In the Student Center."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What is the main topic of the talk?",
+          "choices": [
+            "How to use the library.",
+            "Some important locations on campus.",
+            "Assistance offered by the Student Center."
+          ],
+          "score": 1.5
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

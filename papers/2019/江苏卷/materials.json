@@ -1,0 +1,1335 @@
+{
+  "year": 2019,
+  "paper": "江苏卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "江苏省教育考试院原 PDF，英语试题及参考答案",
+  "items": 81,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Excuse me, sir. Visiting hours are over now. Your wife must get some rest."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, I'm sorry, doctor. I didn't hear the bell, or I would have left earlier."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "Where does this conversation take place?",
+          "choices": [
+            "In a classroom.",
+            "In a hospital.",
+            "In a museum."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hello, my name is Jack. I need to get in shape. How do I register for the classes?"
+        },
+        {
+          "speaker": "B",
+          "text": "We'll need you to join the gym and then you can find out which classes fit your schedule the best."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What does Jack want to do?",
+          "choices": [
+            "Take fitness classes.",
+            "Buy a pair of gym shoes.",
+            "Change his work schedule."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I'll see you at the theatre."
+        },
+        {
+          "speaker": "A",
+          "text": "Better still, let's meet in the Red Lion bar to have a nice little talk."
+        },
+        {
+          "speaker": "B",
+          "text": "Good idea, and I'd love to have a drink there."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What are the speakers talking about?",
+          "choices": [
+            "What to drink.",
+            "Where to meet.",
+            "When to leave."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hello, my name is John Arbor and I'm calling to ask about the position advertised in Friday's Daily Mail."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, the position is still open. You could come over and have a talk with us."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What is the relationship between the speakers?",
+          "choices": [
+            "Colleagues.",
+            "Classmates.",
+            "Strangers."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I have an extra ticket to the concert tonight. Would you like to join me?"
+        },
+        {
+          "speaker": "B",
+          "text": "Thanks, but I already have one. You can ask Emily. She might be interested."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "Why is Emily mentioned in the conversation?",
+          "choices": [
+            "She might want a ticket.",
+            "She is looking for the man.",
+            "She has an extra ticket."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 2,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Did you know James went out of business?"
+        },
+        {
+          "speaker": "A",
+          "text": "Really? When was that?"
+        },
+        {
+          "speaker": "B",
+          "text": "Last month."
+        },
+        {
+          "speaker": "A",
+          "text": "That's too bad. He had owned that business for 15 years. What happened?"
+        },
+        {
+          "speaker": "B",
+          "text": "I don't know, but life must be pretty tough for his family now. His sons are still so young. One is 13 and the other is 10."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, maybe things are not as bad as they seem to be."
+        },
+        {
+          "speaker": "B",
+          "text": "I hope so."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "How long did James run his business?",
+          "choices": [
+            "10 years.",
+            "13 years.",
+            "15 years."
+          ],
+          "score": 1
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "How does the woman feel about James' situation?",
+          "choices": [
+            "Embarrassed.",
+            "Concerned.",
+            "Disappointed."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–10",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Guess what! My mother's decided to go back to school."
+        },
+        {
+          "speaker": "A",
+          "text": "Why?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, she always loved art, but learned business administration at college because her parents thought it was difficult for an artist to find a job."
+        },
+        {
+          "speaker": "A",
+          "text": "So she wants to study art now?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, oil painting. It's been her dream for a long time."
+        },
+        {
+          "speaker": "A",
+          "text": "It's nice to return to learn what she loves. But Kate, I still think old age should be about peace and relaxation. Hurrying to school every day and having to pass exams sound a bit too much for her."
+        },
+        {
+          "speaker": "B",
+          "text": "You know, she retired last year, and I'm leaving for the university soon. She needs to find something interesting to do."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, maybe. If it's what she wants..."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What has Kate's mother decided to do?",
+          "choices": [
+            "Return to school.",
+            "Change her job.",
+            "Retire from work."
+          ],
+          "score": 1
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What did Kate's mother study at college?",
+          "choices": [
+            "Oil painting.",
+            "Art history.",
+            "Business administration."
+          ],
+          "score": 1
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What is Kate's attitude toward her mother's decision?",
+          "choices": [
+            "Disapproving.",
+            "Ambiguous.",
+            "Understanding."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "11–13",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Dear listeners, for today's show, I have with me my colleague Mary Laney. She has been a radio-TV reporter for many years. Mary, welcome to our show."
+        },
+        {
+          "speaker": "B",
+          "text": "It's a pleasure to be here."
+        },
+        {
+          "speaker": "A",
+          "text": "Would you please tell our listeners who most influenced your decision to become a reporter?"
+        },
+        {
+          "speaker": "B",
+          "text": "Both my parents had a great influence upon my choice of work. Instead of trying to pick out a job for me, they helped me learn those things that led me to it."
+        },
+        {
+          "speaker": "A",
+          "text": "How did they do that?"
+        },
+        {
+          "speaker": "B",
+          "text": "My father always told me that an education was one of the greatest advantages I could have, one that would always stay with me. He used to tell me that readers were leaders and encouraged me to read all I could. As a result, I've always kept up with the newspapers, faithfully read newsmagazines, and learned to really enjoy books, all of which have been an invaluable help to me in radio and television reporting."
+        },
+        {
+          "speaker": "A",
+          "text": "What about your mother?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, my mother helped me in a much different way."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What is the man doing?",
+          "choices": [
+            "Chairing a meeting.",
+            "Hosting a radio program.",
+            "Conducting a job interview."
+          ],
+          "score": 1
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What benefits Mary most in her job?",
+          "choices": [
+            "Her wide reading.",
+            "Her leaders' guidance.",
+            "Her friends' help."
+          ],
+          "score": 1
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "Who will Mary talk about next?",
+          "choices": [
+            "Her teacher.",
+            "Her father.",
+            "Her mother."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "14–17",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "We all know that exercise is good for us, but sometimes it seems too hard to leave the sofa."
+        },
+        {
+          "speaker": "B",
+          "text": "I can see that. You seldom do exercise."
+        },
+        {
+          "speaker": "A",
+          "text": "Plus, having the doctor tell us to get two and a half hours of exercise a week doesn't really help our motivation much."
+        },
+        {
+          "speaker": "B",
+          "text": "Don't be discouraged. Now, a new study suggests getting benefits from exercise doesn't have to be that demanding. Jacob Sattelmair from Harvard University has done a study into how much exercise is needed to lower the risk of heart attacks."
+        },
+        {
+          "speaker": "A",
+          "text": "Hmm, interesting!"
+        },
+        {
+          "speaker": "B",
+          "text": "The study showed that people who put in 300 minutes a week of exercise had a 20 percent lower risk of death due to heart disease. Still, the people who exercised 150 minutes a week did pretty well, too, lowering their death risk by 14 percent."
+        },
+        {
+          "speaker": "A",
+          "text": "And what about the people who exercise half as much as that, like what I'd probably do? Does that help?"
+        },
+        {
+          "speaker": "B",
+          "text": "Of course. Even 15 minutes would help."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "Why does the man seldom do exercise?",
+          "choices": [
+            "He lacks motivation.",
+            "He has a heart problem.",
+            "He works all the time."
+          ],
+          "score": 1
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What does Jacob Sattelmair probably do?",
+          "choices": [
+            "He's an athlete.",
+            "He's a researcher.",
+            "He's a journalist."
+          ],
+          "score": 1
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "Why does the woman speak of a study?",
+          "choices": [
+            "To encourage the man.",
+            "To recommend an exercise.",
+            "To support her findings."
+          ],
+          "score": 1
+        },
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "How much time will the man probably spend exercising weekly?",
+          "choices": [
+            "300 minutes.",
+            "150 minutes.",
+            "75 minutes."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "18–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Here is a piece of news for bird lovers. Scientists have painted a long road red, yellow and white. They hope to discourage the sea birds from wandering onto the highway. The area is home to large crowds of birds that come to stay for the season. Young birds are often attracted to the warm road surface and get killed by the traffic, biology student Hanna tells the broadcaster. The youngsters' feathers are brown in colour. The dark coloured road surface makes the youngsters hard to be noticed. As the number of tourists has grown, so has the amount of traffic on the roads. Biologist Kristinn says the plan is to see how the birds respond to the multi-coloured road this summer. And if it works, the idea could spread to other parts of the country."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "What did the scientists do to the road?",
+          "choices": [
+            "They repaired it.",
+            "They painted it.",
+            "They blocked it."
+          ],
+          "score": 1
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "Why are young birds drawn to the road surface?",
+          "choices": [
+            "It's warm.",
+            "It's brown.",
+            "It's smooth."
+          ],
+          "score": 1
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "What is the purpose of the scientists' experiment?",
+          "choices": [
+            "To keep the birds there for a whole year.",
+            "To help students study the birds well.",
+            "To prevent the birds from being killed."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "We have entered into an age ________ dreams have the best chance of coming true.",
+      "score": 1,
+      "choices": [
+        "which",
+        "what",
+        "when",
+        "that"
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The musician along with his band members ________ ten performances in the last three months.",
+      "score": 1,
+      "choices": [
+        "gives",
+        "has given",
+        "have given",
+        "give"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The doctor shares his phone number with the patients ________ they need medical assistance.",
+      "score": 1,
+      "choices": [
+        "if only",
+        "as if",
+        "even though",
+        "in case"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "More wind power stations will ________ to meet the demand for clean energy.",
+      "score": 1,
+      "choices": [
+        "take up",
+        "clear up",
+        "hold up",
+        "spring up"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Scientists have obtained more evidence ________ plastic is finding its way into the human body.",
+      "score": 1,
+      "choices": [
+        "what",
+        "that",
+        "which",
+        "where"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Nowadays the ________ for travelling is shifted from shopping to food and scenery.",
+      "score": 1,
+      "choices": [
+        "priority",
+        "potential",
+        "proportion",
+        "pension"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Favorable policies are ________ to encourage employees' professional development.",
+      "score": 1,
+      "choices": [
+        "in effect",
+        "in command",
+        "in turn",
+        "in shape"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Unlike traditional gyms, app-backed gyms offer people ________ options to exercise.",
+      "score": 1,
+      "choices": [
+        "casual",
+        "regular",
+        "flexible",
+        "tight"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "A few months after he had arrived in China, Mr. Smith ________ in love with the people and culture there.",
+      "score": 1,
+      "choices": [
+        "would fall",
+        "had fallen",
+        "has fallen",
+        "fell"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "________ the convenience of digital payment, many senior citizens started to use smart phones.",
+      "score": 1,
+      "choices": [
+        "To enjoy",
+        "Enjoying",
+        "To have enjoyed",
+        "Enjoy"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "What a pity! You missed the sightseeing, or we ________ a good time together.",
+      "score": 1,
+      "choices": [
+        "had",
+        "will have",
+        "would have had",
+        "had had"
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "China's image is improving steadily, with more countries ________ its role in international affairs.",
+      "score": 1,
+      "choices": [
+        "recognizing",
+        "being recognized",
+        "to be recognized",
+        "recognized"
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "They are trying to make sure that 5G terminals ________ by 2022 for the Beijing Winter Olympics.",
+      "score": 1,
+      "choices": [
+        "will install",
+        "will have been installed",
+        "are installed",
+        "have been installed"
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "A city is the product of the human hand and mind, ________ man's intelligence and creativity.",
+      "score": 1,
+      "choices": [
+        "resembling",
+        "reflecting",
+        "reviewing",
+        "restoring"
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "—Let's take a coffee break.\n—________ We've been working for hours.",
+      "score": 1,
+      "choices": [
+        "Why bother?",
+        "What for?",
+        "You got me there.",
+        "You said it."
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "请认真阅读下面短文，从短文后各题所给的 A、B、C、D 四个选项中，选出最佳选项。",
+      "score": 20,
+      "passage": "Wildlife has been greatly threatened in the modern age. There are species (物种) that are [[Q36]] every day. The white-naped crane is a typical example. So scientists are trying their best to [[Q37]] the species from going out of existence.\nChris and Tim work at a zoo, helping endangered cranes with their [[Q38]]. Emma, a female crane, has been in their [[Q39]] since she arrived in 2004.\nBorn at an international crane foundation, Emma was [[Q40]] by human caretakers. This led to an unexpected [[Q41]], though she had a wonderful time there. Emma had [[Q42]] taken herself as a crane and become deeply attached to humans. She [[Q43]] to live with male cranes, and even had a [[Q44]] for killing some of them, which made it [[Q45]] for her to become a mother.\n[[Q46]], the two zookeepers didn't want to see the extinction (灭绝) of this precious species. With their patience and efforts, they successfully developed a [[Q47]] of artificial breeding (人工繁殖) and natural reproduction. This [[Q48]] Emma to give birth to five baby cranes.\nThe two keepers are proud of their productive work. But before they can be [[Q49]], more efforts must be made, because the population of the crane in the wild is on the [[Q50]], and many other species appear headed toward extinction. [[Q51]], not everyone has realized that wildlife has thoughts, feelings, and most importantly, equal rights to survive.\nHow can we [[Q52]] the ever-widening gap that separates us from other animals? Chris and Tim offered us the [[Q53]]: human beings took it for granted that their [[Q54]] held all the solutions, but maybe their hearts can be a better [[Q55]].",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "growing",
+            "migrating",
+            "competing",
+            "disappearing"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "ban",
+            "save",
+            "split",
+            "remove"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "abortion",
+            "recreation",
+            "reproduction",
+            "administration"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "care",
+            "eye",
+            "mind",
+            "story"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "found",
+            "chosen",
+            "raised",
+            "seized"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "bonus",
+            "consequence",
+            "victory",
+            "sacrifice"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "never",
+            "always",
+            "unluckily",
+            "cheerfully"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "liked",
+            "refused",
+            "decided",
+            "hesitated"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "gift",
+            "skill",
+            "concern",
+            "reputation"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "illegal",
+            "inspiring",
+            "important",
+            "impossible"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "Therefore",
+            "Moreover",
+            "However",
+            "Instead"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "combination",
+            "collection",
+            "strategy",
+            "system"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "forced",
+            "forbade",
+            "taught",
+            "enabled"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "defeated",
+            "grateful",
+            "assured",
+            "tolerant"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "list",
+            "rise",
+            "agenda",
+            "decline"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "In contrast",
+            "After all",
+            "By the way",
+            "On the contrary"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "leave",
+            "bridge",
+            "open",
+            "identify"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "course",
+            "excuse",
+            "answer",
+            "reward"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "brains",
+            "behaviors",
+            "services",
+            "projects"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "guide",
+            "treat",
+            "example",
+            "companion"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "56–57",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "请认真阅读下列短文，从短文后各题所给的 A、B、C、D 四个选项中，选出最佳选项。\n{{table}}",
+      "table": [
+        [
+          "{{media:001}}",
+          "{{media:002}}",
+          "{{media:003}}"
+        ]
+      ],
+      "score": 4,
+      "passage": "Whatever your age or interests, Buxton has something to see or do to make your visit truly memorable.\nHigh energy\nIf you desire physical activities, you can choose activities from swimming to horse riding. Explore the heights with Go Ape, the high wire forest adventure course, or journey beneath the earth at Poole's Cavern. And don't forget: we are surrounded by a natural playground just perfect for walking, caving, climbing and cycling.\nHigh minded\nBuxton is justifiably proud of its cultural life and you'll find much to suit all tastes with art, music, opera and the performing arts at Buxton Opera House & Pavilion Arts Centre and Green Man Gallery. There are plenty of opportunities for the creative person to become involved, including workshops and events.\nKeeping the kids happy\nChildren love the small train and playgrounds in the Pavilion Gardens and there's plenty more to explore at the Buxton Museum. There's a new indoor play centre, plus the special events and workshops, and others during school holiday periods.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "score": 2,
+          "stem": "If you want to take an underground journey, which place is the best choice?",
+          "choices": [
+            "Poole's Cavern.",
+            "Pavilion Gardens.",
+            "Buxton Museum.",
+            "Green Man Gallery."
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "score": 2,
+          "stem": "Buxton Opera House & Pavilion Arts Centre is special because it offers ________.",
+          "choices": [
+            "rides in small trains",
+            "courses in modern arts",
+            "artistic and cultural activities",
+            "basic courses in horse riding"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "58–60",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "请认真阅读下列短文，从短文后各题所给的 A、B、C、D 四个选项中，选出最佳选项。",
+      "score": 6,
+      "passage": "In the 1960s, while studying the volcanic history of Yellowstone National Park, Bob Christiansen became puzzled about something that, oddly, had not troubled anyone before: he couldn't find the park's volcano. It had been known for a long time that Yellowstone was volcanic in nature—that's what accounted for all its hot springs and other steamy features. But Christiansen couldn't find the Yellowstone volcano anywhere.\nMost of us, when we talk about volcanoes, think of the classic cone (圆锥体) shapes of a Fuji or Kilimanjaro, which are created when erupting magma (岩浆) piles up. These can form remarkably quickly. In 1943, a Mexican farmer was surprised to see smoke rising from a small part of his land. In one week he was the confused owner of a cone five hundred feet high. Within two years it had topped out at almost fourteen hundred feet and was more than half a mile across. Altogether there are some ten thousand of these volcanoes on Earth, all but a few hundred of them extinct. There is, however, a second less known type of volcano that doesn't involve mountain building. These are volcanoes so explosive that they burst open in a single big crack, leaving behind a vast hole, the caldera. Yellowstone obviously was of this second type, but Christiansen couldn't find the caldera anywhere.\nJust at this time NASA decided to test some new high-altitude cameras by taking photographs of Yellowstone. A thoughtful official passed on some of the copies to the park authorities on the assumption that they might make a nice blow-up for one of the visitors' centers. As soon as Christiansen saw the photos, he realized why he had failed to spot the caldera: almost the whole park—2.2 million acres—was caldera. The explosion had left a hole more than forty miles across—much too huge to be seen from anywhere at ground level. At some time in the past Yellowstone must have blown up with a violence far beyond the scale of anything known to humans.",
+      "parts": [
+        {
+          "key": "Q58",
+          "number": "58",
+          "score": 2,
+          "stem": "What puzzled Christiansen when he was studying Yellowstone?",
+          "choices": [
+            "Its complicated geographical features.",
+            "Its ever-lasting influence on tourism.",
+            "The mysterious history of the park.",
+            "The exact location of the volcano."
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "score": 2,
+          "stem": "What does the second paragraph mainly talk about?",
+          "choices": [
+            "The shapes of volcanoes.",
+            "The impacts of volcanoes.",
+            "The activities of volcanoes.",
+            "The heights of volcanoes."
+          ]
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "score": 2,
+          "stem": "What does the underlined word “blow-up” in the last paragraph most probably mean?",
+          "choices": [
+            "Hot-air balloon.",
+            "Digital camera.",
+            "Big photograph.",
+            "Bird's view."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "61–64",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "请认真阅读下列短文，从短文后各题所给的 A、B、C、D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Who cares if people think wrongly that the internet has had more important influences than the washing machine? Why does it matter that people are more impressed by the most recent changes?\nIt would not matter if these misjudgments were just a matter of people's opinions. However, they have real impacts, as they result in misguided use of scarce resources.\nThe fascination with the ICT (Information and Communication Technology) revolution, represented by the internet, has made some rich countries wrongly conclude that making things is so “yesterday” that they should try to live on ideas. This belief in “post-industrial society” has led those countries to neglect their manufacturing sector (制造业), with negative consequences for their economies.\nEven more worryingly, the fascination with the internet by people in rich countries has moved the international community to worry about the “digital divide” between the rich countries and the poor countries. This has led companies and individuals to donate money to developing countries to buy computer equipment and internet facilities. The question, however, is whether this is what the developing countries need the most. Perhaps giving money for those less fashionable things such as digging wells, extending electricity networks and making more affordable washing machines would have improved people's lives more than giving every child a laptop computer or setting up internet centres in rural villages. I am not saying that those things are necessarily more important, but many donators have rushed into fancy programmes without carefully assessing the relative long-term costs and benefits of alternative uses of their money.\nIn yet another example, a fascination with the new has led people to believe that the recent changes in the technologies of communications and transportation are so revolutionary that now we live in a “borderless world”. As a result, in the last twenty years or so, many people have come to believe that whatever change is happening today is the result of great technological progress, going against which will be like trying to turn the clock back. Believing in such a world, many governments have put an end to some of the very necessary regulations on cross-border flows of capital, labour and goods, with poor results.\nUnderstanding technological trends is very important for correctly designing economic policies, both at the national and the international levels, and for making the right career choices at the individual level. However, our fascination with the latest, and our under-valuation of what has already become common, can, and has, led us in all sorts of wrong directions.",
+      "parts": [
+        {
+          "key": "Q61",
+          "number": "61",
+          "score": 2,
+          "stem": "Misjudgments on the influences of new technology can lead to ________.",
+          "choices": [
+            "a lack of confidence in technology",
+            "a slow progress in technology",
+            "a conflict of public opinions",
+            "a waste of limited resources"
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "score": 2,
+          "stem": "The example in Paragraph 4 suggests that donators should ________.",
+          "choices": [
+            "take people's essential needs into account",
+            "make their programmes attractive to people",
+            "ensure that each child gets financial support",
+            "provide more affordable Internet facilities"
+          ]
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "score": 2,
+          "stem": "What has led many governments to remove necessary regulations?",
+          "choices": [
+            "Neglecting the impacts of technological advances.",
+            "Believing that the world has become borderless.",
+            "Ignoring the power of economic development.",
+            "Over-emphasizing the role of international communication."
+          ]
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "score": 2,
+          "stem": "What can we learn from the passage?",
+          "choices": [
+            "People should be encouraged to make more donations.",
+            "Traditional technology still has a place nowadays.",
+            "Making right career choices is crucial to personal success.",
+            "Economic policies should follow technological trends."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "65–70",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "请认真阅读下列短文，从短文后各题所给的 A、B、C、D 四个选项中，选出最佳选项。",
+      "score": 12,
+      "passage": "The 65-year-old Steve Goodwin was found suffering from early Alzheimer's (阿尔兹海默症). He was losing his memory.\nA software engineer by profession, Steve was a keen lover of the piano, and the only musician in his family. Music was his true passion, though he had never performed outside the family.\nMelissa, his daughter, felt it more than worthwhile to save his music, to which she fell asleep each night when she was young. She thought about hiring a professional pianist to work with her father.\nNaomi, Melissa's best friend and a talented pianist, got to know about this and showed willingness to help.\n“Why do this?” Steve wondered.\n“Because she cares,” Melissa said.\nSteve nodded, tear in eye.\nNaomi drove to the Goodwin home. She told Steve she'd love to hear him play. Steve moved to the piano and sat at the bench, hands trembling as he gently placed his fingers on the keys.\nNaomi put a small recorder near the piano. Starts and stops and mistakes. Long pauses, heart sinking. But Steve pressed on, playing for the first time in his life for a stranger.\n“It was beautiful,” Naomi said after listening to the recording. “The music was worth saving.”\nHer responsibility, her privilege, would be to rescue it. The music was still in Steve Goodwin. It was hidden in rooms with doors about to be locked.\nNaomi and Steve met every other week and spent hours together. He'd move his fingers clumsily on the piano, and then she'd take his place. He struggled to explain what he heard in his head. He stood by the piano, eyes closed, listening for the first time to his own work being played by someone else.\nSteve and Naomi spoke in musical code: lines, beats, intervals, moving from the root to end a song in a new key. Steve heard it. All of it. He just couldn't play it.\nWorking with Naomi did wonders for Steve. It had excited within him the belief he could write one last song. One day, Naomi received an email. Attached was a recording, a recording of loss and love, of the fight. Steve called it “Melancholy Flower.”\nNaomi heard multiple stops and starts. Steve struggling, searching while his wife Joni called him “honey” and encouraged him. The task was so hard, and Steve, angry and upset, said he was quitting. Joni praised him, telling her husband this could be his signature piece.\nNaomi managed to figure out 16 of Steve's favorite, and most personal, songs. With Naomi's help, the Goodwin family found a sound engineer to record Naomi playing Steve's songs. Joni thought that would be the end. But it wasn't.\nIn the months leading up to the 2016 Oregon Repertory Singers Christmas concert, Naomi told the director she had a special one in mind: “Melancholy Flower.”\nShe told the director about her project with Steve. The director agreed to add it to the playing list. But Naomi would have to ask Steve's permission. He considered it an honor.\nAfter the concert, Naomi told the family that Steve's music was beautiful and professional. It needed to be shared in public.\nThe family rented a former church in downtown Portland and scheduled a concert. By the day of the show, more than 300 people had said they would attend.\nBy then, Steve was having a hard time remembering the names of some of his friends. He knew the path his life was now taking. He told his family he was at peace.\nSteve arrived and sat in the front row, surrounded by his family. The house lights faded. Naomi took the stage. Her fingers. His heart.",
+      "parts": [
+        {
+          "key": "Q65",
+          "number": "65",
+          "score": 2,
+          "stem": "Why did Melissa want to save her father's music?",
+          "choices": [
+            "His music could stop his disease from worsening.",
+            "She wanted to please her dying old father.",
+            "His music deserved to be preserved in the family.",
+            "She wanted to make her father a professional."
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "score": 2,
+          "stem": "After hearing Steve's playing, Naomi ________.",
+          "choices": [
+            "refused to make a comment on it",
+            "was deeply impressed by his music",
+            "decided to free Steve from suffering",
+            "regretted offering help to her friend"
+          ]
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "score": 2,
+          "stem": "How can the process of Steve's recording be described?",
+          "choices": [
+            "It was slow but productive.",
+            "It was beneficial to his health.",
+            "It was tiresome for Naomi.",
+            "It was vital for Naomi's career."
+          ]
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "score": 2,
+          "stem": "Before Steve finished “Melancholy Flower”, his wife Joni ________.",
+          "choices": [
+            "thought the music talent of Steve was exhausted",
+            "didn't expect the damage the disease brought about",
+            "didn't fully realize the value of her husband's music",
+            "brought her husband's music career to perfection"
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "score": 2,
+          "stem": "How did Steve feel at the concert held in downtown Portland?",
+          "choices": [
+            "He felt concerned about his illness.",
+            "He sensed a responsibility for music.",
+            "He regained his faith in music.",
+            "He got into a state of quiet."
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "score": 2,
+          "stem": "What can be a suitable title for the passage?",
+          "choices": [
+            "The Kindness of Friends",
+            "The Power of Music",
+            "The Making of a Musician",
+            "The Value of Determination"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "71–80",
+      "section": "任务型阅读",
+      "task": "阅读理解",
+      "stem": "请认真阅读下面短文，并根据所读内容在文章后表格中的空格里填入一个最恰当的单词。每个空格只填一个单词。\n表内标记 (a) 至 (j) 与各小问一一对应。\n{{table}}",
+      "table": [
+        [
+          "{{media:004}}"
+        ]
+      ],
+      "score": 10,
+      "passage": "The Cost of Thinking\nDespite their many differences, all human beings share several defining characteristics, such as large brains and the ability to walk upright on two legs.\nThe first unique human characteristic is that humans have extraordinarily large brains compared with other animals. It seems obvious that evolution should select for larger brains. Mammals (哺乳动物) weighing sixty kilograms have an average brain size of 200 cm³. Modern man has a brain averaging 1200-1400 cm³. We are so fond of our high intelligence that we assume that when it comes to brain power, more must be better. Unfortunately, that is not the case.\nThe fact is that a huge brain is a huge drain—consumption of energy—on the body. It's not easy to carry around, especially when boxed inside a massive skull (颅骨). It's even harder to provide energy. In modern man, the brain accounts for about 2-3% of total body weight, but it consumes 25% of the body's energy when the body is at rest. By comparison, the brains of apes (类人猿) require only 8% of rest-time energy. Early humans paid for their large brains in two ways. Firstly, they spent more time in search of food. Secondly, their muscles grew smaller and weaker. It's hardly an obvious conclusion that this is a good way to survive. A chimpanzee (黑猩猩) can't win an argument with a modern man, but it can tear the man apart like a rag doll.\nAnother unique human characteristic is that we walk upright. Standing up, it's easier to find food or enemies. In addition, their arms that are unnecessary for moving around are freed for other purposes, like throwing stones or signaling. As a result, humans can perform very complex tasks with their hands.\nYet walking upright has its disadvantage. The bone structure of our ancestors developed for millions of years to support a creature that walked on all fours and had a relatively small head. Adjusting to an upright position was quite a challenge, especially when the bones had to support an extra-large skull. Humankind paid for its broad vision and skillful hands with backaches and painful necks.\nWe assume that a large brain makes huge advantages. It seems obvious that these have made humankind the most powerful animal on earth. But humans enjoyed all of these advantages for a full 2 million years during which they remained weak and marginal creatures. Thus humans who lived a million years ago, despite their big brains and sharp stone tools, lived in constant fear of meat-eating animals.",
+      "parts": [
+        {
+          "key": "Q71",
+          "number": "71",
+          "score": 1,
+          "stem": "表中 (a)"
+        },
+        {
+          "key": "Q72",
+          "number": "72",
+          "score": 1,
+          "stem": "表中 (b)"
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "score": 1,
+          "stem": "表中 (c)"
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "score": 1,
+          "stem": "表中 (d)"
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "score": 1,
+          "stem": "表中 (e)"
+        },
+        {
+          "key": "Q76",
+          "number": "76",
+          "score": 1,
+          "stem": "表中 (f)"
+        },
+        {
+          "key": "Q77",
+          "number": "77",
+          "score": 1,
+          "stem": "表中 (g)"
+        },
+        {
+          "key": "Q78",
+          "number": "78",
+          "score": 1,
+          "stem": "表中 (h)"
+        },
+        {
+          "key": "Q79",
+          "number": "79",
+          "score": 1,
+          "stem": "表中 (i)"
+        },
+        {
+          "key": "Q80",
+          "number": "80",
+          "score": 1,
+          "stem": "表中 (j)"
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "81",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "请阅读下面文字，并按照要求用英语写一篇 150 词左右的文章。\n【写作内容】\n1. 用约 30 个词概括上述信息的主要内容；\n2. 在上述场合，你是否倾向于穿中国传统服装？请说明理由（不少于两点）。\n【写作要求】\n1. 写作过程中不能直接引用原文语句；\n2. 作文中不能出现真实姓名和学校名称；\n3. 不必写标题。\n【评分标准】\n内容完整，语言规范，语篇连贯，词数适当。",
+      "score": 25,
+      "passage": "Li Jiang: Have you heard this? A group of exchange students from the UK are visiting our school next month.\nSu Hua: Yes, I have. Some are already recommending the traditional Chinese dress for the welcome ceremony.\nLi Jiang: But it seems people have different opinions.\nSu Hua: What do you think?\nLi Jiang: I think it's a good idea. It's an opportunity to make the Chinese culture better known to international students.\nSu Hua: I agree. But we don't have to dress that way. That's not our daily style. Besides, it's not very convenient.\nLi Jiang: You see, it's the Chinese culture that the British friends are coming for. Just the right occasion.\nSu Hua: I prefer the school uniform. It's nice. It's also a better display of our school culture.",
+      "parts": [
+        {
+          "key": "Q81",
+          "number": "81",
+          "score": 25,
+          "stem": "按要求完成写作。"
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "001": {
+      "web": "figures/001.png",
+      "print": "figures/001.png"
+    },
+    "002": {
+      "web": "figures/002.png",
+      "print": "figures/002.png"
+    },
+    "003": {
+      "web": "figures/003.png",
+      "print": "figures/003.png"
+    },
+    "004": {
+      "web": "figures/004.svg",
+      "print": "figures/004.pdf"
+    }
+  },
+  "figureHashes": {
+    "figures/001.png": "9a194b221a256357cb02db1062ad8f7927f160809a03b993b0b429c5290c96ab",
+    "figures/002.png": "ad24aef3db76f85c9430b8462b53f3b36a885657800156c6e51bbbbd2e640522",
+    "figures/003.png": "e8a15ced9f3c63972d43d9d48555d6eed609255cc6fc0f5c87aed6d4cd7b97fc",
+    "figures/004.svg": "d3c94c93900f921cc9bdec559852d2e0f9951fe09c56722ca2950bebb4b0ba38",
+    "figures/004.pdf": "10b16dc28de85cb2c9f3c17a1a37683b16dcb76b1233a7f2f307fc792a32ff93"
+  }
+}

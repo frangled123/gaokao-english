@@ -1,0 +1,906 @@
+{
+  "year": 2004,
+  "paper": "广东 2004 英语（2）",
+  "category": "分场",
+  "status": "部分题组",
+  "missing": "听力 · Part C Dictation（23–25）",
+  "evidence": "按场次与适用地区对照，见分场及卷型另核表",
+  "items": 48,
+  "listeningStatus": "可读 5 组听力原文，以本页已列材料为准",
+  "listeningGroups": 5,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1–3",
+      "section": "听力 · Part A · 1",
+      "task": "听力",
+      "stem": "After you hear a question, read the four possible answers and choose the best one. You have 25 seconds for each question. The conversation or talk and questions will be read only once.",
+      "score": 6,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What do you think about using animals for sport?"
+        },
+        {
+          "speaker": "B",
+          "text": "I don't agree with it. It's wrong."
+        },
+        {
+          "speaker": "A",
+          "text": "Why do you say that?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, look at dog fighting, for example. Some people organize dog fights where the dogs kill each other. And people do it just to win money on, you know, the best fighter."
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, that's wrong. I agree."
+        },
+        {
+          "speaker": "B",
+          "text": "Even insects. Do you know some people organize fights between insects? They just watch one insect kill another and hope to win money on the fight."
+        },
+        {
+          "speaker": "A",
+          "text": "Do you think that's wrong? I mean, dogs are one thing, but insects? They don't really feel anything, do they?"
+        },
+        {
+          "speaker": "B",
+          "text": "That's not true. I think it's wrong to do that to any animal."
+        },
+        {
+          "speaker": "N",
+          "text": "What is the main topic of the conversation?"
+        },
+        {
+          "speaker": "N",
+          "text": "What does the woman think about animal fighting?"
+        },
+        {
+          "speaker": "N",
+          "text": "Why do people organize dog fights?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "Listen and choose.",
+          "choices": [
+            "People's sport.",
+            "Dogs and insects.",
+            "Use of animals for sports.",
+            "Fights between people and animals."
+          ],
+          "score": 2
+        },
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Cruel.",
+            "Funny.",
+            "Healthy.",
+            "Interesting."
+          ],
+          "score": 2
+        },
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Fun.",
+            "Sport.",
+            "Show.",
+            "Money."
+          ],
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "4–6",
+      "section": "听力 · Part A · 2",
+      "task": "听力",
+      "stem": "After you hear a question, read the four possible answers and choose the best one. You have 25 seconds for each question. The conversation or talk and questions will be read only once.",
+      "score": 6,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "It's Diana White. How are things?"
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, hello, Miss White. Fine, fine."
+        },
+        {
+          "speaker": "B",
+          "text": "I'm ringing about Mr. Brown's visit. Has he arrived?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, he arrived yesterday evening. I picked him up at the airport."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, good. And have you explained his visit arrangement to him?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, I did that on the way back. There was a lot of traffic, so I had plenty of time."
+        },
+        {
+          "speaker": "B",
+          "text": "Have you shown him around the company?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, I have. I did that this morning."
+        },
+        {
+          "speaker": "B",
+          "text": "And he's met the training manager?"
+        },
+        {
+          "speaker": "A",
+          "text": "No, no, he hasn't. I haven't had time to introduce them yet."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, what about the meeting with the production manager? Have you arranged a meeting?"
+        },
+        {
+          "speaker": "A",
+          "text": "I'm afraid not. You see, Mr. Smith wasn't in his office yesterday. I'll do that as soon as I can."
+        },
+        {
+          "speaker": "B",
+          "text": "By the way, how's the report coming on?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I've nearly finished it, but I've been quite busy with Mr. Brown up until now."
+        },
+        {
+          "speaker": "N",
+          "text": "What is the most probable relationship between the speakers?"
+        },
+        {
+          "speaker": "N",
+          "text": "Where did Mr. Brown learn about the arrangement for his visit?"
+        },
+        {
+          "speaker": "N",
+          "text": "Who is Mr. Smith?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Manager and customer.",
+            "Director and secretary.",
+            "Managers.",
+            "Friends."
+          ],
+          "score": 2
+        },
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "Listen and choose.",
+          "choices": [
+            "In the car.",
+            "In the plane.",
+            "In the office.",
+            "In the company."
+          ],
+          "score": 2
+        },
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Listen and choose.",
+          "choices": [
+            "A visitor.",
+            "An assistant.",
+            "Training Manager.",
+            "Production Manager."
+          ],
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "7–9",
+      "section": "听力 · Part A · 3",
+      "task": "听力",
+      "stem": "After you hear a question, read the four possible answers and choose the best one. You have 25 seconds for each question. The conversation or talk and questions will be read only once.",
+      "score": 6,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "I'll have a good car. That's really important, to have a really good car. Money will be no problem. I'll have all I need and more, and I'll be famous. When I go into a restaurant, people will turn and look at me and say, “Oh, look! There's that famous racing driver.”"
+        },
+        {
+          "speaker": "N",
+          "text": "I'll still be working, but things will be different. With any luck, I'll be earning more money. Of course I'd like to have more money, but I don't think that's the only thing in life. What I really want is to be more independent than I am now, to have more control over my own life. Perhaps open a small restaurant or write a book or something like that."
+        },
+        {
+          "speaker": "N",
+          "text": "I'm not really sure if I'll ever have children or even if I want to be married. But I won't feel that my life is empty and meaningless if I'm still living alone ten years or even twenty years from now. Not at all. My mother's always saying, “There's nothing like a good relationship.” But I'm not so sure. There's nothing worse than a really bad one either."
+        },
+        {
+          "speaker": "N",
+          "text": "What is the speaker talking about?"
+        },
+        {
+          "speaker": "N",
+          "text": "What does the speaker think is the most important thing in his life?"
+        },
+        {
+          "speaker": "N",
+          "text": "Which of the following is true about the speaker?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "Listen and choose.",
+          "choices": [
+            "His new job.",
+            "His future life.",
+            "His car racing.",
+            "His good luck."
+          ],
+          "score": 2
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Money.",
+            "Marriage.",
+            "Independence.",
+            "Good relationship."
+          ],
+          "score": 2
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "Listen and choose.",
+          "choices": [
+            "He is writing a book.",
+            "He is now still living alone.",
+            "He is a famous racing driver.",
+            "He is working in a restaurant."
+          ],
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "10–12",
+      "section": "听力 · Part A · 4",
+      "task": "听力",
+      "stem": "After you hear a question, read the four possible answers and choose the best one. You have 25 seconds for each question. The conversation or talk and questions will be read only once.",
+      "score": 6,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Well, my wife is Chinese, so we eat quite a lot of Chinese food, usually at home. Other sorts of food? I love Indian food, but I'm not very good at cooking it. So if we eat Indian food, we go out to a restaurant."
+        },
+        {
+          "speaker": "N",
+          "text": "As to the type of food I eat, I don't eat a lot of meat. I do eat things like chicken, but not pork and beef. Fish I love, but I don't eat a lot because it's rather expensive to get good fresh fish anyway. Vegetables I like a lot of, cabbage especially. That's one of my favorite ones. Usually I try to have some fruit each day."
+        },
+        {
+          "speaker": "N",
+          "text": "Drinks? I usually drink tea. I seldom ever drink soft drinks because they've got a lot of sugar. I try not to drink those things. I find sugar bad for my skin."
+        },
+        {
+          "speaker": "N",
+          "text": "I've never been trying to lose weight because I find that I'm getting a bit too thin. I find that if I don't eat three good meals a day, I lose weight very quickly. So I have to be very careful and make sure I eat a lot."
+        },
+        {
+          "speaker": "N",
+          "text": "What is the man mainly talking about?"
+        },
+        {
+          "speaker": "N",
+          "text": "Why does the man eat much Chinese food?"
+        },
+        {
+          "speaker": "N",
+          "text": "Which of the following foods does the man like best?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "Listen and choose.",
+          "choices": [
+            "His daily meals.",
+            "His cooking art.",
+            "His eating habit.",
+            "His favorite food."
+          ],
+          "score": 2
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Because his wife is Chinese.",
+            "Because Chinese food is not expensive.",
+            "Because he doesn't like other sorts of food.",
+            "Because he is not good at cooking Indian food."
+          ],
+          "score": 2
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Fish.",
+            "Fruit.",
+            "Chicken.",
+            "Cabbage."
+          ],
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "13–22",
+      "section": "听力 · Part B",
+      "task": "听力",
+      "stem": "Listen to the conversation twice. Fill in the numbered blanks with the information you have heard.\n{{table}}",
+      "table": [
+        [
+          {
+            "text": "Education",
+            "rowspan": 2
+          },
+          "From (a) ______ to 1987",
+          "Study (b) ______ in Tokyo University"
+        ],
+        [
+          "From (c) ______ to 1992",
+          "Learn English and (d) ______ in (e) ______"
+        ],
+        [
+          {
+            "text": "Work experience",
+            "rowspan": 2
+          },
+          "From (f) ______ to 1990",
+          "Work as (g) ______"
+        ],
+        [
+          "From (h) ______ till now",
+          "Work as (i) ______ in (j) ______"
+        ]
+      ],
+      "score": 20,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Can you tell me something about yourself, Aki?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I left school when I was eighteen. That was in nineteen eighty-three. And then I went to university. I studied politics."
+        },
+        {
+          "speaker": "B",
+          "text": "And that was in Tokyo?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, that's right. I was at Tokyo University for four years. I finished my course in nineteen eighty-seven."
+        },
+        {
+          "speaker": "B",
+          "text": "And what did you do after that?"
+        },
+        {
+          "speaker": "A",
+          "text": "I got a job with a trading company. I joined the sales department as a trainee sales manager."
+        },
+        {
+          "speaker": "B",
+          "text": "And did you enjoy it?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, I did."
+        },
+        {
+          "speaker": "B",
+          "text": "How long did you stay there?"
+        },
+        {
+          "speaker": "A",
+          "text": "For three years. And then I went to England. You see, the company sent me to London. They wanted me to learn English, so I spent two years in England learning English. I also took a course in German while I was there."
+        },
+        {
+          "speaker": "B",
+          "text": "So you speak German?"
+        },
+        {
+          "speaker": "A",
+          "text": "Ja."
+        },
+        {
+          "speaker": "B",
+          "text": "What did you do after that?"
+        },
+        {
+          "speaker": "A",
+          "text": "I came back to Japan in June nineteen ninety-two, and I went back to my old department as assistant sales manager. And that's where I work now."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "(a) Tokyo University, start year",
+          "score": 2
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "(b) Tokyo University, subject",
+          "score": 2
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "(c) Language study, start year",
+          "score": 2
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "(d) Second language",
+          "score": 2
+        },
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "(e) Place of study",
+          "score": 2
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "(f) First job, start year",
+          "score": 2
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "(g) First position",
+          "score": 2
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "(h) Current job, start year",
+          "score": 2
+        },
+        {
+          "key": "Q21",
+          "number": "21",
+          "stem": "(i) Current position",
+          "score": 2
+        },
+        {
+          "key": "Q22",
+          "number": "22",
+          "stem": "(j) Workplace",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "26–30",
+      "section": "Section Ⅱ Part A · Text A",
+      "task": "阅读理解",
+      "stem": "Directions In this part of the test, you will read three passages. For each passage there are five questions or unfinished statements. For each of them there are four choices marked A, B, C and D. Choose the one that fits best according to the information given in the passage you’ve just read. Blacken the letter corresponding to your answer on the Answer Sheet.",
+      "score": 10,
+      "passage": "Eight hours’ sleep is traditionally regarded as healthy—though many of us need less, and some more. What matters is how you feel, and what you do with the other sixteen hours of the day.\n\nWe are all built slightly differently, so there is no reason why our sleep requirements should be the same. If, for example, you are the sort of person who goes running around getting exhausted, then you are going to need more rest, but not necessarily more sleep.\n\nSimilarly, if you sleep “badly”, wake tense, and worry throughout the day—and there’s nothing more tiring than tension—then further long hours lying awake won’t help.\n\nDrugged sleep is not the long-term answer either. Sleeping pills merely slow your body down. Usually they let you drop off, though if you take them for more than six weeks, then the actual chemical effect disappears. The only real solution is “turning off” the internal machinery. Work at creating your own relaxing routine, get hold of the things that annoy you most and try to identify them.\n\nWhat is sleep all about? The simplest way to find out what sleep is for is to do without it for a while and see what happens. The brain starts going gently crazy if deprived of sleep for two or three days. It simply stops working in a sensible fashion.\n\nWhy does sleep sometimes not come when it should? Imagine, the days when our ancestors lived in the jungle. Those who fell asleep too easily risked being eaten up. It certainly paid to keep half-awake, ready for action if danger arrived. The trouble is we are still doing it even though there is no longer any danger. We react as if there are threats to our existence, when all we want to do is fall asleep.\n\nAnger and other signs of stress clearly interfere with calm sleep, just as they do with calm waking. Before trying to sleep, it is always better to get your angry feelings out into the open, rather than push them to the back of your mind. As you fall asleep, the mind is less lively and allows those feelings to come back again, where they dance around and keep you awake.\n\nI recommend trying to get more control of reality. Then your dreams will be sweeter and your sleep more refreshing.",
+      "parts": [
+        {
+          "key": "Q26",
+          "number": "26",
+          "stem": "The time our sleep takes depends on our ________.",
+          "score": 2,
+          "choices": [
+            "working hours",
+            "health conditions",
+            "living surroundings",
+            "feelings and daily activities"
+          ]
+        },
+        {
+          "key": "Q27",
+          "number": "27",
+          "stem": "The best way to get rid of tiredness after exercise is _____.",
+          "score": 2,
+          "choices": [
+            "to rest more",
+            "to stop running",
+            "to change our life slightly",
+            "to sleep further long hours"
+          ]
+        },
+        {
+          "key": "Q28",
+          "number": "28",
+          "stem": "According to the text, how can we understand why we sleep?",
+          "score": 2,
+          "choices": [
+            "By trying drugged sleep.",
+            "By lying awake in bed for long hours.",
+            "By living without sleep for a few days.",
+            "By stopping working in a sensible fashion."
+          ]
+        },
+        {
+          "key": "Q29",
+          "number": "29",
+          "stem": "Sometimes sleep doesn’t come when it should, because we ______.",
+          "score": 2,
+          "choices": [
+            "feel there may be dangers if we fall asleep",
+            "are afraid our brain will go crazy",
+            "worry too much about our sleep",
+            "are threatened by being eaten up in the jungle"
+          ]
+        },
+        {
+          "key": "Q30",
+          "number": "30",
+          "stem": "According to the writer, if you want to have a good sleep when you are in anger, ________.",
+          "score": 2,
+          "choices": [
+            "you need calm waking first",
+            "you’d better tell others your feelings",
+            "you must keep your mind less lively",
+            "you should bury your feelings deep in mind"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "31–35",
+      "section": "Section Ⅱ Part A · Text B",
+      "task": "阅读理解",
+      "stem": "Directions In this part of the test, you will read three passages. For each passage there are five questions or unfinished statements. For each of them there are four choices marked A, B, C and D. Choose the one that fits best according to the information given in the passage you’ve just read. Blacken the letter corresponding to your answer on the Answer Sheet.\n〔〕表示原题第 2 段划线部分。",
+      "score": 10,
+      "passage": "How Parents Can Help\n\nUnfortunately, learning does not simply happen. As a mother and ex-teacher, I believe that good education involves not only the pupil and the teacher but also the parents. What, then, is the parents’ role?\n\nThe atmosphere at home is bound to influence a child’s attitude toward schoolwork. Parents should be positive and notice what their children do well, rewarding success with praise and occasional treats. Under no circumstances should children be made to look foolish for their efforts. Tell a child often enough that he is lazy or stupid and he is likely to become an adult without self-respect. 〔Listening is also vital〕. Children need to be taken seriously, no matter how unimportant their ideas may appear. It lets them know that their opinions and feelings matter. We must be observant: able to detect physical signs of unhappiness. A child who keeps on complaining of headaches or sickness may well be crying out for help. He may not be up to the work demanded of him. On the other hand, it could be an indication of boredom. On no account should a child feel unable to approach his parents. The lines of communication must be kept open.\n\nAt the same time, we can help our children to become more independent, and consequently better learners, by giving them a few regular domestic chores that they can carry out successfully. In their free time, active rather than passive pleasures should be encouraged. In other words, reading is preferable to watching television. Above all, we must set an example. Children, in the end, will do as we do, not as we say. If we take an interest in hobbies, so will our children.\n\nAs they grow older, homework must be their responsibility. We can be of most use not by doing it for them (even if we are able to) but by discussing the problem and helping them to approach it in the correct way. In addition, we must insure that the necessary space and equipment are provided. Teenagers need a quiet, well-lit area in which to study, with access to dictionaries and reference books. At this difficult age, although they may not show it, they also need to know that we care.",
+      "parts": [
+        {
+          "key": "Q31",
+          "number": "31",
+          "stem": "According to the text, parents should ______.",
+          "score": 2,
+          "choices": [
+            "not criticize their children",
+            "be very strict with their children",
+            "give more encouragement to their children",
+            "influence their children’s attitude toward schools"
+          ]
+        },
+        {
+          "key": "Q32",
+          "number": "32",
+          "stem": "The underlined part “Listening is also vital” (in Para. 2) means that it is also important _______.",
+          "score": 2,
+          "choices": [
+            "for children to listen to their parents’ advice",
+            "for parents to take their children’s ideas seriously",
+            "for parents to notice what their children do well",
+            "for children to know their parents’ opinions and feelings"
+          ]
+        },
+        {
+          "key": "Q33",
+          "number": "33",
+          "stem": "Sometimes, a child may complain of headaches in order to _____.",
+          "score": 2,
+          "choices": [
+            "go to see the doctor",
+            "make his parents bored",
+            "refuse to offer help to his parents",
+            "get more attention from his parents"
+          ]
+        },
+        {
+          "key": "Q34",
+          "number": "34",
+          "stem": "According to the text, which of the following is the most important for better learners?",
+          "score": 2,
+          "choices": [
+            "More hobbies in their free time.",
+            "Development of independence.",
+            "Better communication between them and teachers.",
+            "Good balance between active and passive pleasures."
+          ]
+        },
+        {
+          "key": "Q35",
+          "number": "35",
+          "stem": "It can be concluded from the text that _____.",
+          "score": 2,
+          "choices": [
+            "better environment helps teenagers in their schoolwork",
+            "both active and passive pleasures are of most use to children",
+            "there should be more communication between parents and teachers",
+            "parents play a more important role than teachers in their children’s education"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "36–40",
+      "section": "Section Ⅱ Part A · Text C",
+      "task": "阅读理解",
+      "stem": "Directions In this part of the test, you will read three passages. For each passage there are five questions or unfinished statements. For each of them there are four choices marked A, B, C and D. Choose the one that fits best according to the information given in the passage you’ve just read. Blacken the letter corresponding to your answer on the Answer Sheet.",
+      "score": 10,
+      "passage": "Immigrants (移民) Suffer from Losing Their Identity\n\nLanguage is a way to communicate with each other. We started to learn language when we were born. However, people are used to speaking their native language, so immigrants are having many problems between the first generation and the second generation because they don’t have the same native language. Also, the second generation is losing their identity. Especially in America, there are many immigrants that came from different countries to succeed in the States. Because they suffer in lots of areas such as getting a job and trying to speak English, they want their children to speak English, not only at school, but also at home in order to be more successful. Because of this situation, their children are losing their identity and, even more, they are ignoring their parents whose English is not very good.\n\nI think most immigrants are trying to preserve their native language in their new country, but this doesn’t help very much in getting a good job. My aunt taught Korean to her children not to help them succeed in the U. S.; she did so, hopefully, to help them establish a Korean identity. Though the second generation is born in the new country, they often get confused about their identity because they look different from others, and also, if they visit their parents’ country, they will probably feel different from other people there too. My cousins told me that when they visited Korea a few years ago, they felt different from other Koreans. They could even feel it just strolling around the street because they wore different clothes and walked differently.\n\nWe must realize that language is important and valuable for many reasons. Immigrants should make an effort not to be ignored by their children and to make their children understand their background by teaching them the parents’ language. This is very important, not only for the harmony of the family, but also in helping the second generation establish their identity.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "According to the text, what is the problem of the first generation immigrants?",
+          "score": 2,
+          "choices": [
+            "They have lost their identity.",
+            "Their children are losing their identity.",
+            "Their children speak different languages.",
+            "They cannot speak their native language."
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "It can be inferred from the text that ______.",
+          "score": 2,
+          "choices": [
+            "most of the immigrants can’t understand English",
+            "most of the immigrants are not successful in careers",
+            "to some degree, the parents are to blame for their kids’ loss of identity",
+            "the second generation immigrants can’t understand their parents’ language"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "My aunt taught her children Korean _____.",
+          "score": 2,
+          "choices": [
+            "so that they knew they were of Korean origin",
+            "so that they would be more successful in the U. S.",
+            "because she didn’t want them to speak English",
+            "because she wanted them to respect her"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "The writer’s cousins felt different in their parents’ country because they ______.",
+          "score": 2,
+          "choices": [
+            "had never been there before",
+            "behaved quite differently",
+            "couldn’t understand the language",
+            "had different facial appearance"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "According to the text, the native language is important and valuable to immigrants in that ______.",
+          "score": 2,
+          "choices": [
+            "it gives them self-confidence and better chance",
+            "it makes the second generation love their motherland",
+            "it helps the second generation to understand their parents",
+            "it strengthens the family ties and reminds them of their identity"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "41",
+      "section": "Section Ⅱ Part B · Meaning Guessing",
+      "task": "词汇运用",
+      "stem": "Directions In this part of the test, there are five sentences taken from the above three passages. For each sentence there is an underlined word, which might be unfamiliar to you. You are required to choose its most appropriate Chinese equivalent from A, B, C and D. Blacken the letter corresponding to your answer on the Answer Sheet.\n〔〕表示划线部分。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "Imagine the days when our 〔ancestors〕 lived in the jungle. Those who fell asleep too easily risked being eaten up.",
+          "score": 1,
+          "choices": [
+            "长辈",
+            "祖先",
+            "先烈",
+            "能干"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "42",
+      "section": "Section Ⅱ Part B · Meaning Guessing",
+      "task": "词汇运用",
+      "stem": "Directions In this part of the test, there are five sentences taken from the above three passages. For each sentence there is an underlined word, which might be unfamiliar to you. You are required to choose its most appropriate Chinese equivalent from A, B, C and D. Blacken the letter corresponding to your answer on the Answer Sheet.\n〔〕表示划线部分。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "Anger and other signs of stress clearly 〔interfere〕 with calm sleep, just as they do with calm waking.",
+          "score": 1,
+          "choices": [
+            "伤害",
+            "结束",
+            "抑制",
+            "干扰"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "no": "43",
+      "section": "Section Ⅱ Part B · Meaning Guessing",
+      "task": "词汇运用",
+      "stem": "Directions In this part of the test, there are five sentences taken from the above three passages. For each sentence there is an underlined word, which might be unfamiliar to you. You are required to choose its most appropriate Chinese equivalent from A, B, C and D. Blacken the letter corresponding to your answer on the Answer Sheet.\n〔〕表示划线部分。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "At the same time, we can help our children to become more independent, and 〔consequently〕 better learners, by giving them a few regular domestic chores that they can carry out successfully.",
+          "score": 1,
+          "choices": [
+            "因而",
+            "然而",
+            "同时",
+            "特别"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "no": "44",
+      "section": "Section Ⅱ Part B · Meaning Guessing",
+      "task": "词汇运用",
+      "stem": "Directions In this part of the test, there are five sentences taken from the above three passages. For each sentence there is an underlined word, which might be unfamiliar to you. You are required to choose its most appropriate Chinese equivalent from A, B, C and D. Blacken the letter corresponding to your answer on the Answer Sheet.\n〔〕表示划线部分。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "I think most immigrants are trying to 〔preserve〕 their native language in their new country, but this doesn’t help very much in getting a good job.",
+          "score": 1,
+          "choices": [
+            "发展",
+            "研究",
+            "保留",
+            "传授"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "no": "45",
+      "section": "Section Ⅱ Part B · Meaning Guessing",
+      "task": "词汇运用",
+      "stem": "Directions In this part of the test, there are five sentences taken from the above three passages. For each sentence there is an underlined word, which might be unfamiliar to you. You are required to choose its most appropriate Chinese equivalent from A, B, C and D. Blacken the letter corresponding to your answer on the Answer Sheet.\n〔〕表示划线部分。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "They could even feel it just 〔strolling〕 around the street because they wore different clothes and walked differently.",
+          "score": 1,
+          "choices": [
+            "漫步",
+            "驾驶",
+            "购物",
+            "玩耍"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "no": "46–50",
+      "section": "Section Ⅱ Part C · Vocabulary in Context",
+      "task": "语法填空",
+      "stem": "Directions In this part of the test, eight words have been selected from the above three passages to make up the following WORD LIST. There are five incomplete sentences. You are required to choose from the WORD LIST one appropriate word that can fill in the blank, of each sentence. On the Answer Sheet, blacken the letter corresponding to your answer. Each word can be used only once.\nWORD LIST\nA. approach\nB. bound\nC. domestic\nD. harmony\nE. ignoring\nF. recommend\nG. rewarding\nH. routine",
+      "score": 5,
+      "passage": "The children were surprised by the change of [[Q46]], wondering what to do first.\nYou are [[Q47]] to feel weak after that long illness.\nWe [[Q48]] meeting him first so that he can tell us a little more about the project.\nIt’s best to [[Q49]] her directly. She is the person who has the final say.\nHe went on talking, completely [[Q50]] the shouting and laughing from the impatient listeners.",
+      "parts": [
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "无提示词",
+          "score": 1
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "无提示词",
+          "score": 1
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "无提示词",
+          "score": 1
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "无提示词",
+          "score": 1
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "无提示词",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "no": "51",
+      "section": "Section Ⅲ · Writing",
+      "task": "书面表达",
+      "stem": "Directions In this part of the test, you are required to write an English composition of 200 ~ 300 words according to the following requirements. Write your composition on the Answer Sheet.\n作文标题：自定\n写作要求\n1　作文的主题必须围绕“父母在子女教育方面所起的作用”。\n2　按照作文的主题范围要求，从阅读文章 B 中选择一个表达原文作者观点的句子，作为你作文的主题句。首先简要概述原文作者对这一主题的论述，然后发表你自己的看法，或通过实际的例证表述你的看法。\n3　作文必须主题明确，结构合理，内容连贯，语言规范。\nText B（〔〕为阅读原文所标范围。）",
+      "score": 20,
+      "passage": "How Parents Can Help\n\nUnfortunately, learning does not simply happen. As a mother and ex-teacher, I believe that good education involves not only the pupil and the teacher but also the parents. What, then, is the parents’ role?\n\nThe atmosphere at home is bound to influence a child’s attitude toward schoolwork. Parents should be positive and notice what their children do well, rewarding success with praise and occasional treats. Under no circumstances should children be made to look foolish for their efforts. Tell a child often enough that he is lazy or stupid and he is likely to become an adult without self-respect. 〔Listening is also vital〕. Children need to be taken seriously, no matter how unimportant their ideas may appear. It lets them know that their opinions and feelings matter. We must be observant: able to detect physical signs of unhappiness. A child who keeps on complaining of headaches or sickness may well be crying out for help. He may not be up to the work demanded of him. On the other hand, it could be an indication of boredom. On no account should a child feel unable to approach his parents. The lines of communication must be kept open.\n\nAt the same time, we can help our children to become more independent, and consequently better learners, by giving them a few regular domestic chores that they can carry out successfully. In their free time, active rather than passive pleasures should be encouraged. In other words, reading is preferable to watching television. Above all, we must set an example. Children, in the end, will do as we do, not as we say. If we take an interest in hobbies, so will our children.\n\nAs they grow older, homework must be their responsibility. We can be of most use not by doing it for them (even if we are able to) but by discussing the problem and helping them to approach it in the correct way. In addition, we must insure that the necessary space and equipment are provided. Teenagers need a quiet, well-lit area in which to study, with access to dictionaries and reference books. At this difficult age, although they may not show it, they also need to know that we care.",
+      "parts": [
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "请按要求写作。",
+          "score": 20
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

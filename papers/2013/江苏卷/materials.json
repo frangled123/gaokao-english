@@ -1,0 +1,1310 @@
+{
+  "year": 2013,
+  "paper": "江苏卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "江苏省教育考试院原 PDF，英语试题及参考答案",
+  "items": 81,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I've got my camera with me, but am I allowed to take photos here?"
+        },
+        {
+          "speaker": "B",
+          "text": "I think so. It doesn't say you can't."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What does the man want to do?",
+          "choices": [
+            "Take photos.",
+            "Buy a camera.",
+            "Help the woman."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I really like living here in this flat because it's so near the center of town."
+        },
+        {
+          "speaker": "B",
+          "text": "That's true, but it gets really noisy at night."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What are the speakers talking about?",
+          "choices": [
+            "A noisy night.",
+            "Their life in town.",
+            "A place of living."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hi, Maggie. I'm coming, but it's snowing and the traffic is moving slowly."
+        },
+        {
+          "speaker": "B",
+          "text": "OK, David, take your time. We'll wait for you so we can have dinner together."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "Where is the man now?",
+          "choices": [
+            "On his way.",
+            "In a restaurant.",
+            "At home."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Celia, you see those girls over there? They need another player for a basketball game. Would you like to join them?"
+        },
+        {
+          "speaker": "B",
+          "text": "Seems like it's a game for fun. Sure, I'll be there in a minute."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What will Celia do?",
+          "choices": [
+            "Find a player.",
+            "Watch a game.",
+            "Play basketball."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I won't have anything to wear to work on Monday unless I pick up my clothes at the dry cleaner's."
+        },
+        {
+          "speaker": "A",
+          "text": "Then, you'd better hurry. It closes at noon on Sundays."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, I should have gone there Saturday."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What day is it when the conversation takes place?",
+          "choices": [
+            "Saturday.",
+            "Sunday.",
+            "Monday."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 2,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Alright, Sara. We know that you're planning something big for John's birthday. Could you tell us just what you have in your mind?"
+        },
+        {
+          "speaker": "B",
+          "text": "I wanted to make his birthday a very special event. John has a sister living in France, and I'll send her a plane ticket so that she can be here for his birthday."
+        },
+        {
+          "speaker": "A",
+          "text": "Boy! What an excellent plan! That's something special. I kind of guessed you had some secret plan and were waiting for the right time to tell me."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I didn't want to say anything until I was sure she could come."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "What is Sara going to do?",
+          "choices": [
+            "Buy John a gift.",
+            "Give John a surprise.",
+            "Invite John to France."
+          ],
+          "score": 1
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What does the man think of Sara's plan?",
+          "choices": [
+            "Funny.",
+            "Exciting.",
+            "Strange."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 2,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hey, Peter. I'm sorry..."
+        },
+        {
+          "speaker": "A",
+          "text": "Hi, Diana. What's wrong?"
+        },
+        {
+          "speaker": "B",
+          "text": "We were going to Hong Kong this weekend but I'm afraid I can't go."
+        },
+        {
+          "speaker": "A",
+          "text": "How come?"
+        },
+        {
+          "speaker": "B",
+          "text": "I have a really big geography test and I have to study for it."
+        },
+        {
+          "speaker": "A",
+          "text": "We can go next week instead."
+        },
+        {
+          "speaker": "B",
+          "text": "No, I don't want to ruin your weekend. You go ahead. And please take the book I bought to my friend Sally. Tell her I have to study all weekend, because I can't afford to fail the test."
+        },
+        {
+          "speaker": "A",
+          "text": "OK, then I'll go with Dan. But it's a pity you can't come."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "Why does Diana say sorry to Peter?",
+          "choices": [
+            "She has to give up her travel plan.",
+            "She wants to visit another city.",
+            "She needs to put off her test."
+          ],
+          "score": 1
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What does Diana want Peter to do?",
+          "choices": [
+            "Help her with her study.",
+            "Take a book to her friend.",
+            "Teach a geography lesson."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–12",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hello, this is Andrea."
+        },
+        {
+          "speaker": "A",
+          "text": "Hello, Andrea, this is Alex. I have some very good news for you. Miranda was very satisfied with you and said she's very much looking forward to working with you. Isn't that wonderful? Congratulations, dear. How does it feel to be Miranda's new assistant? I imagine that you're just delighted with this news. So let's see, you can start on Monday, right?"
+        },
+        {
+          "speaker": "B",
+          "text": "Um, well, I don't think I can start Monday. I am visiting my father in Baltimore. And because I don't live in New York, I'll need a couple of days to find a flat and buy some furniture and move my things from Avon."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, well, then. In that case, I suppose Wednesday would be good. OK, see you then!"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "Why does the man call the woman?",
+          "choices": [
+            "To tell her about her new job.",
+            "To ask about her job program.",
+            "To plan a meeting with her."
+          ],
+          "score": 1
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "Who needs a new flat?",
+          "choices": [
+            "Alex.",
+            "Andrea.",
+            "Miranda."
+          ],
+          "score": 1
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "Where is the woman now?",
+          "choices": [
+            "In Baltimore.",
+            "In New York.",
+            "In Avon."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13–16",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hello, Mr. Jan Eric Frydman. You're a frequent traveler, and we also know that you eat out twice a day. How come you are so fond of eating out?"
+        },
+        {
+          "speaker": "A",
+          "text": "When I got my first job back in 1982 and started travelling, I had no other choice but to eat out. I found that I felt different due to what I was eating, so I tried to find places that served food that made me feel good. The secret was the quality of the food and how well the food was prepared. I made an effort to find good restaurants as well as nice dishes."
+        },
+        {
+          "speaker": "B",
+          "text": "How did you manage to make a list of 218 favorite restaurants?"
+        },
+        {
+          "speaker": "A",
+          "text": "I have lived in many cities, and when I moved back to Sweden from the United States, people asked me where to go to eat when they went to cities I knew. I got a lot of ideas. Then I wrote about restaurants for the Swedish Club's magazine, and someone suggested I gather the information about the restaurants together. Since I had all the facts about the restaurants I have been to, I started to do that."
+        },
+        {
+          "speaker": "B",
+          "text": "How do you find restaurants?"
+        },
+        {
+          "speaker": "A",
+          "text": "The best way is to ask the people there. I may talk to the people at a street market or take a walk and look for a place for myself. I never ask a hotel clerk or a taxi driver. I don't go to empty restaurants, or places with menus too difficult to understand."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What does Jan consider most important when he judges a restaurant?",
+          "choices": [
+            "Where the restaurant is.",
+            "Whether the prices are low.",
+            "How well the food is prepared."
+          ],
+          "score": 1
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "When did Jan begin to write for a magazine?",
+          "choices": [
+            "After he came back to Sweden.",
+            "Before he went to the United States.",
+            "As soon as he got his first job in 1982."
+          ],
+          "score": 1
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What may Jan do to find a good restaurant?",
+          "choices": [
+            "Talk to people in the street.",
+            "Speak to taxi drivers.",
+            "Ask hotel clerks."
+          ],
+          "score": 1
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What do we know about Jan?",
+          "choices": [
+            "He cooks for a restaurant.",
+            "He travels a lot for his work.",
+            "He prefers American food."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "17–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "At the beginning of the tour, we'll start with the most important place in my town, which is the Plaza Leon. The Plaza Leon, which is more than one hundred years old, is the gathering place for young people on Friday and Saturday nights and for parents and children on Sunday afternoons. Four streets lead to the Plaza, which have wide sidewalks and are tree-lined. Hernandes Street, which was named after a famous writer born in the city, contains all of the food stores, fish markets and vegetable stands. Fernando Street, which was named after an educator, is where all of the government offices are housed. Via del Mar Street, whose roads are made of stones, is the only street which still has its old surface. Finally, we come to Horatio Street, on which there are two universities. One of them is the most famous university in my country. That's why it's my favorite street of all!"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "What do we know about the Plaza Leon?",
+          "choices": [
+            "It's a new building.",
+            "It's a small town.",
+            "It's a public place."
+          ],
+          "score": 1
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "When do parents and children like going to the Plaza Leon?",
+          "choices": [
+            "Saturday nights.",
+            "Sunday afternoons.",
+            "Fridays and Saturdays."
+          ],
+          "score": 1
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "Which street is known for its food shops and markets?",
+          "choices": [
+            "Via del Mar Street.",
+            "Fernando Street.",
+            "Hernandes Street."
+          ],
+          "score": 1
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "Why does the speaker like Horatio Street best?",
+          "choices": [
+            "It has an old stone surface.",
+            "It is named after a writer.",
+            "It has a famous university."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Generally, students’ inner motivation with high expectations from others ________ essential to their development.",
+      "score": 1,
+      "choices": [
+        "is",
+        "are",
+        "was",
+        "were"
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— The T-shirt I received is not the same as is shown online.\n— ________? But I promise you we’ll look into it right away.",
+      "score": 1,
+      "choices": [
+        "Who says",
+        "How come",
+        "What for",
+        "Why worry"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— The town is so beautiful! I just love it.\n— Me too. The character of the town is well ________.",
+      "score": 1,
+      "choices": [
+        "qualified",
+        "preserved",
+        "decorated",
+        "simplified"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Lionel Messi, ________ the record for the most goals in a calendar year, is considered the most talented football player in Europe.",
+      "score": 1,
+      "choices": [
+        "set",
+        "setting",
+        "to set",
+        "having set"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Could I use your car tomorrow morning?\n— Sure. I ________ a report at home.",
+      "score": 1,
+      "choices": [
+        "will be writing",
+        "will have written",
+        "have written",
+        "have been writing"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "I am always delighted when I receive an e-mail from you. ________ the party on July 1st, I shall be pleased to attend.",
+      "score": 1,
+      "choices": [
+        "On account of",
+        "In response to",
+        "In view of",
+        "With regard to"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "“Never for a second,” the boy says, “________ that my father would come to my rescue.”",
+      "score": 1,
+      "choices": [
+        "I doubted",
+        "do I doubt",
+        "I have doubted",
+        "did I doubt"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "In the global economy, a new drug for cancer, ________ it is discovered, will create many economic possibilities around the world.",
+      "score": 1,
+      "choices": [
+        "whatever",
+        "whoever",
+        "wherever",
+        "whichever"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Team leaders must ensure that all members ________ their natural desire to avoid the embarrassment associated with making mistakes.",
+      "score": 1,
+      "choices": [
+        "get over",
+        "look over",
+        "take over",
+        "come over"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "I should not have laughed if I ________ you were serious.",
+      "score": 1,
+      "choices": [
+        "thought",
+        "would think",
+        "had thought",
+        "have thought"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Shortly after suffering from a massive earthquake and ________ to ruins, the city took on a new look.",
+      "score": 1,
+      "choices": [
+        "reducing",
+        "reduced",
+        "being reduced",
+        "having reduced"
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The president of the World Bank says he has a passion for China, ________ he remembers starting as early as his childhood.",
+      "score": 1,
+      "choices": [
+        "where",
+        "which",
+        "what",
+        "when"
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "With inspiration from other food cultures, American food culture can take a ________ for the better.",
+      "score": 1,
+      "choices": [
+        "share",
+        "chance",
+        "turn",
+        "lead"
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— What about your self-drive trip yesterday?\n— Tiring! The road is being widened, and we ________ a rough ride.",
+      "score": 1,
+      "choices": [
+        "had",
+        "have",
+        "would have",
+        "have had"
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Thank you for the flowers.\n— ________. I thought they might cheer you up.",
+      "score": 1,
+      "choices": [
+        "That’s right",
+        "All right",
+        "I’m all right",
+        "It’s all right"
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 20,
+      "passage": "I used to believe in the American Dream, which meant a job, a mortgage (按揭), credit cards, success. I wanted it and worked toward it like everyone else, all of us [[Q36]] chasing the same thing.\nOne year, through a series of unhappy events, it all fell [[Q37]]. I found myself homeless and alone. I had my truck and $56. I [[Q38]] the countryside for some place I could rent for the [[Q39]] possible amount. I came upon a shabby house four miles up a winding mountain road [[Q40]] the Potomac River in West Virginia. It was [[Q41]], full of broken glass and rubbish. I found the owner, rented it, and [[Q42]] a corner to camp in.\nThe locals knew nothing about me, [[Q43]] slowly, they started teaching me the [[Q44]] of being a neighbor. They dropped off blankets, candles, and tools, and began [[Q45]] around to chat. They started to teach me a belief in a [[Q46]] American Dream—not the one of individual achievement but of [[Q47]].\nWhat I had believed in, all those things I thought were [[Q48]] for a civilized life, were nonexistent in this place. [[Q49]] on the mountain, my most valuable possessions were my [[Q50]] with my neighbors.\nFour years later, I moved back into [[Q51]]. I saw many people were having a really hard time, [[Q52]] their jobs and homes. I managed to rent a big enough house to [[Q53]] a handful of people. There are four of us now in the house, but over time I’ve had nine people come in and move on to other places. We’d all be in [[Q54]] if we hadn’t banded together.\nThe American Dream I believe in now is a shared one. It’s not so much about what I can get for myself; it’s about [[Q55]] we can all get by together.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "separately",
+            "equally",
+            "violently",
+            "naturally"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "off",
+            "apart",
+            "over",
+            "out"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "crossed",
+            "left",
+            "toured",
+            "searched"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "fullest",
+            "largest",
+            "fairest",
+            "cheapest"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "at",
+            "through",
+            "over",
+            "round"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "occupied",
+            "abandoned",
+            "emptied",
+            "robbed"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "turned",
+            "approached",
+            "cleared",
+            "cut"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "but",
+            "although",
+            "otherwise",
+            "for"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "benefit",
+            "lesson",
+            "nature",
+            "art"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "sticking",
+            "looking",
+            "swinging",
+            "turning"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "wild",
+            "real",
+            "different",
+            "remote"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "neighborliness",
+            "happiness",
+            "friendliness",
+            "kindness"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "unique",
+            "expensive",
+            "rare",
+            "necessary"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "Up",
+            "Down",
+            "Deep",
+            "Along"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "cooperation",
+            "relationships",
+            "satisfaction",
+            "appointments"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "reality",
+            "society",
+            "town",
+            "life"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "creating",
+            "losing",
+            "quitting",
+            "offering"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "put in",
+            "turn in",
+            "take in",
+            "get in"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "yards",
+            "shelters",
+            "camps",
+            "cottages"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "when",
+            "what",
+            "whether",
+            "how"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "56–57",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "请认真阅读下列短文，从短文后各题所给的 A、B、C、D 四个选项中，选出最佳选项。\n{{table}}",
+      "table": [
+        [
+          "{{media:002}}"
+        ],
+        [
+          "{{media:001}}"
+        ]
+      ],
+      "score": 4,
+      "passage": "Guest Services\nFront Gate Guest Services can help you with anything from finding out what time your favourite show starts to purchasing tickets. The Guest Services location inside Front Gate also serves as a message centre, lost children’s area and lost and found. Canada’s Wonderland does not offer personalized public paging (传呼).\nFood & Drink Options\nShops are located throughout Canada’s Wonderland. Picnic baskets and coolers are welcome at the shelter located outside Wonderland on the north side of our Front Gate. Outside food and drinks are not allowed in the Park. Bottled water may be brought into the Park.\nATMs\nATMs are located just inside the Park beside Stroller, Locker and Wheelchair Rentals at the Front Gate, as well as KidZville (beside Guest Services), Splash Works (two locations), and outside Thunder Run.\nPet Care\nA pet care facility is located outside our Front Gate on the south side for a daily fee. Water and air-conditioned shelters are provided. Guests are asked to provide food and exercise.\nFirst Aid\nIf you need medical assistance, tell any park employee who will call First Aid and have them come to your location.\nStroller, Locker and Wheelchair Rentals\nStroller, locker and wheelchair rentals are available inside the Park at the Front Gate, beside Thrills Are Wonderland.\nSmoking Policy\nSmoking is not permitted while riding or standing in line for rides or in any of the children’s areas or the Water Park. Smoking is permitted in designated (指定的) areas only.\nFailure to observe all Park rules could result in being driven out of the Park without refund.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "The leaflet is to inform visitors of the Park’s ________.",
+          "score": 2,
+          "choices": [
+            "advanced management",
+            "thrill performances",
+            "entertainment facilities",
+            "thoughtful services"
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "A visitor to the Park can ________.",
+          "score": 2,
+          "choices": [
+            "rent a stroller outside Front Gate",
+            "ask for first aid by Thunder Run",
+            "smoke in the Water Park",
+            "leave his pet at KidZville"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "58–60",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 6,
+      "passage": "We’ve considered several ways of paying to cut in line: hiring line standers, buying tickets from scalpers (票贩子), or purchasing line-cutting privileges directly from, say, an airline or an amusement park. Each of these deals replaces the morals of the queue (waiting your turn) with the morals of the market (paying a price for faster service).\nMarkets and queues—paying and waiting—are two different ways of allocating things, and each is appropriate to different activities. The morals of the queue, “First come, first served,” have an egalitarian (平等主义的) appeal. They tell us to ignore privilege, power, and deep pockets.\nThe principle seems right on playgrounds and at bus stops. But the morals of the queue do not govern all occasions. If I put my house up for sale, I have no duty to accept the first offer that comes along, simply because it’s the first. Selling my house and waiting for a bus are different activities, properly governed by different standards.\nSometimes standards change, and it is unclear which principle should apply. Think of the recorded message you hear, played over and over, as you wait on hold when calling your bank: “Your call will be answered in the order in which it was received.” This is essential for the morals of the queue. It’s as if the company is trying to ease our impatience with fairness.\nBut don’t take the recorded message too seriously. Today, some people’s calls are answered faster than others. Call center technology enables companies to “score” incoming calls and to give faster service to those that come from rich places. You might call this telephonic queue jumping.\nOf course, markets and queues are not the only ways of allocating things. Some goods we distribute by merit, others by need, still others by chance. However, the tendency of markets to replace queues, and other non-market ways of allocating goods is so common in modern life that we scarcely notice it anymore. It is striking that most of the paid queue-jumping schemes we’ve considered—at airports and amusement parks, in call centers, doctors’ offices, and national parks—are recent developments, scarcely imaginable three decades ago. The disappearance of the queues in these places may seem an unusual concern, but these are not the only places that markets have entered.",
+      "parts": [
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "According to the author, which of the following seems governed by the principle “First come, first served”?",
+          "score": 2,
+          "choices": [
+            "Taking buses.",
+            "Buying houses.",
+            "Flying with an airline.",
+            "Visiting amusement parks."
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "The example of the recorded message in Paragraphs 4 and 5 illustrates ________.",
+          "score": 2,
+          "choices": [
+            "the necessity of patience in queuing",
+            "the advantage of modern technology",
+            "the uncertainty of allocation principle",
+            "the fairness of telephonic services"
+          ]
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "The passage is meant to ________.",
+          "score": 2,
+          "choices": [
+            "justify paying for faster services",
+            "discuss the morals of allocating things",
+            "analyze the reason for standing in line",
+            "criticize the behavior of queue jumping"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "61–64",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "请认真阅读下列短文，从短文后各题所给的 A、B、C、D 四个选项中，选出最佳选项。\n{{media:003}}",
+      "score": 8,
+      "passage": "If a diver surfaces too quickly, he may suffer the bends. Nitrogen (氮) dissolved (溶解) in his blood is suddenly liberated by the reduction of pressure. The consequence, if the bubbles (气泡) accumulate in a joint, is sharp pain and a bent body—thus the name. If the bubbles form in his lungs or his brain, the consequence can be death.\nOther air-breathing animals also suffer this decompression (减压) sickness if they surface too fast: whales, for example. And so, long ago, did ichthyosaurs. That these ancient sea animals got the bends can be seen from their bones. If bubbles of nitrogen form inside the bone they can cut off its blood supply. This kills the cells in the bone, and consequently weakens it, sometimes to the point of collapse. Fossil (化石) bones that have caved in on themselves are thus a sign that the animal once had the bends.\nBruce Rothschild of the University of Kansas knew all this when he began a study of ichthyosaur bones to find out how widespread the problem was in the past. What he particularly wanted to investigate was how ichthyosaurs adapted to the problem of decompression over the 150 million years. To this end, he and his colleagues traveled the world’s natural-history museums, looking at hundreds of ichthyosaurs from the Triassic period and from the later Jurassic and Cretaceous periods.\nWhen he started, he assumed that signs of the bends would be rarer in younger fossils, reflecting their gradual evolution of measures to deal with decompression. Instead, he was astonished to discover the opposite. More than 15% of Jurassic and Cretaceous ichthyosaurs had suffered the bends before they died, but not a single Triassic specimen (标本) showed evidence of that sort of injury.\nIf ichthyosaurs did evolve an anti-decompression means, they clearly did so quickly—and, most strangely, they lost it afterwards. But that is not what Dr Rothschild thinks happened. He suspects it was evolution in other animals that caused the change.\nWhales that suffer the bends often do so because they have surfaced to escape a predator (捕食动物) such as a large shark. One of the features of Jurassic oceans was an abundance of large sharks and crocodiles, both of which were fond of ichthyosaur lunches. Triassic oceans, by contrast, were mercifully shark- and crocodile-free. In the Triassic, then, ichthyosaurs were top of the food chain. In the Jurassic and Cretaceous, they were prey (猎物) as well as predator—and often had to make a speedy exit as a result.",
+      "parts": [
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "Which of the following is a typical symptom of the bends?",
+          "score": 2,
+          "choices": [
+            "A twisted body.",
+            "A gradual decrease in blood supply.",
+            "A sudden release of nitrogen in blood.",
+            "A drop in blood pressure."
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "The purpose of Rothschild’s study is to see ________.",
+          "score": 2,
+          "choices": [
+            "how often ichthyosaurs caught the bends",
+            "how ichthyosaurs adapted to decompression",
+            "why ichthyosaurs bent their bodies",
+            "when ichthyosaurs broke their bones"
+          ]
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "Rothschild’s finding stated in Paragraph 4 ________.",
+          "score": 2,
+          "choices": [
+            "confirmed his assumption",
+            "speeded up his research process",
+            "disagreed with his assumption",
+            "changed his research objectives"
+          ]
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "Rothschild might have concluded that ichthyosaurs ________.",
+          "score": 2,
+          "choices": [
+            "failed to evolve an anti-decompression means",
+            "gradually developed measures against the bends",
+            "died out because of large sharks and crocodiles",
+            "evolved an anti-decompression means but soon lost it"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "65–70",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 12,
+      "passage": "Mark Twain has been called the inventor of the American novel. And he surely deserves additional praise: the man who popularized the clever literary attack on racism.\nI say clever because anti-slavery fiction had been the important part of the literature in the years before the Civil War. H. B. Stowe’s Uncle Tom’s Cabin is only the most famous example. These early stories dealt directly with slavery. With minor exceptions, Twain planted his attacks on slavery and prejudice into tales that were on the surface about something else entirely. He drew his readers into the argument by drawing them into the story.\nAgain and again, in the postwar years, Twain seemed forced to deal with the challenge of race. Consider the most controversial, at least today, of Twain’s novels, Adventures of Huckleberry Finn. Only a few books have been kicked off the shelves as often as Huckleberry Finn, Twain’s most widely read tale. Once upon a time, people hated the book because it struck them as rude. Twain himself wrote that those who banned the book considered the novel “trash and suitable only for the slums (贫民窟).” More recently the book has been attacked because of the character Jim, the escaped slave, and many occurences of the word nigger. (The term Nigger Jim, for which the novel is often severely criticized, never appears in it.)\nBut the attacks were and are silly—and miss the point. The novel is strongly anti-slavery. Jim’s search through the slave states for the family from whom he has been forcibly parted is heroic. As J. Chadwick has pointed out, the character of Jim was a first in American fiction—a recognition that the slave had two personalities, “the voice of survival within a white slave culture and the voice of the individual: Jim, the father and the man.”\nThere is much more. Twain’s mystery novel Pudd’nhead Wilson stood as a challenge to the racial beliefs of even many of the liberals of his day. Written at a time when the accepted wisdom held Negroes to be inferior (低等的) to whites, especially in intelligence, Twain’s tale centered in part around two babies switched at birth. A slave gave birth to her master’s baby and, for fear that the child should be sold South, switched him for the master’s baby by his wife. The slave’s light-skinned child was taken to be white and grew up with both the attitudes and the education of the slave-holding class. The master’s wife’s baby was taken for black and grew up with the attitudes and intonations of the slave.\nThe point was difficult to miss: nurture (养育), not nature, was the key to social status. The features of the black man that provided the stuff of prejudice—manner of speech, for example—were, to Twain, indicative of nothing other than the conditioning that slavery forced on its victims.\nTwain’s racial tone was not perfect. One is left uneasy, for example, by the lengthy passage in his autobiography (自传) about how much he loved what were called “nigger shows” in his youth—mostly with white men performing in black-face—and his delight in getting his mother to laugh at them. Yet there is no reason to think Twain saw the shows as representing reality. His frequent attacks on slavery and prejudice suggest his keen awareness that they did not.\nWas Twain a racist? Asking the question in the 21st century is as wise as asking the same of Lincoln. If we read the words and attitudes of the past through the “wisdom” of the considered moral judgments of the present, we will find nothing but error. Lincoln, who believed the black man the inferior of the white, fought and won a war to free him. And Twain, raised in a slave state, briefly a soldier, and inventor of Jim, may have done more to anger the nation over racial injustice and awaken its collective conscience than any other novelist in the past century.",
+      "parts": [
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "How do Twain’s novels on slavery differ from Stowe’s?",
+          "score": 2,
+          "choices": [
+            "Twain was more willing to deal with racism.",
+            "Twain’s attack on racism was much less open.",
+            "Twain’s themes seemed to agree with plots.",
+            "Twain was openly concerned with racism."
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "Recent criticism of Adventures of Huckleberry Finn arose partly from its ________.",
+          "score": 2,
+          "choices": [
+            "target readers at the bottom",
+            "anti-slavery attitude",
+            "rather impolite language",
+            "frequent use of “nigger”"
+          ]
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "What best proves Twain’s anti-slavery stand according to the author?",
+          "score": 2,
+          "choices": [
+            "Jim’s search for his family was described in detail.",
+            "The slave’s voice was first heard in American novels.",
+            "Jim grew up into a man and a father in the white culture.",
+            "Twain suspected that the slaves were less intelligent."
+          ]
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "The story of two babies switched mainly indicates that ________.",
+          "score": 2,
+          "choices": [
+            "slaves were forced to give up their babies to their masters",
+            "slaves’ babies could pick up slave-holders’ way of speaking",
+            "blacks’ social position was shaped by how they were brought up",
+            "blacks were born with certain features of prejudice"
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "What does the underlined word “they” in Paragraph 7 refer to?",
+          "score": 2,
+          "choices": [
+            "The attacks.",
+            "Slavery and prejudice.",
+            "White men.",
+            "The shows."
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "What does the author mainly argue for?",
+          "score": 2,
+          "choices": [
+            "Twain had done more than his contemporary writers to attack racism.",
+            "Twain was an admirable figure comparable to Abraham Lincoln.",
+            "Twain’s works had been banned on unreasonable grounds.",
+            "Twain’s works should be read from a historical point of view."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "71–80",
+      "section": "任务型阅读",
+      "task": "阅读理解",
+      "stem": "请认真阅读下面短文，并根据所读内容在图中每个空格里填入一个最恰当的单词。每个空格只填一个单词。\n图内标记 (a) 至 (j) 与各小问一一对应。\n{{table}}",
+      "table": [
+        [
+          "{{media:004}}"
+        ]
+      ],
+      "score": 10,
+      "passage": "Quiet Virtue: The Conscientious\nThe everyday signs of conscientiousness (认真尽责)—being punctual, careful in doing work, self-disciplined, and scrupulous (一丝不苟的) in attending to responsibilities—are typical characteristics of the model organizational citizen, the people who keep things running as they should. They follow the rules, help out, and are concerned about the people they work with. It’s the conscientious worker who helps newcomers or updates people who return after an absence, who gets to work on time and never abuses sick leaves, who always gets things done on deadline.\nConscientiousness is a key to success in any field. In studies of job performance, outstanding effectiveness for almost all jobs, from semi-skilled labor to sales and management, depends on conscientiousness. It is particularly important for outstanding performance in jobs at the lower levels of an organization: the secretary whose message taking is perfect, the delivery truck driver who is always on time.\nAmong sales representatives for a large American car manufacturer, those who were most conscientious had the largest volume of sales. Conscientiousness also offers a buffer (缓冲) against the threat of job loss in today’s constantly changing market, because employees with this quality are among the most valued. For the sales representatives, their level of conscientiousness mattered almost as much as their sales in determining who stayed on.\nThere is an air around highly conscientious people that makes them seem even better than they actually are. Their reputation for dependability influences managers’ evaluations of their work, giving them higher evaluations than objective measures of their performance would predict.\nBut conscientiousness in the absence of social skills can lead to problems. Since conscientious people demand so much of themselves, they can hold other people to their own standards, and so be overly judgmental when others don’t show the same high levels of model behavior. Factory workers in Great Britain and the United States who were extremely conscientious, for example, tended to criticize co-workers even about failures that seemed unimportant to those they criticized, which damaged their relationships.\nWhen conscientiousness takes the form of living up to expectations, it can discourage creativity. In creative professions like art or advertising, openness to wild ideas and spontaneity (自发性) are scarce and in demand. Success in such occupations calls for a balance, however; without enough conscientiousness to follow through, people become mere dreamers, with nothing to show for their imaginativeness.",
+      "parts": [
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "图中 (a)",
+          "score": 1
+        },
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "图中 (b)",
+          "score": 1
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "图中 (c)",
+          "score": 1
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "图中 (d)",
+          "score": 1
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "图中 (e)",
+          "score": 1
+        },
+        {
+          "key": "Q76",
+          "number": "76",
+          "stem": "图中 (f)",
+          "score": 1
+        },
+        {
+          "key": "Q77",
+          "number": "77",
+          "stem": "图中 (g)",
+          "score": 1
+        },
+        {
+          "key": "Q78",
+          "number": "78",
+          "stem": "图中 (h)",
+          "score": 1
+        },
+        {
+          "key": "Q79",
+          "number": "79",
+          "stem": "图中 (i)",
+          "score": 1
+        },
+        {
+          "key": "Q80",
+          "number": "80",
+          "stem": "图中 (j)",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "81",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "请根据你对以下两幅图的理解，以“Actions Speak Louder than Words”为题，用英语写一篇作文。\n{{table}}\n参考词汇：\nbanner (横幅)\nstump (树桩)\n你的作文应包括以下内容：\n1. 简要描述两幅图的内容；\n2. 概述你对两幅图中不同做法的理解；\n3. 举例说明两幅图对你的启示。\n注意：\n1. 可参照图片适当发挥；\n2. 作文词数 150 左右；\n3. 作文中不得提及有关考生个人身份的任何信息，如校名、人名等。\nActions Speak Louder than Words",
+      "table": [
+        [
+          "{{media:005}}"
+        ]
+      ],
+      "score": 25,
+      "parts": [
+        {
+          "key": "Q81",
+          "number": "81",
+          "stem": "按要求完成写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "001": {
+      "web": "figures/001.svg",
+      "print": "figures/001.pdf"
+    },
+    "002": {
+      "web": "figures/002.png",
+      "print": "figures/002.png"
+    },
+    "003": {
+      "web": "figures/003.png",
+      "print": "figures/003.png"
+    },
+    "004": {
+      "web": "figures/004.svg",
+      "print": "figures/004.pdf"
+    },
+    "005": {
+      "web": "figures/005.png",
+      "print": "figures/005.png"
+    }
+  },
+  "figureHashes": {
+    "figures/001.svg": "ec28e9a72e16faf44ba0069f76f23d1205a06abf430a443dc0fec301b48888d4",
+    "figures/001.pdf": "233a6d53fe68567ed34ee12ccace5193fd9be9ba3083265b3af1659b1cfc40e3",
+    "figures/002.png": "6d750a9afe2fb05addb601e874339941663b8c750f7078ba14a72d443d65cf1a",
+    "figures/003.png": "194e3bea00c7b0eafee4c367e820b60950beaccd7fc8e1d88e95876635c67cae",
+    "figures/004.svg": "3ec90bdbcfb7ed37953a87d6f28b9673c9a5fd96a1e694d1ab2c44f13286c49c",
+    "figures/004.pdf": "64f40f82ff319a28847bd8d6752c01267c45106b479951de056f025b7109a1a9",
+    "figures/005.png": "0653f3a2bae78b2639d7fd8e71c1f2d80e04ceda2b8571c8f501935b3e59bc53"
+  }
+}

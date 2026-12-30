@@ -1,0 +1,1314 @@
+{
+  "year": 2012,
+  "paper": "新课标卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "高考英语真题数据库、夜雨聆风·斐然英语",
+  "items": 77,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Excuse me, Madam."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes?"
+        },
+        {
+          "speaker": "A",
+          "text": "How long can I keep the book?"
+        },
+        {
+          "speaker": "B",
+          "text": "For one month. Please make sure you return the book before it's due."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "Where does this conversation probably take place?",
+          "choices": [
+            "In a bookstore.",
+            "In a classroom.",
+            "In a library."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hurry up, Jenny! It's already 7. We'll be late for the film."
+        },
+        {
+          "speaker": "B",
+          "text": "Don't worry, dear. We still have 20 minutes, and it takes us only 15 minutes to get there. We'll be there just in time."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "At what time will the film begin?",
+          "choices": [
+            "7:20.",
+            "7:15.",
+            "7:00."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I heard on the radio that it'll be sunny during the holiday weekend. Maybe we can take a trip to Boston."
+        },
+        {
+          "speaker": "B",
+          "text": "That sounds great! I'll call Jane to see if she'd like to join us."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What are the two speakers mainly talking about?",
+          "choices": [
+            "Their friend Jane.",
+            "A weekend trip.",
+            "A radio programme."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "It's nearly eight. If you want to catch the 9 o'clock train, you'd better go now."
+        },
+        {
+          "speaker": "A",
+          "text": "Don't worry. I'll drive to the station."
+        },
+        {
+          "speaker": "B",
+          "text": "In that case, let me go with you and you drop me off at the City Center. I'll go to the open market."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What will the woman probably do?",
+          "choices": [
+            "Catch a train.",
+            "See the man off.",
+            "Go shopping."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I'm sorry the cake is late. We'll do better next time, I promise."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I'm sorry too. You'll have to take it back. The birthday party is over and we don't need the cake any more."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "Why did the woman apologize?",
+          "choices": [
+            "She made a late delivery.",
+            "She went to the wrong place.",
+            "She couldn't take the cake back."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Oh, it's broken! Jack is not going to be happy when he sees this. It's his favorite CD. He'll tell Mum."
+        },
+        {
+          "speaker": "A",
+          "text": "Please, Kathy, can I borrow ten dollars? I'll buy him a new one, and I'll clean up your room."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Whose CD is broken?",
+          "choices": [
+            "Kathy's.",
+            "Mum's.",
+            "Jack's."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What does the boy promise to do for the girl?",
+          "choices": [
+            "Buy her a new CD.",
+            "Do some cleaning.",
+            "Give her 10 dollars."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "How did you like the dishes, Sir?"
+        },
+        {
+          "speaker": "A",
+          "text": "Delicious! Everything was excellent here, thank you!"
+        },
+        {
+          "speaker": "B",
+          "text": "Do you want some coffee? Tea, sir?"
+        },
+        {
+          "speaker": "A",
+          "text": "No thanks. I'm fine. I'll just have the bill, please. How much is your service charge?"
+        },
+        {
+          "speaker": "B",
+          "text": "15% and it's included in your bill. Thank you very much, sir. We look forward to seeing you again."
+        },
+        {
+          "speaker": "A",
+          "text": "Sure, good night."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What did the man think of the meal?",
+          "choices": [
+            "Just so-so.",
+            "Quite satisfactory.",
+            "A bit disappointing."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What was the 15% on the bill paid for?",
+          "choices": [
+            "The food.",
+            "The drinks.",
+            "The service."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–12",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Can I help you?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, my daughter bought this camera here for my wife's birthday, but it doesn't work, so I'd like to change it for another one."
+        },
+        {
+          "speaker": "B",
+          "text": "I see. Let me have a look... Well, we'll be happy to change it for you, but I am afraid we don't have another pink one."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, what will I do then?"
+        },
+        {
+          "speaker": "B",
+          "text": "Would you like to choose a different colour? We do have this camera in black and orange."
+        },
+        {
+          "speaker": "A",
+          "text": "My wife doesn't like either of those colours."
+        },
+        {
+          "speaker": "B",
+          "text": "If you want, we can order another camera just like this one. There wouldn't be any extra charge for it."
+        },
+        {
+          "speaker": "A",
+          "text": "That sounds fine. Would you please go ahead and do that?"
+        },
+        {
+          "speaker": "B",
+          "text": "We'd be very happy to. But it'll take at least a week, maybe ten days. We'll call you when it comes in."
+        },
+        {
+          "speaker": "A",
+          "text": "Thank you very much."
+        },
+        {
+          "speaker": "B",
+          "text": "You're welcome."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "Why is the man at the shop?",
+          "choices": [
+            "To order a camera for his wife.",
+            "To have a camera repaired.",
+            "To get a camera changed."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What colour does the man want?",
+          "choices": [
+            "Pink.",
+            "Black.",
+            "Orange."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What will the man do afterwards?",
+          "choices": [
+            "Make a phone call.",
+            "Wait until further notice.",
+            "Come again the next day."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13–16",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hi, Joe. Many people in our department are leaving for Thanksgiving. What are you going to do?"
+        },
+        {
+          "speaker": "A",
+          "text": "I think I'll just stay at home. I may see some friends and watch a few DVDs. And I probably would go to the Ottawa Car Show. What about you, Ariel? What's your plan?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm going to do some traveling with my family."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, where to?"
+        },
+        {
+          "speaker": "B",
+          "text": "Toronto. And on our way we're going to visit my aunt Betty in Kingston."
+        },
+        {
+          "speaker": "A",
+          "text": "That's exciting. How long do you plan to stay?"
+        },
+        {
+          "speaker": "B",
+          "text": "Two days. I have a get-together party with my college friends on the 10th in Toronto. Oh, I'm afraid I've got to go now. My husband is waiting for me and we'll have to pick up Daniel from school. Have a nice holiday, Joe!"
+        },
+        {
+          "speaker": "A",
+          "text": "Thank you. You too!"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What would Joe probably do during the Thanksgiving holiday?",
+          "choices": [
+            "Go to a play.",
+            "Stay at home.",
+            "Visit Kingston."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What is Ariel going to do in Toronto?",
+          "choices": [
+            "Attend a party.",
+            "Meet her aunt.",
+            "See a car show."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "Why is Ariel in a hurry to leave?",
+          "choices": [
+            "To call up Betty.",
+            "To buy some DVDs.",
+            "To pick up Daniel."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What might be the relationship between the speakers?",
+          "choices": [
+            "Classmates.",
+            "Fellow workers.",
+            "Guide and tourist."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "17–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Where can you look if you want to know how tall the tallest person in the world is, or who the oldest person in the world is? There's only one place where you'll find all this information and that's in The Guinness Book of Records. This morning, we have someone from the Guinness Company that produced that famous book, Thomas Manning. Welcome to the program, Thomas."
+        },
+        {
+          "speaker": "A",
+          "text": "Thanks, Sue, it's a pleasure to be here."
+        },
+        {
+          "speaker": "B",
+          "text": "Perhaps you could start by telling us where the idea for the book came from."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, it was first suggested in the early 1950s. Sir Hugh Beaver, the managing director of Guinness, was out shooting birds with some friends. A bird flew away so quickly that no one was able to shoot it. Sir Hugh wondered whether this bird was the fastest bird in Europe, and if it wasn't the fastest, he wondered what was."
+        },
+        {
+          "speaker": "B",
+          "text": "So, I suppose he went to the nearest library to look for the information and he couldn't find it?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, that's exactly what happened and this made Sir Hugh think there must be other people in the same situation who wanted this kind of information. He thought that, like himself, people would be interested in finding facts about records to satisfy their curiosity."
+        },
+        {
+          "speaker": "B",
+          "text": "So the idea for a book of records was born. And when did the first book come out?"
+        },
+        {
+          "speaker": "A",
+          "text": "A few years later, in 1955. So, to answer your first question, the tallest person in the world is 231.7 cm tall. And the oldest person is Jeanne L. Calment who was born in February, 1875."
+        },
+        {
+          "speaker": "B",
+          "text": "There are also some rather strange records, aren't there, Thomas?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, that's right. Did you know, Sue, that the shortest time it has taken..."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "Where does Thomas Manning work?",
+          "choices": [
+            "In the Guinness Company.",
+            "At a radio station.",
+            "In a museum."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "Where did the idea of a book of records come from?",
+          "choices": [
+            "A bird-shooting trip.",
+            "A visit to Europe.",
+            "A television talk show."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "When did Sir Hugh's first book of records appear?",
+          "choices": [
+            "In 1875.",
+            "In 1950.",
+            "In 1955."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "What are the two speakers going to talk about next?",
+          "choices": [
+            "More records of unusual facts.",
+            "The founder of the company.",
+            "The oldest person in the world."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Which one of these do you want?\n— ________. Either will do.",
+      "score": 1,
+      "choices": [
+        "I don’t mind",
+        "I’m sure",
+        "No problem",
+        "Go ahead"
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Sarah looked at ________ finished painting with ________ satisfaction.",
+      "score": 1,
+      "choices": [
+        "不填; a",
+        "a; the",
+        "the; 不填",
+        "the; a"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "“Life is like walking in the snow”, Granny used to say, “because every step ________.”",
+      "score": 1,
+      "choices": [
+        "has shown",
+        "is showing",
+        "shows",
+        "showed"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "It is by no means clear ________ the president can do to end the strike.",
+      "score": 1,
+      "choices": [
+        "how",
+        "which",
+        "that",
+        "what"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "I don’t believe we’ve met before, ________ I must say you do look familiar.",
+      "score": 1,
+      "choices": [
+        "therefore",
+        "although",
+        "since",
+        "unless"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The result is not very important to us, but if we do win, then so much ________.",
+      "score": 1,
+      "choices": [
+        "the best",
+        "best",
+        "better",
+        "the better"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Mary is really good at taking notes in class. She can ________ almost every word her teacher says.",
+      "score": 1,
+      "choices": [
+        "put out",
+        "put down",
+        "put away",
+        "put together"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The party will be held in the garden, weather ________.",
+      "score": 1,
+      "choices": [
+        "permitting",
+        "to permit",
+        "permitted",
+        "permit"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "This restaurant wasn’t ________ that other restaurant we went to.",
+      "score": 1,
+      "choices": [
+        "half as good as",
+        "as half good as",
+        "as good as half",
+        "good as half as"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "I ________ use a clock to wake me up because at six o’clock each morning the train comes by my house.",
+      "score": 1,
+      "choices": [
+        "couldn’t",
+        "mustn’t",
+        "shouldn’t",
+        "needn’t"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Larry asks Bill and Peter to go on a picnic with him, but ________ of them wants to, because they have work to do.",
+      "score": 1,
+      "choices": [
+        "either",
+        "any",
+        "neither",
+        "none"
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Film has a much shorter history, especially when ________ such art forms as music and painting.",
+      "score": 1,
+      "choices": [
+        "having compared to",
+        "comparing to",
+        "compare to",
+        "compared to"
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "I had been working on math for the whole afternoon and the numbers ________ before my eyes.",
+      "score": 1,
+      "choices": [
+        "swim",
+        "swum",
+        "swam",
+        "had swum"
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "You have to move out of the way ________ the truck cannot get past you.",
+      "score": 1,
+      "choices": [
+        "so",
+        "or",
+        "and",
+        "but"
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "If she doesn’t want to go, nothing you can say will ________ her.",
+      "score": 1,
+      "choices": [
+        "persuade",
+        "promise",
+        "invite",
+        "support"
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 30.0,
+      "passage": "Body language is the quiet, secret and most powerful language of all! It speaks [[Q36]] than words. According to specialists, our bodies send out more [[Q37]] than we realize. In fact, non-verbal (非言语) communication takes up about 50% of what we really [[Q38]]. And body language is particularly [[Q39]] when we attempt to communicate across cultures.\nIndeed, what is called body language is so [[Q40]] a part of us that it’s actually often unnoticed. And misunderstandings occur as a result of it. [[Q41]], different societies treat the [[Q42]] between people differently. Northern Europeans usually do not like having [[Q43]] contact (接触) even with friends, and certainly not with [[Q44]]. People from Latin American countries, [[Q45]], touch each other quite a lot. Therefore, it’s possible that in [[Q46]], it may look like a Latino is [[Q47]] a Norwegian all over the room. The Latino, trying to express friendship, will keep moving [[Q48]]. The Norwegian, very probably seeing this as pushiness, will keep [[Q49]] — which the Latino will in return regard as [[Q50]].\nClearly, a great deal is going on when people [[Q51]]. And only a part of it is in the words themselves. And when parties are from [[Q52]] cultures, there’s a strong possibility of [[Q53]]. But whatever the situation, the best [[Q54]] is to obey the Golden Rule: treat others as you would like to be [[Q55]].",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "straighter",
+            "louder",
+            "harder",
+            "further"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "sounds",
+            "invitations",
+            "feelings",
+            "messages"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "hope",
+            "receive",
+            "discover",
+            "mean"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "immediate",
+            "misleading",
+            "important",
+            "difficult"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "well",
+            "far",
+            "much",
+            "long"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "For example",
+            "Thus",
+            "However",
+            "In short"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "trade",
+            "distance",
+            "connection",
+            "greetings"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "eye",
+            "verbal",
+            "bodily",
+            "telephone"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "strangers",
+            "relatives",
+            "neighbours",
+            "enemies"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "in other words",
+            "on the other hand",
+            "in a similar way",
+            "by all means"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "trouble",
+            "conversation",
+            "silence",
+            "experiment"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "disturbing",
+            "helping",
+            "guiding",
+            "following"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "closer",
+            "faster",
+            "in",
+            "away"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "stepping forward",
+            "going on",
+            "backing away",
+            "coming out"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "weakness",
+            "carelessness",
+            "friendliness",
+            "coldness"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "talk",
+            "travel",
+            "laugh",
+            "think"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "different",
+            "European",
+            "Latino",
+            "rich"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "curiosity",
+            "excitement",
+            "misunderstanding",
+            "nervousness"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "chance",
+            "time",
+            "result",
+            "advice"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "noticed",
+            "treated",
+            "respected",
+            "pleased"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "56–59",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Are you looking for some new and exciting places to take your kids to? Try some of these places:\n• Visit art museums. They offer a variety of activities to excite your kids’ interest. Many offer workshops for making hand-made pieces, traveling exhibits, book signings (签名) by children’s favorite writers, and even musical performances and other arts.\n• Head to a natural history museum. This is where kids can discover the past from dinosaur models to rock collections and pictures of stars in the sky. Also, ask what kind of workshops and educational programs are prepared for kids and any special events that are coming up.\n• Go to a Youtheater. Look for one in your area offering plays for child and family visitors. Pre-show play shops are conducted by area artists and educators where kids can discover the secret about performing arts. Puppet (木偶) making and stage make-up are just a couple of the special offerings you might find.\n• Try hands-on science. Visit one of the many hands-on science museums around the country. These science play-lands are great fun for kids and grown-ups alike. They’ll keep your child mentally and physically active the whole day through while pushing buttons, experimenting, and building. When everyone is tired, enjoy a fun family science show, commonly found in these museums.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "If a child is interested in the universe, he probably will visit _______.",
+          "score": 2,
+          "choices": [
+            "a Youtheater",
+            "an art museum",
+            "a natural history museum",
+            "a hands-on science museum"
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "What can kids do at a Youtheater?",
+          "score": 2,
+          "choices": [
+            "Look at rock collections.",
+            "See dinosaur models.",
+            "Watch puppet making.",
+            "Give performances."
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "What does “hands-on science” mean in the last paragraph?",
+          "score": 2,
+          "choices": [
+            "Science games designed by kids.",
+            "Learning science by doing things.",
+            "A show of kids’ science work.",
+            "Reading science books."
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "Where does this text probably come from?",
+          "score": 2,
+          "choices": [
+            "A science textbook.",
+            "A tourist map.",
+            "A museum guide.",
+            "A news report."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "60–63",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Honey from the African forest is not only a kind of natural sugar, it is also delicious. Most people, and many animals, like eating it. However, the only way for them to get that honey is to find a wild bees’ nest and take the honey from it. Often, these nests are high up in trees, and it is difficult to find them. In parts of Africa, though, people and animals looking for honey have a strange and unexpected helper — a little bird called a honey guide.\nThe honey guide does not actually like honey, but it does like the wax in the beehives (蜂房). The little bird cannot reach this wax, which is deep inside the bees’ nest. So, when it finds a suitable nest, it looks for someone to help it. The honey guide gives a loud cry that attracts the attention of both passing animals and people. Once it has their attention, it flies through the forest, waiting from time to time for the curious animal or person as it leads them to the nest. When they finally arrive at the nest, the follower reaches in to get at the delicious honey as the bird patiently waits and watches. Some of the honey, and the wax, always falls to the ground, and this is when the honey guide takes its share.\nScientists do not know why the honey guide likes eating the wax, but it is very determined in its efforts to get it. The birds seem to be able to smell wax from a long distance away. They will quickly arrive whenever a beekeeper is taking honey from his beehives, and will even enter churches when beeswax candles are being lit.",
+      "parts": [
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "Why is it difficult to find a wild bees’ nest?",
+          "score": 2,
+          "choices": [
+            "It’s small in size.",
+            "It’s hidden in trees.",
+            "It’s covered with wax.",
+            "It’s hard to recognize."
+          ]
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "What do the words “the follower” in Paragraph 2 refer to?",
+          "score": 2,
+          "choices": [
+            "A bee.",
+            "A bird.",
+            "A honey seeker.",
+            "A beekeeper."
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "The honey guide is special in the way _______.",
+          "score": 2,
+          "choices": [
+            "it gets its food",
+            "it goes to church",
+            "it sings in the forest",
+            "it reaches into bees’ nests"
+          ]
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "What can be the best title for the text?",
+          "score": 2,
+          "choices": [
+            "Wild Bees",
+            "Wax and Honey",
+            "Beekeeping in Africa",
+            "Honey-Lover’s Helper"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "64–66",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 6,
+      "passage": "About twenty of us had been fortunate enough to receive invitations to a film-studio (影棚) to take part in a crowd-scene. Although our “act” would last only for a short time, we could see quite a number of interesting things.\nWe all stood at the far end of the studio as workmen prepared the scene, setting up trees at the edge of a winding path. Very soon, bright lights were turned on and the big movie-camera was wheeled into position. The director shouted something to the camera operator and then went to speak to the two famous actors nearby. Since it was hot in the studio, it came as a surprise to us to see one of the actors put on a heavy overcoat and start walking along the path. A big fan began blowing tiny white feathers down on him, and soon the trees were covered in “snow”. Two more fans were turned on, and a “strong wind” blew through the trees. The picture looked so real that it made us feel cold.\nThe next scene was a complete contrast (对比). The way it was filmed was quite unusual. Pictures taken on an island in the Pacific were shown on a glass screen. An actor and actress stood in front of the scene so that they looked as if they were at the water’s edge on an island. By a simple trick like this, palm trees, sandy beaches, and blue, clear skies had been brought into the studio!\nSince it was our turn next, we were left wondering what scene would be prepared for us. For a full three minutes in our lives we would be experiencing the excitement of being film “Stars”!",
+      "parts": [
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "Who is the author?",
+          "score": 2,
+          "choices": [
+            "A cameraman.",
+            "A film director.",
+            "A crowd-scene actor.",
+            "A workman for scene setting."
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "What made the author feel cold?",
+          "score": 2,
+          "choices": [
+            "The heavy snowfall.",
+            "The man-made scene.",
+            "The low temperature.",
+            "The film being shown."
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "What would happen in the “three minutes” mentioned in the last paragraph?",
+          "score": 2,
+          "choices": [
+            "A new scene would be filmed.",
+            "More stars would act in the film.",
+            "The author would leave the studio.",
+            "The next scene would be prepared."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "67–70",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Grown-ups are often surprised by how well they remember something they learned as children but have never practiced ever since. A man who has not had a chance to go swimming for years can still swim as well as ever when he gets back in the water. He can get on a bicycle after many years and still ride away. He can play catch and hit a ball as well as his son. A mother who has not thought about the words for years can teach her daughter the poem that begins “Twinkle, twinkle, little star” or remember the story of Cinderella or Goldilocks and the Three Bears.\nOne explanation is the law of overlearning, which can be stated as follows: Once we have learned something, additional learning trials increase the length of time we will remember it.\nIn childhood we usually continue to practice such skills as swimming, bicycle riding, and playing baseball long after we have learned them. We continue to listen to and remind ourselves of words such as “Twinkle, twinkle, little star” and childhood tales such as Cinderella and Goldilocks. We not only learn but overlearn.\nThe multiplication tables (乘法口诀表) are an exception to the general rule that we forget rather quickly the things that we learn in school, because they are another of the things we overlearn in childhood.\nThe law of overlearning explains why cramming (突击学习) for an examination, though it may result in a passing grade, is not a satisfactory way to learn a college course. By cramming, a student may learn the subject well enough to get by on the examination, but he is likely soon to forget almost everything he learned. A little overlearning, on the other hand, is really necessary for one’s future development.",
+      "parts": [
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "What is the main idea of Paragraph 1?",
+          "score": 2,
+          "choices": [
+            "People remember well what they learned in childhood.",
+            "Children have a better memory than grown-ups.",
+            "Poem reading is a good way to learn words.",
+            "Stories for children are easy to remember."
+          ]
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "The author explains the law of overlearning by _______.",
+          "score": 2,
+          "choices": [
+            "presenting research findings",
+            "setting down general rules",
+            "making a comparison",
+            "using examples"
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "According to the author, being able to use multiplication tables is _______.",
+          "score": 2,
+          "choices": [
+            "a result of overlearning",
+            "a special case of cramming",
+            "a skill to deal with math problems",
+            "a basic step towards advanced studies"
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "What is the author’s opinion on cramming?",
+          "score": 2,
+          "choices": [
+            "It leads to failure in college exams.",
+            "It’s helpful only in a limited way.",
+            "It’s possible to result in poor memory.",
+            "It increases students’ learning interest."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "71–75",
+      "section": "七选五",
+      "task": "七选五",
+      "stem": "根据短文内容，从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。\nA. Ask for a helping hand to get you through the tough situation.\nB. Notice your friends’ feelings and find a way to help them.\nC. Different people feel stress in different ways.\nD. Ah, it feels so good when the stress is gone.\nE. You need to figure out what the problem is.\nF. And don’t forget about your friends.\nG. Then, find a way to calm down.",
+      "score": 10,
+      "passage": "Kids’ health: Four steps for fighting stress\nEverybody gets stressed from time to time. [[Q71]] Some ways of dealing with stress — like screaming or hitting someone — don’t solve (解决) much. But other ways, like talking to someone you trust, can lead you to solving your problem or at least feeling better.\nTry taking these four steps the next time you are stressed:\n(1) Get support. When you need help, reach out to the people who care about you. Talk to a trusted adult, such as a parent or other relatives. [[Q72]] They might have had similar problems, such as dealing with a test, or the death of a beloved pet.\n(2) Don’t take it out on yourself. Sometimes when kids are stressed and upset they take it out on themselves. Oh, dear, that’s not a good idea. Remember that there are always people to help you. Don’t take it out on yourself. [[Q73]]\n(3) Try to solve the problem. After you’re calm and you have support from adults and friends, it’s time to get down to business. [[Q74]] Even if you can’t solve it all, you can solve a piece of it.\n(4) Be positive. Most stress is temporary (暂时的). Remember stress does go away, especially when you figure out the problem and start working on solving it.\nThese steps aren’t magic, but they do work. And if you can stay positive as you make your way through a tough time, you’ll help yourself feel better even faster. [[Q75]]",
+      "parts": [
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "空位",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "第四部分第一节",
+      "section": "短文改错",
+      "task": "综合运用",
+      "stem": "假定英语课上老师要求同桌之间交换修改作文，请你修改你同桌写的以下作文。文中共有 10 处语言错误，每句中最多有两处。每处错误仅涉及一个单词的增加、删除或修改。\n增加：在缺词处加一个漏字符号（^），并在其下面写出该加的词。\n删除：把多余的词用斜线（＼）划掉。\n修改：在错的词下画一横线，并在该词下面写出修改后的词。\n注意：\n1. 每处错误及其修改均仅限一词；\n2. 只允许修改 10 处，多者（从第 11 处起）不计分。",
+      "score": 10,
+      "passage": "I learned early in life that I had to be more patient and little aggressive. From the time I was about four until I was about six, I destroyed each of my toy. I was happy when the toys worked, but when things did wrong, I got angry and broke it. For a while parents bought me new toys. But before long they began to see which was happening. When I tear apart my fifth birthday toy train, my father said, “That’s it. No more toys to you.” My punishment lasted a year. Meanwhile, I found out that with more patience I must make my toys to last. My attitude changed from then on.",
+      "parts": [
+        {
+          "key": "Edit",
+          "number": "1",
+          "stem": "按要求修改原文中的十处错误。",
+          "score": 10
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "第四部分第二节",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "假定你是李华，从互联网上得知一个国际中学生组织将在新加坡（Singapore）举办夏令营，欢迎各国学生参加。请写一封电子邮件申请参加。\n内容主要包括:\n1. 自我介绍（包括英语能力）；\n2. 参加意图（介绍中国、了解其他国家）；\n3. 希望获准。\n注意:\n1. 词数100左右；\n2. 可以适当增加细节，以使行文连贯；\n3. 邮件开头和结尾已为你写好。\nDear Sir or Madam,\n________\nRegards,\nLi Hua",
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

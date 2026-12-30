@@ -1,0 +1,1443 @@
+{
+  "year": 2009,
+  "paper": "北京卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "同期媒体分题原图，1–77 题",
+  "items": 77,
+  "listeningStatus": "可读 11 组听力原文",
+  "listeningGroups": 11,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can you type?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, about eighty words a minute. I have been working as a typist for fifteen years."
+        },
+        {
+          "speaker": "A",
+          "text": "That's great. I can't type more than forty-five."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "How fast can the woman type?",
+          "choices": [
+            "15 words a minute.",
+            "45 words a minute.",
+            "80 words a minute."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Which is your favorite TV channel?"
+        },
+        {
+          "speaker": "A",
+          "text": "I like to watch the sports channel, ESPN."
+        },
+        {
+          "speaker": "B",
+          "text": "Don't you watch any other channels?"
+        },
+        {
+          "speaker": "A",
+          "text": "Sometimes I also watch Discovery, History and some news channels."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "Which program does the man like most?",
+          "choices": [
+            "Sports.",
+            "History.",
+            "News."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Mr. White is fluent in Spanish, and now he is going to learn French."
+        },
+        {
+          "speaker": "A",
+          "text": "I've heard he also knows a little Japanese."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "Which language does Mr. White speak well?",
+          "choices": [
+            "French.",
+            "Spanish.",
+            "Japanese."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Was there anything valuable in the missing bag, madam?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, my purse and my keys. Luckily, I was using my mobile phone at the time."
+        },
+        {
+          "speaker": "A",
+          "text": "Anything else?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, nothing else."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What was in the woman's missing bag?",
+          "choices": [
+            "{{media:001}}",
+            "{{media:002}}",
+            "{{media:003}}"
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I'd like this textbook, but the cover is damaged. Do you have any other copies?"
+        },
+        {
+          "speaker": "A",
+          "text": "If that is the only copy on the shelf, I'll give you a discount."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "Where does the conversation probably take place?",
+          "choices": [
+            "In a classroom.",
+            "In a library.",
+            "In a bookstore."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "What's the matter with you?"
+        },
+        {
+          "speaker": "A",
+          "text": "I've been having headaches."
+        },
+        {
+          "speaker": "B",
+          "text": "How long have they been bothering you?"
+        },
+        {
+          "speaker": "A",
+          "text": "Umm... They started about two months ago. Oh, no. It must have been about three months ago. At first, I felt as if I had flu because I had a runny nose and a bit of a temperature."
+        },
+        {
+          "speaker": "B",
+          "text": "I see. And do the headaches come on at any particular time?"
+        },
+        {
+          "speaker": "A",
+          "text": "They are usually worse in the morning, especially during the past two weeks."
+        },
+        {
+          "speaker": "B",
+          "text": "Now let me check if there is anything serious."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "What's wrong with the man?",
+          "choices": [
+            "He has headaches.",
+            "He has a runny nose.",
+            "He has a temperature."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "When did the problem begin?",
+          "choices": [
+            "Two weeks ago.",
+            "Two months ago.",
+            "Three months ago."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hello, Robert speaking."
+        },
+        {
+          "speaker": "B",
+          "text": "Hi, it's Emma. I'm glad you're there. It's about our appointment on Wednesday morning. I'm afraid I can't make it now."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, that's a shame."
+        },
+        {
+          "speaker": "B",
+          "text": "I'm sorry. There was a change in my business partner's plan. And Wednesday is the only day she is able to see me."
+        },
+        {
+          "speaker": "A",
+          "text": "That's okay. But we need to find another date."
+        },
+        {
+          "speaker": "B",
+          "text": "I could manage sometime Thursday. How about you?"
+        },
+        {
+          "speaker": "A",
+          "text": "Sorry, I've got an important meeting all day. What about Friday?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'll go to an exhibition in the morning, but I could come to your office after that."
+        },
+        {
+          "speaker": "A",
+          "text": "Great! Look forward to seeing you then. Bye!"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "Why did the woman make the phone call?",
+          "choices": [
+            "To change her appointment.",
+            "To discuss a business plan.",
+            "To arrange an exhibition."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "When are they going to meet?",
+          "choices": [
+            "Wednesday.",
+            "Thursday.",
+            "Friday."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–11",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Welcome to the Summer Festival Program. We offer three major events today: Youth Celebrations, River Festival and Songs of Summer. If you love to dance, Youth Celebrations may be your choice. Students from various countries including Canada, America and Australia are each performing three dance pieces. If you like to stay by the river, River Festival will offer you a day of fun on the river bank, followed by fireworks in the evening. For music lovers, Songs of Summer brings you the Hunton Group who will perform old and new songs all about the summer. Hope everyone will have a good time."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What event will you take part in if you love to dance?",
+          "choices": [
+            "River Festival.",
+            "Youth Celebrations.",
+            "Songs of Summer."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What is the purpose of the announcement?",
+          "choices": [
+            "To introduce performers.",
+            "To introduce a program.",
+            "To introduce various countries."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "12–14",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Good morning, Plaza Hotel. Can I help you?"
+        },
+        {
+          "speaker": "A",
+          "text": "Hello, I'm just checking the room rates. How much are the single rooms, please?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, sir, the singles are now from 180 to 240 dollars."
+        },
+        {
+          "speaker": "A",
+          "text": "And the doubles?"
+        },
+        {
+          "speaker": "B",
+          "text": "The double rooms are now 270 to 330 dollars."
+        },
+        {
+          "speaker": "A",
+          "text": "That includes tax, I suppose."
+        },
+        {
+          "speaker": "B",
+          "text": "No. But the price does include breakfast and service charge is extra."
+        },
+        {
+          "speaker": "A",
+          "text": "Thank you very much. I think I got that. That's singles from 180 to 240 dollars, doubles to 270 dollars."
+        },
+        {
+          "speaker": "B",
+          "text": "No. The price of doubles is from 270 to 330 dollars."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, I see. And can I get an extra bed if we need one?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, of course. An extra bed is 45 dollars."
+        },
+        {
+          "speaker": "A",
+          "text": "Okay, that's fine. Thank you very much."
+        },
+        {
+          "speaker": "B",
+          "text": "You're welcome."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "How much are the double rooms?",
+          "choices": [
+            "From ＄180 to ＄240.",
+            "From ＄180 to ＄270.",
+            "From ＄270 to ＄330."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What is included in the price?",
+          "choices": [
+            "Service charge.",
+            "Breakfast.",
+            "Tax."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "Why did the man make the phone call?",
+          "choices": [
+            "To ask for an extra bed.",
+            "To check the room rates.",
+            "To change his reservation."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "15–17",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "So many books here. Which one do you think Kate would like?"
+        },
+        {
+          "speaker": "A",
+          "text": "No idea. How about Tasty Fish? It's fifteen pounds and it's got so many color pictures in it."
+        },
+        {
+          "speaker": "B",
+          "text": "So does the book Something Fishy. It's also got many instructions for cooking."
+        },
+        {
+          "speaker": "A",
+          "text": "It seems to be fairly traditional. How about Worldwide Fish?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, it looks more like a reference book than a cookbook. A lot of reading, and not many pictures."
+        },
+        {
+          "speaker": "A",
+          "text": "It's interesting, though, the way it's organized fish by fish."
+        },
+        {
+          "speaker": "B",
+          "text": "That's true. How much is it?"
+        },
+        {
+          "speaker": "A",
+          "text": "Twelve pounds."
+        },
+        {
+          "speaker": "B",
+          "text": "And the one I picked up first?"
+        },
+        {
+          "speaker": "A",
+          "text": "Something Fishy? Oh, here it is. That's seventeen pounds."
+        },
+        {
+          "speaker": "B",
+          "text": "Hmm... Well, this one has a nice combination of pictures and instructions. Anyway, we can't spend all day here. I'm going to take this."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What are the speakers talking about?",
+          "choices": [
+            "Picture books.",
+            "Reference books.",
+            "Cookbooks."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "How much is Worldwide Fish?",
+          "choices": [
+            "£12.",
+            "£15.",
+            "£17."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "Which book does the woman decide to buy?",
+          "choices": [
+            "Something Fishy.",
+            "Worldwide Fish.",
+            "Tasty Fish."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "18–20",
+      "section": "听力 · 第11段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Hello, and welcome to our program of successful business women. Today, we are looking at the story of Maria Silvers, the founder of a chain of coffee bars. She comes from Singapore, but later moved to London with her family. Her father, who was a factory manager, filled her with a belief in hard work. Maria studied political science at university. After leaving university, she became a teacher. When her father died, she went to New York for a break. Every morning, she'd go to a coffee bar. When she got back to London, she realized that there was nothing like those coffee bars. So she decided to give up her job and do something about it. She opened the first coffee bar in 1995, and her success was quick. She opened ten more the following year. Now she is proud of her success and plans to open eighty more besides the eighty-five she already has. And Maria is only 33 years old."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "What did Maria do right after graduation?",
+          "choices": [
+            "She entered politics.",
+            "She worked as a teacher.",
+            "She worked for her father."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "Where did Maria set up her first coffee bar?",
+          "choices": [
+            "London.",
+            "Singapore.",
+            "New York."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "How many coffee bars does she have now?",
+          "choices": [
+            "10.",
+            "80.",
+            "85."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "no": "21",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "John plays basketball well, ________ his favorite sport is badminton.",
+      "score": 1,
+      "choices": [
+        "so",
+        "or",
+        "yet",
+        "for"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "22",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "You may use the room as you like ________ you clean it up afterwards.",
+      "score": 1,
+      "choices": [
+        "so far as",
+        "so long as",
+        "in case",
+        "even if"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "23",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Scientists have many theories about how the universe ________ into being.",
+      "score": 1,
+      "choices": [
+        "came",
+        "was coming",
+        "had come",
+        "would come"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "24",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "For breakfast he only drinks juice from fresh fruit ________ on his own farm.",
+      "score": 1,
+      "choices": [
+        "grown",
+        "being grown",
+        "to be grown",
+        "to grow"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "25",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "One of the few things you ________ say about English people with certainty is that they talk a lot about the weather.",
+      "score": 1,
+      "choices": [
+        "need",
+        "must",
+        "should",
+        "can"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "26",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— What do you think of teaching, Bob?\n— I find it fun and challenging. It is a job ________ you are doing something serious but interesting.",
+      "score": 1,
+      "choices": [
+        "where",
+        "which",
+        "when",
+        "that"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "27",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The way the guests ________ in the hotel influenced their evaluation of the service.",
+      "score": 1,
+      "choices": [
+        "treated",
+        "were treated",
+        "would treat",
+        "would be treated"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "28",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "All of them try to use the power of the workstation ________ information in a more effective way.",
+      "score": 1,
+      "choices": [
+        "presenting",
+        "presented",
+        "being presented",
+        "to present"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "29",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The wine industry in the area has developed in a special way, ________ little foreign ownership.",
+      "score": 1,
+      "choices": [
+        "by",
+        "of",
+        "with",
+        "from"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "30",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "When I talked with my grandma on the phone, she sounded weak, but by the time we ________ up, her voice had been full of life.",
+      "score": 1,
+      "choices": [
+        "were hanging",
+        "had hung",
+        "hung",
+        "would hang"
+      ]
+    },
+    {
+      "order": 22,
+      "no": "31",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "At first he hated the new job but decided to give himself a few months to see ________ it got any better.",
+      "score": 1,
+      "choices": [
+        "when",
+        "how",
+        "why",
+        "if"
+      ]
+    },
+    {
+      "order": 23,
+      "no": "32",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "John was given the same suitcase his father and grandfather ________ with them to school.",
+      "score": 1,
+      "choices": [
+        "took",
+        "had taken",
+        "were taking",
+        "would take"
+      ]
+    },
+    {
+      "order": 24,
+      "no": "33",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The biggest whale is ________ blue whale, which grows to be about 29 meters long — the height of ________ 9-story building.",
+      "score": 1,
+      "choices": [
+        "the; the",
+        "a; a",
+        "a; the",
+        "the; a"
+      ]
+    },
+    {
+      "order": 25,
+      "no": "34",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "________ twice, the postman refused to deliver our letters unless we chained our dog.",
+      "score": 1,
+      "choices": [
+        "Being bitten",
+        "Bitten",
+        "Having bitten",
+        "To be bitten"
+      ]
+    },
+    {
+      "order": 26,
+      "no": "35",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Being a parent is not always easy, and being the parent of a child with special needs often carries with ________ extra stress.",
+      "score": 1,
+      "choices": [
+        "it",
+        "them",
+        "one",
+        "him"
+      ]
+    },
+    {
+      "order": 27,
+      "no": "36–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 30.0,
+      "passage": "James’s New Bicycle\nJames shook his money box again. Nothing! He carefully [[Q36]] the coins that lay on the bed. $24.52 was all that he had. The bicycle he wanted was at least $90! [[Q37]] on earth was he going to get the [[Q38]] of the money?\nHe knew that his friends all had bicycles. It was [[Q39]] to hang around with people when you were the only one without wheels. He thought about what he could do. There was no [[Q40]] asking his parents, for he knew they had no money to [[Q41]].\nThere was only one way to get money, and that was to [[Q42]] it. He would have to find a job. [[Q43]] who would hire him and what could he do? He decided to ask Mr. Clay for advice, who usually had [[Q44]] on most things.\n“Well, you can start right here,” said Mr. Clay. “My windows need cleaning and my car needs washing.”\nThat was the [[Q45]] of James’s odd-job(零工) business. For three months he worked every day after finishing his homework. He was amazed by the [[Q46]] of jobs that people found for him to do. He took dogs and babies for walks, cleared out cupboards, and mended books. He lost count of the [[Q47]] of cars he washed and windows he cleaned, but the [[Q48]] increased and he knew that he would soon have [[Q49]] for the bicycle he longed for.\nThe day [[Q50]] came when James counted his money and found $94.32. He [[Q51]] no time and went down to the shop to pick up the bicycle he wanted. He rode [[Q52]] home, looking forward to showing his new bicycle to his friends. It had been hard [[Q53]] for the money, but James knew that he valued his bicycle far more [[Q54]] he had bought it with his own money. He had [[Q55]] what he thought was impossible, and that was worth even more than the bicycle.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "cleaned",
+            "covered",
+            "counted",
+            "checked"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "How",
+            "Why",
+            "Who",
+            "What"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "amount",
+            "part",
+            "sum",
+            "rest"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "brave",
+            "hard",
+            "smart",
+            "unfair"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "point",
+            "reason",
+            "result",
+            "right"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "split",
+            "spend",
+            "spare",
+            "save"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "borrow",
+            "earn",
+            "raise",
+            "collect"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "Or",
+            "So",
+            "For",
+            "But"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "decisions",
+            "experience",
+            "opinions",
+            "knowledge"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "beginning",
+            "introduction",
+            "requirement",
+            "opening"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "similarity",
+            "quality",
+            "suitability",
+            "variety"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "brand",
+            "number",
+            "size",
+            "type"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "effort",
+            "pressure",
+            "money",
+            "trouble"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "all",
+            "enough",
+            "much",
+            "some"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "finally",
+            "instantly",
+            "normally",
+            "regularly"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "gave",
+            "left",
+            "took",
+            "wasted"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "patiently",
+            "proudly",
+            "silently",
+            "tiredly"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "applying",
+            "asking",
+            "looking",
+            "working"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "since",
+            "if",
+            "than",
+            "though"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "deserved",
+            "benefited",
+            "achieved",
+            "learned"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "56–60",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 10,
+      "passage": "How I Turned to Be Optimistic\nI began to grow up that winter night when my parents and I were returning from my aunt's house, and my mother said that we might soon be leaving for America. We were on the bus then. I was crying, and some people on the bus were turning around to look at me. I remember that I could not bear the thought of never hearing again the radio program for school children to which I listened every morning.\nI do not remember myself crying for this reason again. In fact, I think I cried very little when I was saying goodbye to my friends and relatives. When we were leaving I thought about all the places I was going to see—the strange and magical places I had known only from books and pictures. The country I was leaving never to come back was hardly in my head then.\nThe four years that followed taught me the importance of optimism, but the idea did not come to me at once. For the first two years in New York I was really lost—having to study in three schools as a result of family moves. I did not quite know what I was or what I should be. Mother remarried, and things became even more complex for me. Some time passed before my stepfather and I got used to each other. I was often sad, and saw no end to \"the hard times.\"\nMy responsibilities in the family increased a lot since I knew English better than everyone else at home. I wrote letters, filled out forms, translated at interviews with Immigration officers, took my grandparents to the doctor and translated there, and even discussed telephone bills with company representatives.\nFrom my experiences I have learned one important rule: almost all common troubles eventually go away! Something good is certain to happen in the end when you do not give up, and just wait a little! I believe that my life will turn out all right, even though it will not be that easy.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "How did the author get to know America?",
+          "score": 2,
+          "choices": [
+            "From her relatives.",
+            "From her mother.",
+            "From books and pictures.",
+            "From radio programs."
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "Upon leaving for America the author felt _______.",
+          "score": 2,
+          "choices": [
+            "confused",
+            "excited",
+            "worried",
+            "amazed"
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "For the first two years in New York, the author _________.",
+          "score": 2,
+          "choices": [
+            "often lost her way",
+            "did not think about her future",
+            "studied in three different schools",
+            "got on well with her stepfather"
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "What can we learn about the author from Paragraph 4?",
+          "score": 2,
+          "choices": [
+            "She worked as a translator.",
+            "She attended a lot of job interviews.",
+            "She paid telephone bills for her family.",
+            "She helped her family with her English."
+          ]
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "The author believes that ______.",
+          "score": 2,
+          "choices": [
+            "her future will be free from troubles",
+            "it is difficult to learn to become patient",
+            "there are more good things than bad things",
+            "good things will happen if one keeps trying"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "61–63",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 6,
+      "passage": "Dear Friend,\nThe recent success of children's books has made the general public aware that there's a huge market out there.\nAnd there's a growing need for new writers trained to create the $3 billion worth of children's books bought each year ... plus stories and articles needed by over 650 publishers of magazines for children and teenagers.\nWho are these needed writers? They're ordinary folks like you and me.\nBut am I good enough?\nI was once where you might be now. My thoughts of writing had been pushed down by self-doubt, and I didn't know where to turn for help.\nThen, I accepted a free offer from the Institute to test my writing aptitude(潜能), and it turned out to be the inspiration I needed.\nThe promise that paid off\nThe Institute made the same promise to me that they will make to you, if you show basic writing ability:\nYou will complete at least one manuscript(手稿) suitable to hand in to a publisher by the time you finish our course.\nI really didn't expect any publication before I finished the course, but that happened. I sold three stories. And I soon discovered that was not unusual at the Institute.\nSince graduation, I have authored 34 nationally published children's books and over 300 stories and articles.\nFree test and brochure\nWe offer a free aptitude test and will send you a copy of our brochure describing our recognized home-study courses on the basis of one-on-one training.\nRealize your writing dream today. There's nothing sadder than a dream delayed until it fades forever.\nSincerely,\nKristi\nKristi Holl, Instructor\nInstitute of Children's Literature",
+      "parts": [
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "From the first three paragraphs, we learn that _____.",
+          "score": 2,
+          "choices": [
+            "children's books are usually bestsellers",
+            "publishers are making ＄3 billion each year",
+            "magazines for teenagers have drawn public attention",
+            "there is a growing need for writers of children's books"
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "When finishing the course, you are promised to _____.",
+          "score": 2,
+          "choices": [
+            "be a successful publisher",
+            "become a confident editor",
+            "finish one work for publication",
+            "get one story or article published"
+          ]
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "Kristi Holl mentions her experience mainly to _____.",
+          "score": 2,
+          "choices": [
+            "prove she is a good instructor",
+            "promote the writing program",
+            "give her advice on course preparation",
+            "show she sold more stories than articles"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "64–67",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。方括号内为原题画线部分。",
+      "score": 8,
+      "passage": "How Room Designs Affect Our Work and Feelings\nArchitects have long had the feeling that the places we live in can affect our thoughts, feelings and behaviors. But now scientists are giving this feeling an empirical(经验的，实证的) basis. They are discovering how to design spaces that promote creativity, keep people focused and lead to relaxation.\nResearches show that aspects of the physical environment can influence creativity. In 2007, Joan Meyers-Levy at the University of Minnesota, reported that the height of a room's ceiling affects how people think. Her research indicates that higher ceilings encourage people to think more freely, which may lead them to make more abstract connections. Low ceilings, on the other hand, may inspire a more detailed outlook.\nIn addition to ceiling height, the view afforded by a building may influence an occupant's ability to concentrate. Nancy Wells and her colleagues at Cornell University found in their study that kids who experienced the greatest increase in greenness as a result of a family move made the most gains on a standard test of attention.\nUsing nature to improve focus of attention ought to pay off academically, and it seems to, according to a study led by C. Kenneth Tanner, head of the School Design & Planning Laboratory at the University of Georgia. Tanner and his team found that students in classrooms with unblocked views of at least 50 feet outside the window had higher scores on tests of vocabulary, language arts and maths than did students whose classrooms primarily overlooked roads and parking lots.\nRecent study on room lighting design suggests that dim(暗淡的) light helps people to loosen up. If that is true generally, keeping the light low during dinner or at parties could increase relaxation. Researchers of Harvard Medical School also discovered that furniture with rounded edges could help visitors relax.\nSo far scientists have focused mainly on public buildings. \"We have a very limited number of studies, so [we're almost looking at the problem through a straw (吸管)],\" architect David Allison says. \"How do you take answers to very specific questions and make broad, generalized use of them? That's what we're all struggling with.\"",
+      "parts": [
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "What does Joan Meyers-Levy focus on in her research?",
+          "score": 2,
+          "choices": [
+            "Light.",
+            "Ceilings.",
+            "Windows.",
+            "Furniture."
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "The passage tells us that ______.",
+          "score": 2,
+          "choices": [
+            "the shape of furniture may affect people's feelings",
+            "lower ceilings may help improve students' creativity",
+            "children in a dim classroom may improve their grades",
+            "students in rooms with unblocked views may feel relaxed"
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "The underlined sentence in the last paragraph probably means that ______.",
+          "score": 2,
+          "choices": [
+            "the problem is not approached step by step",
+            "the researches so far have faults in themselves",
+            "the problem is too difficult for researchers to detect",
+            "research in this area is not enough to make generalized patterns"
+          ]
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "Which of the following shows the organization of the passage? CP: Central Point P: Point Sp: Sub-point(次要点) C: Conclusion",
+          "score": 2,
+          "choices": [
+            "{{media:004}}",
+            "{{media:005}}",
+            "{{media:006}}",
+            "{{media:007}}"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "68–71",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "When students and parents are asked to rate subjects according to their importance, the arts are unavoidably at the bottom of the list. Music is nice, people seem to say, but not important. Too often it is viewed as mere entertainment, but certainly not an education priority(优先). This view is shortsighted. In fact, music education is beneficial and important for all students.\nMusic tells us who we are. Because music is an expression of the beings who create it, it reflects their thinking and values, as well as the social environment it came from. Rock music represents a lifestyle just as surely as does a Schubert song. The jazz influence that George Gershwin and other musicians introduced into their music is obviously American because it came from American musical traditions. Music expresses our character and values. It gives us identity as a society.\nMusic provides a kind of perception(感知)that cannot be acquired any other way. Science can explain how the sun rises and sets. The arts explore the emotive(情感的)meaning of the same phenomenon. We need every possible way to discover and respond to our world for one simple but powerful reason: No one way can get it all.\nThe arts are forms of thought as powerful in what they communicate as mathematical and scientific symbols. They are ways we human beings “talk” to each other. They are the language of civilization through which we express our fears, our curiosities, our hungers, our discoveries, our hopes. The arts are ways we give form to our ideas and imagination so that they can be shared with others. When we do not give children access to an important way of expressing themselves such as music, we take away from them the meanings that music expresses.\nScience and technology do not tell us what it means to be human. The arts do. Music is an important way we express human suffering, celebration, the meaning and value of peace and love.\nSo music education is far more necessary than people seem to realize.",
+      "parts": [
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "According to Paragraph 1, students ________.",
+          "score": 2,
+          "choices": [
+            "regard music as a way of entertainment",
+            "disagree with their parents on education",
+            "view music as an overlooked subject",
+            "prefer the arts to science"
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "In Paragraph 2, the author uses jazz as an example to ________.",
+          "score": 2,
+          "choices": [
+            "compare it with rock music",
+            "show music identifies a society",
+            "introduce American musical traditions",
+            "prove music influences people’s lifestyles"
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "According to the passage, the arts and science ________.",
+          "score": 2,
+          "choices": [
+            "approach the world from different angles",
+            "explore different phenomena of the world",
+            "express people’s feelings in different ways",
+            "explain what it means to be human differently"
+          ]
+        },
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "What is the main idea of the passage?",
+          "score": 2,
+          "choices": [
+            "Music education deserves more attention.",
+            "Music should be of top education priority.",
+            "Music is an effective communication tool.",
+            "Music education makes students more imaginative."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "72–75",
+      "section": "阅读 E",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Camping wild is a wonderful way to experience the natural world and, at its best, it makes little environmental influence. But with increasing numbers of people wanting to escape into the wilderness, it is becoming more and more important to camp unobtrusively(不引人注目地)and leave no mark.\nWild camping is not permitted in many places, particularly in crowded lowland Britain. Wherever you are, find out about organizations responsible for managing wild spaces, and contact them to find out their policy on camping and shelter building. For example, it is fine to camp wild in remote parts of Scotland, but in England you must ask the landowner’s permission, except in national parks.\nCamping is about having relaxation, sleeping outdoors, experiencing bad weather, and making do without modern conveniences. A busy, fully-equipped campsite(野营地)seems to go against this, so seek out smaller, more remote places with easy access to open spaces and perhaps beaches. Better still, find a campsite with no road access: walking in makes a real adventure.\nFinding the right spot to camp is the first step to guaranteeing a good night’s sleep. Choose a campsite with privacy and minimum influence on others and the environment. Try to use an area where people have obviously camped before rather than creating a new spot. When camping in woodland, avoid standing dead trees, which may fall on a windy night. Avoid animal runs and caves, and possible homes of biting insects. Make sure you have most protection on the windward side. If you make a fire, do so downwind of your shelter. Always consider what influence you might have on the natural world. Avoid damaging plants. A good campsite is found, not made—changing it should be unnecessary.",
+      "parts": [
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "You needn’t ask for permission when camping in ________.",
+          "score": 2,
+          "choices": [
+            "national parks in England",
+            "most parts of Scotland",
+            "crowded lowland Britain",
+            "most parts of England"
+          ]
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "The author thinks that a good campsite is one ________.",
+          "score": 2,
+          "choices": [
+            "with easy access",
+            "used previously",
+            "with modern conveniences",
+            "far away from beaches"
+          ]
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "The last paragraph mainly deals with ________.",
+          "score": 2,
+          "choices": [
+            "protecting animals",
+            "building a campfire",
+            "camping in woodland",
+            "finding a campsite with privacy"
+          ]
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "The passage is mainly about ________.",
+          "score": 2,
+          "choices": [
+            "the protection of campsites",
+            "the importance of wild camping",
+            "the human influence on campsites",
+            "the dos and don’ts of wild camping"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "第四部分第一节",
+      "section": "情景作文",
+      "task": "书面表达",
+      "stem": "假设你是红星中学高三一班的学生李华，为响应绿化祖国的号召，你班四月十二日去郊区植树，请根据以下四幅图的先后顺序，介绍植树活动的全过程，给某英文杂志的“绿色行动”专栏写一篇以“Green Action in Our Class”为题的英文稿件。\n注意：词数不少于60\n提示词：郊区 suburbs\n{{table}}",
+      "table": [
+        [
+          "{{media:008}}"
+        ]
+      ],
+      "score": 20,
+      "parts": [
+        {
+          "key": "Write1",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 20
+        }
+      ]
+    },
+    {
+      "order": 34,
+      "no": "第四部分第二节",
+      "section": "开放作文",
+      "task": "书面表达",
+      "stem": "请根据下面提示，写一篇短文，词数不少于50\nIn your spoken English class, your teacher shows you the following picture. You are asked to describe the picture and explain how you understand it.\n{{media:009}}",
+      "score": 15,
+      "parts": [
+        {
+          "key": "Write2",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 15
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "001": {
+      "web": "figures/001.svg",
+      "print": "figures/001.pdf"
+    },
+    "002": {
+      "web": "figures/002.svg",
+      "print": "figures/002.pdf"
+    },
+    "003": {
+      "web": "figures/003.svg",
+      "print": "figures/003.pdf"
+    },
+    "004": {
+      "web": "figures/004.svg",
+      "print": "figures/004.pdf"
+    },
+    "005": {
+      "web": "figures/005.svg",
+      "print": "figures/005.pdf"
+    },
+    "006": {
+      "web": "figures/006.svg",
+      "print": "figures/006.pdf"
+    },
+    "007": {
+      "web": "figures/007.svg",
+      "print": "figures/007.pdf"
+    },
+    "008": {
+      "web": "figures/008.png",
+      "print": "figures/008.png"
+    },
+    "009": {
+      "web": "figures/009.svg",
+      "print": "figures/009.pdf"
+    }
+  },
+  "figureHashes": {
+    "figures/001.svg": "fefc0b4909e2965033bc873d36118395e846efc379952d925dd06d8b6b0c744a",
+    "figures/001.pdf": "50d1e86365d76326e855aea4f3c78df30a2883c4a502eabbdd54ebf2ac299cc0",
+    "figures/002.svg": "cb4c07511fbe6fea41ce10fada2c8ebe023bc8e7b850058a3295803958529dae",
+    "figures/002.pdf": "a48f5a637229cc8a0fbb423281a53062bbad294650238d31d142b55a7885008a",
+    "figures/003.svg": "8d7b8bd0cf340c0b5dfef9d2fa8cf0b5f6ff982ef0b52b8114d805e6467768f4",
+    "figures/003.pdf": "bca730fdd59d8972d821179424b7ddab1ec5eeb4353decfd789eca3c58cc2e6b",
+    "figures/004.svg": "5de2fb504a198ff6cb8512d6805e45c72a078d47e4fb4d67c41027ec8cb9ee7f",
+    "figures/004.pdf": "e66c2bfd8baf2c9cccc8c305eed6cca7f70490d5654a5c0ebb882c560a77187f",
+    "figures/005.svg": "b8255baf907f536a63fadefb7dd50a205ec7114e4312c95e675b8e893ad830f9",
+    "figures/005.pdf": "a84781ea77aa5d0ab67f3d624055e618926b432a04759d7623b144424a260fbd",
+    "figures/006.svg": "19b8b6b2c7a1c82ab969a0030f9fff5791e9676d67eee4c9306019ed00a43968",
+    "figures/006.pdf": "4066bd6bad973c8dbec795353eca315c269cf2bb4796aa384cf89d63a12d1e93",
+    "figures/007.svg": "e5aec5a2086fd3903e56cb1fd6ce4c32bea278cd92c40a24c685f0cd62fb4383",
+    "figures/007.pdf": "5382f13ab8cc49d552238fe2a3b395ed4fa60feb049308613e39d3c2b1f32aae",
+    "figures/008.png": "59c0e13c1116053ff8c7767b1a6669722b5c98b970b698ce5cd611ba8c2fb0c8",
+    "figures/009.svg": "2d3ae7b0678b329748a893c34f3b65f5cbb5460442a620e777aae24697de83b3",
+    "figures/009.pdf": "8588030f84ec21af74e5973866c5fc83550de0f787d665d7d32beb70ff5cdd4f"
+  }
+}

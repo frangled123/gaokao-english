@@ -1,0 +1,1205 @@
+{
+  "year": 2021,
+  "paper": "上海秋考",
+  "category": "主目录",
+  "status": "部分题组",
+  "missing": "书面表达（76）、听力 · Section B · 第12段（14–16）",
+  "evidence": "公开项目题文",
+  "items": 72,
+  "listeningStatus": "可读 12 组听力原文，以本页已列材料为准",
+  "listeningGroups": 12,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · Section A · 第1段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Seems like I'm running a fever."
+        },
+        {
+          "speaker": "B",
+          "text": "Don't worry. I'll give you a blood test first."
+        },
+        {
+          "speaker": "N",
+          "text": "What is most probably the woman's job?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "Listen and choose.",
+          "choices": [
+            "She is a policewoman.",
+            "She is a shop assistant.",
+            "She is a teacher.",
+            "She is a doctor."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · Section A · 第2段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Are you checking out some colleges? East Lake College is a pretty neat school."
+        },
+        {
+          "speaker": "A",
+          "text": "But they don't offer many majors."
+        },
+        {
+          "speaker": "N",
+          "text": "What does the man imply?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "Listen and choose.",
+          "choices": [
+            "He lives near the East Lake.",
+            "He is not interested in that school.",
+            "He has not decided what major to choose.",
+            "He wants to apply to East Lake College."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · Section A · 第3段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I was fired. I thought my work had been valued by the company."
+        },
+        {
+          "speaker": "B",
+          "text": "Sorry to hear that. But it's not the end of the world. Cheer up!"
+        },
+        {
+          "speaker": "N",
+          "text": "What is the woman trying to do?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Comfort the man.",
+            "Find the man a job.",
+            "Keep the man company.",
+            "Evaluate the man's work."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · Section A · 第4段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Do you happen to know the title of this oil painting?"
+        },
+        {
+          "speaker": "A",
+          "text": "No idea. Maybe an early 18th century work. You can look it up in the catalog."
+        },
+        {
+          "speaker": "N",
+          "text": "What are the speakers mainly talking about?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "Listen and choose.",
+          "choices": [
+            "The title of a painter.",
+            "A catalogue.",
+            "The history of the 18th century.",
+            "A work of art."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · Section A · 第5段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Oh, it looks like the traffic is really bad. Still another hour to get to your office."
+        },
+        {
+          "speaker": "B",
+          "text": "OK. Then I will go by subway. Please stop at the next crossroads and I will get out there."
+        },
+        {
+          "speaker": "N",
+          "text": "What can we learn about the woman from the conversation?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "Listen and choose.",
+          "choices": [
+            "She will go to work on foot.",
+            "She will get off at her office.",
+            "She will take another means of transport.",
+            "She will wait for the man at the next crossroads."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6",
+      "section": "听力 · Section A · 第6段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What's the assignment for today, Miss Taylor?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, read Chapter Nine in your textbook and get prepared to discuss what you've read next Monday."
+        },
+        {
+          "speaker": "N",
+          "text": "What will the man be required to do next Monday?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Prepare for the test on Chapter 9.",
+            "Read aloud Chapter 9.",
+            "Explain the assignment of Chapter 9.",
+            "Talk about Chapter 9."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "7",
+      "section": "听力 · Section A · 第7段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Would you please E-mail me tomorrow? Let's fix the date for our next conference."
+        },
+        {
+          "speaker": "A",
+          "text": "My computer is broken. Can I call you?"
+        },
+        {
+          "speaker": "N",
+          "text": "What does the man imply?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "Listen and choose.",
+          "choices": [
+            "He will call off the next conference.",
+            "He can't contact the woman by email.",
+            "He will have his computer fixed tomorrow.",
+            "He can't decide on the date for the conference."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "8",
+      "section": "听力 · Section A · 第8段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Mom, where are my blue shoes? I'll be late for school."
+        },
+        {
+          "speaker": "B",
+          "text": "I washed them this morning. Last night, you told me you'd have a day off school today."
+        },
+        {
+          "speaker": "N",
+          "text": "What does the woman mean?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "Listen and choose.",
+          "choices": [
+            "She has put away the boy's shoes.",
+            "She will wash the boy's shoes.",
+            "The boy needn't go to school today.",
+            "The boy can't get to school on time."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "9",
+      "section": "听力 · Section A · 第9段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I have gained weight since I started to work at Pizza Kitchen."
+        },
+        {
+          "speaker": "A",
+          "text": "I know they offer employees free pizza for meals. But you could pack your own healthy lunch."
+        },
+        {
+          "speaker": "N",
+          "text": "What does the man suggest the woman do?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Pack the free pizzas.",
+            "Prepare lunch by herself.",
+            "Work at Pizza Kitchen.",
+            "Go to a health club to lose weight."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "10",
+      "section": "听力 · Section A · 第10段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Have you booked a twin room in West Hotel for our holiday?"
+        },
+        {
+          "speaker": "A",
+          "text": "Not yet. The line was busy. I'll ring later but that hotel is never full in March."
+        },
+        {
+          "speaker": "N",
+          "text": "What does the man imply?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "Listen and choose.",
+          "choices": [
+            "He will get the reservation done.",
+            "No twin room is available in March.",
+            "He will call the woman at a later time.",
+            "The woman should change her schedule."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "11–13",
+      "section": "听力 · Section B · 第11段",
+      "task": "听力",
+      "stem": "Listen to the passage twice and the questions once. Choose the best answer to each question you hear.",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "It's a daily struggle known to office workers the world over. A productive morning rewarded with a decent lunch. And then at about 3 p.m. there comes the irresistible sleepiness. A short nap can promote alertness and improve performance, which are important when you're at work. Now, many companies with a strong commitment to employee wellness have realized the benefits of on-site napping. Youyou Corporation, a consulting company, has a flexible approach. Employees can take a nap for 30 minutes at most any time between one P.M. and four P.M. Another company Tim and Jerry's, which already offers employees personal trainers, now supplies a room with a bed and pillows that employees can use as needed. One of its representatives says, if people need to catch a little nap during the day, we're behind it. An IT firm New Link, allows its employees to take a 20-minute power nap at their desks. Introduced two years ago, the policy has proved a huge hit. Mr. Lin, an accountant at New Link, told a local newspaper, if I use a calculator when I'm sleepy, I have to double check my work for fear of making mistakes. So it takes longer. Thanks to the policy, my work performance has improved."
+        },
+        {
+          "speaker": "N",
+          "text": "What is the speaker mainly talking about?"
+        },
+        {
+          "speaker": "N",
+          "text": "Which of the following can employees of Youyou Corporation do at work?"
+        },
+        {
+          "speaker": "N",
+          "text": "What can be learned about Mr. Lin?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Workers explore flexible approaches to fighting sleepiness at work.",
+            "Companies need more facilities for their workers' on-site napping.",
+            "Companies encourage their workers to nap on the job.",
+            "Workers demand more care about their sleep quality."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Go home for a 20-minute nap.",
+            "Take a 10-minute nap at 3 p.m.",
+            "Do sports with personal trainers.",
+            "Sleep in a room with a bed and pillows."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Taking a nap improves his work efficiency.",
+            "Using a calculator prevents him making mistakes.",
+            "He works longer than any other employee in the firm.",
+            "He works as an accountant in a consulting company."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "no": "17–20",
+      "section": "听力 · Section B · 第13段",
+      "task": "听力",
+      "stem": "Listen to the conversation twice and the questions once. Choose the best answer to each question you hear.",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What are you going to do this summer, Sue?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I can work full time at my uncle's restaurant if I want to. The money is pretty good, but I'm thinking of getting some experience in my field. I'm graduating next year."
+        },
+        {
+          "speaker": "A",
+          "text": "Maybe you should try a different summer job. It would mean a pay cut, but it would be worth it, not only do you get experience, you make all kinds of contacts."
+        },
+        {
+          "speaker": "B",
+          "text": "But I just have no idea how to find a suitable one."
+        },
+        {
+          "speaker": "A",
+          "text": "Why not go to the summer job fair? Hang on. I've got a leaflet in my bag."
+        },
+        {
+          "speaker": "B",
+          "text": "Great!"
+        },
+        {
+          "speaker": "A",
+          "text": "It's next week on the 16th at the student center from 9:00 am to 3:00 pm."
+        },
+        {
+          "speaker": "B",
+          "text": "That's wonderful. Should I dress as if I'm going to an interview?"
+        },
+        {
+          "speaker": "A",
+          "text": "It doesn't mention how you should dress."
+        },
+        {
+          "speaker": "B",
+          "text": "Shall I bring my résumé?"
+        },
+        {
+          "speaker": "A",
+          "text": "It's not required, but it's a good idea."
+        },
+        {
+          "speaker": "B",
+          "text": "OK. Does it say what kinds of summer jobs are available? You know I want to be a teacher."
+        },
+        {
+          "speaker": "A",
+          "text": "You can try to get hired at a summer camp. Several are listed on there."
+        },
+        {
+          "speaker": "B",
+          "text": "Excellent. I will try."
+        },
+        {
+          "speaker": "A",
+          "text": "You won't have any trouble. You're at the top of your class."
+        },
+        {
+          "speaker": "B",
+          "text": "Thanks for the vote of confidence."
+        },
+        {
+          "speaker": "N",
+          "text": "What are the speakers mainly talking about?"
+        },
+        {
+          "speaker": "N",
+          "text": "According to the man, why should the woman find a different summer job?"
+        },
+        {
+          "speaker": "N",
+          "text": "What can be learned about the summer job fair?"
+        },
+        {
+          "speaker": "N",
+          "text": "Why does the man recommend the woman to work at a summer camp?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "Listen and choose.",
+          "choices": [
+            "What benefits summer jobs have.",
+            "How the woman can find a summer job.",
+            "Which summer camp suits the woman.",
+            "How they can succeed in an interview."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "Listen and choose.",
+          "choices": [
+            "It will give her useful experience.",
+            "It will be a better-paid job.",
+            "It will enable her to keep in contact with him.",
+            "It will secure a full-time job for her."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "Listen and choose.",
+          "choices": [
+            "It is held every week.",
+            "It opens for 9 hours.",
+            "Participants shouldn't dress casually.",
+            "Participants needn't carry their resumes."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "Listen and choose.",
+          "choices": [
+            "She is going to be a teacher.",
+            "She wants to be a top student.",
+            "She is confident of her future.",
+            "She takes interest in camp life."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "no": "21–30",
+      "section": "语法填空",
+      "task": "语法填空",
+      "stem": "Directions: After reading the passage below, fill in the blanks to make the passage coherent and grammatically correct. For the blanks with a given word, fill in each blank with the proper form of the given word. For the other blanks, use one word that best fits each blank.",
+      "score": 10,
+      "passage": "The Spread of Disease\nTraveling from one city to another can lead to the spread of disease. When people arrive in a new place, they may bring in bacteria that [[Q21]] present in the past. The people there have no natural protection [[Q22]] these new bacteria, so they catch the disease more easily. [[Q23]] it is unfamiliar, health workers may not identify it or stop it from spreading. People with the disease may continue to have contact with others. In this way, the bacteria travel from person to person through the population. This was [[Q24]] happened, for example, when soldiers travelled back home at the end of the First World War. These soldiers brought with them the Spanish flu, and [[Q25]] cost millions of lives.\nHeating and cooling systems in buildings can also be a source of disease. Take old air conditioners in windows as an example. They tend to collect dirt and water, which makes it easy for bacteria [[Q26]]. Then when the air conditioner [[Q27]] on, the bacteria will be blown into the home or office and make people sick. Bacteria grow fast in the water of the cooling towers. They are then sent throughout the building with the air conditioning and can affect anyone in the building. Scientists first recognized this problem in July 1976, by [[Q28]] time 221 people had become seriously ill.\nPollution of the oceans can also be a factor in spreading disease. The pollution may be caused by fertilizers that wash into rivers and then into the ocean, or by human waste [[Q29]] directly into the ocean with no processing. These pollutants result in the increased growth of tiny plants that are called algae. They can form a thick mass in the water, [[Q30]] a perfect environment for cholera, a fatal disease.",
+      "parts": [
+        {
+          "key": "Q21",
+          "number": "21",
+          "score": 1,
+          "stem": "not be"
+        },
+        {
+          "key": "Q22",
+          "number": "22",
+          "score": 1,
+          "stem": "无提示词"
+        },
+        {
+          "key": "Q23",
+          "number": "23",
+          "score": 1,
+          "stem": "无提示词"
+        },
+        {
+          "key": "Q24",
+          "number": "24",
+          "score": 1,
+          "stem": "无提示词"
+        },
+        {
+          "key": "Q25",
+          "number": "25",
+          "score": 1,
+          "stem": "无提示词"
+        },
+        {
+          "key": "Q26",
+          "number": "26",
+          "score": 1,
+          "stem": "grow"
+        },
+        {
+          "key": "Q27",
+          "number": "27",
+          "score": 1,
+          "stem": "turn"
+        },
+        {
+          "key": "Q28",
+          "number": "28",
+          "score": 1,
+          "stem": "无提示词"
+        },
+        {
+          "key": "Q29",
+          "number": "29",
+          "score": 1,
+          "stem": "dump"
+        },
+        {
+          "key": "Q30",
+          "number": "30",
+          "score": 1,
+          "stem": "provide"
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "no": "31–40",
+      "section": "选词填空",
+      "task": "匹配",
+      "stem": "Directions: Fill in each blank with a proper word chosen from the box. Each word can be used only once. Note that there is one word more than you need.\nA. allow    B. bothering    C. gap    D. inaccessible\nE. inefficient    F. jumped    G. personalized    H. place\nI. purchase    J. skipping    K. strategies",
+      "score": 10,
+      "passage": "Grocery shopping in person or online: Which is better?\nKaren Spade knows how to collect coupons (优惠券) and price match. She runs her own savings website to teach others to shop and save as she does.\nYet when a nearby grocery store started offering online shopping about a month ago, Spade (a) ________ at the chance to try it. She didn't even care there was a delivery fee and the store did not (b) ________ paper coupons or price matching for online orders. Why would a power shopper be willing to give up some of her favorite savings (c) ________ to shop online?\n\"For shoppers (d) ________ to collect coupons and price match, shopping in-store will bring bigger savings,\" Spade explained. \"But many people are never going to do that and, for them, online shopping is another way to save, because you can keep an eye on your running total as you shop to stick to your budget.\"\nSo Spade took the plunge and managed to (e) ________ her first order. \"I went to the store afterwards to test out what the price (f) ________ would have been,\" she said, \"and I found everything ordered was the same price at the store.\"\nSo if this is the case, then it's all about whether you can make back the delivery fee. Stores charge between ＄7.95 and ＄12.95 to deliver your groceries, depending on the size of your (g) ________.\nYou offset (抵消) a little of that money right away because you do not have to pay for gas, but the biggest benefit is the time saved by (h) ________ the trip. Shopping online saves time in another way. Even on your very first online shopping trip, if you enter your loyalty card number, all the products you've bought before at the store should pop up as a(n) (i) ________ shopping list. Just click the ones you'd like to buy again and you're done. No (j) ________ wandering in the store.",
+      "parts": [
+        {
+          "key": "Q31",
+          "number": "31",
+          "score": 1,
+          "stem": "(a) 空"
+        },
+        {
+          "key": "Q32",
+          "number": "32",
+          "score": 1,
+          "stem": "(b) 空"
+        },
+        {
+          "key": "Q33",
+          "number": "33",
+          "score": 1,
+          "stem": "(c) 空"
+        },
+        {
+          "key": "Q34",
+          "number": "34",
+          "score": 1,
+          "stem": "(d) 空"
+        },
+        {
+          "key": "Q35",
+          "number": "35",
+          "score": 1,
+          "stem": "(e) 空"
+        },
+        {
+          "key": "Q36",
+          "number": "36",
+          "score": 1,
+          "stem": "(f) 空"
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "score": 1,
+          "stem": "(g) 空"
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "score": 1,
+          "stem": "(h) 空"
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "score": 1,
+          "stem": "(i) 空"
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "score": 1,
+          "stem": "(j) 空"
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "no": "41–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "Directions: For each blank in the following passage there are four words or phrases marked A, B, C and D. Fill in each blank with the word or phrase that best fits the context.",
+      "score": 15,
+      "passage": "People believe that having pets is overall a good thing for children. But does this belief hold up to [[Q41]]? The new field of human-animal interaction aims to find out.\nTen years ago, when psychologist Joan Smith reviewed the literature on child-animal relationships, she reported that interacting with animals led young children to better understand biology than pet-less children. Kindergarteners who had cared for goldfish were more [[Q42]] when responding to questions like \"does a goldfish have a heart?\" They also more easily [[Q43]] biological information from one species to another, inferring that baby frogs get bigger just like goldfish do. She also reports that those kids who turned to their pets for emotional support were less [[Q44]] than those who didn't.\nThe past ten years have seen some advances, but literature on the topic is still rather [[Q45]]. A recent paper by researcher Meg Brown at Lakeside University [[Q46]] some important information to the discussion.\nShe turned to a dataset that includes information from 7,000 kids, ranging in [[Q47]] from thirteen to nineteen years. For the study, both pet owning and other types of [[Q48]] activities, like horseback riding, were considered as human-animal interaction experience.\nShe found that adolescents with animal experience were more likely to see themselves as important [[Q49]] to their communities, such as doing community service. She also found that the higher the level of [[Q50]] between a teenager and animals, the higher they scored on measurements of emotional connectedness in general. While causality (因果关系) cannot be determined, Brown says that it is at least [[Q51]] that children and adolescents can learn about healthy social relationships from their experiences of interacting with animals. \"If a connection exists between the skills required for these relationships, then it might be useful to make use of animal relationships as a way to [[Q52]] the development of social skills,\" she says.\nBrown is aware of the limitations of her study. It can't reach any conclusions about the causal role of animals in kids' lives, and it's limited to [[Q53]] nationwide. Besides, the study was not designed to [[Q54]] any potential negative effects of human-animal interaction experiences. Some other studies, for example, have shown that pet owners have higher levels of psychological [[Q55]], like depression, than non-pet owners.",
+      "parts": [
+        {
+          "key": "Q41",
+          "number": "41",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "common sense",
+            "scientific evidence",
+            "universal assumptions",
+            "natural tendencies"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "enthusiastic",
+            "curious",
+            "accurate",
+            "serious"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "transferred",
+            "collected",
+            "judged",
+            "spread"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "cautious",
+            "vigorous",
+            "ambitious",
+            "anxious"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "limited",
+            "reliable",
+            "varied",
+            "fascinating"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "owes",
+            "adds",
+            "restricts",
+            "adapts"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "status",
+            "age",
+            "height",
+            "performance"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "animal-watching",
+            "animal-led",
+            "animal-friendly",
+            "animal-related"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "donators",
+            "delegates",
+            "contributors",
+            "witnesses"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "difference",
+            "isolation",
+            "attachment",
+            "disapproval"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "possible",
+            "questionable",
+            "misleading",
+            "uncertain"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "block",
+            "stress",
+            "involve",
+            "promote"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "teenagers",
+            "researchers",
+            "pet-less children",
+            "pet owners"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "do away with",
+            "throw light on",
+            "take advantage of",
+            "make up for"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "needs",
+            "tests",
+            "explanations",
+            "disorders"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "no": "56–59",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "Directions: Read the following passage. Each question or unfinished statement has four choices marked A, B, C and D. Choose the one that fits best according to the information given in the passage you have just read.",
+      "score": 8,
+      "passage": "A Swedish Professor at Natural History came out to the farm to ask me for help. He had come to Africa to find out at what stage of the embryo (胚胎) state the foot of the monkeys begins to differ from the human foot. For this purpose he meant to go and shoot Colobus monkeys on Mount Elgon.\n\"You will never find out from the Colobus monkeys,\" I said to him, \"they live in the tops of the trees and are shy and difficult to shoot. It would be the greatest luck should you get the embryo you want.\"\nThe Professor was hopeful. He was going to stay out till he had got his foot, he said, even if it was to be for years. He had applied to the Game Department for permission to shoot the monkeys he wanted. The permission he was, in view of the high scientific object of his research, certain to get, but so far, he had had no reply.\n\"How many monkeys have you asked to be allowed to shoot?\" I asked him.\nHe told me that he had, to begin with, asked for permission to shoot fifteen hundred monkeys.\nNow I knew the people at the Game Department, and I assisted him to send in a second letter asking for a reply by return of post, since the Professor was keen to get off on his research. The answer from the Game Department did, for once, come by return of post. The Game Department, they wrote, were pleased to inform Professor Landgreen that, in view of the scientific object of his research, they had seen their way to make an exception from their rules, and to raise the number of monkeys on his license from four to six.\nI had to read the letter over twice to the Professor. When the contents at last were clear to him, he became so deadly shocked and hurt, that he did not say a single word. To my expressions of sympathy he made no reply, but walked out of the house, got into his car and drove away sadly.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "score": 2,
+          "stem": "By \"It would be the greatest luck should you get the embryo you want\", the author implies that ________.",
+          "choices": [
+            "it was no easy job to get Colobus monkeys",
+            "there were very few Colobus monkeys in Africa",
+            "he wished the Professor good luck in doing the research",
+            "the Professor was sure to obtain the embryo despite the difficulties"
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "score": 2,
+          "stem": "What can be learned about the Game Department from the passage?",
+          "choices": [
+            "It funded the Professor's scientific research.",
+            "It allowed the Professor to shoot only six monkeys.",
+            "It was set up to help researchers to find wild animals.",
+            "It made rules about where to shoot Colobus monkeys."
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "score": 2,
+          "stem": "Why did the Professor say nothing after the author read the letter to him?",
+          "choices": [
+            "The Professor found his research was meaningless.",
+            "The Professor realized his cruelty in shooting monkeys.",
+            "The Professor couldn't carry out his research as expected",
+            "The Professor felt sorry for bringing trouble to the author."
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "score": 2,
+          "stem": "Which of the following is covered in the passage?",
+          "choices": [
+            "The scarcity of Colobus monkeys.",
+            "The change of the Professor's mood.",
+            "The origin of the Game Department.",
+            "The significance of animal protection."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "no": "60–62",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "Directions: Read the following passage. Each question or unfinished statement has four choices marked A, B, C and D. Choose the one that fits best according to the information given in the passage you have just read.\n{{media:001}}",
+      "score": 6,
+      "passage": "COMMON RUNNING INJURIES\nRunning is a great form of exercise. However, running under certain conditions can cause a variety of injuries.\nThe National Running Association recently released the results of its latest survey on common running injuries, as illustrated in the picture above. According to the survey results, the most reported cases are related to knee injury and muscle pull, with the former occurring a little less frequently. About a quarter of the respondents say they have had plantar fasciitis. The number of respondents suffering from Achilles tendonitis or shin splints is nearly twice that of those with stress fracture, which is also what fewest respondents report.\nThere are two main causes of running injury: structural imbalance and training volume. Structural imbalance occurs when a certain muscle group is weak and requires other muscle groups to help. The body adapts to stresses and becomes stronger. This is the basic principle of training. However, if you push too fast or run too far, you can stress the body in such a way that it never has time to fully recover. Training progression and moderation are the keys to avoiding overuse injury.\nHere are several ways to avoid running injury.\nPrepare your body for running by walking.\nUnderstand your body type and be patient.\nFollow a sensible training plan or find a coach.\nWear the right shoes.\nThe cause of the injury is not easy to diagnose. For example, a foot problem can cause a problem in the knees or back. Finding and treating the cause of a running injury is the job of a trained doctor. More importantly, listen to your body and recognize the signs of overtraining so that you can avoid running injury.",
+      "parts": [
+        {
+          "key": "Q60",
+          "number": "60",
+          "score": 2,
+          "stem": "Which group of injuries best fits the blanks numbered (1), (2), (3) and (4) in the picture?",
+          "choices": [
+            "(1) knee injury; (2) muscle pull; (3) stress fracture; (4) shin splints",
+            "(1) muscle pull; (2) knee injury; (3) stress fracture; (4) Achilles tendonitis",
+            "(1) knee injury; (2) muscle pull; (3) shin splints; (4) stress fracture",
+            "(1) muscle pull; (2) knee injury; (3) Achilles tendonitis; (4) stress fracture"
+          ]
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "score": 2,
+          "stem": "According to the passage, which of the following leads to structural imbalance?",
+          "choices": [
+            "Using some muscles more intensely than others.",
+            "Training weak muscles more often than strong ones.",
+            "Adapting your body to stresses slowly.",
+            "Giving your body little time to recover."
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "score": 2,
+          "stem": "According to the passage, if you want to find out why your back and knees hurt after running, you had better ________.",
+          "choices": [
+            "turn to a coach for help",
+            "consult a trained doctor",
+            "understand your body type first",
+            "wear another pair of running shoes"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "no": "63–66",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "Directions: Read the following passage. Each question or unfinished statement has four choices marked A, B, C and D. Choose the one that fits best according to the information given in the passage you have just read.",
+      "score": 8,
+      "passage": "At a conference on self-driving cars, Mike Harp, a government official, asked a seemingly simple question about what happens when his own car meets a driverless vehicle. \"If I honk (按喇叭), will it do any good?\" Harp wanted to know. Unfortunately, manufacturers didn't have an answer. \"We haven't reached that point of deciding how and whether it would be appropriate for vehicles to react and in which way to honking,\" said one of them. The brief exchange highlights a thorn in the side of automakers and policymakers alike: Self-driving cars will have to share the road with human drivers, likely for decades to come. Those vehicles must therefore respond and adapt to the peculiarities and mistakes of humans behind the wheel.\nSelf-driving technology has already come a long way. Cars being tested on the road today use cameras and radar, for example, to detect the movements of nearby cyclists and pedestrians. There are already driver-assist technologies built into some cars that monitor the speed of vehicles around you, detect potential accidents before they occur, and automatically slow or stop the car to avoid a wreck. In a world where all cars drive themselves, the technology could operate at peak efficiency. Supporters of self-driving cars say that speed limits could be raised and fatal crashes largely avoided as no traffic laws are broken and poor drivers become a thing of the past.\nBut the change to driverless vehicles is expected to be gradual, and will likely start with ride-sharing services, as the costs of personally owning a self-driving car remain extremely high. That means man and machine will have to play nice on roadways. \"There are so many interesting situations,\" such as honking a horn, Harp said. When \"another car with a driver meets a self-driving car without a driver in there and they realize that, it will frighten some people. How that's going to be dealt with will be part of the fun part of this process.\"\nAny driver can tell you that driving involves a lot of social interaction, particularly the hand gestures and eye contact of fellow drivers. Much of that interaction between drivers will eventually be digital as cars increasingly collect data and share it with the vehicles around them. If a car speeds up, slows down or prepares for a stop, for example, that would be communicated immediately and electronically to the other vehicles on the road. Like self-driving technology, however, it will be years before the vehicle-to-vehicle communication is common.\nThat challenge is being taken into account as driverless vehicles are tested on public roads. But the honking issue is particularly tricky because it's subject to interpretation. It's going to be really hard for a driverless vehicle, even if it hears the honk, to figure out what that honk means.",
+      "parts": [
+        {
+          "key": "Q63",
+          "number": "63",
+          "score": 2,
+          "stem": "In paragraph 1, \"a thorn\" refers to ________.",
+          "choices": [
+            "the issue that human drivers have peculiarities and make mistakes",
+            "the prediction that self-driving cars will be common in the future",
+            "the fact that driverless cars co-exist with cars driven by humans",
+            "the technology that ensures driverless cars are safe on the road"
+          ]
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "score": 2,
+          "stem": "Which of the following can be inferred from the last two paragraphs?",
+          "choices": [
+            "Most people don't advocate self-driving technology.",
+            "Inter-vehicle communication is superior to inter-personal interaction.",
+            "Social interaction will decrease among drivers behind the wheel.",
+            "More data is needed to make self-driving technology a reality much sooner."
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "score": 2,
+          "stem": "Which example is used to illustrate that self-driving technology is not something new?",
+          "choices": [
+            "A car communicates its speed to the other vehicles.",
+            "A driverless car is likely to frighten human drivers.",
+            "Speed limits are raised in a world of self-driving cars.",
+            "Car cameras and radar are used to detect moving people."
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "score": 2,
+          "stem": "Which of the following might be the best title of the passage?",
+          "choices": [
+            "The simple question about self-driving cars we still can't answer",
+            "A golden opportunity for driverless cars we can't afford to miss",
+            "Hidden secrets of self-driving cars we can't reveal",
+            "Potential risks of driverless cars we can't ignore"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 20,
+      "no": "67–70",
+      "section": "六选四",
+      "task": "匹配",
+      "stem": "Directions: Read the following passage. Fill in each blank with a proper sentence given in the box. Each sentence can be used only once. Note that there are two more sentences than you need.\nA. Another popular belief is that red wine, like other drinks, may be harmful to you if consumed too much.\nB. Apart from that, many people believe drinking red wine is especially good for your heart.\nC. Eggs are high in cholesterol and fat despite the fact that they are a nutritious source of energy.\nD. There are many other myths common in our society about food and health.\nE. This is because the body can deal with the extra cholesterol by reducing the amount it produces.\nF. With such a steady stream of information, it's understandable that a few popular myths about food and health are floating around.",
+      "score": 8,
+      "passage": "Food & Health Myths\nEvery day there is new information about food and health products. Newspapers regularly have articles that discuss how certain foods or drinks are good or bad for you. Some television shows often deal with new stories about how consuming certain substances can affect your body. (a) ________\nOne myth about food and health is that eggs are bad for your heart. Although they are indeed high in cholesterol (胆固醇) and fat, it's not true that eating eggs every day will damage your heart. (b) ________ As far as fat goes, it's the yellow part of the egg that contains all the fat. So if you're worried about the fat content of eggs, go ahead and just eat the whites. You might also choose to buy certain kinds of eggs that have less fat content depending on the diet of the animal. Check your local supermarket for more information.\n(c) ________ Although it was once thought to have unique properties, other types of alcohol can have the same effects. A study conducted recently revealed that people who drank red wine did not live any longer than those who drank other kinds of spirits, such as beer or white wine. It seems that the alcohol itself improves an individual's health by raising the levels of good cholesterol and decreasing bad cholesterol. The alcohol also serves to increase blood flow and assist in blood clotting (凝结).\n(d) ________ Consumers who are especially concerned about their health should think carefully about new information they read about or see on television.",
+      "parts": [
+        {
+          "key": "Q67",
+          "number": "67",
+          "score": 2,
+          "stem": "(a) 空"
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "score": 2,
+          "stem": "(b) 空"
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "score": 2,
+          "stem": "(c) 空"
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "score": 2,
+          "stem": "(d) 空"
+        }
+      ]
+    },
+    {
+      "order": 21,
+      "no": "71",
+      "section": "概要写作",
+      "task": "概要写作",
+      "stem": "Directions: Read the following passage. Summarize the main idea and the main point(s) of the passage in no more than 60 words. Use your own words as far as possible.",
+      "score": 10,
+      "passage": "Ann Grand: a visual thinker\nAnn Grand is a visual thinker. When somebody speaks to her, the words are instantly translated into pictures, like a video in her head. Unlike most people, her thoughts move from video-like images to generalizations and concepts. Furthermore, her memories usually appear in her imagination in order of time, and the images visualized are always specific. For example, if she thinks about a chimney, she sees detailed pictures, like the one in her old house, and then those in her hometown. That one word can turn into a full-length video in her head. Grand's mind works like the Internet search engine which produces dozens of images of an object a user is searching for.\nVisual thinking has enabled Grand to build entire systems in her imagination, which works similarly to a computer program because it can produce three-dimensional design simulations. This was important to her as an equipment designer for the livestock industry. Before she started construction on her designs, she would test-run the equipment in her mind. She formed mental pictures of her designs in every possible situation, with different sizes and breeds of cattle and in different weather conditions. This process made it possible for her to correct mistakes before construction started.\nGrand's mind is also sensitive to details, which was important in her work with cattle. Her sharp awareness of the visual world led to noteworthy observations about animals. She noticed many little things that most people would not consider that scared the cattle. For example, a coat on a fence or a pipe on the floor would frighten them away. Grand's visualization abilities have also helped her understand the animals she has worked with. This led her to create designs ranging from sweeping, curved fences intended to reduce the stress experienced by animals that were going to be killed to systems for handling sick cattle and pigs.",
+      "parts": [
+        {
+          "key": "Q71",
+          "number": "71",
+          "score": 10,
+          "stem": "按要求完成概要。"
+        }
+      ]
+    },
+    {
+      "order": 22,
+      "no": "72",
+      "section": "翻译",
+      "task": "翻译",
+      "stem": "Directions: Translate the following sentence into English, using the word(s) given in brackets.",
+      "score": 3,
+      "passage": "你坐会儿，我来看管这六件行李。（look）",
+      "parts": [
+        {
+          "key": "Q72",
+          "number": "72",
+          "score": 3,
+          "stem": "按所给提示完成翻译。"
+        }
+      ]
+    },
+    {
+      "order": 23,
+      "no": "73",
+      "section": "翻译",
+      "task": "翻译",
+      "stem": "Directions: Translate the following sentence into English, using the word(s) given in brackets.",
+      "score": 3,
+      "passage": "打喷嚏的时候务必用纸巾遮住口鼻。（Do）",
+      "parts": [
+        {
+          "key": "Q73",
+          "number": "73",
+          "score": 3,
+          "stem": "按所给提示完成翻译。"
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "no": "74",
+      "section": "翻译",
+      "task": "翻译",
+      "stem": "Directions: Translate the following sentence into English, using the word(s) given in brackets.",
+      "score": 4,
+      "passage": "这位头发花白的外交官与老友不期而遇，脑海中浮现出那段为理想而奋斗的青春岁月。（remind）",
+      "parts": [
+        {
+          "key": "Q74",
+          "number": "74",
+          "score": 4,
+          "stem": "按所给提示完成翻译。"
+        }
+      ]
+    },
+    {
+      "order": 25,
+      "no": "75",
+      "section": "翻译",
+      "task": "翻译",
+      "stem": "Directions: Translate the following sentence into English, using the word(s) given in brackets.",
+      "score": 5,
+      "passage": "这位先驱者的故居是间不起眼的木屋，现正修复中，游客有望在六月底一睹其真容。（under）",
+      "parts": [
+        {
+          "key": "Q75",
+          "number": "75",
+          "score": 5,
+          "stem": "按所给提示完成翻译。"
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "001": {
+      "web": "figures/001.svg",
+      "print": "figures/001.pdf"
+    }
+  },
+  "figureHashes": {
+    "figures/001.svg": "b855e31e984fd847eef86a0243fd6ad4cd78a61d04dc0e0aeadba5f5ae2db63c",
+    "figures/001.pdf": "bd883b19f88d10c87b0957342fb4f6517af957bfdf5b805bc4b347936ff48517"
+  }
+}

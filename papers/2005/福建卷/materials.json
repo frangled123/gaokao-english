@@ -1,0 +1,1538 @@
+{
+  "year": 2005,
+  "paper": "福建卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "沪江英语、考试酷 107093",
+  "items": 86,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Very nice skirts. How much are they?"
+        },
+        {
+          "speaker": "A",
+          "text": "$10 each and $1 off if people buy two. They're on sale."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "How much will the woman pay if she buys two skirts?",
+          "choices": [
+            "＄18.",
+            "＄19.",
+            "＄20."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I know you want to talk about this report. But I'd like to talk about my new computer."
+        },
+        {
+          "speaker": "B",
+          "text": "Let's keep to the point. We can talk about that later. All right?"
+        },
+        {
+          "speaker": "A",
+          "text": "OK."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What will the speakers discuss?",
+          "choices": [
+            "A report.",
+            "A computer.",
+            "A report on computer."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Bill, that is a lovely painting in your living-room."
+        },
+        {
+          "speaker": "A",
+          "text": "I'm glad you like it. It's a Christmas gift from my son."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, it's beautiful. Your son has very good taste."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What are the speakers talking about?",
+          "choices": [
+            "A child.",
+            "A room.",
+            "A present."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "So how is your new roommate?"
+        },
+        {
+          "speaker": "B",
+          "text": "She really makes me angry."
+        },
+        {
+          "speaker": "A",
+          "text": "What happened?"
+        },
+        {
+          "speaker": "B",
+          "text": "She's always making loud noises at midnight. When I remind her, she's always rude."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What can we learn from this conversation?",
+          "choices": [
+            "The woman does not get along well with the man.",
+            "The woman does not get along well with her roommate.",
+            "The man will talk with the woman's roommate."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Excuse me, I'm looking for Mr Tang."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, he is not on this floor. He is on the fourth floor. Go down the stairs and turn left."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "Where are the two speakers now?",
+          "choices": [
+            "On the first floor.",
+            "On the fourth floor.",
+            "On the fifth floor."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you finish typing that report?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I did, but I worked late."
+        },
+        {
+          "speaker": "A",
+          "text": "But it must be a long report, I guess."
+        },
+        {
+          "speaker": "B",
+          "text": "Exactly. Twelve pages. I spent three hours on it."
+        },
+        {
+          "speaker": "A",
+          "text": "By the way, what time did you go home?"
+        },
+        {
+          "speaker": "B",
+          "text": "I left the office at nine o'clock. I got home at ten."
+        },
+        {
+          "speaker": "A",
+          "text": "What did you have for dinner?"
+        },
+        {
+          "speaker": "B",
+          "text": "I sent out for a sandwich and ate at my desk."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "What was the woman doing before she went home?",
+          "choices": [
+            "Typing a report.",
+            "Rewriting a report.",
+            "Reviewing a report."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "Where did the woman have her dinner?",
+          "choices": [
+            "In a restaurant.",
+            "In her office.",
+            "At home."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Ricky, what's going on? Fred just told me that you're going to be leaving us."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I really feel bad about it. But B. N. D. came up with a really good offer."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I didn't know that you were going to look for a new job."
+        },
+        {
+          "speaker": "B",
+          "text": "Just between you and me, I think we have some real problems in this department. Don't get me wrong. It has nothing to do with you, Frank. Everybody says you are an excellent manager."
+        },
+        {
+          "speaker": "A",
+          "text": "Problems, what problems? Do we have time to talk about it?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "Why does the man feel surprised?",
+          "choices": [
+            "The woman has found a new job.",
+            "The woman doesn't feel like leaving.",
+            "The woman disagrees with him."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What does the woman say about her department?",
+          "choices": [
+            "There is a lack of trust.",
+            "There are serious problems.",
+            "There is too much pressure."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–12",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "You know I just finished some very interesting research for the newspaper about things people do in their spare time."
+        },
+        {
+          "speaker": "A",
+          "text": "Really? What did you learn?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I talked to 20 people and 19 of them watch TV."
+        },
+        {
+          "speaker": "A",
+          "text": "That's interesting. I never watch it, do you?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not much. Anyway, about half of them, 9 people, play some kind of sport."
+        },
+        {
+          "speaker": "A",
+          "text": "I'm not surprised. People are getting more exercise these days."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, a few of them go to movies."
+        },
+        {
+          "speaker": "A",
+          "text": "Mm, I do, too."
+        },
+        {
+          "speaker": "B",
+          "text": "But here is the most interesting result: only one of them reads."
+        },
+        {
+          "speaker": "A",
+          "text": "That's terrible."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What are the speakers talking about?",
+          "choices": [
+            "Popular sports events.",
+            "TV programs people like best.",
+            "Things people do after work."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "How did the woman do the research?",
+          "choices": [
+            "She talked to people.",
+            "She sent letters to people.",
+            "She collected information from newspapers."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What do most people do in their spare time?",
+          "choices": [
+            "Go to movies.",
+            "Read books.",
+            "Watch TV."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13–16",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Excuse me, do you mind if I sit here?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not at all. Go ahead."
+        },
+        {
+          "speaker": "A",
+          "text": "Thanks."
+        },
+        {
+          "speaker": "B",
+          "text": "Are you going somewhere or meeting someone?"
+        },
+        {
+          "speaker": "A",
+          "text": "I am on my way to Washington. And you?"
+        },
+        {
+          "speaker": "B",
+          "text": "I am on my way to San Francisco."
+        },
+        {
+          "speaker": "A",
+          "text": "Really? I think San Francisco is probably the most exciting place in the U-S."
+        },
+        {
+          "speaker": "B",
+          "text": "So do I. No other city has as many good restaurants or as much good music."
+        },
+        {
+          "speaker": "A",
+          "text": "Is San Francisco your hometown?"
+        },
+        {
+          "speaker": "B",
+          "text": "I am from a very small town in Pennsylvania. I wouldn't want to live there again, either. I don't like small-town living very much."
+        },
+        {
+          "speaker": "A",
+          "text": "Neither do I, really. But small towns have their advantages: less traffic —"
+        },
+        {
+          "speaker": "B",
+          "text": "And friendlier people. You know, I'm beginning to feel homesick. By the way, where are you from?"
+        },
+        {
+          "speaker": "A",
+          "text": "China."
+        },
+        {
+          "speaker": "B",
+          "text": "China? But you speak English like a native speaker. I didn't have any idea."
+        },
+        {
+          "speaker": "A",
+          "text": "Now, excuse me. It's time for my flight. Well, nice talking to you."
+        },
+        {
+          "speaker": "B",
+          "text": "Me too. Bye!"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "Where does this conversation take place?",
+          "choices": [
+            "At the airport.",
+            "In a restaurant.",
+            "On the street."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "Why does the woman like San Francisco?",
+          "choices": [
+            "It has less traffic.",
+            "It has the best food and music.",
+            "People there are friendlier."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "Where does the woman come from?",
+          "choices": [
+            "Pennsylvania.",
+            "San Francisco.",
+            "China."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What does the woman think of the man's English?",
+          "choices": [
+            "Excellent.",
+            "Acceptable.",
+            "Strange."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "17–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Could you suggest some ways to bring family members closer together?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I feel it is very important for families to have regular meals together. One of my good childhood memories was dinner with my parents and two sisters. Because my husband and I both worked and our three children are busy with their studies, we seldom had a chance to get together with the family. But we thought it would be possible for us to sit down and enjoy meals together every week. First we tried setting three fixed days: Mondays, Wednesdays, and Fridays. But almost everyone was unhappy. Then my son had the idea that everyone told me his or her most convenient days and I would choose the two best days. For a while the children were still unhappy with the idea. They said they would rather spend time with their friends playing sports. Gradually, though, they began to see these evenings together as interesting and helpful. We laughed a lot. We made plans for trips. We discussed each other's problems. After a couple of months anyone who had to miss a family meal felt regretful. And now we all feel that we have been able to build stronger relationships within the family than we had before."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "How many people are there in the woman's family?",
+          "choices": [
+            "Three.",
+            "Four.",
+            "Five."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "What did the children think about having dinner together at home?",
+          "choices": [
+            "They thought it was funny.",
+            "They disliked the idea at first.",
+            "They preferred eating with friends."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "How often did the family finally decide to have meals together?",
+          "choices": [
+            "Every Sunday.",
+            "Twice a week.",
+            "Three times a week."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "Who finally set the time for these family dinners?",
+          "choices": [
+            "The children.",
+            "The father.",
+            "The woman speaker."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。\n例：It is generally considered unwise to give a child ______ he or she wants.\nA. however　B. whatever　C. whichever　D. whenever\n答案是 B。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q21",
+          "number": "21",
+          "stem": "I made a call to my parents yesterday. To my disappointment, ______ of them answered it.",
+          "score": 1,
+          "choices": [
+            "either",
+            "none",
+            "neither",
+            "nobody"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q22",
+          "number": "22",
+          "stem": "—Would you like ______, sir?\n—No, thanks. I have had much.",
+          "score": 1,
+          "choices": [
+            "some more oranges",
+            "any more oranges",
+            "some more orange",
+            "any more orange"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q23",
+          "number": "23",
+          "stem": "If anyone happens to drop in while I am out, ______ him or her leave a message.",
+          "score": 1,
+          "choices": [
+            "have",
+            "get",
+            "ask",
+            "tell"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q24",
+          "number": "24",
+          "stem": "—Did Jack come back early last night?\n—Yes. It was not yet eight o’clock ______ he arrived home.",
+          "score": 1,
+          "choices": [
+            "before",
+            "when",
+            "that",
+            "until"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q25",
+          "number": "25",
+          "stem": "—James, I am sorry I used your computer when you were away this morning.\n—______.",
+          "score": 1,
+          "choices": [
+            "That’s all right",
+            "It’s a pleasure",
+            "You are welcome",
+            "Don’t mention it"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q26",
+          "number": "26",
+          "stem": "Mum is coming. What present ______ for your birthday?",
+          "score": 1,
+          "choices": [
+            "you expect she has got",
+            "you expect has she got",
+            "do you expect she has got",
+            "do you expect has she got"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q27",
+          "number": "27",
+          "stem": "The dictionary is being printed and it will soon ______.",
+          "score": 1,
+          "choices": [
+            "turn out",
+            "come out",
+            "start out",
+            "go out"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q28",
+          "number": "28",
+          "stem": "Father ______ for London on business upon my arrival, so I didn’t see him.",
+          "score": 1,
+          "choices": [
+            "has left",
+            "left",
+            "was leaving",
+            "had left"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q29",
+          "number": "29",
+          "stem": "—Can the project be finished as planned?\n—Sure, ______ it completed in time, we’ll work two more hours a day.",
+          "score": 1,
+          "choices": [
+            "having got",
+            "to get",
+            "getting",
+            "get"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q30",
+          "number": "30",
+          "stem": "The classroom is big enough ______, but we’ll have to move if we have more students.",
+          "score": 1,
+          "choices": [
+            "for the moment",
+            "on the moment",
+            "in a moment",
+            "for a moment"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q31",
+          "number": "31",
+          "stem": "—Catherine, I have cleaned the room for you.\n—Thanks. You ______ it. I could manage it myself.",
+          "score": 1,
+          "choices": [
+            "needn’t do",
+            "needn’t have done",
+            "mustn’t do",
+            "shouldn’t have done"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q32",
+          "number": "32",
+          "stem": "Only after my friend came ______.",
+          "score": 1,
+          "choices": [
+            "did the computer repair",
+            "he repaired the computer",
+            "was the computer repaired",
+            "the computer was repaired"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q33",
+          "number": "33",
+          "stem": "When ______ help, one often says “Thank you.” or “It’s kind of you.”",
+          "score": 1,
+          "choices": [
+            "offering",
+            "to offer",
+            "to be offered",
+            "offered"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q34",
+          "number": "34",
+          "stem": "—Why didn’t you buy the camera you had longed for?\n—I had planned to. But I was £50 ______.",
+          "score": 1,
+          "choices": [
+            "fewer",
+            "less",
+            "cheap",
+            "short"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q35",
+          "number": "35",
+          "stem": "—Is that the small town you often refer to?\n—Right, just the one ______ you know I used to work for years.",
+          "score": 1,
+          "choices": [
+            "that",
+            "which",
+            "where",
+            "what"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36–55",
+      "section": "第二部分 英语知识运用 第二节 完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，掌握其大意，然后从各题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 30.0,
+      "passage": "A lady and her husband stepped off the train in Boston. They walked without an appointment（预约） into the outer [[Q36]] of Harvard’s president. But they were [[Q37]] by his secretary and kept waiting. For hours, the secretary took no notice of them, [[Q38]] that the couple would finally become [[Q39]] and go away. But they didn’t. The secretary finally decided to disturb the president, though [[Q40]].\nA few minutes later, the president walked towards the couple with a [[Q41]] face. The lady told him, “We had a son that [[Q42]] Harvard for one year. He loved Harvard. He was [[Q43]] here. But about a year ago, he was accidentally killed. My husband and I would like to [[Q44]] a memorial（纪念物） to him, somewhere on campus.”\nThe president wasn’t [[Q45]]. Instead, he was shocked. “Madam,” he said, “we can’t put up a statue for every person who studied at Harvard and died. If we did, this [[Q46]] would look like a cemetery（墓地）.” “Oh, no,” the lady [[Q47]] quickly. “We don’t want to put up a statue. We would like to give a [[Q48]] to Harvard.” The president rolled his eyes and [[Q49]] at the couple and then exclaimed, “A building! Do you have any [[Q50]] how much a building costs? We have spent over $7,500,000 on the campus building at Harvard.” For a moment the lady was silent. The president was [[Q51]], because he could get rid of them now. Then the lady turned to her husband and said quietly, “Is that all it costs to start a [[Q52]]? Why don’t we just start our own?” Her husband nodded. [[Q53]] their offer was turned down, Mr. and Mrs. Stanford traveled to California where they founded the University that bears their [[Q54]], a memorial to a son that Harvard no longer [[Q55]] about.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "lab",
+            "library",
+            "hall",
+            "office"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "watched",
+            "stopped",
+            "followed",
+            "interviewed"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "hoping",
+            "finding",
+            "realizing",
+            "imagining"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "surprised",
+            "disappointed",
+            "worried",
+            "troubled"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "hopelessly",
+            "carefully",
+            "unexpectedly",
+            "unwillingly"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "pleasant",
+            "funny",
+            "cold",
+            "sad"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "attended",
+            "visited",
+            "studied",
+            "served"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "clever",
+            "brave",
+            "proud",
+            "happy"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "set about",
+            "set up",
+            "take down",
+            "take over"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "satisfied",
+            "excited",
+            "moved",
+            "ashamed"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "house",
+            "part",
+            "garden",
+            "place"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "explained",
+            "expressed",
+            "refused",
+            "admitted"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "building",
+            "yard",
+            "playground",
+            "square"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "laughed",
+            "shouted",
+            "glanced",
+            "called"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "suggestion",
+            "idea",
+            "thought",
+            "opinion"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "bored",
+            "astonished",
+            "interested",
+            "pleased"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "department",
+            "university",
+            "business",
+            "club"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "Once",
+            "While",
+            "Since",
+            "Though"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "name",
+            "character",
+            "picture",
+            "sign"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "talked",
+            "knew",
+            "heard",
+            "cared"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "56–59",
+      "section": "第三部分 阅读理解 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 8,
+      "passage": "Paul Zindel’s death on March 27, 2003 ended the brilliant life of a famous writer.\nNot only did Paul Zindel win a Pulitzer Prize as well as an Obie Prize for his 1970 play The Effect of Gamma Rays on Man-in-the-Moon Marigolds, but he was one of the earliest writers in the field of contemporary（当代的） literature for young adults（成人）. The Pigman, published in 1968, is still one of the most well-known and widely-taught novels in the genre. The American Library Association has named it one of the 100 Best of the Best Books for Young Adults published between 1967 and 1992, and Zindel’s autobiography, The Pigman and Me, was among the 100 Best of the Best Books published for teenagers during the last part of the twentieth century. Six of Zindel’s books, in fact, have been voted the Best Books for Young Adults, and most of his recent horror books—such as The Doom Stone and Rats—have been chosen as Quick Picks for Reluctant Young Adult Readers. Clearly, he was a writer who knew how to interest contemporary children. Recognizing that, the American Library Association in 2002 honored Paul Zindel with the Margaret A. Edwards Prize for his lifetime achievements, and later that same year he was presented with the ALAN Prize for his contributions to Young Adult Literature. With his passing, young readers, teachers, and librarians have lost a great friend.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "Which of Paul Zindel’s books was the most popular with young adults in the 20th century?",
+          "score": 2,
+          "choices": [
+            "The Pigman.",
+            "The Doom Stone.",
+            "The Pigman and Me.",
+            "The Effect of Gamma Rays on Man-in-the-Moon Marigolds."
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "Why was Paul Zindel honored with the Margaret A. Edwards Prize?",
+          "score": 2,
+          "choices": [
+            "His books were widely read by children.",
+            "His books were interesting and helpful to adults.",
+            "He made great contributions to contemporary literature.",
+            "He wrote a number of horror books for young adults."
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "When did Paul Zindel win the ALAN Prize?",
+          "score": 2,
+          "choices": [
+            "In 2002.",
+            "In 2003.",
+            "Between 1967 and 1992.",
+            "Between 2002 and 2003."
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "Choose the correct statements from the following according to the passage.\na. The Pigman and Me was one of the Best Books for teenagers.\nb. Zindel was one of the earliest writers who wrote for adults only.\nc. The Doom Stone and Rats are not popular with young adults.\nd. Zindel was given four prizes for literature before he died.\ne. At least eight of Zindel’s books were very popular in his times.",
+          "score": 2,
+          "choices": [
+            "c, d, e",
+            "a, b, c",
+            "a, b, d",
+            "a, d, e"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "60–63",
+      "section": "第三部分 阅读理解 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。〔〕表示划线范围。",
+      "score": 8,
+      "passage": "Three months after the government stopped issuing（发放） or renewing permits for Internet cafes because of security（安全） concerns, some cafe owners are having financial（经济的） concerns of their own.\nThe permits were stopped suddenly three months ago by the government until new safeguards could be put in place to prevent misuse of the information superhighway, but for cafe owners it’s a business breakdown with no fix in sight.\n“I handed in a request to open up an Internet café and received the conditions,” said the businessman Obeidallah. “I rented a place in the Sharafiah district at SR45,000 and prepared the place with equipment that cost me more than SR100,000. When I went to the local government after finishing everything, I was surprised to find that they’d stopped issuing permits for Internet cafes.”\nHaving an Internet cafe without Internet is much like having a coffee shop without coffee. “I’m avoiding closing the place, but it’s been more than three months with the situation ongoing as it is.” Obeidallah said. “Who will bear the losses caused by the permit issue?”\nThe decision took many cafe owners by surprise. “I asked to open an Internet café, and I was handed a list of all the things that were needed to follow through, such as a sign for the place, filling out forms,” said Hassan Al-Harbi.\n“I did all that was asked and rented a place. And after the Haj vacation I went to the local government and they surprised me, saying that there are new rules that forbid the issuing of any more Internet cafe permits and that one can’t even renew his permit. I’ve lost more than SR80,000,” Al-harbi added.\nAs for the government, officials say a method to deal with it is 〔on the way〕. But security concerns come before profit（盈利）.",
+      "parts": [
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "The government stopped issuing or renewing permits for Internet cafes ______.",
+          "score": 2,
+          "choices": [
+            "to prevent misuse of new safeguards in Internet cafes",
+            "to make cafe owners earn less profit from their business",
+            "to stop the use of the information superhighway on Internet",
+            "to make sure of the proper use of the information superhighway"
+          ]
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "The government’s decision led to the fact that many cafe owners ______.",
+          "score": 2,
+          "choices": [
+            "suffered heavy financial losses",
+            "asked to open up Internet cafes",
+            "continued to operate Internet cafes",
+            "asked the government for payment"
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "The underlined phrase in the last paragraph “on the way” means ______.",
+          "score": 2,
+          "choices": [
+            "to be studied",
+            "to be put into practice",
+            "to be changed",
+            "to be improved"
+          ]
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "The cafe owners found the government’s decision ______.",
+          "score": 2,
+          "choices": [
+            "surprising and unacceptable",
+            "understandable and acceptable",
+            "reasonable but surprising",
+            "surprising but acceptable"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "64–67",
+      "section": "第三部分 阅读理解 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。〔〕表示划线范围。",
+      "score": 8,
+      "passage": "Walk through the Amazon rainforest today and you will find it is steamy, warm, damp and thick. But if you had been around 15,000 years ago, during the last ice age, would it have been the same? For more than 30 years, scientists have been arguing about how rainforests like the Amazon might have reacted（反应） to the cold, dry climates of the ice ages, but until now, no one has reached a satisfying answer.\nRainforests like the Amazon are important for 〔mopping up〕 CO2 from the atmosphere and helping to slow global warming. Currently the trees in the Amazon take in around 500 million tonnes of CO2 each year; equal to the total amount of CO2 giving off in the UK each year. But how will the Amazon react to future climate change? If it gets drier, will it still survive and continue to draw down CO2? Scientists hope that they will be able to learn in advance how the rainforest will manage in the future by understanding how rainforests reacted to climate change in the past.\nUnfortunately, getting into the Amazon rainforest and collecting information are very difficult. To study past climate, scientists need to look at fossilized pollen, kept in lake muds. Going back to the last ice age means drilling deep down into lake sediments（沉淀物）, which requires specialized equipment and heavy machinery. There are very few roads and paths, or places to land helicopters and aeroplanes. Rivers tend to be the easiest way to enter the forest, but this still leaves vast areas between the rivers completely unsampled（未取样）. So far, only a handful of cores have been drilled that go back to the last ice age and none of them provide enough information to prove how the Amazon rainforest reacts to climate change.",
+      "parts": [
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "The underlined phrase “mopping up” in the second paragraph means ______.",
+          "score": 2,
+          "choices": [
+            "cleaning up",
+            "taking in",
+            "wiping out",
+            "giving out"
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "How will the Amazon rainforest react to future climate change?",
+          "score": 2,
+          "choices": [
+            "It’ll get drier and continue to remove CO2.",
+            "It’ll remain steamy, warm, damp and thick.",
+            "It’ll get warmer and then colder and drier.",
+            "There is no exact answer up to present."
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "What’s the main idea of the last paragraph?",
+          "score": 2,
+          "choices": [
+            "It’s important to drill deep down into lake sediments to collect information.",
+            "It’s impossible to prove how climate changes in the Amazon rainforest.",
+            "It’s hard to collect information for studies of the past climate in the Amazon rainforest.",
+            "It’s necessary to have specialized equipment and machinery to study the past climate."
+          ]
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "The best title for this passage may probably be ______.",
+          "score": 2,
+          "choices": [
+            "Studies of the Amazon",
+            "Climates of the Amazon",
+            "Secrets of the Rainforests",
+            "Changes of the Rainforests"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "68–71",
+      "section": "第三部分 阅读理解 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。〔〕表示划线范围。",
+      "score": 8,
+      "passage": "Eight Days from just £299\nDeparts May—October 2005\nIncludes:\n•Return flights from 8 UK airports to Naples\n•Return airport to hotel transport\n•Seven nights’ accommodation at the 3* Hotel Nice\n•The services of guides\n•Government taxes\nJoin us for a wonderful holiday in one of Europe’s most wonderful corners. Long a favourite with holidaymakers—indeed the ancient Romans called the area “happy land”—this simply attractive coastline of colourful towns, splendid views and the warm Mediterranean Sea is a perfect choice for a truly memorable holiday!\nChoose between the peaceful traditional village of Sant’ Agata, set on a hillside six miles from Sorrento, or the more lively and well-known international resort（旅游胜地） town of Sorrento, with wonderful views over the Bay of Naples.\nBreathtaking scenery and famous sights everywhere. From the legendary Isle of Capri to the haunting ruins of Pompeii, and from the unforgettable “Amalfi Drive” to the delightful resorts of Positano, Sorrento and Ravello, 〔the area is a feast for the eyes〕! Should you choose to join us, we know that you will not be disappointed!\nWith a choice of hotels, and optional excursions（可选择的旅游线路） including Capri, Pompeii and the “Amalfi Drive”, this is a truly unmissable holiday.\n•Price based on two tourists sharing a twin / double room at the Hotel Nice.\nLike to know more? Then telephone Newmarket Air Holidays Ltd on: 0845-226-7766 (All calls charged at local rates).",
+      "parts": [
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "All the following are included in the price of £299 EXCEPT ______.",
+          "score": 2,
+          "choices": [
+            "transport between the airport and the hotel",
+            "telephone calls made by tourists",
+            "the services of guides to tourists",
+            "double rooms for every two tourists"
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "What is the purpose of the passage?",
+          "score": 2,
+          "choices": [
+            "To invite people to take a breath in the Bay of Naples.",
+            "To advise people to telephone Newmarket Air Holidays Ltd.",
+            "To persuade people to tour in the area of the Mediterranean Sea.",
+            "To attract people to go to Sant’ Agata or Sorrento for sightseeing."
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "The underlined part “the area is a feast for the eyes” in the passage means ______.",
+          "score": 2,
+          "choices": [
+            "the area is pleasing to the eye",
+            "the area is really unforgettable",
+            "the area catches the tourists’ eye",
+            "the area is crowded with tourists"
+          ]
+        },
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "After reading the ad, one will probably join in the tour because ______.",
+          "score": 2,
+          "choices": [
+            "the sights are attractive and the tour starts in May or October",
+            "the price is low for those intending to stay at the 3* Hotel Nice",
+            "the price offered is reasonable and the sights are beautiful",
+            "good services are offered to those intending to stay in double rooms"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "72–75",
+      "section": "第三部分 阅读理解 E",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 8,
+      "passage": "NEWS BRIEF\n•Prime Minister Tony Blair faced new allegations（指控） on Thursday that he misled Parliament and the public in making the case for the war in Iraq after he disclosed his chief legal adviser’s written opinion raising questions about the legality（合法） of the war.\n•U.S. Forest Service officials are reminding people to stay off Forest Service roads that are closed. The fine for disobeying the rule of road closures is a maximum of $5,000 fine and/or six months in prison. Those who enter the area and cause road damage may also be required to pay for repairs.\n•In a second study presented at the meeting, scientists from the UK and Denmark showed that even a few days of high temperatures can severely reduce production of crops such as wheat, soybeans, rice and groundnuts, if it occurs when the plants are flowering.\n•A bomb exploded in Thailand’s mainly Muslim south on Sunday, killing two policemen and wounding three others, a day after Thailand’s queen condemned those behind a 15-month wave of violence（暴力）.\n•Mechanicsburg 3, West York 1: Ken Stamper and Rusty Bowman had seven kills each, and Ryan Warfield had six to lead the Wildcats past the Bulldogs, 25-11, 25-15, 15-25, 25-23, in a non-league match.",
+      "parts": [
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "The news brief covers ______.",
+          "score": 2,
+          "choices": [
+            "war, law, violence, culture and agriculture",
+            "sports, war, violence, politics and climate",
+            "politics, culture, violence, climate and sports",
+            "violence, sports, politics, law and agriculture"
+          ]
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "From the news brief, we can learn that ______.",
+          "score": 2,
+          "choices": [
+            "the Bulldogs defeated the Wildcats by 3-1 in a non-league match",
+            "Forest Service roads are closed for repairs before they are opened again",
+            "quite a few violent accidents happened in Thailand before the latest one",
+            "the British people think the decision made by Blair about the war is of legality"
+          ]
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "According to the U.S. Forest Service officials, those who enter the area and damage the closed roads ______.",
+          "score": 2,
+          "choices": [
+            "shall have to pay a ＄5,000 fine for the repairs to them",
+            "shall be fined or put in prison, and may pay for the repairs",
+            "shall be fined ＄5,000 and kept in prison for six months",
+            "shall pay a fine and repair the roads as a punishment"
+          ]
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "The study of the scientists from the UK and Denmark is about ______.",
+          "score": 2,
+          "choices": [
+            "the importance of climate and the growth of crops",
+            "the damage caused by high temperatures to some crops",
+            "the relationship between crops flowering and high temperatures",
+            "the effect of high temperatures on the production of some crops"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "76–85",
+      "section": "第四部分 写作 第一节 短文改错",
+      "task": "综合运用",
+      "stem": "此题要求改正所给短文中的错误。对标有题号的每一行作出判断：如无错误，在该行右边横线上画一个勾（√）。如有错误（每行只有一个错误），则按下列情况改正：\n此行多一个词：把多余的词用斜线（＼）划掉，在该行右边横线上写出该词，并也用斜线划掉。\n此行缺一个词：在缺词处加一个漏字符号（^），在该行右边横线上写出该加的词。\n此行错一个词：在错的词下划一横线，在该行右边横线上写出改正后的词。\n注意：原行没有错的不要改。",
+      "score": 10,
+      "passage": "Dear friends,\nL1  It is real a good chance to have met all of you here.\nL2  We have spent several precious weekend in learning in the\nL3  English Club. Although we have been members for a short\nL4  period of time, we have made a great progress. That is\nL5  because we are all very much active and the activities are not\nL6  only enjoyable and also helpful. Besides, the foreign teachers\nL7  here work hard and try his best to make the activities\nL8  lively and interested. I am very pleased to say that all of\nL9  us greatly improved our spoken English so far. I am\nL10  looking forward to see all of you again in the near future!\nThank you.",
+      "parts": [
+        {
+          "key": "Q76",
+          "number": "76",
+          "stem": "第 1 行",
+          "score": 1
+        },
+        {
+          "key": "Q77",
+          "number": "77",
+          "stem": "第 2 行",
+          "score": 1
+        },
+        {
+          "key": "Q78",
+          "number": "78",
+          "stem": "第 3 行",
+          "score": 1
+        },
+        {
+          "key": "Q79",
+          "number": "79",
+          "stem": "第 4 行",
+          "score": 1
+        },
+        {
+          "key": "Q80",
+          "number": "80",
+          "stem": "第 5 行",
+          "score": 1
+        },
+        {
+          "key": "Q81",
+          "number": "81",
+          "stem": "第 6 行",
+          "score": 1
+        },
+        {
+          "key": "Q82",
+          "number": "82",
+          "stem": "第 7 行",
+          "score": 1
+        },
+        {
+          "key": "Q83",
+          "number": "83",
+          "stem": "第 8 行",
+          "score": 1
+        },
+        {
+          "key": "Q84",
+          "number": "84",
+          "stem": "第 9 行",
+          "score": 1
+        },
+        {
+          "key": "Q85",
+          "number": "85",
+          "stem": "第 10 行",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "第四部分 第二节",
+      "section": "第四部分 写作 第二节 书面表达",
+      "task": "书面表达",
+      "stem": "目前，学校存在少数学生考试作弊现象。某英文杂志社拟对此现象向中学生征文，标题是“My Opinion on Cheating in Examinations”。请根据下列提示用英语写一篇征文稿。\n内容要点如下：\n主要原因　｜　考试偏多、偏难；不用功、懒惰；取悦父母、老师\n个人看法　｜　作弊不对，违反校规；要诚实，努力学习；……（其他看法）\n注意：\n1．短文必须包括所有内容要点，可适当发挥。\n2．短文标题与开头已为你写好，不计入总词数。\n3．词数：100 左右。\n4．参考词汇：作弊 cheat (v.)\nMy Opinion on Cheating in Examinations\nIt is known to us all that some students cheat in examinations at school.",
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "请按要求写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

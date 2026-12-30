@@ -1,0 +1,1449 @@
+{
+  "year": 2012,
+  "paper": "重庆卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "同期媒体分题原图，1–85 题",
+  "items": 86,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How old are you, Lucy?"
+        },
+        {
+          "speaker": "B",
+          "text": "I am 7. I'll be 8 this October."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "How old is the girl?",
+          "choices": [
+            "7.",
+            "8.",
+            "10."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "When shall I return this book?"
+        },
+        {
+          "speaker": "B",
+          "text": "You can keep it for two weeks."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "Where does the conversation most probably take place?",
+          "choices": [
+            "In a bank.",
+            "In a store.",
+            "In a library."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Dear, shall we take a bus or a train to New York?"
+        },
+        {
+          "speaker": "B",
+          "text": "I think we'd better drive. It's more convenient."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "How will the two speakers travel?",
+          "choices": [
+            "By bus.",
+            "By car.",
+            "By train."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Jenny, do we have to finish the report today?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. The manager wants to see it before the meeting."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What are the two speakers talking about?",
+          "choices": [
+            "Their work.",
+            "Their manager.",
+            "Their meeting."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You look awful. Do you have a cold?"
+        },
+        {
+          "speaker": "B",
+          "text": "No. I've been up all night writing a paper. I had to keep drinking coffee."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What is the woman's problem?",
+          "choices": [
+            "She is thirsty.",
+            "She is sick.",
+            "She is tired."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–8",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Excuse me, madam. I am doing research for a magazine. Can I ask you a few questions?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure. Go ahead."
+        },
+        {
+          "speaker": "A",
+          "text": "Do you like watching TV?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, but not all the programs."
+        },
+        {
+          "speaker": "A",
+          "text": "What kinds of programs do you like?"
+        },
+        {
+          "speaker": "B",
+          "text": "Talk show is my favorite. Sports program next."
+        },
+        {
+          "speaker": "A",
+          "text": "Any types you dislike?"
+        },
+        {
+          "speaker": "B",
+          "text": "Hmm... I hate violent movies."
+        },
+        {
+          "speaker": "A",
+          "text": "How much time do you spend watching TV every day?"
+        },
+        {
+          "speaker": "B",
+          "text": "Um... about two hours I guess."
+        },
+        {
+          "speaker": "A",
+          "text": "And what time of the day do you usually watch TV?"
+        },
+        {
+          "speaker": "B",
+          "text": "Usually in the evening. But sometimes I spend half an hour on morning news."
+        },
+        {
+          "speaker": "A",
+          "text": "Do you think you watch too much TV?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, no, not at all. My husband watches it at least 4 hours every night."
+        },
+        {
+          "speaker": "A",
+          "text": "Ha-ha. Do you eat while watching TV?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, sometimes. You know, fruits, cookies..."
+        },
+        {
+          "speaker": "A",
+          "text": "OK. Thank you very much for the information."
+        },
+        {
+          "speaker": "B",
+          "text": "You are welcome."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Which TV program does the woman like best?",
+          "choices": [
+            "Sports program.",
+            "Morning news.",
+            "Talk show."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "How much time does the woman spend watching TV every day?",
+          "choices": [
+            "About half an hour.",
+            "About two hours.",
+            "About four hours."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What is the conversation mainly about?",
+          "choices": [
+            "Types of TV programs.",
+            "Popular TV shows.",
+            "TV watching habits."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "9–11",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hello, Mr. Wilson. My name is Mary Hudson and my friend Tina suggested I call you."
+        },
+        {
+          "speaker": "A",
+          "text": "Hello Mary. Anything I can do for you?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. I am calling to ask you if you're still taking students for guitar lessons?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, I do. Are the lessons for you or your kids?"
+        },
+        {
+          "speaker": "B",
+          "text": "For myself. My son is only 3."
+        },
+        {
+          "speaker": "A",
+          "text": "Fine. Have you had any musical experience before?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. I've played the piano for two years."
+        },
+        {
+          "speaker": "A",
+          "text": "That's good. So we don't have to start right from the beginning."
+        },
+        {
+          "speaker": "B",
+          "text": "When can I take lessons and how much do they cost?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, we have a small group that meets on Monday and Wednesday evenings for two hours. That costs 4 dollars an hour."
+        },
+        {
+          "speaker": "B",
+          "text": "I'm afraid I can't make it."
+        },
+        {
+          "speaker": "A",
+          "text": "Then on Tuesdays and Thursdays I give private lessons which cost 8 dollars an hour."
+        },
+        {
+          "speaker": "B",
+          "text": "Great. I think I can manage."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "Who will take the guitar lessons?",
+          "choices": [
+            "The woman.",
+            "The woman's son.",
+            "The woman's friend."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "How long has the woman played the piano?",
+          "choices": [
+            "For two years.",
+            "For three years.",
+            "For five years."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "How much do the Tuesday lessons cost per hour?",
+          "choices": [
+            "＄4.",
+            "＄8.",
+            "＄12."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "12–14",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Today I'm going to talk about the umbrella. We all know that we put up an umbrella to keep the water off when it rains. But the umbrella was not invented as a protection against rain. It was first used as a shade against the sun. Nobody knows who first invented it. But the umbrella was used in very ancient times. When it first appeared in Egypt, it was used only by the rich as a symbol of their power. In Europe, the Greeks were the first to use the umbrella. During the Middle Ages, however, the umbrella almost disappeared. Then it appeared again in Italy in the 16th century and later in France and in England. Gradually, most European countries began to use the umbrella. During all this time, umbrellas have not changed much in style, but they do become much lighter."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What was the umbrella first used for?",
+          "choices": [
+            "Keeping the water off on rainy days.",
+            "Protecting people against the sun.",
+            "Showing the power of the rich."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "Who were the first to use the umbrella in Europe?",
+          "choices": [
+            "The English.",
+            "The French.",
+            "The Greeks."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What is the passage mainly about?",
+          "choices": [
+            "The invention of the umbrella.",
+            "The history of the umbrella.",
+            "The style of the umbrella."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "15–17",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hi Kathy, any plans for tonight?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not yet, Frank. I was wondering where to go for dinner."
+        },
+        {
+          "speaker": "A",
+          "text": "But I thought you always eat at the school."
+        },
+        {
+          "speaker": "B",
+          "text": "Most of the time I do. But on weekends, I'd like to go out. Any suggestions?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, a new restaurant opened recently. I went there last Wednesday. It's so great."
+        },
+        {
+          "speaker": "B",
+          "text": "In what way?"
+        },
+        {
+          "speaker": "A",
+          "text": "They offer food as well as music show."
+        },
+        {
+          "speaker": "B",
+          "text": "Music show?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yeah. You know, songs, dances."
+        },
+        {
+          "speaker": "B",
+          "text": "Sounds good. When does it start?"
+        },
+        {
+          "speaker": "A",
+          "text": "At 8. And it will last an hour."
+        },
+        {
+          "speaker": "B",
+          "text": "How wonderful! What's their menu like?"
+        },
+        {
+          "speaker": "A",
+          "text": "They offer food of different kinds. You know, Japanese food, French food, Italian food..."
+        },
+        {
+          "speaker": "B",
+          "text": "Great. I like French food. I think I'd better reserve a table for 3 at 6, and then we can stay for the show."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "When does the conversation most probably take place?",
+          "choices": [
+            "On Monday.",
+            "On Wednesday.",
+            "On Saturday."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What kind of food might the woman have tonight?",
+          "choices": [
+            "Italian food.",
+            "French food.",
+            "Japanese food."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "How many people will go for dinner?",
+          "choices": [
+            "Three.",
+            "Six.",
+            "Eight."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "18–20",
+      "section": "听力 · 第三节",
+      "task": "听力",
+      "stem": "请听下面一段独白，用所听到的独白中的词或数填空，每空限填一个词或一个数。\n{{table}}",
+      "table": [
+        [
+          {
+            "text": "Timetable of a Radio Station",
+            "colspan": 3
+          }
+        ],
+        [
+          "",
+          "Time",
+          "Program"
+        ],
+        [
+          "Radio Four",
+          "7:30",
+          "(a) ______"
+        ],
+        [
+          "Radio Three",
+          "7:30",
+          "Concert"
+        ],
+        [
+          "Radio Two",
+          "8:00",
+          "(b) ______ Match"
+        ],
+        [
+          "Radio One",
+          "10:00",
+          "News"
+        ],
+        [
+          "Radio One",
+          "(c) ______",
+          "Travel"
+        ]
+      ],
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "And now, here are some programs on all our networks for the rest of the evening. Here on Radio Four in just a minute at 7:30, we will begin our regular discussion program where some experts will share their views on the hottest issues. Over on Radio Three, also at 7:30, we will offer our listeners a concert of 18th-century classical music. Don't miss it. If you are football fans, there is a football match on Radio Two at 8 o'clock. I'm sure you'll enjoy an exciting match between America and Australia. Moving on, later in the evening, after the 10 o'clock news at 10:30 on Radio One, we will have a travel program which will lead you to China, a beautiful country with splendid culture. Now it's 7:30 and we go over to Michael for this week's discussion program."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "(a) Radio Four",
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "(b) Radio Two",
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "(c) Travel",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— John, when shall we meet again, Thursday or Friday?\n— ________. I’ll be off to London then.",
+      "score": 1,
+      "choices": [
+        "Either",
+        "Neither",
+        "Both",
+        "None"
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Kevin, you look worried. Anything wrong?\n— Well, I ________ a test and I’m waiting for the result.",
+      "score": 1,
+      "choices": [
+        "will take",
+        "took",
+        "had taken",
+        "take"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "________ to work overtime that evening, I missed a wonderful film.",
+      "score": 1,
+      "choices": [
+        "Having been asked",
+        "To ask",
+        "Having asked",
+        "To be asked"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Sam has been appointed ________ manager of the engineering department to take ________ place of George.",
+      "score": 1,
+      "choices": [
+        "/; /",
+        "the; /",
+        "the; the",
+        "/; the"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— ________ you interrupt now? Can’t you see I’m on the phone?\n— Sorry Sir, but it’s urgent.",
+      "score": 1,
+      "choices": [
+        "Can",
+        "Should",
+        "Must",
+        "Would"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— The Modern Art Exhibition in the City Museum has been cancelled.\n— Oh, no! ________.",
+      "score": 1,
+      "choices": [
+        "It’s a pity",
+        "It doesn’t matter",
+        "I knew it already",
+        "It’s not interesting at all"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Food supplies in the flood-stricken area ________. We must act immediately before there’s none left.",
+      "score": 1,
+      "choices": [
+        "have run out",
+        "are running out",
+        "have been run out",
+        "are being run out"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "We’re having a meeting in half an hour. The decision ________ at the meeting will influence the future of our company.",
+      "score": 1,
+      "choices": [
+        "to be made",
+        "being made",
+        "made",
+        "having been made"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Sales director is a position ________ communication ability is just as important as sales skills.",
+      "score": 1,
+      "choices": [
+        "which",
+        "that",
+        "when",
+        "where"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Coach, can I continue with the training?\n— Sorry, you can’t ________ you haven’t recovered from the knee injury.",
+      "score": 1,
+      "choices": [
+        "until",
+        "before",
+        "as",
+        "unless"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Before you quit your job, ________ how your family would feel about your decision.",
+      "score": 1,
+      "choices": [
+        "consider",
+        "considering",
+        "to consider",
+        "considered"
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "It was 80 years before Christopher Columbus crossed the Atlantic ________ Zheng He had sailed to East Africa.",
+      "score": 1,
+      "choices": [
+        "when",
+        "that",
+        "after",
+        "since"
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The headmaster will not permit the change in the course, nor ________ it a thought.",
+      "score": 1,
+      "choices": [
+        "does he even give",
+        "he even gives",
+        "will he even give",
+        "he will even give"
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Evidence has been found through years of study ________ children’s early sleeping problems are likely to continue when they grow up.",
+      "score": 1,
+      "choices": [
+        "why",
+        "how",
+        "whether",
+        "that"
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Look, here comes your dream girl. Invite her to dance.\n— ________ What if she refuses me?",
+      "score": 1,
+      "choices": [
+        "I don’t know.",
+        "Why me?",
+        "With pleasure.",
+        "So what?"
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 30.0,
+      "passage": "I became a gardener when I was twelve. My early [[Q36]] of gardening may not have originated from my love for nature. It was to [[Q37]] my parents.\nAt that time, we had a big yard in which a beautiful maple tree stood. But my mother often looked with [[Q38]] at this work of natural art. Those golden leaves seemed like tons of rubbish to her, “something else to [[Q39]]!” Seeing the neighbors busy with gardening, my father even thought it a waste of time.\nAt that age, I always did something [[Q40]] to whatever my parents did! If gardening were something they found [[Q41]], I would plant a garden!\nI planted some lily (百合花) seeds in the yard. But they failed to [[Q42]]. I continued to plant sunflower seeds and roses. Wild [[Q43]] joy, I found the first rose bloom (开花). One by one, the flowers bloomed their heads off. [[Q44]], I was touched by this land of wonder.\n[[Q45]], my parents showed no interest in my garden. My father even [[Q46]] at me because he found it was [[Q47]] to move around my garden to the driveway. To my mother’s [[Q48]], I put in her vase my real roses which, in her eyes, were simply weeds [[Q49]] flowers.\nRegardless of their [[Q50]], I kept on planting my garden and [[Q51]] to enjoy the pleasure of gardening. Plants make such good companions: they breathe, they bloom, they [[Q52]] to care and love.\nIt has been many years since I made my first garden out of my desire to [[Q53]] my parents. Today I become known as Mrs. Greenthumbs, teaching gardening and hosting a gardening show, which makes my parents feel very [[Q54]]. And now I could say it is my affection for [[Q55]] that makes me a real gardener.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "memory",
+            "dream",
+            "intention",
+            "design"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "please",
+            "change",
+            "help",
+            "annoy"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "doubt",
+            "appreciation",
+            "surprise",
+            "excitement"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "collect up",
+            "care about",
+            "clean up",
+            "come in"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "equal",
+            "similar",
+            "superior",
+            "opposite"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "painful",
+            "valuable",
+            "upsetting",
+            "interesting"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "come up",
+            "break out",
+            "hold on",
+            "get through"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "to",
+            "with",
+            "in",
+            "by"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "Luckily",
+            "Cheerfully",
+            "Regularly",
+            "Eventually"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "Instead",
+            "However",
+            "Therefore",
+            "Besides"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "shouted",
+            "laughed",
+            "glanced",
+            "jumped"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "convenient",
+            "troublesome",
+            "enjoyable",
+            "dangerous"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "sadness",
+            "displeasure",
+            "delight",
+            "relief"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "other than",
+            "more than",
+            "rather than",
+            "less than"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "dislike",
+            "encouragement",
+            "threat",
+            "suggestion"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "decided",
+            "stopped",
+            "continued",
+            "struggled"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "devote",
+            "turn",
+            "respond",
+            "lead"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "defeat",
+            "satisfy",
+            "respect",
+            "challenge"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "proud",
+            "comfortable",
+            "strange",
+            "disappointed"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "freedom",
+            "life",
+            "growth",
+            "nature"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "56–59",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "One of my wonderful memories is about a Christmas gift. Unlike other gifts, it came without wrap (包装).\nOn September 11th, 1958, Mum gave birth to Richard. After she brought him home from hospital, she put him in my lap, saying, “I promised you a gift, and here it is.” What an honor! I turned four a month earlier and none of my friends had such a baby doll of their own. I played with it day and night. I sang to it. I told it stories. I told it over and over how much I loved it!\nOne morning, however, I found its bed empty. My doll was gone! I cried for it. Mum wept and told me that the poor little thing had been sent to a hospital. It had a fever. For several days, I heard Mum and Dad whispering such words as “hopeless”, “pitiful”, and “dying”, which sounded ominous.\nChristmas was coming. “Don’t expect any presents this year,” Dad said, pointing at the socks I hung in the living room. “If your baby brother lives, that’ll be Christmas enough.” As he spoke, his eyes filled with tears. I’d never seen him cry before.\nThe phone rang early on Christmas morning. Dad jumped out of bed to answer it. From my bedroom I heard him say, “What? He’s all right?” He hung up and shouted upstairs. “The hospital said we can bring Richard home!”\n“Thank God!” I heard Mum cry.\nFrom the upstairs window, I watched my parents rush out to the car. I had never seen them so happy. And I was also full of joy. What a wonderful day! My baby doll would be home. I ran downstairs. My socks still hung there flat. But I knew they were not empty; they were filled with love!",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "What happened to the author on September 11th, 1958?",
+          "score": 2,
+          "choices": [
+            "He got a baby brother.",
+            "He got a Christmas gift.",
+            "He became four years old.",
+            "He received a doll."
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "What does the underlined word “ominous” in Paragraph 3 probably mean?",
+          "score": 2,
+          "choices": [
+            "Impossible.",
+            "Boring.",
+            "Difficult.",
+            "Fearful."
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "Which word can best describe the feeling of the father when Christmas was coming?",
+          "score": 2,
+          "choices": [
+            "Excitement.",
+            "Happiness.",
+            "Sadness.",
+            "Disappointment."
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "What is the passage mainly about?",
+          "score": 2,
+          "choices": [
+            "A sad Christmas day.",
+            "Life with a lovely baby.",
+            "A special Christmas gift.",
+            "Memories of a happy family."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "60–63",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Top lists are lecturing people on everything from “100 places to visit” to “100 books to read”. Aren’t you just tired of being told what to do with your time?\nNow you have a list to end all lists!\nTake a look at the following two examples from the list of “101 things not to do”:\nSwim with Dolphins (海豚)?\nSwimming with dolphins is one of the world’s most profitable tourist activities. However, not every dolphin will welcome having their busy, tiring day interrupted by tourists screaming and pushing around them in the water. Worse yet, when dolphins get too near to the boats loaded with tourists, they could get caught up in ropes and killed by propellers (螺旋桨).\nHere’s a little secret. Dolphins look like smiling at you, but actually they’re just opening their mouths.\nGo to See the Mona Lisa?\nThere must be something about the mysterious (神秘的) smile. The 6 million people who visit the lady in the Louvre every year can’t all be wrong, after all. But they can be quite annoying, standing in front of you, holding up their cameras to prevent you from seeing anything. In fact, it is hard for you to see the painting clearly because you have to stay away from it for security reasons. After queuing for hours, many tourists can remain in front of the painting only for 15 seconds at most.\nIf the mysterious lady in the picture knew her fate, she wouldn’t just be smiling, she’d be laughing.\nSo, still long to see the Mona Lisa? If you want to find out more about the list, read 101 Things NOT to Do Before You Die. Visit www.not2dobeforeidie.co.uk and buy the book at a 20% discount.",
+      "parts": [
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "According to the passage, swimming with dolphins ________.",
+          "score": 2,
+          "choices": [
+            "is the world’s most popular tourist activity",
+            "gives fun to both tourists and dolphins",
+            "will make tourists busy and tired",
+            "can cause danger to dolphins"
+          ]
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "What does the author think about going to see the Mona Lisa?",
+          "score": 2,
+          "choices": [
+            "It is wrong to go and see the mysterious smile.",
+            "It is not as satisfying as expected.",
+            "Fifteen seconds in front of the painting is enough.",
+            "Queuing for hours is worthwhile."
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "The list of “101 things not to do” is made most probably because its author ________.",
+          "score": 2,
+          "choices": [
+            "thinks it boring to do the things suggested by other lists",
+            "believes other lists are not humorous enough",
+            "intends to persuade people to read more lists",
+            "wants to provide a list different from other lists"
+          ]
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "What is the main purpose of the passage?",
+          "score": 2,
+          "choices": [
+            "To advertise a book.",
+            "To introduce a website.",
+            "To comment on popular lists.",
+            "To recommend tourist activities."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "64–67",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "There is no better way to enjoy Scottish traditions than going fishing and tasting a little bit of whisky (威士忌) at a quiet place like the Inverlochy Castle. When Queen Victoria visited the castle in 1873 she wrote in her diary, “I never saw a lovelier spot.” And she didn’t even go fishing.\nScotland is not easily defined. In certain moments, this quiet land of lakes and grasses and mountains changes before your very eyes. When evening gently sweeps the hillside into orange light, the rivers, teeming with fish, can turn into streams of gold. As you settle down with just a fishing pole and a basket on the bank of River Orchy, near the Inverlochy Castle, any frustration (烦恼) will float away as gently as the circling water. It’s just you and purple, pink, white flowers, seeking a perfect harmony. If you are a new comer to fishing, learning the basics from a fishing guide may leave you with a lifetime’s fun. For many, fishing is more than a sport; it is an art.\nScotland offers interesting places where you can rest after a long day’s fishing. Set against a wild mountain and hidden behind woodland, the beautiful Inverlochy Castle Hotel below the Nevis is a perfect place to see the beauty of Scotland’s mountains. Ben Nevis is the highest of all British mountains, and reaching its 1343-metre top is a challenge. But it’s not just what goes up that matters; what comes down is unique. More than 900 metres high, on the mountain’s north face, lies an all-important source of pure water. Its name comes from the Gaelic language “usquebaugh” or “water of life”; and it is the single most important ingredient (原料) in Scotland’s best known drink: whisky.",
+      "parts": [
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "The story of Queen Victoria is to show that ________.",
+          "score": 2,
+          "choices": [
+            "the Queen is rich in tour experience",
+            "the Castle is a good place to go in Scotland",
+            "tasting whisky is better than going fishing",
+            "1873 is a special year for the Queen"
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "How is Paragraph 2 mainly developed?",
+          "score": 2,
+          "choices": [
+            "By giving descriptions.",
+            "By following time order.",
+            "By analyzing causes.",
+            "By making comparisons."
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "What is Ben Nevis special for?",
+          "score": 2,
+          "choices": [
+            "The Inverlochy Castle Hotel.",
+            "The beauty of its surroundings.",
+            "The water from the mountain.",
+            "The challenge up to its top."
+          ]
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "What is the main purpose of the passage?",
+          "score": 2,
+          "choices": [
+            "To introduce Scottish traditions to tourists.",
+            "To show the attractions of Scotland to readers.",
+            "To explore geographical characteristics of Scotland.",
+            "To describe the pleasures of life in Scotland."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "68–71",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "To take the apple as a forbidden fruit is the most unlikely story the Christians (基督教徒) have ever cooked up. For them, the forbidden fruit from Eden is evil (邪恶的). So when Columbus brought the tomato back from South America, a land mistakenly considered to be Eden, everyone jumped to the obvious conclusion. Wrongly taken as the apple of Eden, the tomato was shut out of the door of Europeans.\nWhat made it particularly terrifying was its similarity to the mandrake, a plant that was thought to have come from Hell (地狱). What earned the plant its awful reputation was its roots which looked like a dried-up human body occupied by evil spirits. Though the tomato and the mandrake were quite different except that both had bright red or yellow fruit, the general population considered them one and the same, too terrible to touch.\nCautious Europeans long ignored the tomato, and until the early 1700s most of the Western people continued to drag their feet. In the 1880s, the daughter of a well-known plant expert wrote that the most interesting part of an afternoon tea at her father’s house had been the “introduction of this wonderful new fruit—or is it a vegetable?” As late as the twentieth century some writers still classed tomatoes with mandrakes as an “evil fruit”.\nBut in the end tomatoes carried the day. The hero of the tomato was an American named Robert Johnson, and when he was publicly going to eat the tomato in 1820, people journeyed for hundreds of miles to watch him drop dead. “What are you afraid of?” he shouted. “I’ll show you fools that these things are good to eat!” Then he bit into the tomato. Some people fainted. But he survived and, according to a local story, set up a tomato-canning factory.",
+      "parts": [
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "The tomato was shut out of the door of early Europeans mainly because ________.",
+          "score": 2,
+          "choices": [
+            "it made Christians evil",
+            "it was the apple of Eden",
+            "it came from a forbidden land",
+            "it was religiously unacceptable"
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "What can we infer from the underlined part in Paragraph 3? (“most of the Western people continued to drag their feet”)",
+          "score": 2,
+          "choices": [
+            "The process of ignoring the tomato slowed down.",
+            "There was little progress in the study of the tomato.",
+            "The tomato was still refused in most western countries.",
+            "Most western people continued to get rid of the tomato."
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "What is the main reason for Robert Johnson to eat the tomato publicly?",
+          "score": 2,
+          "choices": [
+            "To make himself a hero.",
+            "To remove people’s fear of the tomato.",
+            "To speed up the popularity of the tomato.",
+            "To persuade people to buy products from his factory."
+          ]
+        },
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "What is the main purpose of the passage?",
+          "score": 2,
+          "choices": [
+            "To challenge people’s fixed concepts of the tomato.",
+            "To give an explanation to people’s dislike of the tomato.",
+            "To present the change of people’s attitudes to the tomato.",
+            "To show the process of freeing the tomato from religious influence."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "72–75",
+      "section": "阅读 E",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "In his 1930 essay “Economic Possibilities for Our Grandchildren”, John Keynes, a famous economist, wrote that human needs fall into two classes: absolute needs, which are independent of what others have, and relative needs, which make us feel superior to our fellows. He thought that although relative needs may indeed be insatiable (无止境的), this is not true of absolute needs.\nKeynes was surely correct that only a small part of total spending is decided by the desire for superiority. He was greatly mistaken, however, in seeing this desire as the only source of insatiable demands.\nDecisions to spend are also driven by ideas of quality which can influence the demand for almost all goods, including even basic goods like food. When a couple goes out for an anniversary dinner, for example, the thought of feeling superior to others probably never comes to them. Their goal is to share a special meal that stands out from other meals.\nThere are no obvious limits to the escalation of demands for quality. For example, Porsche, a famous car producer, has a model which was considered perhaps the best sports car on the market. Priced at over $120,000, it handles perfectly well and has great speed acceleration. But in 2004, the producer introduced some changes which made the model slightly better in handling and acceleration. People who really care about cars find these small improvements exciting. To get them, however, they must pay almost four times the price.\nBy placing the desire to be superior to others at the heart of his description of insatiable demands, Keynes actually reduced such demands. However, the desire for higher quality has no natural limits.",
+      "parts": [
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "According to the passage, John Keynes believed that ________.",
+          "score": 2,
+          "choices": [
+            "desire is the root of both absolute and relative needs",
+            "absolute needs come from our sense of superiority",
+            "relative needs alone lead to insatiable demands",
+            "absolute needs are stronger than relative needs"
+          ]
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "What do we know about the couple in Paragraph 3?",
+          "score": 2,
+          "choices": [
+            "They want to show their superiority.",
+            "They find specialty important to meals.",
+            "Their demands for food are not easily satisfied.",
+            "Their choice of dinner is related to ideas of quality."
+          ]
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "What does the underlined word “escalation” in Paragraph 4 probably mean?",
+          "score": 2,
+          "choices": [
+            "Understanding.",
+            "Increase.",
+            "Difference.",
+            "Study."
+          ]
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "The author of the passage argues that ________.",
+          "score": 2,
+          "choices": [
+            "absolute needs have no limits",
+            "demands for quality are not insatiable",
+            "human desires influence ideas of quality",
+            "relative needs decide most of our spending"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "76–85",
+      "section": "短文改错",
+      "task": "综合运用",
+      "stem": "以下标有行号的每一行均有一个错误，请找出并按下列情况改正。\n此行多一个词：把多余的词用斜线（＼）划掉，写出该词并也用斜线划掉。\n此行缺一个词：在缺词处加一个漏字符号（^），写出该加的词。\n此行错一个词：在错的词下划一横线，写出改正后的词。",
+      "score": 10,
+      "passage": "Dear Grandpa,\nL1  How are you those days? I have been missing you very\nL2  much after I went to college a year ago. Whenever I think of\nL3  the old days, I feel very happily. I still remember when I\nL4  was child, you always held me in your arms and told me stories\nL5  till I fall asleep. We often went to the fields to enjoy the pleasant\nL6  view there. You told me the name of different plants and their\nL7  characteristics. Gradually, I became interesting in biology\nL8  and chose to learn biology when I entered into the college. Now\nL9  my friend Ann, together with me, are going to do field study\nL10  and the findings will be use as materials for our research. Since\nwe’ll do the study in our hometown, I hope to see you by then.\nYours,\nDaisy",
+      "parts": [
+        {
+          "key": "Q76",
+          "number": "76",
+          "stem": "第 1 行",
+          "score": 1
+        },
+        {
+          "key": "Q77",
+          "number": "77",
+          "stem": "第 2 行",
+          "score": 1
+        },
+        {
+          "key": "Q78",
+          "number": "78",
+          "stem": "第 3 行",
+          "score": 1
+        },
+        {
+          "key": "Q79",
+          "number": "79",
+          "stem": "第 4 行",
+          "score": 1
+        },
+        {
+          "key": "Q80",
+          "number": "80",
+          "stem": "第 5 行",
+          "score": 1
+        },
+        {
+          "key": "Q81",
+          "number": "81",
+          "stem": "第 6 行",
+          "score": 1
+        },
+        {
+          "key": "Q82",
+          "number": "82",
+          "stem": "第 7 行",
+          "score": 1
+        },
+        {
+          "key": "Q83",
+          "number": "83",
+          "stem": "第 8 行",
+          "score": 1
+        },
+        {
+          "key": "Q84",
+          "number": "84",
+          "stem": "第 9 行",
+          "score": 1
+        },
+        {
+          "key": "Q85",
+          "number": "85",
+          "stem": "第 10 行",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "第四部分第二节",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "某国际网站提供个人闲置物品交换服务。现在，你打算通过该网站将自己的一件闲置物品与他人交换（exchange）。请你用英文在该网站上发帖，发布物品交换信息。内容应包括：\n1. 你将拿出什么物品进行交换；\n2. 具体介绍该物品；\n3. 你希望换回什么物品；\n4. 请愿意交换的朋友给你留言。\n注意：词数 100 左右，格式不限，文中不得使用考生真实姓名和学校名称。",
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

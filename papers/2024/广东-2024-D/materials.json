@@ -1,0 +1,178 @@
+{
+  "year": 2024,
+  "paper": "广东 2024 D",
+  "category": "分场",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "按场次与适用地区对照，见分场及卷型另核表",
+  "items": 10,
+  "listeningStatus": "可读 2 组听力原文，朗读材料见题面",
+  "listeningGroups": 2,
+  "groups": [
+    {
+      "order": 1,
+      "no": "Part A",
+      "section": "英语听说 · 模仿朗读",
+      "task": "口语",
+      "stem": "Watch the video clip and read after the speaker in the video.",
+      "score": 20,
+      "passage": "Long ago, in 1902, the first air conditioner was made to keep a place dry and cool. Now, cooling our buildings uses 10% of the world's electricity, which is bad for the planet. But there are smart ideas to avoid this. For example, cities can plant more trees to make shade and cool down. Also, we can design buildings to stay cool naturally by thinking about how they face the sun and using things like wind towers. Another idea is to paint roofs white to reflect the sun. These methods can make inside cooler without needing to use air conditioners all the time.",
+      "parts": [
+        {
+          "key": "A1",
+          "number": "A1",
+          "stem": "模仿朗读所给短文。",
+          "score": 20
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "Part B",
+      "section": "英语听说 · 角色扮演",
+      "task": "听力",
+      "stem": "Listen to the conversation. Ask the speaker three questions in English, then answer five questions in English.\n角色：你是 Tom。\n任务：（1）与朋友 Mary 谈论游览茶园的话题。（2）根据谈话内容回答另一位朋友的提问。\n参考词汇：spring water（泉水），tap water（自来水）",
+      "score": 16,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hi, Mary. I called you this morning but couldn't get through. What's up?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, I went to a nearby village and forgot to take my phone."
+        },
+        {
+          "speaker": "A",
+          "text": "I see. But why did you go there?"
+        },
+        {
+          "speaker": "B",
+          "text": "To get some spring water to make tea."
+        },
+        {
+          "speaker": "A",
+          "text": "Isn't tap water good enough?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, tap water is fine, but spring water makes the tea taste much better."
+        },
+        {
+          "speaker": "A",
+          "text": "How do you know that?"
+        },
+        {
+          "speaker": "B",
+          "text": "I learnt about it when I visited a tea garden last week. It was a nice place, and I enjoyed myself there."
+        },
+        {
+          "speaker": "B",
+          "text": "Quite a few things. What impressed me most is the visit to the tea museum. There were a lot of things on display, such as teapots, tea-making tools and the different types of tea. You know what? I practised making a good cup of tea with a tea master there. It was interesting. I also got a chance to join a tea-picking tour guided by some tea growers. I was really lucky."
+        },
+        {
+          "speaker": "B",
+          "text": "Because the tea-picking tour I joined was the last one of this tea harvesting season. Such tours are not organised all year round. They are available only in two seasons, early spring and midsummer. Because there were not many fresh tea leaves left, I picked only a small basket. Still, it was not an easy task, and I felt tired."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, it is. When picking tea leaves, people have to do a lot of walking, and they have to pick tea leaves by hand. Years ago, tea growers used machines to harvest tea leaves. But later, they returned to the tradition of picking tea leaves by hand because machines would do harm to tea leaves. Today, the hand-picking tradition continues."
+        },
+        {
+          "speaker": "N",
+          "text": "Where did Mary go this morning?"
+        },
+        {
+          "speaker": "N",
+          "text": "When did Mary visit the tea garden?"
+        },
+        {
+          "speaker": "N",
+          "text": "What did Mary do with the tea master in the museum?"
+        },
+        {
+          "speaker": "N",
+          "text": "Why did Mary pick only a small basket of fresh tea leaves?"
+        },
+        {
+          "speaker": "N",
+          "text": "Why did tea growers return to the hand-picking tradition?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "BQ1",
+          "number": "BQ1",
+          "stem": "提问　你在茶园里做了什么呢？",
+          "score": 2
+        },
+        {
+          "key": "BQ2",
+          "number": "BQ2",
+          "stem": "提问　为什么你说你是幸运的呢？",
+          "score": 2
+        },
+        {
+          "key": "BQ3",
+          "number": "BQ3",
+          "stem": "提问　采摘茶叶累吗？",
+          "score": 2
+        },
+        {
+          "key": "BA1",
+          "number": "BA1",
+          "stem": "听第一个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA2",
+          "number": "BA2",
+          "stem": "听第二个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA3",
+          "number": "BA3",
+          "stem": "听第三个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA4",
+          "number": "BA4",
+          "stem": "听第四个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA5",
+          "number": "BA5",
+          "stem": "听第五个口播问题，用英语作答。",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "Part C",
+      "section": "英语听说 · 故事复述",
+      "task": "听力",
+      "stem": "Listen to the monologue twice, then retell the story in your own words.\n梗概：Tom 丛林徒步迷路，向河对岸妇人问路，妇人派狗渡河送地图。\n关键词：lost（迷路）；woman（妇人）；dog（狗）；swam（游水）；paper（纸）",
+      "score": 24,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "A Helpful Dog. Tom liked hiking. One day when he was hiking in a jungle, he lost his way. He searched all over for his map, but it was gone. He must have lost it somewhere along the way. Tom looked around for help, but nobody was there. Tom walked ahead for a while and found himself in front of a river. He saw a woman washing clothes on the other side of the river. A bit relieved, Tom shouted for help, asking for directions to get out of the jungle. The woman looked up, waved at him, and went into the house behind her. After a while, the woman came out with a dog following her. She put something around the neck of the dog and pointed to Tom. The dog looked like it understood the woman. It jumped into the water and swam towards Tom. When the dog reached him, Tom saw a bottle under its neck and found a piece of paper in it. It was a map of the jungle. What a helpful dog! Tom hugged the dog and gave it a biscuit. Then he wrote a thank-you note, put it in the bottle and sent the dog back."
+        }
+      ],
+      "parts": [
+        {
+          "key": "C1",
+          "number": "C1",
+          "stem": "用自己的话以英语口头复述故事。",
+          "score": 24
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

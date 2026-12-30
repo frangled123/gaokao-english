@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="31mm" height="34.4444mm" viewBox="0 0 180 200" fill="#111">
+<g id="curtain"><path d="M0 0H180V181L166 200H13L0 181Z" fill="#252525"/></g>
+<g id="aisle-bright-edges"><path d="M68 17H109L125 134L180 181V200H0V181L55 134Z" fill="#fff"/></g>
+<g id="aisle-dark-center"><path d="M73 17H104L118 134L169 200H8L61 134Z" fill="#656565"/></g>
+<g id="vanish"><path d="M70 0V17M107 0V17" stroke="#585858" fill="none" stroke-width="1.2"/></g>
+<g id="ropes-0"><g transform=""><path d="M5 113Q20 167 38 108Q48 142 53 106" fill="none" stroke="#4a4a4a" stroke-width="1.7"/></g></g>
+<g id="stanchions-0"><g transform=""><path d="M5.4 113V186M38.2 108V150M53 106V137" fill="none" stroke="#bdbdbd" stroke-width="1.9"/><circle cx="5.4" cy="113" r="2.5" fill="#dfdfdf"/><circle cx="38.2" cy="108" r="1.7" fill="#dfdfdf"/><circle cx="53" cy="106" r="1.45" fill="#dfdfdf"/><path d="M1 188Q6 183 11 188H1" fill="#bbb"/></g></g>
+<g id="ropes-1"><g transform="translate(180 0) scale(-1 1)"><path d="M5 113Q20 167 38 108Q48 142 53 106" fill="none" stroke="#4a4a4a" stroke-width="1.7"/></g></g>
+<g id="stanchions-1"><g transform="translate(180 0) scale(-1 1)"><path d="M5.4 113V186M38.2 108V150M53 106V137" fill="none" stroke="#bdbdbd" stroke-width="1.9"/><circle cx="5.4" cy="113" r="2.5" fill="#dfdfdf"/><circle cx="38.2" cy="108" r="1.7" fill="#dfdfdf"/><circle cx="53" cy="106" r="1.45" fill="#dfdfdf"/><path d="M1 188Q6 183 11 188H1" fill="#bbb"/></g></g>
+<g id="cast-shadow"><ellipse cx="110" cy="174" rx="34" ry="5" fill="#151515" fill-opacity=".26"/></g>
+<g id="dollar"><path fill-rule="evenodd" fill="#bbb" stroke="#e3e3e3" stroke-width="1.2" d="M84 68H93V74C105 75 113 82 117 97L96 101Q96 95 92 93L92 108C110 113 119 120 119 137C119 155 110 165 93 168V179H84V168C66 166 58 158 56 139L77 135Q78 146 84 149V128C68 123 59 117 59 101C59 86 67 77 84 74ZM84 92Q76 98 84 105ZM93 132V149C99 147 103 136 93 132Z"/></g>
+</svg>

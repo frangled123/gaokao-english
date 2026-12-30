@@ -1,0 +1,1403 @@
+{
+  "year": 2014,
+  "paper": "福建卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "福建省教育考试院供稿，晋江新闻网 2014 年 6 月 9 日刊登的福建英语试卷与参考答案",
+  "items": 86,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Excuse me. This is the address. How do I find it?"
+        },
+        {
+          "speaker": "A",
+          "text": "Right. You'll need a street map. Here's one and I'll show you where it is."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What does the woman want to do?",
+          "choices": [
+            "Find a place.",
+            "Buy a map.",
+            "Get an address."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Oh my! My car broke down and I have to meet my aunt at the railway station before noon."
+        },
+        {
+          "speaker": "A",
+          "text": "You're lucky. I can drop you off on my way."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What will the man do for the woman?",
+          "choices": [
+            "Repair her car.",
+            "Give her a ride.",
+            "Pick up her aunt."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Did you hear that Mr. Peterson is coming next week, Gordon?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes. So I called all the department heads to my office this morning. We need to give him reports on our program."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "Who might Mr. Peterson be?",
+          "choices": [
+            "A new professor.",
+            "A department head.",
+            "A company director."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I hope you like the book I lent you. I wasn't sure if you'd be interested."
+        },
+        {
+          "speaker": "A",
+          "text": "I had the same doubt at first. But once I started, I simply couldn't put it down."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What does the man think of the book?",
+          "choices": [
+            "Quite difficult.",
+            "Very interesting.",
+            "Too simple."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "What is going on? It's May and we still have to wear warm clothes!"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, there's some good news on the radio. You probably can wear shorts tomorrow!"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What are the speakers talking about?",
+          "choices": [
+            "Weather.",
+            "Clothes.",
+            "News."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Harry, let's play some Ping-Pong today."
+        },
+        {
+          "speaker": "A",
+          "text": "I'd love to play a set or two, but my right arm hurts. I've decided to stop playing Ping-Pong until it feels better."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, how about going skating?"
+        },
+        {
+          "speaker": "A",
+          "text": "I'd like to, but my knee hurts, too."
+        },
+        {
+          "speaker": "B",
+          "text": "Harry, stop making excuses! You're just lazy."
+        },
+        {
+          "speaker": "A",
+          "text": "No, I'm not. You know, there's a basketball match on TV today. Let's just stay home and watch it."
+        },
+        {
+          "speaker": "B",
+          "text": "OK, you stay and I'll play with Helen."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Why is Harry unwilling to join the woman?",
+          "choices": [
+            "He has a pain in his knee.",
+            "He wants to watch TV.",
+            "He is too lazy."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What will the woman probably do next?",
+          "choices": [
+            "Stay at home.",
+            "Take Harry to hospital.",
+            "Do some exercise."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "What do you want to do tonight?"
+        },
+        {
+          "speaker": "A",
+          "text": "How about going to the cinema? I should be home from work at 5:45. Then we can go out and eat before we see a film."
+        },
+        {
+          "speaker": "B",
+          "text": "What do you want to see?"
+        },
+        {
+          "speaker": "A",
+          "text": "There's a good art film at the Green House Cinema."
+        },
+        {
+          "speaker": "B",
+          "text": "Let's see... It starts at 6:15. I don't think we can get there in time to see the beginning. How about the action film at the New State Cinema? It starts at 6:50. Perhaps, the 7:00 one at the UME Cinema is even better. It stars Jackie Chan."
+        },
+        {
+          "speaker": "A",
+          "text": "OK, that's fine. I like him, too."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "When will the man be home from work?",
+          "choices": [
+            "At 5:45.",
+            "At 6:15.",
+            "At 6:50."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "Where will the speakers go?",
+          "choices": [
+            "The Green House Cinema.",
+            "The New State Cinema.",
+            "The UME Cinema."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–12",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hey, Lucy. Do you have some time to talk about next week's trip with me?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure, Dave."
+        },
+        {
+          "speaker": "A",
+          "text": "OK. So, we're leaving on Monday from Hartsfield International Airport and returning on Friday. Do we take ourselves to the airport? Maybe we need to book a taxi or just go by bus."
+        },
+        {
+          "speaker": "B",
+          "text": "No, we don't have to. The company car will pick us up and take us there."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, that's good. When?"
+        },
+        {
+          "speaker": "B",
+          "text": "Our flight leaves at 11:00 am, so they should pick us up between 8 and 9 am. Besides, the company pays for our trip, including hotel and food."
+        },
+        {
+          "speaker": "A",
+          "text": "How much will that be?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, New York is a pretty expensive city, so each of us will get $200 a day."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, OK. Thanks for telling me that."
+        },
+        {
+          "speaker": "B",
+          "text": "You're welcome."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "How will the speakers go to New York?",
+          "choices": [
+            "By air.",
+            "By taxi.",
+            "By bus."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "Why are the speakers making the trip?",
+          "choices": [
+            "For business.",
+            "For shopping.",
+            "For holiday."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What is the probable relationship between the speakers?",
+          "choices": [
+            "Driver and passenger.",
+            "Husband and wife.",
+            "Fellow workers."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13–16",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Please sit down. Let's see, you're Mr. Smith. Is that correct?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, John Smith."
+        },
+        {
+          "speaker": "B",
+          "text": "And you're interested in this job?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, I am. I'll graduate from college the coming June. My major is Chinese."
+        },
+        {
+          "speaker": "B",
+          "text": "I see. Have you ever done any work in this field?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, I used to be a tour guide for Chinese travelers."
+        },
+        {
+          "speaker": "B",
+          "text": "Good. Now how much money do you expect to have for a year?"
+        },
+        {
+          "speaker": "A",
+          "text": "From what I've read, it seems that a starting pay would be around $12,000 a year."
+        },
+        {
+          "speaker": "B",
+          "text": "Here you would start at $10,500 for the first year—a kind of training period. Then you would go to $15,000."
+        },
+        {
+          "speaker": "A",
+          "text": "That sounds fair enough. What do you think are the chances for me to get a job here?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I'm talking to three people today and four tomorrow. We'll be hiring two people. You'll hear from us sometime next month. Good luck and thanks for coming in today."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "Where does this conversation probably take place?",
+          "choices": [
+            "In a restaurant.",
+            "In an office.",
+            "In a classroom."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What does John do now?",
+          "choices": [
+            "He's a trainer.",
+            "He's a tour guide.",
+            "He's a college student."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "How much can a new person earn for the first year?",
+          "choices": [
+            "＄10,500.",
+            "＄12,000.",
+            "＄15,000."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "How many people will the woman hire?",
+          "choices": [
+            "Four.",
+            "Three.",
+            "Two."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "17–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Well, I'd love to share with you my personal opinions on city life and life in small towns. I grew up in a small town until I was 18 and then moved to a big city, so I have experienced the good and bad sides of both. I never thought that I would like living in a big city, but I was wrong. After ten years of living in one, I can't imagine ever living in a small town again. Surely, small towns and big cities both have some problems in terms of transport. In a small town, you have to own a car to make life comfortable. You can't get around without one because there isn't any kind of public transport. Big cities generally have heavy traffic and expensive parking, but there you have a choice of taking public transport, which is cheaper than driving. So, if you don't have a car, you'd better live in the city. I also love the exciting life in big cities. I can always enjoy a lot of films, concerts, and other wonderful shows. However, these things are not common in small towns. The final thing I like about large cities is that you can meet different kinds of people. However, you seldom find such a variety of people in a smaller town. I think that living in an area where everyone was just like me would quickly become dull. Of course, safety should be considered, and that's one area where small towns are better than big cities. Still, I would rather be a bit more careful and live in a large city than to feel safe but dull."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "How long has the speaker lived in a big city?",
+          "choices": [
+            "One year.",
+            "Ten years.",
+            "Eighteen years."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "What is the speaker's opinion on public transport?",
+          "choices": [
+            "It's comfortable.",
+            "It's time-saving.",
+            "It's cheap."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "What is good about living in a small town?",
+          "choices": [
+            "It's safer.",
+            "It's healthier.",
+            "It's more convenient."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "What kind of life does the speaker seem to like most?",
+          "choices": [
+            "Busy.",
+            "Colourful.",
+            "Quiet."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "In some countries, people eat with chopsticks, while in ________, knives and forks.",
+      "score": 1,
+      "choices": [
+        "another",
+        "others",
+        "both",
+        "all"
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Our club is open to everyone ________ age, sex or educational background.",
+      "score": 1,
+      "choices": [
+        "due to",
+        "except for",
+        "along with",
+        "regardless of"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Haven’t seen you for ages! Where have you been?\n— I went to Ningxia and ________ there for one year, teaching as a volunteer.",
+      "score": 1,
+      "choices": [
+        "stayed",
+        "stay",
+        "had stayed",
+        "am staying"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "With online shopping increasingly popular, the Internet is seen as a(n) ________ way of reaching target customers.",
+      "score": 1,
+      "choices": [
+        "temporary",
+        "complex",
+        "accurate",
+        "efficient"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "It is widely acknowledged that students should be ________ in terms of overall quality.",
+      "score": 1,
+      "choices": [
+        "supported",
+        "matched",
+        "evaluated",
+        "controlled"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Could you tell me the ________ of making such tasty cakes?\n— Well, I just follow the directions in the cookbook.",
+      "score": 1,
+      "choices": [
+        "feature",
+        "plan",
+        "cost",
+        "trick"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "________ the past year as an exchange student in Hong Kong, Linda appears more mature than those of her age.",
+      "score": 1,
+      "choices": [
+        "Spending",
+        "Spent",
+        "Having spent",
+        "To spend"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The climate here is quite pleasant, the temperature rarely, ________, reaching 30°C in summer.",
+      "score": 1,
+      "choices": [
+        "if not",
+        "if ever",
+        "if any",
+        "if so"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "It was the culture, rather than the language, ________ made it hard for him to adapt to the new environment abroad.",
+      "score": 1,
+      "choices": [
+        "where",
+        "why",
+        "that",
+        "what"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "For those with family members far away, the personal computer and the phone are important in staying ________.",
+      "score": 1,
+      "choices": [
+        "connected",
+        "connecting",
+        "to connect",
+        "to be connected"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Students should involve themselves in community activities ________ they can gain experience for growth.",
+      "score": 1,
+      "choices": [
+        "who",
+        "when",
+        "which",
+        "where"
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "________ no modern telecommunications, we would have to wait for weeks to get news from around the world.",
+      "score": 1,
+      "choices": [
+        "Were there",
+        "Had there been",
+        "If there are",
+        "If there have been"
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "As a grassroots singer, she reads everything she can ________ concerning music, and takes every opportunity to improve herself.",
+      "score": 1,
+      "choices": [
+        "catch sight of",
+        "get hold of",
+        "take charge of",
+        "make mention of"
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Pick yourself up. Courage is doing ________ you’re afraid to do.",
+      "score": 1,
+      "choices": [
+        "that",
+        "what",
+        "how",
+        "whether"
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— I can’t remember those grammar rules!\n— ________. Practice more.",
+      "score": 1,
+      "choices": [
+        "You’re not alone",
+        "It’s hard to say",
+        "I’m afraid not",
+        "It’s up to you"
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的四个选项中，选出可以填入空白处的最佳选项。\n{{media:001}}",
+      "score": 30.0,
+      "passage": "From my second grade on, there was one event I feared every year: the piano recital (独奏会). A recital [[Q36]] I had to practice a boring piece of music and perform before strangers. Each year I [[Q37]] ask my father if I could skip the recital “just this once”. And each year he would shake his head, muttering (嘀咕) [[Q38]] about building self-confidence and working towards a [[Q39]].\nSo it was with really great [[Q40]] that I stood in church one recent Sunday, video camera in hand, and [[Q41]] my 68-year-old father sweating in his shirt [[Q42]] rising to play the piano in his very first recital.\nMy father had longed to play music since childhood, but his family was poor and couldn’t [[Q43]] lessons. He could have gone on regretting it, [[Q44]] too many of us do. But though he was rooted in his past, he wasn’t [[Q45]] there. When he retired three years ago, he [[Q46]] his church music director to take him as a student.\nFor a moment after my father sat down at the keyboard, he [[Q47]] stared down at his fingers. Has he forgotten the [[Q48]]? I worried, remembering those split seconds [[Q49]] ago when my mind would go blank and my fingers would [[Q50]]. But then came the beautiful melody (旋律), from the [[Q51]] fingers that once baited (装饵于) my fishing lines. And I [[Q52]] he had been doing what music teachers always stress: [[Q53]] the music and pretend the others aren’t there.\n“I’m [[Q54]] of him for starting something new at his age,” I said to my son Jeff.\n“Yeah, and doing it so [[Q55]],” Jeff added.\nWith his first recital, my father taught me more about courage and determination than all the words he used those 30-plus years ago.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "reflected",
+            "explained",
+            "meant",
+            "proved"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "would",
+            "could",
+            "might",
+            "should"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "nothing",
+            "everything",
+            "anything",
+            "something"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "goal",
+            "stage",
+            "journey",
+            "chance"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "trouble",
+            "satisfaction",
+            "strength",
+            "disappointment"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "kept",
+            "sent",
+            "watched",
+            "felt"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "through",
+            "from",
+            "against",
+            "before"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "miss",
+            "afford",
+            "select",
+            "understand"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "as",
+            "once",
+            "if",
+            "while"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "educated",
+            "protected",
+            "stuck",
+            "spoilt"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "allowed",
+            "invited",
+            "inspired",
+            "persuaded"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "roughly",
+            "simply",
+            "merrily",
+            "curiously"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "words",
+            "videos",
+            "notes",
+            "lessons"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "decades",
+            "weeks",
+            "hours",
+            "moments"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "play",
+            "freeze",
+            "click",
+            "adjust"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "same",
+            "warm",
+            "different",
+            "dirty"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "predicted",
+            "realized",
+            "imagined",
+            "insisted"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "pass over",
+            "turn up",
+            "bring in",
+            "concentrate on"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "ashamed",
+            "aware",
+            "tired",
+            "proud"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "casually",
+            "anxiously",
+            "nicely",
+            "frequently"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "56–59",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "It was Mother’s Day morning last year and I was doing my shopping at our local supermarket with my five-year-old son, Tenyson. As we were leaving, we found that only minutes earlier an elderly woman had fallen over at the entrance and had hit her head on the concrete. Her husband was with her, but there was blood everywhere and the woman was embarrassed and clearly in shock.\nWalking towards the scene, Tenyson became very upset about what had happened to the couple. He said to me, “Mum, it’s not much fun falling over in front of everyone.”\nAt the front of the supermarket a charity (慈善) group had set up a stand selling cooked sausages and flowers to raise funds. Tenyson suggested that we should buy the lady a flower. “It will make her feel better,” he said. I was amazed that he’d come up with such a sweet idea. So we went over to the flower seller and asked her if we could buy a flower for the lady to cheer her up. “Just take it,” she replied. “I can’t take your money for such a wonderful gesture.”\nBy now paramedics (急救人员) had arrived, and were attending the injured woman. As we walked up to her, my son became intimidated by all the blood and medical equipment. He said he was just too scared to go up to her.\nInstead I gave the flower to the woman’s husband and told him, “My son was very upset for your wife and wanted to give her this flower to make her feel better.”\nAt that, the old man started crying and said, “Thank you so much, you have a wonderful son. Happy Mother’s Day to you.”\nThe man then bent down and gave his wife the flower, telling her who it was from. Though badly hurt and shaken, the old lady looked up at Tenyson with love in her eyes and gave him a little smile.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "What does the author intend to tell us?",
+          "score": 2,
+          "choices": [
+            "One can never be too careful.",
+            "Actions speak louder than words.",
+            "Love begins with a little smile.",
+            "A small act of kindness brings a great joy."
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "Which of the following is TRUE according to the passage?",
+          "score": 2,
+          "choices": [
+            "The elderly woman was knocked down by Tenyson.",
+            "Tenyson’s idea of buying a flower gained his mother’s support.",
+            "Tenyson’s care for the elderly woman puzzled the flower seller.",
+            "The elderly woman was moved to tears by Tenyson’s gesture."
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "The underlined word “intimidated” in the fourth paragraph probably means “_______”.",
+          "score": 2,
+          "choices": [
+            "astonished",
+            "struck",
+            "frightened",
+            "excited"
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "What would be the best title for the passage?",
+          "score": 2,
+          "choices": [
+            "Flower Power",
+            "Mother’s Day",
+            "An Accidental Injury",
+            "An Embarrassing Moment"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "60–64",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 10,
+      "passage": "Walt Disney is credited for creating such wonderful things as Donald Duck and Mickey Mouse. However, he cannot take the credit for creating other well-loved characters, such as Cinderella and Snow White. They are almost automatically associated with Disney because Disney turned old fables (寓言) into cartoon movies.\nThe original Cinderella varies very much from the Disney version we know today. It started off with the girl mourning her mother’s death and going to her tomb three times a day. In addition, there were only birds that helped Cinderella; there was no such thing as a fairy godmother or helpful mice, nor was there mention of a horse and carriage.\nThe stepsisters were cruel: they always threw Cinderella’s food into the ashes of the fire and made her sleep on the ashes on the floor, hence (因此) her name.\nIn the original story, the king’s ball actually lasted for three days. With the help of the birds, the girl, beautifully dressed, danced with the prince on all three nights and the prince fell in love with her. However, she broke away from him to rush back home each night. On the last night, the prince placed something sticky on the stairs; as Cinderella made her escape, a shoe got stuck on it.\nHere now is where the story becomes unpleasant: when the prince went to the house looking for the girl whose foot fit the shoe, the wicked (邪恶的) stepmother told one of her two daughters to cut off her big toe to fit into the shoe. The daughter did as told. So the prince took her away to be his bride. But when they passed the tomb of Cinderella’s mother, the birds called out to the prince,\n“Turn and peep, there’s blood within the shoe;\nThe shoe is too small, the true bride waits for you.”\nRealizing he had been tricked, the prince returned the daughter to her mother. The other then had to cut off part of her heel in order to fit into the shoe, with the same result. Only Cinderella’s foot fit perfectly and so the prince chose to marry her. The story ends with the wedding day: as Cinderella’s two stepsisters followed her, pretending to be devoted to her so that they could enjoy the king’s riches, two birds flew by and plucked (啄) out their eyes. Because of their wickedness and falsehood, they had to spend the rest of their days blind.\nThe original Cinderella is so different from the Disney version. Thank goodness Disney made such changes; it indeed was a wise move.",
+      "parts": [
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "What does the underlined word “They” in the first paragraph refer to?",
+          "score": 2,
+          "choices": [
+            "Such wonderful things.",
+            "Other well-loved characters.",
+            "Old fables.",
+            "Cartoon movies."
+          ]
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "How did Cinderella get her name?",
+          "score": 2,
+          "choices": [
+            "The birds came up with it.",
+            "It was given by Disney.",
+            "It came from the word “ash”.",
+            "She got it from her mother."
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "Which of the following is TRUE according to the original story?",
+          "score": 2,
+          "choices": [
+            "Helpful mice got Cinderella a beautiful dress.",
+            "The ball was held to celebrate the prince’s wedding.",
+            "Cinderella left her shoe on the stairs on purpose.",
+            "The birds told the prince that he had been cheated."
+          ]
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "The moral of the original story is that ____________.",
+          "score": 2,
+          "choices": [
+            "a wicked person cannot escape punishment.",
+            "a devoted person certainly deserves respect.",
+            "a well-behaved child earns a great reward.",
+            "a dishonest child cannot get mother love."
+          ]
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "What does the author think of the Disney version?",
+          "score": 2,
+          "choices": [
+            "Excellent.",
+            "Ordinary.",
+            "Dull.",
+            "Ridiculous."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "65–67",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列材料，从每题所给的四个选项中，选出最佳选项。\n{{table}}",
+      "table": [
+        [
+          "{{media:002}}",
+          "{{media:003}}"
+        ]
+      ],
+      "score": 6,
+      "passage": "BLOOD DRIVE & MARROW (骨髓) REGISTRATION\n“These patients deserve a chance at a normal, happy future and they rely on the kindness of strangers to make that happen.”\n— Daisy, Isabelle’s Mother\nIsabelle is the daughter of Daisy and Saman Mirzaei. In January 2008 Isabelle was diagnosed (诊断) with a genetic blood disorder, beta thalassemia. Isabelle’s body is unable to produce healthy red blood cells. As a result, Isabelle has been receiving blood transfusions (输血) every 4-6 weeks since she was 11 months old. A lifetime of regular transfusions can lead to serious medical problems. Her only chance at a normal, healthy life is to have a marrow transplant. Isabelle is an only child, so doctors have started a search for an unrelated marrow donor through the Be The Match Registry. The Mirzaei family asks that you consider helping patients like Isabelle by registering to be a marrow donor and give the gift of life, the gift of blood.\nHeld at Wiley Hall\nWednesday, March 26, 2014\nBehind Heathman Dormitory/Butterfield Rd.\n12:00 PM-6:00 PM\nDon’t forget to bring your driver’s license or another form of identification when you donate.\nVisit www.ribc.org to make an appointment, Sponsor Code 3390.\nFREE Kingston Pizza!!!\nMarrow Donors:\n• be 18 to 44 years old\n• in good health\n• give a swab (化验标本) of your cheek cells for marrow typing\n• FREE—sponsored (赞助) by Michael’s Fund\nwww.ribc.org     800-283-8385\nThe Rhode Island Blood Center distributes blood products to hospitals in Rhode Island and Southern New England.",
+      "parts": [
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "We can learn from the passage that __________.",
+          "score": 2,
+          "choices": [
+            "the blood drive is organized by Isabelle’s mother",
+            "Isabelle receives blood transfusions regularly",
+            "Isabelle has been ill for 11 months",
+            "doctors will sponsor Isabelle’s family"
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "To be a marrow donor, you must _____________.",
+          "score": 2,
+          "choices": [
+            "be a relative of the patient",
+            "carry a driver’s license",
+            "be at least 18 years old",
+            "apply to Michael’s Fund"
+          ]
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "Those who want to help patients like Isabelle can ___________.",
+          "score": 2,
+          "choices": [
+            "come to Wiley Hall every Wednesday",
+            "visit www.ribc.org for an appointment",
+            "contact their parents at 800-283-8385",
+            "call at hospitals in Rhode Island"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "68–71",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Perhaps you think you could easily add to your happiness with more money. Strange as it may seem, if you’re unsatisfied, the issue is not a lack of means to meet your desires but a lack of desires—not that you cannot satisfy your tastes but that you don’t have enough tastes.\nReal riches consist of well-developed and hearty capacities (能力) to enjoy life. Most people are already swamped (淹没) with things. They eat, wear, go and talk too much. They live in too big a house with too many rooms, yet their house of life is a hut.\nYour house of life ought to be a mansion (豪宅), a royal palace. Every new taste, every additional interest, every fresh enthusiasm adds a room. Here are several rooms your house of life should have.\nArt should be a desire for you to develop simply because the world is full of beautiful things. If you only understood how to enjoy them and feed your spirit on them, they would make you as happy as to find plenty of ham and eggs when you’re hungry.\nLiterature, classic literature, is a beautiful, richly furnished room where you might find many an hour of rest and refreshment. To gain that love would go toward making you a rich person, for a rich person is not someone who has a library but who likes a library.\nMusic like Mozart’s and Bach’s shouldn’t be absent. Real riches are of the spirit. And when you’ve brought that spirit up to where classical music feeds it and makes you a little drunk, you have increased your thrills and bettered them. And life is a matter of thrills.\nSports, without which you remain poor, mean a lot in life. No matter who you are, you would be more human, and your house of life would be better supported against the bad days, if you could, and did, play a bit.\nWhatever rooms you might add to your house of life, the secret of enjoying life is to keep adding.",
+      "parts": [
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "The author intends to tell us that ____________.",
+          "score": 2,
+          "choices": [
+            "true happiness lies in achieving wealth by fair means",
+            "big houses are people’s most valued possessions",
+            "big houses can in a sense bring richness of life",
+            "true happiness comes from spiritual riches"
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "The underlined sentence “They live in too big a house with too many rooms, yet their house of life is a hut.” in the second paragraph probably implies that __________.",
+          "score": 2,
+          "choices": [
+            "however materially rich, they never seem to be satisfied",
+            "however materially rich, they remain spiritually poor",
+            "though their house is big, they prefer a simple life",
+            "though their house is big, it seems to be a cage"
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "It can be learned from the passage that __________.",
+          "score": 2,
+          "choices": [
+            "more money brings more happiness",
+            "art is needed to make your house beautiful",
+            "literature can enrich your spiritual life",
+            "sports contribute mainly to your physical fitness"
+          ]
+        },
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "What would be the best title for the passage?",
+          "score": 2,
+          "choices": [
+            "House of Life",
+            "Secret of Wealth",
+            "Rest and Refreshment",
+            "Interest and Enthusiasm"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "72–75",
+      "section": "阅读 E",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "As has been all too apparent in recent days at Balcombe, few issues cause greater concern than energy policy. Many village communities feel their countryside is being ruined by the power-producing machines of wind farms; yet they never take “direct action”, even though the planning laws put them at a severe disadvantage. And the generous subsidies (财政补贴), which encourage the expansion of wind power, are not favorable to the village communities and set landowners in conflict with other residents (居民).\nThose who disagree with the rapid expansion of wind farms state that the damage they cause is out of proportion (比例) to the benefits they bring, because their energy output cannot match that of the carbon-based power stations they are supposed to replace. Supporters insist that wind must be part of a mix of renewables, nuclear and carbon, and that the country is committed to meeting EU (European Union) targets for non-carbon energy generation.\nAgainst this background, the fact that there is an argument within the Government over whether to publish an official report on wind farms’ impact on the countryside becomes even more extraordinary. The two parties in the coalition (联合) government are in disagreement over what it should say.\nWe have some advice for the two parties: publish the report, and let the country be the judge. Even if it contains evidence that wind farms are harmful, it will hardly be a pleasant surprise to people who do not like them. Equally, supporters must argue their case by acknowledging the concerns and explaining why they are either misplaced or worthy of much attention.\nThe suggestion that further negotiations are to take place to produce an “acceptable” report suggests that the politics of coalition government are doing the country harm in a certain way. Given the sensitivities involved, all the information should be available so that people can reach their own conclusions, rather than being left with the suspicion (猜疑) that facts are being replaced by political beliefs.",
+      "parts": [
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "We can learn from the first paragraph that __________.",
+          "score": 2,
+          "choices": [
+            "energy policy catches much attention of the public",
+            "the residents are in favor of the expansion of wind farms",
+            "many village communities are satisfied with the subsidies",
+            "the planning laws offer great benefits to the residents"
+          ]
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "Supporters think that the expansion of wind power ____.",
+          "score": 2,
+          "choices": [
+            "is more rapid than that of carbon-based power",
+            "guarantees an increase in energy output",
+            "is expected to be much better than that of nuclear power",
+            "agrees with EU targets for non-carbon energy generation"
+          ]
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "It can be inferred from the passage that ____.",
+          "score": 2,
+          "choices": [
+            "an official report will settle the energy problem",
+            "the two parties are divided over the issue of wind farms",
+            "the two parties have agreed on a further negotiation",
+            "political beliefs concerning energy issue go against facts"
+          ]
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "Which of the following reflects the author’s opinion?",
+          "score": 2,
+          "choices": [
+            "Increase political impact on energy policy.",
+            "Release a statement of supporters on wind farms.",
+            "Let the nation judge the facts about wind power.",
+            "Leave the two parties to reach their own conclusions."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "76–85",
+      "section": "短文填词",
+      "task": "语法填空",
+      "stem": "阅读下面短文，根据以下提示，在每个空格内填入一个适当的英语单词。按汉语提示、首字母提示或上下文语境作答。填写完整单词，要求所填单词意义准确，拼写正确。",
+      "score": 10,
+      "passage": "Many of us were raised with the saying “Waste not, want not.” None of us, [[Q76]], can completely avoid waste in our lives.\nAny kind of waste is thoughtless. Whether we waste our potential talents, our own time, our limited natural [[Q77]], our money, or other people’s time, each of us can become more aware and careful. The smallest good habits can make a big [[Q78]]. It’s a good feeling to know in our hearts we are doing our [[Q79]] in a world that is in serious trouble. By focusing on [[Q80]] oil, water, paper, food, and clothing, we are playing a part [[Q81]] cutting down on waste.\nWe must keep reminding [[Q82]] that it is easier to get into something [[Q83]] it is to get out of it. Actually, severe damage [[Q84]] to our land is fairly recent in the history of our evolution. It’s time for us to [[Q85]] no to waste so that our grandchildren’s children will be able to develop well. We can’t solve all the problems of waste, but we can encourage mindfulness.\nWaste not!",
+      "parts": [
+        {
+          "key": "Q76",
+          "number": "76",
+          "stem": "首字母 h",
+          "score": 1
+        },
+        {
+          "key": "Q77",
+          "number": "77",
+          "stem": "汉语提示 资源",
+          "score": 1
+        },
+        {
+          "key": "Q78",
+          "number": "78",
+          "stem": "首字母 d",
+          "score": 1
+        },
+        {
+          "key": "Q79",
+          "number": "79",
+          "stem": "首字母 b",
+          "score": 1
+        },
+        {
+          "key": "Q80",
+          "number": "80",
+          "stem": "汉语提示 节省",
+          "score": 1
+        },
+        {
+          "key": "Q81",
+          "number": "81",
+          "stem": "无提示词",
+          "score": 1
+        },
+        {
+          "key": "Q82",
+          "number": "82",
+          "stem": "汉语提示 自己",
+          "score": 1
+        },
+        {
+          "key": "Q83",
+          "number": "83",
+          "stem": "无提示词",
+          "score": 1
+        },
+        {
+          "key": "Q84",
+          "number": "84",
+          "stem": "首字母 d",
+          "score": 1
+        },
+        {
+          "key": "Q85",
+          "number": "85",
+          "stem": "无提示词",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "第四部分第二节",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "如何理解“成功”，不同的人有不同的看法。请认真阅读下面的引语（quotation），按要求用英语写一篇短文。\n“Success is the ability to go from one failure to another with no loss of enthusiasm.”\n— Sir Winston Churchill\n内容要求：\n1. 你对该引语的理解；\n2. 你的相关经历；\n3. 恰当的结尾。\n注意：\n1. 短文开头已给出，不计入总词数；\n2. 文中不能出现考生的具体信息；\n3. 词数 120 左右。\nThis quotation from Winston Churchill tells us that ________",
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "001": {
+      "web": "figures/001.svg",
+      "print": "figures/001.pdf"
+    },
+    "002": {
+      "web": "figures/002.png",
+      "print": "figures/002.png"
+    },
+    "003": {
+      "web": "figures/003.svg",
+      "print": "figures/003.pdf"
+    }
+  },
+  "figureHashes": {
+    "figures/001.svg": "d7440729dc77eef965d7044b11e45a8c849e3c90f02fd08b9d5062d103db1818",
+    "figures/001.pdf": "4131fb90abe96fc46db613cc9b06684a8071e3e6ee8c298a24813f635bbbf96d",
+    "figures/002.png": "6454db50d2c17c64de52e6df5f58565ee2772e578f494828ef93824af4423767",
+    "figures/003.svg": "c148cd41323d5ed4623342bdf2ea990ddc7865d15eade9d9521cf3cb7486b22b",
+    "figures/003.pdf": "d48b7ffe0bf0f554cb3cd0aec358d21d914d0c153a40db2c8b89be5b6f4c4371"
+  }
+}

@@ -1,0 +1,1361 @@
+{
+  "year": 2009,
+  "paper": "湖南卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "同期媒体分题原图，1–86 题",
+  "items": 86,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I don't know what's wrong with my watch. It was just a month ago that I had it repaired."
+        },
+        {
+          "speaker": "A",
+          "text": "Don't waste your time and money any more, it's a very old watch and is quite worn out."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What does the man mean?",
+          "choices": [
+            "It will take about one month to repair the watch.",
+            "It costs too much to have the watch repaired.",
+            "The watch is no longer worth repairing."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "What time does the play start?"
+        },
+        {
+          "speaker": "A",
+          "text": "At 10:30. If we leave by nine o'clock, we should be able to get there half an hour before the play."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "When will they get there for the play?",
+          "choices": [
+            "9:00.",
+            "10:00.",
+            "10:30."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Come to the movies with us. Everybody needs to take a break every once in a while."
+        },
+        {
+          "speaker": "A",
+          "text": "I guess I might as well. I've been studying so long I just can't concentrate."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "Why can't the man concentrate on his study?",
+          "choices": [
+            "He keeps thinking of going to the movies.",
+            "His classmates are taking a break.",
+            "He's been studying for too long."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are we still going to the football game tonight?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, sorry, I totally forgot about it. I've arranged to go with a friend to a new Chinese restaurant downtown. How about joining us?"
+        },
+        {
+          "speaker": "A",
+          "text": "Sure, I'd love to."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What is the man going to do?",
+          "choices": [
+            "Go to the Chinese restaurant.",
+            "Watch the football game.",
+            "Visit a friend downtown."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Isn't Frank supposed to arrive in Chicago this morning? Ms. Tyler is waiting for him."
+        },
+        {
+          "speaker": "A",
+          "text": "He's just called to say his flight was canceled. He won't be able to arrive until the afternoon."
+        },
+        {
+          "speaker": "B",
+          "text": "Hmm, could you call him and ask him to email his report to Ms. Tyler then?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What do you know about Frank?",
+          "choices": [
+            "He will arrive in Chicago this morning.",
+            "He will send Ms. Tyler an e-mail.",
+            "He will call Ms. Tyler himself."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Which one hurts, the left or the right one?"
+        },
+        {
+          "speaker": "A",
+          "text": "The left one. It's really painful. I can hardly hear with it."
+        },
+        {
+          "speaker": "B",
+          "text": "Don't go swimming for the next few days. If it doesn't get better by tomorrow, you should see the doctor."
+        },
+        {
+          "speaker": "A",
+          "text": "I guess so. Maybe I should get something from the drugstore right now."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Which part of the man's body hurts?",
+          "choices": [
+            "An arm.",
+            "An eye.",
+            "An ear."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What does the woman advise the man to do?",
+          "choices": [
+            "Go to hospital at once.",
+            "Stay away from the swimming pool.",
+            "Get some medicine from the drugstore."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–10",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Don't be mad at me. I'm only five minutes late."
+        },
+        {
+          "speaker": "B",
+          "text": "This is the last time I'm waiting for you. I mean it."
+        },
+        {
+          "speaker": "A",
+          "text": "You know, I always have a good excuse. I promise you: you'll never have to wait for me again."
+        },
+        {
+          "speaker": "B",
+          "text": "I hope so. Come on, let's go get our tickets now. Oh, by the way, you have got your wallet with you, don't you? I left mine at home."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What do you know about the woman?",
+          "choices": [
+            "She doesn't believe the man's excuse.",
+            "She's been waiting far too long.",
+            "She's really angry with the man."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What does the man mean?",
+          "choices": [
+            "He got there in only five minutes.",
+            "He has a good reason for being late.",
+            "He is used to waiting for the woman."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What does the woman want the man to do?",
+          "choices": [
+            "Buy the tickets.",
+            "Buy her a wallet.",
+            "Go back for her wallet."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "11–13",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Excuse me, ah, was my bedroom cleaned this morning?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, Madam. All the rooms are cleaned in the morning, Madam."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, then I have a bit of a problem."
+        },
+        {
+          "speaker": "A",
+          "text": "Is your room not satisfactory, Madam?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, it's not that. It's just that I can't find my necklace."
+        },
+        {
+          "speaker": "A",
+          "text": "I'm sorry, Madam. Can you tell me a little bit more about it?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well this morning I left my necklace here on the table by the bed but it's just nowhere to be found."
+        },
+        {
+          "speaker": "A",
+          "text": "I will report this to the manager right away, Madam."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "Who is the woman talking to?",
+          "choices": [
+            "A hotel clerk.",
+            "A hotel manager.",
+            "A policeman."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "Where does the conversation most probably take place?",
+          "choices": [
+            "In the manager's office.",
+            "In the room of the guest.",
+            "At the police station."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What do you know about the woman?",
+          "choices": [
+            "She cannot find her necklace.",
+            "She put her necklace in the bed.",
+            "She is not satisfied with the room."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "14–17",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Mr. Block, I need to take a few days off because my parents are coming over to visit."
+        },
+        {
+          "speaker": "A",
+          "text": "But it's not really a good idea to take time off right now, you know."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I know. But they've never been to the UK before and they don't speak English."
+        },
+        {
+          "speaker": "A",
+          "text": "Hmm, you know there are thousands of tourists in London who can't speak English and they manage to get around."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I know but they really expect me to be there. It's cultural. Chinese parents expect their children to do things like this."
+        },
+        {
+          "speaker": "A",
+          "text": "I know, but surely if they care about your education, they'll understand."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, do you think I could take maybe just two days off?"
+        },
+        {
+          "speaker": "A",
+          "text": "Ok, two days but you must catch up with all of the work and get all of the materials."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "Why is the woman asking for leave?",
+          "choices": [
+            "She plans to go to the UK with her parents.",
+            "She has to take care of her parents at home.",
+            "She wants to spend some time with her parents."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What can be inferred about the man?",
+          "choices": [
+            "He knows a lot about Chinese culture.",
+            "He doesn't want the woman to take any time off at first.",
+            "He considers language a big problem for foreign visitors."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What can be inferred about the woman?",
+          "choices": [
+            "She is a student.",
+            "She is a teacher.",
+            "She is a tourist."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "What agreement do the two speakers reach at the end of the conversation?",
+          "choices": [
+            "The woman can take two days off.",
+            "The woman needs to do some extra work.",
+            "The woman should buy some travelling materials."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "18–20",
+      "section": "听力 · 第三节",
+      "task": "听力",
+      "stem": "请听下面一段材料，根据所听到的内容补全表格，每空不超过三个单词。\n{{table}}",
+      "table": [
+        [
+          {
+            "text": "Doing exercise and keeping fit",
+            "colspan": 1
+          }
+        ],
+        [
+          "I. The importance of exercise"
+        ],
+        [
+          "A (a) ______ can lead to many health problems."
+        ],
+        [
+          "II. How to prevent illness"
+        ],
+        [
+          "Stay (b) ______: playing sports, gardening & doing housework"
+        ],
+        [
+          "III. Ways of doing exercise"
+        ],
+        [
+          "• Choose a proper form"
+        ],
+        [
+          "One that you enjoy and that you can stick with"
+        ],
+        [
+          "• Exercise in the right way"
+        ],
+        [
+          "Start exercising slowly and increase the amount of exercise (c) ______."
+        ]
+      ],
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Good morning, today I'd like to talk about doing exercise and keeping fit. First let's deal with the importance of exercise. Many people today live a kind of lazy life, sitting in the office all day and then watching TV the whole evening. I'm sure you don't need me to tell you this way of life is bad for your health. In fact it can lead to all kinds of health problems like heart disease, high blood pressure and some of the problems can result in death. Now let me talk a little about preventing illness. Probably the most important thing to bear in mind is to be active. This does not mean that you have to go out and play sports. Of course sports are an excellent way to stay healthy but it's also important to remember that healthy activities can take many different forms like gardening and doing housework, for example. Now let me suggest some ways of doing exercise. In the first place, you should choose an activity that you enjoy and one you'll stick with and then start exercising slowly and try to increase the amount of exercise step by step. Well, that's all I have time for today, so until next time. Good-bye."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "(a) importance of exercise",
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "(b) How to prevent illness",
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "(c) increase the amount of exercise",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Every evening after dinner, if not ________ from work, I will spend some time walking my dog.",
+      "score": 1,
+      "choices": [
+        "being tired",
+        "tiring",
+        "tired",
+        "to be tired"
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Most Americans would prefer to keep their problems ________ themselves, and solve their problems ________ themselves.",
+      "score": 1,
+      "choices": [
+        "to; by",
+        "by; to",
+        "for; to",
+        "in; on"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "When he ________ the door, he found his keys were nowhere.",
+      "score": 1,
+      "choices": [
+        "would open",
+        "opened",
+        "had opened",
+        "was to open"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "I can ________ be a teacher. I’m not a very patient person.",
+      "score": 1,
+      "choices": [
+        "seldom",
+        "ever",
+        "never",
+        "always"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "At the age of 29, Dave was a worker, ________ in a small apartment near Boston and ________ what to do about his future.",
+      "score": 1,
+      "choices": [
+        "living; wondering",
+        "lived; wondering",
+        "lived; wondered",
+        "living; wondered"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "I was born in New Orleans, Louisiana, a city ________ name will create a picture of beautiful trees and green grass in our mind.",
+      "score": 1,
+      "choices": [
+        "which",
+        "of which",
+        "that",
+        "whose"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Would you please keep silent? The weather report ________ and I want to listen.",
+      "score": 1,
+      "choices": [
+        "is broadcast",
+        "is being broadcast",
+        "has been broadcast",
+        "had been broadcast"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "She is very dear to us. We have been prepared to do ________ it takes to save her life.",
+      "score": 1,
+      "choices": [
+        "whichever",
+        "however",
+        "whatever",
+        "whoever"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Nowadays people sometimes separate their waste to make it easier for it ________.",
+      "score": 1,
+      "choices": [
+        "reusing",
+        "reused",
+        "reuses",
+        "to be reused"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— It’s the office! So you ________ know eating is not allowed here.\n— Oh, sorry.",
+      "score": 1,
+      "choices": [
+        "must",
+        "will",
+        "may",
+        "need"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Please do me a favor — ________ my friend Mr. Smith to Youth Theater at 7:30 tonight.",
+      "score": 1,
+      "choices": [
+        "to invite",
+        "inviting",
+        "invite",
+        "invited"
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "You and I could hardly work together, ________?",
+      "score": 1,
+      "choices": [
+        "could you",
+        "couldn’t I",
+        "couldn’t we",
+        "could we"
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Either you or one of your students ________ to attend the meeting that is due tomorrow.",
+      "score": 1,
+      "choices": [
+        "are",
+        "is",
+        "have",
+        "be"
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "________ the police thought he was the most likely one, since they had no exact proof about it, they could not arrest him.",
+      "score": 1,
+      "choices": [
+        "Although",
+        "As long as",
+        "If only",
+        "As soon as"
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— The food here is nice enough.\n— My friend ________ me a right place.",
+      "score": 1,
+      "choices": [
+        "introduces",
+        "introduced",
+        "had introduced",
+        "was introducing"
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 30.0,
+      "passage": "“It’s no use, Mum,” said Johnny. “I’m just no good at dancing.”\n“You’ve got to keep trying. Tonight will be [[Q36]], dear. Try a turn with that pretty Lisette.”\nJohnny [[Q37]]. Every Saturday night used to be the best of the week. He and his parents went to the [[Q38]] at the Club, where his hero, Alcide, played the accordion (手风琴) with the band. But lately everything had changed. Now that Johnny was older, he was [[Q39]] to dance with a girl!\n[[Q40]] Johnny and his parents arrived at the Club, music had already started. Johnny got up his [[Q41]] to approach Lisette. “May I have this dance?” Johnny asked. “That’s all right,” said Lisette. Johnny struggled to keep up with Lisette’s [[Q42]] steps, but he was always one beat behind her. Then Johnny heard his friend Pierre say, “Look! Johnny has two left feet!” [[Q43]] burst from the crowd. Johnny [[Q44]] and ran outside, determined never to go to another dance.\nThe next Saturday, Alcide [[Q45]] to Johnny’s house for some potatoes. He happened to hear Johnny playing the accordion. Alcide’s eyes [[Q46]]. “Bring that accordion and play some songs tonight,” Alcide said. Then he drove off, leaving Johnny staring open-mouthed [[Q47]] him.\nAt the Club, Johnny scanned the crowd for Lisette and [[Q48]] her. The band played for a long time before Alcide said, “Dear friends, I got a [[Q49]] for you tonight. Young Johnny is going to join us!” [[Q50]], Johnny stepped up on the platform, his eyes on the floor. He began to play, and the band [[Q51]] behind him. When the song ended, he heard cheers. Johnny kept playing until the dance was [[Q52]]. “You did a fine job tonight. Play with us again next Saturday night,” Alcide said. “Yes, sir!” said Johnny. [[Q53]] he went outside, Johnny saw Lisette and her friends near the door. Lisette stepped [[Q54]], smiling. “You played really good tonight!” she said.\n“Thank you,” Johnny blushed (脸红). As he walked on, Pierre [[Q55]] moved out of the way for him to pass.\nJohnny patted his accordion. Come to think of it, in his whole life, he had never once seen Alcide out on the dance floor.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "difficult",
+            "troublesome",
+            "different",
+            "terrible"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "answered",
+            "sighed",
+            "smiled",
+            "laughed"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "platform",
+            "appointment",
+            "meeting",
+            "dance"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "expected",
+            "invited",
+            "allowed",
+            "chosen"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "If",
+            "Since",
+            "Though",
+            "When"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "spirits",
+            "feelings",
+            "courage",
+            "strength"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "smooth",
+            "clumsy",
+            "slow",
+            "small"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "Shouts",
+            "Laughter",
+            "Applause",
+            "Cheers"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "broke away",
+            "went out",
+            "broke up",
+            "turned out"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "ran",
+            "walked",
+            "drove",
+            "cycled"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "opened",
+            "rolled",
+            "sharpened",
+            "widened"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "off",
+            "with",
+            "after",
+            "for"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "caught",
+            "searched",
+            "sought",
+            "spotted"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "surprise",
+            "puzzle",
+            "story",
+            "joke"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "Struggling",
+            "Trembling",
+            "Wandering",
+            "Whispering"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "got round",
+            "joined in",
+            "turned around",
+            "showed off"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "in",
+            "out",
+            "over",
+            "on"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "As",
+            "Because",
+            "Until",
+            "So"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "backward",
+            "forward",
+            "onward",
+            "downward"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "still",
+            "even",
+            "ever",
+            "almost"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "56–60",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 10,
+      "passage": "Eddie McKay, a once-forgotten pilot, is a subject of great interest to a group of history students in Canada.\nIt all started when Graham Broad, a professor at the University of Western Ontario, found McKay's name in a footnote in a book about university history. McKay was included in a list of university alumni (校友) who had served during the First World War, but his name was unfamiliar to Broad, a specialist in military history. Out of curiosity, Broad spent hours at the local archives (档案馆) in a fruitless search for information on McKay. Tired and discouraged, he finally gave up. On his way out, Broad's glance happened to fall on an exhibiting case showing some old newspapers. His eye was drawn to an old picture of a young man in a rugby uniform. As he read the words beside the picture, he experienced a thrilling realization. “After looking for him all day, there he was, staring up at me out of the exhibiting case,” said Broad. Excited by the find, Broad asked his students to continue his search. They combed old newspapers and other materials for clues. Gradually, a picture came into view.\nCaptain Alfred Edwin McKay joined the British Royal Flying Corps in 1916. He downed ten enemy planes, outlived his entire squadron (中队) as a WWI flyer, spent some time as a flying instructor in England, then returned to the front, where he was eventually shot down over Belgium and killed in December 1917. But there's more to his story. “For a brief time in 1916 he was probably the most famous pilot in the world,” says Broad. “He was credited with downing Oswald Boelcke, the most famous German pilot at the time.” Yet, in a letter home, McKay refused to take credit, saying that Boelcke had actually crashed into another German plane.\nMcKay's war records were destroyed during a World War II air bombing on London—an explanation for why he was all but forgotten.\nBut now, thanks to the efforts of Broad and his students, a marker in McKay's memory was placed on the university grounds in November 2007. “I found my eyes filling with tears as I read the word 'deceased' (阵亡) next to his name,” said Corey Everrett, a student who found a picture of McKay in his uniform. “This was such a simple example of the fact that he had been a student just like us, but instead of finishing his time at Western, he chose to fight and die for his country.”",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "What made Professor Broad continue his search for more information on McKay?",
+          "score": 2,
+          "choices": [
+            "A uniform of McKay.",
+            "A footnote about McKay.",
+            "A book on McKay.",
+            "A picture of McKay."
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "What did the students find out about McKay?",
+          "score": 2,
+          "choices": [
+            "He trained pilots for some time.",
+            "He lived longer than other pilots.",
+            "He died in the Second World War.",
+            "He was downed by the pilot Boelcke."
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "McKay's flying documents were destroyed in _______.",
+          "score": 2,
+          "choices": [
+            "Belgium",
+            "Germany",
+            "Canada",
+            "England"
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "We can learn from the last paragraph that McKay _____.",
+          "score": 2,
+          "choices": [
+            "preferred fight to his study",
+            "went to war before graduation",
+            "left a picture for Corey Everrett",
+            "set an example for his fellow students"
+          ]
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "What is the text mainly about?",
+          "score": 2,
+          "choices": [
+            "The research into war history.",
+            "The finding of a forgotten hero.",
+            "The pilots of the two world wars.",
+            "The importance of military studies."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "61–64",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "RichardSolo 1800 Rechargeable Battery\nIn just minutes a day, plug in and charge your iPhone quickly!\nJust plug RichardSolo 1800 into your iPhone once or twice a day, for fifteen minutes, and keep your iPhone charged up. At your desk, or at dinner, plug RichardSolo into iPhone to instantly transfer charge. No more battery worries. RichardSolo will charge iPhone to full 1.5 times, and it is good for 3-5 years of recharges.\nUse the iPhone while charging it. Even charge the RichardSolo 1800 and iPhone together at the same time. Take only one charger when traveling and wake up in the morning with the RichardSolo and the iPhone charged.\nRichardSolo 1800 is largest in its class and holds its charge for months. Works with almost all iPhone cases.\nYour satisfaction is guaranteed, with our 30-day return privilege. If you're not satisfied for any reason, we'll email you a pre-paid return label.\nActual customer comments:\nTo have your company exhibit such good service is unbelievably refreshing. —P.S.\nThis is what I call great customer support. I wish more companies would figure this out these days. Thank you so much.—D.C.\nYou have provided me one of the best services I have ever seen on any online/telephone shopping.—T.K.\nYou must have the fastest processing and shipping in the industry!!—M.C.\nThis is the best customer service experience I have had in a long time.—L.L.\nI've read online about your amazing customer service, and I must say I'm now a true believer.—B.L.",
+      "parts": [
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "How long does it take the battery to charge up an iPhone?",
+          "score": 2,
+          "choices": [
+            "15 minutes.",
+            "30 minutes.",
+            "1.5 hours.",
+            "3 hours."
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "What is special about the battery?",
+          "score": 2,
+          "choices": [
+            "It is built in an iPhone.",
+            "It is the smallest of its kind.",
+            "It can also be used as a charger.",
+            "It keeps power for about 30 days."
+          ]
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "Who mentions the transporting of the battery?",
+          "score": 2,
+          "choices": [
+            "P.S.",
+            "B.L.",
+            "M.C.",
+            "T.K."
+          ]
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "The customer comments on the battery are mainly about its ___.",
+          "score": 2,
+          "choices": [
+            "quality",
+            "service",
+            "function",
+            "shopping"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "65–68",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "People diet to look more attractive. Fish diet to avoid being beaten up, thrown out of their social group, and getting eaten as a result. That is the fascinating conclusion of the latest research into fish behavior by a team of Australian scientists.\nThe research team have discovered that subordinate fish voluntarily diet to avoid challenging their larger competitors. “In studying gobies we noticed that only the largest two individuals, a male and female, had breeding (繁殖) rights within the group,” explains Marian Wong. “All other group members are nonbreeding females, each being 5-10% smaller than its next largest competitor. We wanted to find out how they maintain this precise size separation.”\nThe reason for the size difference was easy to see. Once a subordinate fish grows to within 5-10% of the size of its larger competitor, it causes a fight which usually ends in the smaller goby being driven away from the group. More often than not, the evicted fish is then eaten up.\nIt appeared that the smaller fish were keeping themselves small in order to avoid challenging the boss fish. Whether they did so voluntarily, by restraining how much they ate, was not clear. The research team decided to do an experiment. They tried to fatten up some of the subordinate gobies to see what happened. To their surprise, the gobies simply refused the extra food they were offered, clearly preferring to remain small and avoid fights, over having a feast.\nThe discovery challenges the traditional scientific view of how boss individuals keep their position in a group. Previously it was thought that large individuals simply used their weight and size to threaten their subordinates and take more of the food for themselves, so keeping their competitors small.\nWhile the habits of gobies may seem a little mysterious, Dr. Wong explains that understanding the relationships between boss and subordinate animals is important to understanding how hierarchical (等级的) societies remain stable.\nThe research has proved the fact that voluntary dieting is a habit far from exclusive to humans. “As yet, we lack a complete understanding of how widespread the voluntary reduction of food intake is in nature,” the researchers comment. “Data on human dieting suggests that, while humans generally diet to improve health or increase attractiveness, rarely does it improve long-term health and males regularly prefer females that are fatter than the females' own ideal.”",
+      "parts": [
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "When a goby grows to within 5-10% of the size of its larger competitor, it ______.",
+          "score": 2,
+          "choices": [
+            "faces danger",
+            "has breeding rights",
+            "eats its competitor",
+            "leaves the group itself"
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "The underlined words “the evicted fish” in Paragraph 3 refer to _____.",
+          "score": 2,
+          "choices": [
+            "the fish beaten up",
+            "the fish found out",
+            "the fish fattened up",
+            "the fish driven away"
+          ]
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "The experiment showed that the smaller fish ____.",
+          "score": 2,
+          "choices": [
+            "fought over a feast",
+            "went on diet willingly",
+            "preferred some extra food",
+            "challenged the boss fish"
+          ]
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "What is the text mainly about?",
+          "score": 2,
+          "choices": [
+            "Fish dieting and human dieting.",
+            "Dieting and health.",
+            "Human dieting.",
+            "Fish dieting."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "69–72",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Andrew Ritchie, inventor of the Brompton folding bicycle, once said that the perfect portable bike would be “like a magic carpet... You could fold it up and put it into your pocket or handbag”. Then he paused: “But you'll always be limited by the size of the wheels. And so far no one has invented a folding wheel.”\nIt was a rare — indeed unique — occasion when I was able to put Ritchie right. A 19th-century inventor, William Henry James Grout, did in fact design a folding wheel. His bike, predictably named the Grout Portable, had a frame that split into two and a larger wheel that could be separated into four pieces. All the bits fitted into Grout's Wonderful Bag, a leather case.\nGrout's aim: to solve the problems of carrying a bike on a train. Now doesn't that sound familiar? Grout intended to find a way of making a bike small enough for train travel: his bike was a huge beast. And importantly, the design of early bicycles gave him an advantage: in Grout's day, tyres were solid, which made the business of splitting a wheel into four separate parts relatively simple. You couldn't do the same with a wheel fitted with a one-piece inflated (充气的) tyre.\nSo, in a 21st-century context, is the idea of the folding wheel dead? It is not. A British design engineer, Duncan Fitzsimons, has developed a wheel that can be squashed into something like a slender ellipse (椭圆). Throughout, the tyre remains inflated.\nWill the young Fitzsimons’s folding wheel make it into production? I haven’t the foggiest idea. But his inventiveness shows two things. First, people have been saying for more than a century that bike design has reached its limit, except for gradual advances. It’s as silly a concept now as it was 100 years ago: there's plenty still to go for. Second, it is in the field of folding bikes that we are seeing the most interesting inventions. You can buy a folding bike for less than £1,000 that can be knocked down so small that it can be carried on a plane — minus wheels, of course — as hand baggage.\nFolding wheels would make all manner of things possible. Have we yet got the magic carpet of Andrew Ritchie's imagination? No. But it's progress.",
+      "parts": [
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "We can infer from Paragraph 1 that the Brompton folding bike ________.",
+          "score": 2,
+          "choices": [
+            "was portable",
+            "had a folding wheel",
+            "could be put in a pocket",
+            "looked like a magic carpet"
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "We can learn from the text that the wheels of the Grout Portable ________.",
+          "score": 2,
+          "choices": [
+            "were difficult to separate",
+            "could be split into 6 pieces",
+            "were fitted with solid tyres",
+            "were hard to carry on a train"
+          ]
+        },
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "We can learn from the text that Fitzsimons’s invention ________.",
+          "score": 2,
+          "choices": [
+            "kept the tyre as a whole piece",
+            "was made into production soon",
+            "left little room for improvement",
+            "changed our views on bag design"
+          ]
+        },
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "Which of the following would be the best title for the text?",
+          "score": 2,
+          "choices": [
+            "Three folding bike inventors",
+            "The making of a folding bike",
+            "Progress in folding bike design",
+            "Ways of separating a bike wheel"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "73–75",
+      "section": "阅读表达",
+      "task": "阅读理解",
+      "stem": "阅读下面短文，并按照题目要求用英语回答问题。",
+      "score": 6,
+      "passage": "A long time ago, Milton S. Hershey, the creator of the popular chocolate bars, was dipped in warm chocolate. I know all about it. My grandfather was there!\nAt nineteen, Hershey established a candy business in Philadelphia. Although it failed, he tried again in several other cities and succeeded with Crystal A Caramels. But Hershey was not content. He began experimenting with chocolate and managed to sell his first chocolate bars in 1900. They were an instant success. In 1903, Hershey built a factory.\nHershey was usually pleasant and kind and enjoyed a good joke. However, in his chocolate factory, he held high standards for all the workers. He was both respected and feared. His anger would burst out when things didn't go as he'd expected, and workers were fired for mistakes.\nMy grandfather began working in the factory as a young man. His job was to push the vats (大桶) of warm chocolate to a storage area. To do this, he had to push the heavy vats up a ramp (斜坡) and across the walkway. One day, Hershey was walking backward on the walkway while my grandfather was pushing a vat of chocolate up the ramp. Bump. Clunk. Ker-plop! Hershey fell backward into the vat. Everyone else held their breath and ran up to pull him out. Grandfather froze in fear. Was he going to lose the job?\nHershey stood stiffly with his hands on his hips. Color rose in his face. He said something in a low voice. Then he smiled. \"It's not your fault, son,\" he said. \"I need to watch where I’m going.\" He put some chocolate in his mouth. \"Mmm, that’s good,\" he said. Everyone laughed. The tour continued, with Hershey dripping chocolate as he went. And Grandfather kept his job.",
+      "parts": [
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "What did Grandfather do in Hershey’s factory?（回答词数不超过 12 个）",
+          "score": 2
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "Why didn’t Hershey fire Grandfather?（回答词数不超过 10 个）",
+          "score": 2
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "What does the incident show us about Hershey?（回答词数不超过 15 个）",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "76–85",
+      "section": "任务型阅读",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，根据所读内容在文后图表的空格里填入适当的单词或短语。\n注意：每空不超过 3 个单词。表中 (a) 至 (j) 依次与各小问对应。\n{{table}}",
+      "table": [
+        [
+          "{{media:001}}"
+        ]
+      ],
+      "score": 10,
+      "passage": "What is eco-fashion? Eco-fashion is a complex phenomenon and the common use of the term covers two aspects of fashion—‘ecological’ and ‘ethical’ (伦理的). Ecological fashion usually refers to textile (织物) and clothing production processes and the environmental issues (议题) surrounding them; ethical fashion generally relates to the working conditions involved in the producing processes.\nWhat are the problems with fashion? Firstly, the production of textiles pollutes the environment heavily. Cotton-planting uses pesticides; sheep-farming and wool-cleaning contribute to global warming; synthetics-making (人造纤维生产) brings about harmful waste. Secondly, every stage of clothing production has a significant effect on the environment. They all use a great deal of energy, and some also involve harmful chemicals. In addition to this, there is a lot of waste produced in the process, especially in the form of polluted water. Thirdly, growing consumption levels and our shopping habits further worsen the bad effects. We are now buying clothes in increasing quantities without realizing the scale on which it affects natural environment, and we are also quick to throw away clothes that have been worn only a couple of times.\nThen, how to solve the problems? To a large degree, it is the fashion producers that really have the power and the responsibility to shape our future. There are numerous ways in which these producers can reduce their ecological footprint, from switching to green energy and reducing energy use, through selecting sustainable (可持续使用的) materials and choosing local suppliers, to recycle and minimize waste. On the other hand, as consumers we can all make contributions by selecting environmentally friendly clothing and reducing clothing consumption.\nNow many people are beginning to shop for organic food products because the benefits of eating food free of chemicals are straightforward and immediate. They relate directly to our personal health. In fact, choosing eco-fashion can also contribute to our personal health, though it is mostly done by way of keeping the health of the planet.",
+      "parts": [
+        {
+          "key": "Q76",
+          "number": "76",
+          "stem": "表中 (a)",
+          "score": 1
+        },
+        {
+          "key": "Q77",
+          "number": "77",
+          "stem": "表中 (b)",
+          "score": 1
+        },
+        {
+          "key": "Q78",
+          "number": "78",
+          "stem": "表中 (c)",
+          "score": 1
+        },
+        {
+          "key": "Q79",
+          "number": "79",
+          "stem": "表中 (d)",
+          "score": 1
+        },
+        {
+          "key": "Q80",
+          "number": "80",
+          "stem": "表中 (e)",
+          "score": 1
+        },
+        {
+          "key": "Q81",
+          "number": "81",
+          "stem": "表中 (f)",
+          "score": 1
+        },
+        {
+          "key": "Q82",
+          "number": "82",
+          "stem": "表中 (g)",
+          "score": 1
+        },
+        {
+          "key": "Q83",
+          "number": "83",
+          "stem": "表中 (h)",
+          "score": 1
+        },
+        {
+          "key": "Q84",
+          "number": "84",
+          "stem": "表中 (i)",
+          "score": 1
+        },
+        {
+          "key": "Q85",
+          "number": "85",
+          "stem": "表中 (j)",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "第四部分第二节",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "假设你是某中学新老师李红，请给你的朋友张华写一封信，告诉他你第一天上课的情况，主要内容如下：\n1. 描述一件课堂上令你印象深刻的事情；\n2. 介绍你处理该事的方式；\n3. 谈谈你的感想。\n注意：\n1. 词数不少于 120 个；\n2. 可适当发挥想象，增加细节，以使行文连贯；\n3. 文中不得出现与本人及学校相关的任何真实信息。",
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "001": {
+      "web": "figures/001.svg",
+      "print": "figures/001.pdf"
+    }
+  },
+  "figureHashes": {
+    "figures/001.svg": "6f0d3e3ee395e9b1eca6a79df72ceb34b81c3aa68d97c3813ad0a6eb530b6ef5",
+    "figures/001.pdf": "fa461d9212bcacba0bbde7c65365ca8f787e2211fef4a0d6509878fe29cb7ef7"
+  }
+}

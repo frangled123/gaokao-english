@@ -1,0 +1,436 @@
+{
+  "year": 2023,
+  "paper": "天津 2023 B",
+  "category": "分场",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "按场次与适用地区对照，见分场及卷型另核表",
+  "items": 15,
+  "listeningStatus": "可读 8 组听力原文",
+  "listeningGroups": 8,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "You were at the lake last weekend, weren't you? Did you get any fish?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I got a big one, but it got away."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What did the man do last weekend?",
+          "choices": [
+            "He went fishing.",
+            "He swam in the lake.",
+            "He bought a big fish."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Could you help me with my physics homework tonight? I'm really having trouble with it."
+        },
+        {
+          "speaker": "A",
+          "text": "Sorry, I'm busy tonight."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What does the man mean?",
+          "choices": [
+            "He is in real trouble.",
+            "He can't help her.",
+            "He's not good at physics."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Wake up, Tom. Don't you have to go to the airport?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yeah, I'll get up in 5 minutes. It's so early."
+        },
+        {
+          "speaker": "B",
+          "text": "Don't miss your plane. Have a good trip."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "Why does the woman wake the man up?",
+          "choices": [
+            "To take him to the airport.",
+            "To make him have breakfast.",
+            "To remind him of his flight."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I'm glad the English exam is over. Do you feel like studying tomorrow for our math exam?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, sure. Come over around 10."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What will the speakers probably be doing at about 10:00 tomorrow?",
+          "choices": [
+            "Learning English.",
+            "Studying together.",
+            "Taking a math exam."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do we have enough food for all the guests this evening?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure. Look, how much we have. The fridge is about to burst."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What does the woman mean?",
+          "choices": [
+            "There's plenty to eat.",
+            "The fridge's broken.",
+            "The food's burnt."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–8",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Patrick, is that you?"
+        },
+        {
+          "speaker": "A",
+          "text": "Selena, hello."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, well, Patrick Eastwood, how have you been?"
+        },
+        {
+          "speaker": "A",
+          "text": "Good, how are you? I haven't seen you for... how long?"
+        },
+        {
+          "speaker": "B",
+          "text": "At least 15 years. Wow!"
+        },
+        {
+          "speaker": "A",
+          "text": "Wow! So, what are you doing here? I thought you had moved to London."
+        },
+        {
+          "speaker": "B",
+          "text": "I was in London for about 5 years, but it didn't work out."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, I'm sorry to hear that. Are you OK?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm fine. The dream job wasn't really a dream, you know. And London is great, but it's so expensive. I mean, just the rent on a flat is crazy expensive."
+        },
+        {
+          "speaker": "A",
+          "text": "I see."
+        },
+        {
+          "speaker": "B",
+          "text": "So, I came back. Anyway, what about you?"
+        },
+        {
+          "speaker": "A",
+          "text": "Me? Oh, nothing new. I never left here. I'm married now. We've just celebrated our 10th anniversary."
+        },
+        {
+          "speaker": "B",
+          "text": "No way! You? Married? Too?"
+        },
+        {
+          "speaker": "A",
+          "text": "I don't think you know my wife. Her name's Cathy and we've got a daughter."
+        },
+        {
+          "speaker": "B",
+          "text": "Wow! How time flies! I'm happy for you."
+        },
+        {
+          "speaker": "A",
+          "text": "Thanks. You should really come round to the house one day."
+        },
+        {
+          "speaker": "B",
+          "text": "That would be great."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "When did the speakers meet last time?",
+          "choices": [
+            "About 5 years ago.",
+            "About 10 years ago.",
+            "About 15 years ago."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What do we know about the woman's life in London?",
+          "choices": [
+            "She had little time to rest.",
+            "She often had bad dreams.",
+            "She spent a lot on the rent."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "Who is Cathy?",
+          "choices": [
+            "The man's wife.",
+            "The woman's friend.",
+            "The man's daughter."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "9–11",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "What's bothering you, Mike?"
+        },
+        {
+          "speaker": "A",
+          "text": "The new term is about to start and I still haven't made up my mind which course to take."
+        },
+        {
+          "speaker": "B",
+          "text": "What are your options?"
+        },
+        {
+          "speaker": "A",
+          "text": "One is about website building. The other is about management."
+        },
+        {
+          "speaker": "B",
+          "text": "That's a tough choice. I guess it's all about which one meets your goals."
+        },
+        {
+          "speaker": "A",
+          "text": "My long-term goal is to start up my own business. What about you? Got any plans yourself?"
+        },
+        {
+          "speaker": "B",
+          "text": "My parents want me to go to medical school and become a doctor. But I want to be a teacher and I have registered for the teaching certificate programme."
+        },
+        {
+          "speaker": "A",
+          "text": "I wish I was as decisive as you. The more I think about it, the harder it gets."
+        },
+        {
+          "speaker": "B",
+          "text": "In any case, you have to listen to your inner voice."
+        },
+        {
+          "speaker": "A",
+          "text": "Right now, all I hear from the inside is my stomach calling."
+        },
+        {
+          "speaker": "B",
+          "text": "Then let's go to my family's restaurant. My grandpa always said, “Never make a hard decision on an empty stomach”."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What's bothering the man?",
+          "choices": [
+            "How to manage time.",
+            "Which course to take.",
+            "What website to build."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What's the man's long-term goal?",
+          "choices": [
+            "To start a business.",
+            "To become a teacher.",
+            "To go to medical school."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What are the speakers going to do next?",
+          "choices": [
+            "See a family doctor.",
+            "Go to a restaurant.",
+            "Visit the man's grandpa."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "12–15",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Good morning, everybody. First of all, may I welcome you to join us this term. I'm Chris Brown, the principal of our college, and I'm looking forward to getting to know you all. Now let's go through the arrangements for today together. When I finish this introduction, Dr Smith will tell you about the college rules. Then we'll have a short coffee break. After the break, we'll get together again in the school library. There, the college administrator will talk about financial matters and the social programme we have put together for the next few days. The afternoon is free for you to settle in on campus. And I would be pleased to see you for the formal dinner at 7.30 pm in the dining hall. It is, as I said, a formal dinner. So no jeans or shorts, please. Well, thank you all for being so attentive. I hope this indicates how you approach your studies. May I introduce Dr Edward Smith, our..."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What will Dr. Smith talk about?",
+          "choices": [
+            "The college rules.",
+            "The social program.",
+            "Financial matters."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "Where will they gather after the coffee break?",
+          "choices": [
+            "In the dining hall.",
+            "In the school library.",
+            "In the principal's office."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What is arranged in the evening?",
+          "choices": [
+            "A beach party.",
+            "A study project",
+            "A formal dinner."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What is the main purpose of the talk?",
+          "choices": [
+            "To support a charity.",
+            "To introduce a schedule.",
+            "To promote a discussion."
+          ],
+          "score": 1.5
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

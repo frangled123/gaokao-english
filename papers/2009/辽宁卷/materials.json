@@ -1,0 +1,1314 @@
+{
+  "year": 2009,
+  "paper": "辽宁卷",
+  "category": "主目录",
+  "status": "部分题组",
+  "missing": "书面表达（第四部分第二节）",
+  "evidence": "辽宁卷同期分题、答图与沪江文字对读",
+  "items": 76,
+  "listeningStatus": "可读 10 组听力原文，以本页已列材料为准",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "What do you think we need to buy for our new kitchen?"
+        },
+        {
+          "speaker": "A",
+          "text": "We've got a fridge and a dinner table already. We need some chairs."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What do the speakers need to buy?",
+          "choices": [
+            "A fridge.",
+            "A dinner table.",
+            "A few chairs."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I'd like to stay two nights, please."
+        },
+        {
+          "speaker": "B",
+          "text": "Do you want full board or half board?"
+        },
+        {
+          "speaker": "A",
+          "text": "What's the difference?"
+        },
+        {
+          "speaker": "B",
+          "text": "Full board includes all meals and half board includes just breakfast and dinner."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "Where are the speakers?",
+          "choices": [
+            "In a restaurant.",
+            "In a hotel.",
+            "In a school."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Shouldn't we invite Cathy to the party tonight?"
+        },
+        {
+          "speaker": "B",
+          "text": "Invite Cathy? She is the one who's planning the whole thing."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What does the woman mean?",
+          "choices": [
+            "Cathy will be at the party.",
+            "Cathy is too busy to come.",
+            "Cathy is going to be invited."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you say you were driving to town this morning?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I have to draw some money from the bank to pay my bookstore bills."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "Why does the woman plan to go to town?",
+          "choices": [
+            "To pay her bills in the bank.",
+            "To buy books in a bookstore.",
+            "To get some money from the bank."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What are you working on so hard?"
+        },
+        {
+          "speaker": "B",
+          "text": "An article for the newspaper. If I'm late, it won't get printed until next week."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What is the woman trying to do?",
+          "choices": [
+            "Finish some writing.",
+            "Print an article.",
+            "Find a newspaper."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Excuse me, I think you're in my seat."
+        },
+        {
+          "speaker": "B",
+          "text": "Sorry, but it says 7A on my boarding card."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, er... right... I asked for a window seat, you see..."
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, so did I. What's your seat number?"
+        },
+        {
+          "speaker": "A",
+          "text": "Let's see... Oh, it's 8A."
+        },
+        {
+          "speaker": "B",
+          "text": "So I guess you're in the seat behind me."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, yes. Sorry about that."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "What is the man doing?",
+          "choices": [
+            "Changing seats on the plane.",
+            "Asking for a window seat.",
+            "Trying to find his seat."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What is the woman's seat number?",
+          "choices": [
+            "6A.",
+            "7A.",
+            "8A."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can I help you?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, how much are these T-shirts?"
+        },
+        {
+          "speaker": "A",
+          "text": "They're $12.50 each."
+        },
+        {
+          "speaker": "B",
+          "text": "I like the green one, but it isn't big enough. Have you got a larger size?"
+        },
+        {
+          "speaker": "A",
+          "text": "Just a minute. No, I'm sorry, we haven't. What about the black one?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, it's too dark. I'd prefer something lighter, yellow or pink."
+        },
+        {
+          "speaker": "A",
+          "text": "How about the pink one?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, that's nice. I'll take it."
+        },
+        {
+          "speaker": "A",
+          "text": "That's $12.50 then, please."
+        },
+        {
+          "speaker": "B",
+          "text": "Here you are."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "Why doesn't the woman take the green T-shirt?",
+          "choices": [
+            "It's too small.",
+            "It's too dark.",
+            "It's too expensive."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What does the woman buy in the end?",
+          "choices": [
+            "A yellow T-shirt.",
+            "A blue T-shirt.",
+            "A pink T-shirt."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–12",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "So, how long have you been living in London?"
+        },
+        {
+          "speaker": "A",
+          "text": "Er, a couple of years. How long have you been working here?"
+        },
+        {
+          "speaker": "B",
+          "text": "Only a few months. I moved down here for the job. There was no work for me where I came from."
+        },
+        {
+          "speaker": "A",
+          "text": "Where did you come from then?"
+        },
+        {
+          "speaker": "B",
+          "text": "I came from a small village called Arnside near Lancaster a year ago. Um, there was nothing to do there, so I moved to London."
+        },
+        {
+          "speaker": "A",
+          "text": "Do you enjoy working here in this restaurant?"
+        },
+        {
+          "speaker": "B",
+          "text": "Very much so."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "How long has the man been in London?",
+          "choices": [
+            "One year.",
+            "A few years.",
+            "A couple of months."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "Why did the woman leave her hometown?",
+          "choices": [
+            "To lead a city life.",
+            "To open a restaurant.",
+            "To find a job."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "Where did the woman come from?",
+          "choices": [
+            "London.",
+            "Arnside.",
+            "Lancaster."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13–16",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I'm sure you've noticed a lot of things that are different about our school."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, yes. In the United States we don't have to carry a big school bag with us like you do."
+        },
+        {
+          "speaker": "A",
+          "text": "Why is that?"
+        },
+        {
+          "speaker": "B",
+          "text": "We have a locker of our own, which is a small box with a lock. We keep textbooks and our personal things in it. I just bring a daypack to school."
+        },
+        {
+          "speaker": "A",
+          "text": "A daypack?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. It's a small bag that you carry on your back."
+        },
+        {
+          "speaker": "A",
+          "text": "What do you carry in it?"
+        },
+        {
+          "speaker": "B",
+          "text": "My notebooks or a few books for homework."
+        },
+        {
+          "speaker": "A",
+          "text": "That's convenient. Is there anything else you've noticed about our school?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. I am surprised that everyone is so silent in class."
+        },
+        {
+          "speaker": "A",
+          "text": "What do you mean?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, we usually ask questions about exams, homework, or textbooks on the first day of the school year. The teacher likes such questions."
+        },
+        {
+          "speaker": "A",
+          "text": "So you felt it different."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. I expected to see a lot of discussions in class, because we learn that way in the United States."
+        },
+        {
+          "speaker": "A",
+          "text": "I see. That'll be a good topic for our school newspaper for the first month of the term. Nice talking with you. See you around. Bye."
+        },
+        {
+          "speaker": "B",
+          "text": "Bye."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What is a daypack?",
+          "choices": [
+            "A box.",
+            "A bag.",
+            "A lock."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What surprises the girl at school?",
+          "choices": [
+            "A lot of discussions in class.",
+            "Teachers giving little homework.",
+            "Few students asking questions in class."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "At what time of the school term does the conversation most probably take place?",
+          "choices": [
+            "At the end of it.",
+            "In the middle of it.",
+            "At the beginning of it."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What do we know about the girl?",
+          "choices": [
+            "She is new to the school.",
+            "She writes for the school newspaper.",
+            "She seldom asks questions in class."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "17–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Good morning, everybody. Today, for our writing class, we are glad to have Mr. Henry Stone with us, a well-known writer in this country. He's going to share with us his writing experiences. Now, Henry, please tell us how you find so many interesting things for your stories."
+        },
+        {
+          "speaker": "A",
+          "text": "OK. I watch people a lot. I do that when I travel. I've been to many countries such as Britain, Italy, and Sweden. So I spend a lot of time at airports. While waiting for my flights, I watch people passing by and start my imagination. For example, the other day, when I was waiting for my flight to Greece, I saw a couple. They were buying magazines at that moment. They were not wearing business clothes, but the man was carrying a suitcase. Every few seconds the woman looked around. I wondered if someone was following them. Perhaps they were running away and... You know, this reminded me of a story in the newspaper that day. A bank clerk stole one million pounds a week before and disappeared with his wife. There was a picture of them in the paper. The couple really looked like the thieves. Maybe I should stop them. Just then, I saw them say goodbye to each other and the woman walked away. Well, sometimes I make mistakes like that. But I find things like that very useful for my writing."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "What does Mr. Henry Stone do?",
+          "choices": [
+            "A bank clerk.",
+            "A teacher.",
+            "A writer."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "What does Henry like doing at airports?",
+          "choices": [
+            "Watching people.",
+            "Telling stories.",
+            "Reading magazines."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "What did Henry learn from the newspaper that day?",
+          "choices": [
+            "A valuable suitcase was missing.",
+            "A man stole money from a bank.",
+            "A woman ran away from home."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "Why was the woman at the airport?",
+          "choices": [
+            "She was traveling on business.",
+            "She was seeing the man off.",
+            "She was leaving for Greece."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Is it OK if I take this seat?\n— Sorry. ________.",
+      "score": 1,
+      "choices": [
+        "here you are",
+        "take it",
+        "it’s taken",
+        "never mind"
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "When we visited my old family home, memory came ________ back.",
+      "score": 1,
+      "choices": [
+        "flooding",
+        "to flood",
+        "flood",
+        "flooded"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "They’ve won their last three matches, ________ I find a bit surprising actually.",
+      "score": 1,
+      "choices": [
+        "that",
+        "when",
+        "what",
+        "which"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Excuse me, Marcia, a reporter from Vanity Fair ________ all day. Could you speak to her now?",
+      "score": 1,
+      "choices": [
+        "phones",
+        "has phoned",
+        "has been phoning",
+        "phoned"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Usually John would be late for meetings. But this time, ________ to my surprise, he arrived on time.",
+      "score": 1,
+      "choices": [
+        "little",
+        "much",
+        "ever",
+        "even"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "This area experienced ________ heaviest rainfall in ________ month of May.",
+      "score": 1,
+      "choices": [
+        "不填; a",
+        "a; the",
+        "the; the",
+        "the; a"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "________, you need to give all you have and try your best.",
+      "score": 1,
+      "choices": [
+        "Being a winner",
+        "To be a winner",
+        "Be a winner",
+        "Having been a winner"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "________ is the power of TV that it can make a person suddenly famous.",
+      "score": 1,
+      "choices": [
+        "Such",
+        "This",
+        "That",
+        "So"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The traffic is heavy these days. I ________ arrive a bit late, so could you save me a place?",
+      "score": 1,
+      "choices": [
+        "can",
+        "must",
+        "need",
+        "might"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "It just isn’t fair: ________ I was working as a waiter last month, my friends were lying on the beach.",
+      "score": 1,
+      "choices": [
+        "whenever",
+        "though",
+        "for",
+        "while"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "My parents have promised to come to see me before I ________ for Africa.",
+      "score": 1,
+      "choices": [
+        "have left",
+        "leave",
+        "left",
+        "will leave"
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Children need friends ________ their own age to play with.",
+      "score": 1,
+      "choices": [
+        "of",
+        "for",
+        "in",
+        "at"
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Peter’s jacket looked just the same as Jack’s, but it cost ________ his.",
+      "score": 1,
+      "choices": [
+        "as much twice as",
+        "twice as much as",
+        "much as twice as",
+        "as twice much as"
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "It’s the first time that he has been to Australia, ________?",
+      "score": 1,
+      "choices": [
+        "isn’t he",
+        "hasn’t he",
+        "isn’t it",
+        "hasn’t it"
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Sorry, do you mind if I smoke here?\n— Yes, ________.",
+      "score": 1,
+      "choices": [
+        "you could",
+        "go ahead",
+        "I do",
+        "my pleasure"
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 30.0,
+      "passage": "A young man was getting ready to graduate from college. For many months he had [[Q36]] a beautiful sports car in a dealer’s showroom, and [[Q37]] his father could well [[Q38]] it, he told him that was all he wanted.\nOn the morning of his graduation day his father called him into his own study and told him how [[Q39]] he was to have such a fine son. He handed his son a beautiful gift box. [[Q40]] but slightly disappointed, the young man [[Q41]] the box and found a lovely book. [[Q42]], he raised his voice at his father and said, “[[Q43]] all your money you give me a book?” and rushed out of the house, [[Q44]] the book in the study.\nHe did not contact (联系) his father for a whole year [[Q45]] one day he saw in the street an old man who looked like his father. He [[Q46]] he had to go back home and see his father.\nWhen he arrived at his father’s house, he was told that his father had been in hospital for a week. The moment he was about to [[Q47]] the hospital, he saw on the desk the [[Q48]] new book, just as he had left it one [[Q49]] ago. He opened it and began to [[Q50]] the pages. Suddenly, a car key [[Q51]] from an envelope taped behind the book. It had a tag (标签) with the dealer’s name, the [[Q52]] dealer who had the sports car he had [[Q53]]. On the tag was the [[Q54]] of his graduation, and the [[Q55]] PAID IN FULL.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "expected",
+            "enjoyed",
+            "admired",
+            "owned"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "finding",
+            "proving",
+            "deciding",
+            "knowing"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "afford",
+            "offer",
+            "keep",
+            "like"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "encouraged",
+            "comfortable",
+            "proud",
+            "moved"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "Nervous",
+            "Serious",
+            "Careful",
+            "Curious"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "packed",
+            "opened",
+            "picked up",
+            "put aside"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "Angrily",
+            "Eagerly",
+            "Calmly",
+            "Anxiously"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "At",
+            "From",
+            "With",
+            "To"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "tearing",
+            "putting",
+            "forgetting",
+            "leaving"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "until",
+            "as",
+            "before",
+            "unless"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "learned",
+            "realized",
+            "recognized",
+            "admitted"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "get to",
+            "search for",
+            "turn to",
+            "leave for"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "much",
+            "still",
+            "hardly",
+            "quite"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "year",
+            "month",
+            "week",
+            "day"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "clean",
+            "read",
+            "turn",
+            "count"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "lost",
+            "came",
+            "appeared",
+            "dropped"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "old",
+            "same",
+            "special",
+            "new"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "remembered",
+            "desired",
+            "found",
+            "met"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "picture",
+            "place",
+            "date",
+            "sign"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "words",
+            "information",
+            "messages",
+            "card"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "56–59",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "When I was going home to India last year, I called up my mother to ask if she wanted anything from China.\nWhen India had not opened up its markets to the world, I carried suitcase loads of dark glasses and jeans. Thankfully, we can get all these anywhere in India now.\nStill, her answer surprised me: “Green tea.”\nAs long as I can remember she didn’t even drink Indian tea.\nI dutifully bought a big packet of Longjing and headed home to hear the story. My mother and her brother, both regular newspaper readers, believed that Chinese green tea was the wonder drug for all illnesses.\nAt the turn of the century, China was not really familiar to the average Indian. It was a strange country.\nHow things change! And how soon!\nNow every town of any size seems to have a “China Market”. And everyone is talking about China.\nThe government of India has planned to send a team to China to see how things are done. A minister once said that India must open the doors for more foreign investment (投资) and such a step would “work wonders as it did for China”.\nBut it’s a two-way street. I just heard about a thousand Shenzhen office workers who have gone to Bangalore to train in software. Meanwhile, all the Indian IT majors are setting up a strong presence in China.\nNo wonder that trade, which was only in the millions just ten years ago, is expected to hit about US$15 billion for last year and US$20 billion by 2008, a goal set by both governments.\nNo wonder, my colleague wrote some weeks ago about this being the Sino-Indian (中印) century as the two countries started on January 1 the Sino-Indian Friendship Year.\nBut what is still a wonder to me is my mother drinking Chinese tea.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "Why did the mother ask for Chinese green tea?",
+          "score": 2,
+          "choices": [
+            "She was tired of Indian tea.",
+            "She had a son working in China.",
+            "She believed it had a curing effect.",
+            "She was fond of Chinese products."
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "What does the author mean by “it’s a two-way street” in Paragraph 10?",
+          "score": 2,
+          "choices": [
+            "China and India have different traffic rules.",
+            "Tea trade works wonders in both India and China.",
+            "Chinese products are popular in both China and India.",
+            "The exchanges between India and China benefit both."
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "What do we know about the Indian IT industry?",
+          "score": 2,
+          "choices": [
+            "It will move its head office to Shenzhen.",
+            "It is seeking further development in China.",
+            "It has attracted an investment of US＄15 billion.",
+            "It caught up with the US IT industry in 2008."
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "In the text the author expresses ________.",
+          "score": 2,
+          "choices": [
+            "his concern for his mother’s health",
+            "his support for drinking Chinese green tea",
+            "his surprise at China’s recent development",
+            "his wonder at the growth of India’s IT industry"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "60–63",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "What is eBay? The simple answer is that it is a global trading platform where nearly anyone can trade practically anything. People can sell and buy all kinds of products and goods, including cars, movies and DVDs, sporting goods, travel tickets, musical instruments, clothes and shoes—the list goes on and on.\nThe idea came from Peter Omidyar, who was born in Paris and moved to Washington when he was still a child. At high school, he became very interested in computer programming and after graduating from Tuft University in 1988, he worked for the next few years as a computer engineer. In his free time he started eBay as a kind of hobby, at first offering the service free by word of mouth. By 1996 there was so much traffic on the website that he had to upgrade (升级) and he began charging a fee to members. Joined by friend, Peter Skoll, and in 1998 by his capable CEO, Meg Whitman, he has never looked back. Even in the great .com crashes of the late 1990s, eBay has gone from strength to strength. It is now one of the ten most visited online shopping websites on the Internet.\neBay sells connections, not goods, putting buyer and seller into contact with each other. All you have to do is take an e-photo, write a description, fill out a sales form and you’re in business; the world is your market place. Of course for each item (商品) sold eBay gets a percentage and that is a great deal of money. Every day there are more than sixteen million items listed on eBay and eighty percent of the items are sold.",
+      "parts": [
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "We learn from the text that eBay provides people with ________.",
+          "score": 2,
+          "choices": [
+            "a way of buying and selling goods",
+            "a website for them to upgrade",
+            "a place to exhibit their own photos",
+            "a chance to buy things at low prices"
+          ]
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "Why did Peter create eBay after graduating from university?",
+          "score": 2,
+          "choices": [
+            "For fun.",
+            "To make money.",
+            "For gathering the engineers.",
+            "To fulfill a task of his company."
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "From “he has never looked back” in Paragraph 2 we learn that Peter ________.",
+          "score": 2,
+          "choices": [
+            "did not feel lonely",
+            "was always hopeful",
+            "did not think about the past",
+            "became more and more successful"
+          ]
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "How does eBay make money from its website?",
+          "score": 2,
+          "choices": [
+            "By bringing sellers together.",
+            "By charging for each sale.",
+            "By listing items online.",
+            "By making e-photos."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "64–67",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "A volcanic eruption in Iceland has sent ash across northern Europe. Airlines have stopped or changed the flights across the Atlantic Ocean, leaving hundreds of passengers stuck in airports.\nGrimsvom is one of the largest and most active volcanoes in Europe. What makes Grimsvom different is that it lies under a huge glacier (冰川) of ice up to 12 meters thick. The hot volcano heats up the ice above it, which then forms a layer (层) of water between the glacier and the volcano. This layer of water puts pressure on the volcano, keeping it stable. As the water flows out from under the glacier, the pressure lifts. The lava (岩浆) from the volcano then comes up to the surface. This is exactly what happened today.\nNow, airlines have to make changes to their flights so as not to fly through the clouds of volcanic ash. According to KLM, one of Europe’s biggest airlines, airplanes cannot go under the cloud or over it. Going through the cloud can result in ash getting stuck in the airplane’s engines, causing damage to the plane.\nThe eruption has also caused problems for animals in Iceland. The volcano left ash and sharp, glass-like rocks all over the countryside. Farmers are keeping their animals inside to stop them from eating ash-covered grass or the sharp objects.",
+      "parts": [
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "What makes Grimsvom different from other volcanoes?",
+          "score": 2,
+          "choices": [
+            "It is below ice.",
+            "It lies under the sea.",
+            "It is the largest volcano.",
+            "Its lava affects the airlines."
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "What keeps Grimsvom still?",
+          "score": 2,
+          "choices": [
+            "The slow flow of water.",
+            "The low water temperature.",
+            "The thick glacier.",
+            "The water pressure."
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "Which of the following is the result of the volcanic eruption?",
+          "score": 2,
+          "choices": [
+            "People stop traveling in Europe.",
+            "Airlines suffer from the loss of planes.",
+            "It becomes dangerous for animals to eat outside.",
+            "Farmers have lost many of their animals."
+          ]
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "This text is most probably taken from ________.",
+          "score": 2,
+          "choices": [
+            "a research paper",
+            "a newspaper report",
+            "a class presentation",
+            "a geography textbook"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "68–70",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 6,
+      "passage": "It is true that good writers rewrite and rewrite and then rewrite some more. But in order to work up the desire to rewrite, it is important to learn to like what you write at the early stage.\nI am surprised at the number of famous writers I know who say that they so dislike reading their own writing later that they even hate to look over the publishers’ opinions. One reason we may dislike reading our own work is that we’re often disappointed that the rich ideas in our minds seem very thin and plain when first written down. Jerry Fodor and Steven Pinker suggest that this fact may be a result of how our minds work.\nDifferent from popular belief, we do not usually think in the words and sentences of ordinary language but in symbols for ideas (known as ‘mentalese’), and writing our ideas down is an act of translation from that symbolic language. But while mentalese contains our thoughts in the form of a complex tapestry (织锦), writing can only be composed one thread at a time. Therefore it should not be surprising that our first attempt at expressing ideas should look so simple. It is only by repeatedly rewriting that we produce new threads and connect them to get closer to the ideas formed in our minds.\nWhen people write as if some strict critics (批评家) are looking over their shoulder, they are so worried about what this critic might say that they get stuck before they even start. Peter Elbow makes an excellent suggestion to deal with this problem. When writing we should have two different minds. At the first stage, we should see every idea, as well as the words we use to express it, as wonderful and worth putting down. It is only during rewrites that we should examine what we excitedly wrote in the first stage and check for weaknesses.",
+      "parts": [
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "What do we learn from the text about those famous writers?",
+          "score": 2,
+          "choices": [
+            "They often regret writing poor works.",
+            "Some of them write surprisingly much.",
+            "Many of them hate reading their own works.",
+            "They are happy to review the publishers’ opinions."
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "What do people generally believe about the way human minds work?",
+          "score": 2,
+          "choices": [
+            "People think in words and sentences.",
+            "Human ideas are translated into symbols.",
+            "People think by connecting threads of ideas.",
+            "Human thoughts are expressed through pictures."
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "What can we conclude from the text?",
+          "score": 2,
+          "choices": [
+            "Most people believe we think in symbols.",
+            "Loving our own writing is scientifically reasonable.",
+            "The writers and critics can never reach an agreement.",
+            "Thinking and writing are different stages of mind at work."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "71–75",
+      "section": "七选五",
+      "task": "七选五",
+      "stem": "根据短文内容，从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。\nA. Attitude Is Everything\nB. Bring Organization into Your Home\nC. Here are several ways to choose a location.\nD. Building a Good Home Learning Environment\nE. Hold a can-do attitude and your child will follow your example.\nF. Setting up a space in a common area of your home can be a good idea for children.\nG. A child who learns to organize his space will carry organization into every corner of his life.",
+      "score": 10,
+      "passage": "[[Q71]]\nHome can be a great place for children to study. It’s important to provide a workspace of their own where they can read books or just write a letter to their friends.\n· Location （位置）\n[[Q72]] Kitchen and dining room are not so well suited for regular study, since books and pens get in the way of the day-to-day uses of those areas. Set up a place where a child can settle in and leave papers and pens at hand without having to clear everything away each night. For a child that likes being alone, set aside a corner of his bedroom, but keep it separate from things like games, music and other hobbies not related to studying.\n· Keeping Things in Order\nParents should encourage their child to spread out, but to leave it neat and orderly when he isn’t using his workspace. Ownership is very important for self-respect. [[Q73]] The workplace should be personal, but not another part of the playroom.\n· [[Q74]]\nEncourage the whole family to help build a supportive environment that children need for success in school. Give them a good example of how to deal with problems, how to manage time and get things done in the right way. [[Q75]] Study will be more enjoyable and effective when supported by the whole family.",
+      "parts": [
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "空位",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "第四部分第一节",
+      "section": "短文改错",
+      "task": "综合运用",
+      "stem": "假定英语课上老师要求同桌之间交换修改作文，请你修改你同桌写的以下作文。文中共有 10 处语言错误，每句中最多有两处。每处错误仅涉及一个单词的增加、删除或修改。\n增加：在缺词处加一个漏字符号（^），并在其下面写出该加的词。\n删除：把多余的词用斜线（＼）划掉。\n修改：在错的词下画一横线，并在该词下面写出修改后的词。\n注意：\n1. 每处错误及其修改均仅限一词；\n2. 只允许修改 10 处，多者（从第 11 处起）不计分。",
+      "score": 10,
+      "passage": "When I was in high school, most of my friend had bicycles. I hoped I could also have it. One day I saw a second-hand bicycle, that was only one hundred yuan. I asked my father the money. But he said he could only give me half of the money. He should find the other half myself. So I went to sell newspapers after the school. My father was pleased if I showed him the money a month after. He gives me the other fifty. You can imagine how much happy I was when I rode to school on my own bicycle.",
+      "parts": [
+        {
+          "key": "Edit",
+          "number": "1",
+          "stem": "按要求修改原文中的十处错误。",
+          "score": 10
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

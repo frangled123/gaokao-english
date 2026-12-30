@@ -1,0 +1,424 @@
+{
+  "year": 2022,
+  "paper": "天津 2022 B",
+  "category": "分场",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "按场次与适用地区对照，见分场及卷型另核表",
+  "items": 15,
+  "listeningStatus": "可读 8 组听力原文",
+  "listeningGroups": 8,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Why don't you fly to London? It's very cheap now."
+        },
+        {
+          "speaker": "A",
+          "text": "I failed to book a seat on the plane, so I decided to go by train."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "How will the man travel to London?",
+          "choices": [
+            "By bus.",
+            "By air.",
+            "By train."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "There is a limit of three books for each person."
+        },
+        {
+          "speaker": "A",
+          "text": "Fine. I don't want to borrow more than that."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "Where does this conversation most probably take place?",
+          "choices": [
+            "In a hotel.",
+            "In a library.",
+            "In a gym."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Did you bring home the tomato seeds for the vegetable garden?"
+        },
+        {
+          "speaker": "A",
+          "text": "I was so lucky. The supermarket was still open when I got there."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What does the man mean?",
+          "choices": [
+            "He got the tomato seeds.",
+            "He bought the vegetable.",
+            "He went to the garden."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can I make an appointment to see Dr. Wang today? I have a very bad toothache."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, how about 3 o'clock this afternoon?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What does Dr. Wang most probably do?",
+          "choices": [
+            "He's an artist.",
+            "He's a scientist.",
+            "He's a dentist."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Lisa, do you have a minute? I need to talk to you."
+        },
+        {
+          "speaker": "B",
+          "text": "OK, but I'm very busy this morning. I'll be free after lunchtime."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "When are the speakers probably going to talk?",
+          "choices": [
+            "At lunchtime.",
+            "This morning.",
+            "In the afternoon."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–8",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hello, George! Where are you off to in such a hurry?"
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, hi, Mary. I'm going shopping."
+        },
+        {
+          "speaker": "B",
+          "text": "So late in the evening? I always thought you went early in the afternoon before the rush."
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, but some guests have arrived suddenly."
+        },
+        {
+          "speaker": "B",
+          "text": "Why don't you take them out for a meal? To the Genals or somewhere?"
+        },
+        {
+          "speaker": "A",
+          "text": "I could take some people out, but not these."
+        },
+        {
+          "speaker": "B",
+          "text": "And what's so special about them if I may ask?"
+        },
+        {
+          "speaker": "A",
+          "text": "They are my girlfriend's parents."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, well! I quite understand now. You have to show them your skills as a cook."
+        },
+        {
+          "speaker": "A",
+          "text": "That's right!"
+        },
+        {
+          "speaker": "B",
+          "text": "And where is your girlfriend? Isn't she with her parents? Couldn't she have gone to the shops instead of you?"
+        },
+        {
+          "speaker": "A",
+          "text": "She's on business in Paris at the moment. She's a tour guide."
+        },
+        {
+          "speaker": "B",
+          "text": "That's very nice. I'd like to have become a tour guide, too. I love traveling."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "When does the man usually go shopping?",
+          "choices": [
+            "Late in the evening.",
+            "Before rush hour.",
+            "In the early morning."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What does the woman suggest that the man do?",
+          "choices": [
+            "Buy a special gift.",
+            "Try to find a cook.",
+            "Go out for dinner."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What is the man's girlfriend doing in Paris?",
+          "choices": [
+            "Working as a guide.",
+            "Meeting her parents.",
+            "Spending her holiday."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "9–11",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hi, Larry! Are you waiting to see Professor James too?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yeah, I'm here for the interview to be his teaching assistant next term."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, I know all about that job. I did it two years ago."
+        },
+        {
+          "speaker": "A",
+          "text": "Really? Did you like it?"
+        },
+        {
+          "speaker": "B",
+          "text": "I think it's the best I've had at school. It paid ten dollars an hour, much more than working at the school library."
+        },
+        {
+          "speaker": "A",
+          "text": "That is a good pay. What did you do?"
+        },
+        {
+          "speaker": "B",
+          "text": "I was in charge of grading all the homework. I never had trouble doing it."
+        },
+        {
+          "speaker": "A",
+          "text": "I think I enjoy doing that sort of work. It would be a very good experience for anyone thinking about becoming a teacher."
+        },
+        {
+          "speaker": "B",
+          "text": "Absolutely! It would also help to build up your computer skills."
+        },
+        {
+          "speaker": "A",
+          "text": "The job sounds great, but I'm a little worried about how much time it might take."
+        },
+        {
+          "speaker": "B",
+          "text": "It's pretty reasonable. It never took me more than five hours a week."
+        },
+        {
+          "speaker": "A",
+          "text": "Great!"
+        },
+        {
+          "speaker": "B",
+          "text": "Good luck with your interview!"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "How does the woman think of the job?",
+          "choices": [
+            "It was worthwhile.",
+            "It took a lot of time.",
+            "It was difficult."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What did the woman mainly do for the job?",
+          "choices": [
+            "She gave computer training.",
+            "She graded homework.",
+            "She taught classes."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What is the man worried about?",
+          "choices": [
+            "The result of the interview.",
+            "The amount of working time.",
+            "The payment of the job."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "12–15",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Good morning, everyone, and welcome to our museum! As you can see, it's a very modern building, designed to remind us how men are linked to the sea. The museum isn't only housed in this building. There are a number of historic ships outside in the sea. You can go on a tour of one of them. However, a word of warning: I don't recommend it for the grandmas and grandpas, because there are lots of stairs to climb. Let's take a walk around the museum now. The first room we are coming to is the theater, where you can watch a video about Captain Cook. Now, we're moving along the gallery. Here we've got some wonderful paintings of the sea. You can also go upstairs from here to the top floor to visit the education center. There is a good little library in it. Now I'm going to leave you to walk around the museum on your own for a while. We'll meet back again at the information desk in one and a half hours. I hope you enjoy your time."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "Why is the ship tour unsuitable for elderly people?",
+          "choices": [
+            "There are many steps.",
+            "The ship is far away.",
+            "It's windy outside"
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "Where is the library located?",
+          "choices": [
+            "Near the information desk.",
+            "In the education center.",
+            "Beside the gallery."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "When will the speaker meet the visitors again?",
+          "choices": [
+            "In 2.5 hours.",
+            "In 1 hour.",
+            "In 1.5 hours."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What is the theme of the museum?",
+          "choices": [
+            "Man and the sea.",
+            "Famous captains.",
+            "Historic buildings."
+          ],
+          "score": 1.5
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

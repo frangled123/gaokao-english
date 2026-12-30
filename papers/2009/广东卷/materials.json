@@ -1,0 +1,1091 @@
+{
+  "year": 2009,
+  "paper": "广东卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "同期媒体分题原图，1–62 题",
+  "items": 62,
+  "listeningStatus": "可读 6 组听力原文",
+  "listeningGroups": 6,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1–3",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Excuse me, ma'am. I'm looking for a place to eat. Can you tell me if there are any restaurants in this shopping center?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure. There are several. What kind of food are you thinking about?"
+        },
+        {
+          "speaker": "A",
+          "text": "I'm not sure. Anything but fast food."
+        },
+        {
+          "speaker": "B",
+          "text": "There's a nice Japanese restaurant upstairs. It's a little expensive, but the food is good."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, sounds good, but I ate Japanese food last night. I'd rather try something else."
+        },
+        {
+          "speaker": "B",
+          "text": "Ok, how about Italian, or maybe Chinese?"
+        },
+        {
+          "speaker": "A",
+          "text": "Italian sounds good, but so does Chinese. I just can't decide. Are there any American places here?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, there's a very good steak house downstairs, across the parking lot. What do you think of it?"
+        },
+        {
+          "speaker": "A",
+          "text": "I'm sorry to be such a bother, but nothing strikes my fancy. I guess I just won't eat anything for a while."
+        },
+        {
+          "speaker": "B",
+          "text": "Well. I'm afraid that's all we have here."
+        },
+        {
+          "speaker": "A",
+          "text": "That's too bad. I'm sorry about my indecision. I guess what I really need is a good buffet."
+        },
+        {
+          "speaker": "B",
+          "text": "Hmm, I remember going to a buffet not far from here. They have foods from several different countries. It's about two blocks away. It's quite good, too."
+        },
+        {
+          "speaker": "A",
+          "text": "That sounds great! Maybe I should do that."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "Why doesn't the man choose Japanese food?",
+          "choices": [
+            "He doesn't like Japanese food.",
+            "He ate Japanese food last night.",
+            "He thinks Japanese food is expensive."
+          ],
+          "score": 2
+        },
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What does the man really want to eat?",
+          "choices": [
+            "Buffet.",
+            "Fast food.",
+            "Chinese food."
+          ],
+          "score": 2
+        },
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "Where will the man probably eat?",
+          "choices": [
+            "In a steak house.",
+            "In the shopping center.",
+            "Outside the shopping center."
+          ],
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "4–6",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Err... Dad, are you going to miss me when I leave for college next week?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yeah."
+        },
+        {
+          "speaker": "B",
+          "text": "No, Dad, seriously. I mean you're always talking about how much money you'll save on food, hot water and gas while I'm gone."
+        },
+        {
+          "speaker": "A",
+          "text": "Of course I will. No. Err... well, I'll miss you, of course. You know, I'm proud of you for that. Getting a university degree is a real accomplishment."
+        },
+        {
+          "speaker": "B",
+          "text": "Exactly."
+        },
+        {
+          "speaker": "A",
+          "text": "But let's go over the to-do list. Have you registered for food at the university canteen? So you don't have to eat instant noodles every day."
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, but mum said I could take some food from home to get me started."
+        },
+        {
+          "speaker": "A",
+          "text": "OK, ok. You know, Business Administration will be a great major for you."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, Dad, err..."
+        },
+        {
+          "speaker": "A",
+          "text": "And future possibilities, a great salary, opportunities to make a difference in the community and supporting..."
+        },
+        {
+          "speaker": "B",
+          "text": "Dad, I changed my major."
+        },
+        {
+          "speaker": "A",
+          "text": "What? You changed your major? You switched majors?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, I really thought about it. After talking it over with Mum, I've decided to major in Wildlife Science."
+        },
+        {
+          "speaker": "A",
+          "text": "What?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "Why is the man proud of his daughter?",
+          "choices": [
+            "Because she's going to college.",
+            "Because she's going to leave home.",
+            "Because she'll save money on food."
+          ],
+          "score": 2
+        },
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What does the man remind his daughter to do?",
+          "choices": [
+            "Take some food.",
+            "Register for food.",
+            "Eat instant noodles."
+          ],
+          "score": 2
+        },
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "What is the man surprised to hear?",
+          "choices": [
+            "His daughter decides to change her major.",
+            "His daughter has a discussion with her Mom.",
+            "Business administration is a great major."
+          ],
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "7–9",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Now, I want to talk a little bit about how the courses are going on here in the United States. It's so different. I came from China and even in college, all we have to do in the class is to be a good listener. You go to the class, you listen to whatever the professor or the teacher says, and take notes and that's it. You go back home and do some review before exams. Maybe you walk out of the exam and you forget everything. But here, from the very beginning, the first class, you've got to be very active. You have to be prepared before you go to the class. You read the material the professor assigned to you and you do some research, maybe read the newspaper, like the Wall Street Journal for business students. And take some notes from the articles you read about the topics. Many of the professors give grades about the participation in class. So you cannot just keep quiet and take notes from whatever everybody else said. You have to speak out yourself, your opinion. It's very interesting, one of our professors said, you know, I don't want to listen to you like I agree with someone else. I want to know what your opinion is."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "Who is the speaker?",
+          "choices": [
+            "A college student in China.",
+            "A Chinese student in the US.",
+            "An American student in the US."
+          ],
+          "score": 2
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "How do Chinese students learn in class?",
+          "choices": [
+            "They study textbooks.",
+            "They listen and take notes.",
+            "They review before exams."
+          ],
+          "score": 2
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What does the American professor want to know?",
+          "choices": [
+            "The class's opinion.",
+            "The student's research.",
+            "The student's opinion."
+          ],
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "10–12",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Where did you buy your new computer?"
+        },
+        {
+          "speaker": "B",
+          "text": "I ordered it online. I saved 20% doing it that way."
+        },
+        {
+          "speaker": "A",
+          "text": "Weren't you scared of being cheated?"
+        },
+        {
+          "speaker": "B",
+          "text": "No. I order things online all the time and I've never had a problem. I use a special pay card and only buy from sellers with good reputation. The pay card makes it much safer for the consumer because they will return your money if you don't receive the product."
+        },
+        {
+          "speaker": "A",
+          "text": "Why is it so much cheaper to buy online?"
+        },
+        {
+          "speaker": "B",
+          "text": "Selling online is much cheaper for the seller. They don't need to pay staff or rent a huge store. In a competitive market, these savings are passed on to the consumer."
+        },
+        {
+          "speaker": "A",
+          "text": "How does the pay card company make money?"
+        },
+        {
+          "speaker": "B",
+          "text": "They just take a couple percent of each buy. Even with that fee, it's still often cheaper to buy online. It really depends on where you shop and what you are buying though."
+        },
+        {
+          "speaker": "A",
+          "text": "Why do so many people still buy things in stores then?"
+        },
+        {
+          "speaker": "B",
+          "text": "A lot of people still feel it's safer to buy things that way. Some people don't really mind paying more."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "Where did the woman buy her new computer?",
+          "choices": [
+            "From a store.",
+            "From the Internet.",
+            "In a shopping center."
+          ],
+          "score": 2
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What makes it cheaper to buy online?",
+          "choices": [
+            "The seller has to rent a store.",
+            "The seller must pay its staff.",
+            "The seller can save money."
+          ],
+          "score": 2
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "Why do many people still buy things in the store?",
+          "choices": [
+            "They think it's easy.",
+            "They think it's cheap.",
+            "They think it's safe."
+          ],
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "13–15",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Take a quick glance around any home or work place. How many things are made of plastic? At first, plastic seemed wonderful. We could put food into plastic containers. If you go to a party, people often use plastic plates and cups. It takes a lot less time to throw everything into a plastic garbage bag instead of washing and drying the dishes the way people used to. Plastic made a lot of things cheaper or so it appeared at first, but is a plastic laundry basket really a bargain if it falls apart within six months and you have to buy a new one? I don't think so. Many things made of plastic simply don't last as long as items made of other materials. They are much more likely to end up in a landfill site after a short time. Our land and oceans are filling up with plastic garbage and it's going to be there for a long, long time. It's too much of a good thing. The production of plastic bottles, and bags and packaging is way out of control. A few communities have banned plastic shopping bags and some stores are encouraging people to bring their own reusable bags by charging for shopping bags."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "How does the wide use of plastic help in daily life?",
+          "choices": [
+            "It makes life convenient.",
+            "It makes life wonderful.",
+            "It makes life enjoyable."
+          ],
+          "score": 2
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What does the speaker think of things made of plastic?",
+          "choices": [
+            "They are cheaper.",
+            "They don't last long.",
+            "They appear attractive."
+          ],
+          "score": 2
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "How do stores promote using reusable bags?",
+          "choices": [
+            "By selling plastic bags.",
+            "By banning plastic bags.",
+            "By charging for plastic bags."
+          ],
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "16–20",
+      "section": "听力 · 第二节 听取信息",
+      "task": "听力",
+      "stem": "听下面一段独白，请根据题目要求，从所听到的内容中获取必要的信息，填入答题卡相应的空格中。听录音前，你将有 10 秒钟的阅题时间。录音读两遍。你将有 60 秒钟的作答时间。\n{{table}}",
+      "table": [
+        [
+          {
+            "text": "The National Flower Festival",
+            "colspan": 6
+          }
+        ],
+        [
+          "Event",
+          "Date",
+          "Time",
+          "Location",
+          "Activity",
+          "Ticket"
+        ],
+        [
+          "Opening",
+          "(a) ______",
+          "",
+          "National Building Museum",
+          "cultural events",
+          ""
+        ],
+        [
+          {
+            "text": "Parade",
+            "rowspan": 3
+          },
+          {
+            "text": "April 4",
+            "rowspan": 3
+          },
+          {
+            "text": "10 a.m. - noon",
+            "rowspan": 3
+          },
+          {
+            "text": "along the streets",
+            "rowspan": 3
+          },
+          "parading with a lot of",
+          "Admission to reviewing"
+        ],
+        [
+          "balloons, 11 marching",
+          "booths is (c) ______,"
+        ],
+        [
+          "bands and many (b) ______",
+          "standing is free."
+        ],
+        [
+          {
+            "text": "(d) ______",
+            "rowspan": 3
+          },
+          {
+            "text": "",
+            "rowspan": 3
+          },
+          {
+            "text": "11 a.m. - 6 p.m.",
+            "rowspan": 3
+          },
+          {
+            "text": "six blocks of streets",
+            "rowspan": 3
+          },
+          "singing and dancing",
+          {
+            "text": "",
+            "rowspan": 3
+          }
+        ],
+        [
+          "performance, tasting"
+        ],
+        [
+          "different drinks and dishes"
+        ],
+        [
+          {
+            "text": "Closing",
+            "rowspan": 3
+          },
+          {
+            "text": "April 11",
+            "rowspan": 3
+          },
+          {
+            "text": "",
+            "rowspan": 3
+          },
+          {
+            "text": "on the (e) ______",
+            "rowspan": 3
+          },
+          "walking past festival",
+          {
+            "text": "",
+            "rowspan": 3
+          }
+        ],
+        [
+          "artwork, spectacular"
+        ],
+        [
+          "fireworks display"
+        ]
+      ],
+      "score": 5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Hello, everybody. I'm going to tell you something about the 2009 National Flower Festival. It includes the city's largest parade, street fair and a city-wide party, and is expected to attract more than 1 million people. And this year, the organizers are making a special effort to make it green through recycling and tree-plantings around the city. The festival opens on Saturday March 28th at the National Building Museum with cultural events, arts and crafts, demos and performances. Parading starts on Saturday, April 4th, from 10:00 a.m. to noon. It's estimated that more than 100,000 people will gather along the streets for the event. This year's parade features a lot of balloons, 11 marching bands and many cartoon characters. Admission to the reviewing booth is $17 per person. Please call Ticketmaster at 800-551-SEAT. Standing along the route is free. As the parade concludes, the nation's largest street fair opens from 11:00 a.m. to 6:00 p.m. It fills six blocks of streets with special sights, smells and sounds. Visitors to the free stages may enjoy singing and dancing performance while tasting different drinks and dishes. During the final weekend of the festival, activities take place on the river side. The day starts with a walk past festival artwork, Saturday, April 11th, and concludes with a spectacular fireworks display."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "(a) Opening",
+          "score": 1
+        },
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "(b) Parade, activity",
+          "score": 1
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "(c) Parade, ticket",
+          "score": 1
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "(d) 11 a.m. - 6 p.m.",
+          "score": 1
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "(e) Closing",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "21–30",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 20,
+      "passage": "Alfred Nobel became a millionaire and changed the ways of mining, construction, and warfare as the inventor of dynamite (炸药). On April 12, 1888, Alfred’s brother Ludwig died of heart attack. A major French newspaper [[Q21]] his brother for him and carried an article [[Q22]] the death of Alfred Nobel. “The merchant of death is dead,” the article read. “Dr. Alfred Nobel, who became [[Q23]] by finding ways to kill more people faster than ever before, died yesterday.” Nobel was [[Q24]] to find out not that he had died, but that, when his time was up, he would be thought of only as one who profited from [[Q25]] and destruction.\nTo make sure that he was [[Q26]] with love and respect, Nobel arranged in his [[Q27]] to give the largest part of his money to [[Q28]] the Nobel prizes, which would be awarded to people who made great [[Q29]] to the causes of peace, literature, and the sciences. So [[Q30]], Nobel had to die before he realized what his life was really about.",
+      "parts": [
+        {
+          "key": "Q21",
+          "number": "21",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "found",
+            "misunderstood",
+            "mistook",
+            "judged"
+          ]
+        },
+        {
+          "key": "Q22",
+          "number": "22",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "introducing",
+            "announcing",
+            "implying",
+            "advertising"
+          ]
+        },
+        {
+          "key": "Q23",
+          "number": "23",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "famous",
+            "sick",
+            "rich",
+            "popular"
+          ]
+        },
+        {
+          "key": "Q24",
+          "number": "24",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "upset",
+            "anxious",
+            "excited",
+            "pleased"
+          ]
+        },
+        {
+          "key": "Q25",
+          "number": "25",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "death",
+            "disease",
+            "trouble",
+            "attack"
+          ]
+        },
+        {
+          "key": "Q26",
+          "number": "26",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "repaid",
+            "described",
+            "supported",
+            "remembered"
+          ]
+        },
+        {
+          "key": "Q27",
+          "number": "27",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "book",
+            "article",
+            "will",
+            "contract"
+          ]
+        },
+        {
+          "key": "Q28",
+          "number": "28",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "establish",
+            "form",
+            "develop",
+            "promote"
+          ]
+        },
+        {
+          "key": "Q29",
+          "number": "29",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "additions",
+            "sacrifices",
+            "changes",
+            "contributions"
+          ]
+        },
+        {
+          "key": "Q30",
+          "number": "30",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "generally",
+            "basically",
+            "usually",
+            "certainly"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "31–40",
+      "section": "语法填空",
+      "task": "语法填空",
+      "stem": "阅读下面短文，在空白处填入 1 个适当的单词或括号内单词的正确形式。",
+      "score": 15.0,
+      "passage": "Jane was walking round the department store. She remembered how difficult [[Q31]] was to choose a suitable Christmas present for her father. She wished that he was as easy [[Q32]] as her mother, who was always delighted with perfume.\nBesides, shopping at this time of the year was not [[Q33]] pleasant experience: people stepped on your feet or [[Q34]] you with their elbows (肘部), hurrying ahead to get to a bargain.\nJane paused in front of a counter [[Q35]] some attractive ties were on display. “They are real silk,” the assistant tried to attract her. “Worth double the price.” But Jane knew from past experience that her [[Q36]] of ties hardly ever pleased her father.\nJane stopped where a small crowd of men had gathered. She found some good quality pipes [[Q37]] sale. She did not hesitate for long: although her father smoked a pipe only once in a while, she knew that this was a present which was bound to please [[Q38]].\nWhen Jane got home, with her small but well-chosen present in her bag, her parents were already [[Q39]] table having supper. Her mother was excited. “Your father has at last decided to stop smoking,” Jane [[Q40]].",
+      "parts": [
+        {
+          "key": "Q31",
+          "number": "31",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q32",
+          "number": "32",
+          "stem": "please",
+          "score": 1.5
+        },
+        {
+          "key": "Q33",
+          "number": "33",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q34",
+          "number": "34",
+          "stem": "push",
+          "score": 1.5
+        },
+        {
+          "key": "Q35",
+          "number": "35",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "choose",
+          "score": 1.5
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "inform",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "41–45",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 10,
+      "passage": "Lisa was running late. Lisa, 25, had a lot to do at work, plus visitors on the way: her parents were coming in for Thanksgiving from her hometown. But as she hurried down the subway stairs, she started to feel uncomfortably warm. By the time she got to the platform, Lisa felt weak and tired—maybe it hadn’t been a good idea to give blood the night before, she thought. She rested herself against a post close to the tracks.\nSeveral yards away, Frank, 43, and his girlfriend, Jennifer, found a spot close to where the front of the train would stop. They were deep in discussion about a house they were thinking of buying.\nBut when he heard the scream, followed by someone yelling, “Oh, my God, she fell in!” Frank didn’t hesitate. He jumped down to the tracks and ran some 40 feet toward the body lying on the rails. “No! Not you!” his girlfriend screamed after him.\nShe was right to be alarmed. By the time Frank reached Lisa, he could feel the tracks shaking and see the light coming. The train was about 20 seconds from the station.\nIt was hard to lift her. She was just out. But he managed to raise her the four feet to the platform so that bystanders could hold her by the arms and drag her away from the edge. That was where Lisa briefly regained consciousness, felt herself being pulled along the ground, and saw someone else holding her purse.\nLisa thought she’d been robbed. A woman held her hand and a man gave his shirt to help stop the blood pouring from her head. And she tried to talk but she couldn’t, and that was when she realized how much pain she was in.\nPolice and fire officials soon arrived, and Frank told the story to an officer. Jennifer said her boyfriend was calm on their 40-minute train ride downtown—just as he had been seconds after the rescue, which made her think about her reaction at the time. “I saw the train coming and I was thinking he was going to die,” she explained.",
+      "parts": [
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "What was the most probable cause for Lisa’s weakness?",
+          "score": 2,
+          "choices": [
+            "She had run a long way.",
+            "She felt hot in the subway.",
+            "She had done a lot of work.",
+            "She had donated blood the night before."
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "Why did Jennifer try to stop her boyfriend?",
+          "score": 2,
+          "choices": [
+            "Because they would miss their train.",
+            "Because he didn’t see the train coming.",
+            "Because she was sure Lisa was hard to lift.",
+            "Because she was afraid the train would kill him."
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "How did Frank save Lisa?",
+          "score": 2,
+          "choices": [
+            "By lifting her to the platform.",
+            "By helping her rise to her feet.",
+            "By pulling her along the ground.",
+            "By dragging her away from the edge."
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "When did Lisa become conscious again?",
+          "score": 2,
+          "choices": [
+            "When the train was leaving.",
+            "After she was back on the platform.",
+            "After the police and fire officials came.",
+            "When a man was cleaning the blood from her head."
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "The passage is intended to _____________.",
+          "score": 2,
+          "choices": [
+            "warn us of the danger in the subway",
+            "show us how to save people in the subway",
+            "tell us about a subway rescue",
+            "report a traffic accident"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "46–50",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 10,
+      "passage": "We once had a poster competition in our fifth grade art class.\n“You could win prizes,” our teacher told us as she wrote the poster information on the blackboard. She passed out sheets of construction paper while continuing, “The first prize is ten dollars. You just have to make sure that the words on the blackboard appear somewhere on your poster.”\nWe studied the board critically. Some of us looked with one eye and held up certain colors against the blackboard, rocking the sheets to the right or left while we conjured up our designs. Others twisted their hair around their fingers or chewed their erasers while deep in thought. We had plans for that ten-dollar grand prize, each and every one of us. I'm going to spend mine on candies, one hopeful would announce, while another practiced looking serious, wise and rich.\nEveryone in the class made a poster. Some of us used parts of those fancy paper napkins, while others used nothing but colored construction paper. Some of us used big designs, and some of us preferred to gather our art tidily down in one corner of our poster and let the space draw the viewer's attention to it. Some of us would wander past the good students’ desks and then return to our own projects with a growing sense of hopelessness. It was yet another grown-up trick of the sort they seemed especially fond of, making all of us believe we had a fair chance, and then always—always—rewarding the same old winners.\nI believe I drew a sailboat, but I can’t say that with any certainty. I made it. I admired it. I determined it to be the very best of all of the posters I had seen, and then I turned it in.\nMinutes passed.\nNo one came along to give me the grand prize, and then someone distracted me, and I probably never would have thought about that poster again.\nI was still sitting at my desk, thinking, What poster? when the teacher gave me an envelope with a ten-dollar bill in it and everyone in the class applauded for me.",
+      "parts": [
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "What was the teacher's requirement for the poster?",
+          "score": 2,
+          "choices": [
+            "It must appear in time.",
+            "It must be done in class.",
+            "It must be done on a construction sheet.",
+            "It must include the words on the blackboard."
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "The underlined phrase “conjured up” in paragraph 3 most probably means _____________.",
+          "score": 2,
+          "choices": [
+            "formed an idea for",
+            "made an outline for",
+            "made some space for",
+            "chose some colors for"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "After the teacher’s words, all the students in the class _________.",
+          "score": 2,
+          "choices": [
+            "looked very serious",
+            "thought they would be rich",
+            "began to think about their designs",
+            "began to play games"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "After seeing the good students’ designs, some students _________.",
+          "score": 2,
+          "choices": [
+            "loved their own designs more",
+            "thought they had a fair chance",
+            "put their own designs in a corner",
+            "thought they would not win the prize"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "We can infer from the passage that the author ______________.",
+          "score": 2,
+          "choices": [
+            "enjoyed grown-up tricks very much",
+            "loved poster competitions very much",
+            "felt surprised to win the competition",
+            "became wise and rich after the competition"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "51–55",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 10,
+      "passage": "A few years ago I had an “aha!” moment regarding handwriting.\nI had in my hand a sheet of paper with handwritten instructions on it for some sort of editorial task. It occurred at first that I did not recognize the handwriting, and then I realized whose it must be. I finally became aware of the fact that I had been working with this colleague for at least a year, maybe two, and yet I did not recognize her handwriting at that point.\nIt was a very important event in the computerization of life—a sign that the informal, friendly communication of people working together in an office had changed from notes in pen to instant messages and emails. There was a time when our workdays were filled with little letters, and we recognized one another's handwriting the way we knew voices or faces.\nAs a child visiting my father’s office, I was pleased to recognize, in little notes on the desks of his staff, the same handwriting I would see at home in the notes he would leave on the fridge—except that those notes were signed “dad” instead of “RFW”.\nAll this has been on my mind because of the talk about The Rise and Fall of Handwriting, a book by Florey. She shows in her book a deep concern about the fall of handwriting and the failure of schools to teach children to write well, but many others argue that people in a digital age can’t be expected to learn to hold a pen.\nI don’t buy it.\nI don’t want to see anyone cut off from the expressive, personal associations that a pen still promotes better than a digital keyboard does. For many a biographer, part of really getting to know their subjects is learning to read their handwriting.\nWhat some people advocate is teaching one of the many attractive handwritings based on the handwriting of 16th-century Italy. That may sound impossibly grand—as if they want kids to learn to draw by copying classical paintings. However, they have worked in many school systems.",
+      "parts": [
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "Why was the author surprised at not recognizing his colleague’s handwriting?",
+          "score": 2,
+          "choices": [
+            "He had worked with his colleague long enough.",
+            "His colleague’s handwriting was so beautiful.",
+            "His colleague’s handwriting was so terrible.",
+            "He still had a lot of work to do."
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "People working together in an office used to ____________.",
+          "score": 2,
+          "choices": [
+            "talk more about handwriting",
+            "take more notes on workdays",
+            "know better one another's handwriting",
+            "communicate better with one another"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "The author’s father wrote notes in pen _________.",
+          "score": 2,
+          "choices": [
+            "to both his family and his staff",
+            "to his family in small letters",
+            "to his family on the fridge",
+            "to his staff on the desk"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "According to the author, handwritten notes _______.",
+          "score": 2,
+          "choices": [
+            "are harder to teach in schools",
+            "attract more attention",
+            "are used only between friends",
+            "carry more message"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "We can learn from the passage that the author __________.",
+          "score": 2,
+          "choices": [
+            "thinks it impossible to teach handwriting",
+            "does not want to lose handwriting",
+            "puts the blame on the computer",
+            "does not agree with Florey"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "no": "56–60",
+      "section": "信息匹配",
+      "task": "匹配",
+      "stem": "阅读下列应用文及相关信息，把各则简要内容与相应的书名匹配起来。先看儿童读物的封面及基本信息，按 A 至 F 的字母作答。\n{{table}}",
+      "table": [
+        [
+          "{{media:001}}",
+          "{{media:002}}",
+          "{{media:003}}",
+          "{{media:004}}",
+          "{{media:005}}",
+          "{{media:006}}"
+        ],
+        [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F"
+        ]
+      ],
+      "score": 10,
+      "passage": "A. I Heard It from Alice Zucchini: Poems About the Garden\nJuanita Havill\nIllustrated by Christine Davenier\n2006, Chronicle Books, $15.95. Ages 4 to 8. Reviewer: Jean Boreen, Ph. D.\nB. Busy in the Garden\nGeorge Shannon\nPictures by Sam Williams\n2006, Greenwillow/HarperCollins, $15.99 and $16.89.\nAges 3-5. Reviewer: Sheilah Egan.\nC. The Biggest Fish in the Lake\nMargaret Carney\nIllustrated by Janet Wilson\n2001, Kids Can Press, $15.95. Ages 4 to 8. Reviewer: Sue Reichard.\nD. The Little Fish that Got Away\nBernadine Cook\nIllustrations by Crockett Johnson\n2005 (orig. 1956), HarperCollins, $14.99. Ages 3 to 7. Reviewer: Barbara L. Talcroft.\nE. A Grand Old Tree\nMary Newell DePalma\n2006, Arthur A. Levine Books/Scholastic, $16.99. Ages 2 to 5.\nF. Tree of life: the incredible biodiversity of life on earth\nRochelle Strauss\nIllustrated by Margot Thompson\n2004, Toronto: Kids Can Press, $16.95. Grades 3-6",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "This picture book explores the life of a tree that has deep roots, long arms, and many children. She provides shelter for many animals and bears fruit. The author uses colorful, simple, yet detailed watercolor illustrations to convey her words. The charming pictures show the many aspects in the life of a tree down to the caterpillars that eat the leaves. It is good for pre-school children.",
+          "score": 2
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "This charming picture book highlights the life of a garden, from planting seeds to harvesting. With the narrator as guide, the reader is led through a variety of free verse and occasionally rhymed poems that fill in the story of a garden and its inhabitants. The pictures, delightful watercolors in bright pastels, add to the whimsical feel of the poems. Young readers will certainly enjoy this fun and fanciful text.",
+          "score": 2
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "This is a story from 1956 which introduces a little boy who likes to go fishing with a tree limb, a worm, and a pin. Although he never catches anything, on this particular day he finally does hook three big ones, but the little one gets away. The boy pulls them home in his wagon and his mother cooks them for supper. The swinging rhythms of the text and the good humor evident in the illustrations remain fun for the youngest readers.",
+          "score": 2
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "This useful, attractive, oversize volume uses its height well, employing a tree metaphor to show the earth’s various kinds of life and how all living things, from bacteria to the largest mammals, are related. Each spread covers one branch of the animal kingdom. To make the enormity of species understandable, Strauss equates individual species (e. g., 10,000 bacteria) with one leaf on the tree.",
+          "score": 2
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "This is a story about how a grandfather teaches his eager granddaughter to catch speckled trout from the stream in springtime. After a whole day on the lake, only Grandpa is lucky. The next morning the young fisherman hurries to the dock alone, and soon she hooks the catch of a lifetime. Young readers will appreciate this story that celebrates the special bond between the older and younger generation, while brilliant watercolor illustrations capture the beauty of the natural world.",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "no": "第四部分第一节",
+      "section": "基础写作",
+      "task": "书面表达",
+      "stem": "你是校报小记者，最近进行了一次采访。以下是这次采访的情况：\n时间： 上周末\n对象： 眼科医生（eye-doctor）王教授\n主题： 我国中小学生近视（short-sightedness）问题\n基本信息： （1）发生率： 略高于50%\n（2）人数： 世界第一\n专家解读： （1）原因： 很复杂\n（2）治疗： 没有哪一种药物能治愈近视\n（3）建议： 不要过度用眼；多参加户外活动\n（4）特别提示： 如何握笔也和近视有关\n[写作内容]\n根据以上情况写一篇采访报道，并包括如下内容：\n1. 采访的时间、对象和主题；\n2. 中小学生近视的发生率及人数；\n3. 专家解读。\n[写作要求]\n只能使用 5 个句子表达全部内容。\n[评分标准]\n句子结构准确，信息内容完整，篇章结构连贯。",
+      "score": 15,
+      "parts": [
+        {
+          "key": "Write1",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 15
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "no": "第四部分第二节",
+      "section": "读写任务",
+      "task": "综合读写",
+      "stem": "阅读下面的短文，然后按照要求写一篇150词左右的英语短文。\n[写作内容]\n1. 以约30个词概括这段短文的内容；\n2. 然后以约120个词就“该不该禁止游客和动物拍照”进行议论，内容包括：\n（1）人们在参观动物园时为什么喜欢和动物拍照；\n（2）假如你处在那些动物的处境，你会有什么反应；\n（3）你认为是否应该禁止游客和动物拍照。\n[写作要求]\n1. 在作文中可以使用自己亲身的经历或虚构的故事，也可以参照阅读材料的内容但不得直接引用原文中的句子；\n2. 作文中不能出现真实姓名和学校名称。\n[评分标准]\n概括准确，语言规范，内容合适，篇章连贯。",
+      "score": 25,
+      "passage": "Jackie is perhaps the most easily annoyed koala (考拉) at the Featherdale Wildlife Park in southern Australia. All the koalas there are unhappy and complaining. You would be too if you were used to night activities and someone kept waking you up all day while you were trying to sleep it off. That’s right—sleep it off. The average koala is always half asleep because it feeds on the leaves of a special kind that makes it sleepy.\nThe reason Jackie and her fellow koalas are repeatedly awoken from their deep sleep is so they can be hugged and photographed by tourists, who make the trips to Featherdale and an increasing number of other national parks for just that special experience. Whatever department in the Aussie government in charge of such things is now moving to make the practice illegal, which is understandable. How would you react, my friend, if you were trying to sleep off a dozen times and some round, furry creature smelling of grass kept waking you?\n* 考拉即树袋熊",
+      "parts": [
+        {
+          "key": "Write2",
+          "number": "1",
+          "stem": "按要求概括所给材料并发表议论。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "001": {
+      "web": "figures/001.jpg",
+      "print": "figures/001.jpg"
+    },
+    "002": {
+      "web": "figures/002.jpg",
+      "print": "figures/002.jpg"
+    },
+    "003": {
+      "web": "figures/003.jpg",
+      "print": "figures/003.jpg"
+    },
+    "004": {
+      "web": "figures/004.jpg",
+      "print": "figures/004.jpg"
+    },
+    "005": {
+      "web": "figures/005.jpg",
+      "print": "figures/005.jpg"
+    },
+    "006": {
+      "web": "figures/006.jpg",
+      "print": "figures/006.jpg"
+    }
+  },
+  "figureHashes": {
+    "figures/001.jpg": "43e2068757990a631f34d2ab225340e29c73bd48eab36d7e44916659d534fa58",
+    "figures/002.jpg": "a6a35463cbac86d2b6630ebc458cbd3526b3205c6c331cb861f659f853fb6909",
+    "figures/003.jpg": "01ae5326c8acf1cad9c452bd6e84fe1bf42be766642415c5cede348ba5659774",
+    "figures/004.jpg": "cf0aaeba616c12b75b826516031aeb0bf3da2d0426425d624f519ec05868389a",
+    "figures/005.jpg": "ff3f683384d5ae1221e190e7bda57b5617aa67594d60ab28431f99032dac9fc2",
+    "figures/006.jpg": "0f8adad7c5a5487252420c6683b0ebf4d26d5be7340ee345b6b9d4a82a99c725"
+  }
+}

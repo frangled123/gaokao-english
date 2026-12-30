@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36mm" height="37.216mm" viewBox="0 0 770 796" stroke="#161616" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="5.7">
+<g id="interior">
+<path d="M99 491L339 402L713 476L444 638Z" stroke-width="5" fill="#383838"/>
+<path d="M137 215L339 177L679 249L444 411Z" stroke-width="4" fill="#aaa"/>
+<path d="M400 39L371 444L402 432L435 42Z" stroke-width="6" fill="#595959"/>
+<path d="M387 117L590 469M278 123L161 497M111 392L440 468L675 384M205 499L237 396L344 597" stroke-width="7" fill="none" stroke="#5a5a5a"/>
+</g>
+<g id="lower-circuit-board">
+<path d="M57 516L331 436L690 513L427 642Z" stroke-width="5" fill="#252525"/>
+<path d="M65 522L351 449L598 497M298 584L448 616L627 524" stroke-width="4" stroke="#aaa"/>
+</g>
+<g id="front" transform="matrix(.936 .229 -.104 1 85 135)">
+<g id="front-panel">
+<path d="M0 0H392V466H0Z M32 35V198L163 198L68 35ZM98 35L188 181L283 35ZM317 35L213 198H360V35ZM32 223V385L169 223ZM180 256L32 423H180ZM210 246V423H362ZM356 382V226H224Z" stroke-width="4" fill="#ddd" fill-rule="evenodd"/>
+<path d="M12 13H380V454H12ZM32 31H350M182 238V427M98 30L187 176L280 31M23 207H360" stroke-width="4" stroke="#666"/>
+<path d="M14 25V435M380 30V441" stroke-width="3.8" stroke="white"/>
+<ellipse cx="194" cy="215" rx="46" ry="46" fill="#eee" stroke="#4b4b4b"/>
+<ellipse cx="194" cy="215" rx="28" ry="28" fill="#f8f8f8"/>
+<ellipse cx="24" cy="22" rx="5.4" ry="5.4" stroke="none" fill="#161616"/>
+<ellipse cx="196" cy="21" rx="5.4" ry="5.4" stroke="none" fill="#161616"/>
+<ellipse cx="369" cy="21" rx="5.4" ry="5.4" stroke="none" fill="#161616"/>
+<ellipse cx="23" cy="215" rx="5.4" ry="5.4" stroke="none" fill="#161616"/>
+<ellipse cx="372" cy="216" rx="5.4" ry="5.4" stroke="none" fill="#161616"/>
+<ellipse cx="22" cy="445" rx="5.4" ry="5.4" stroke="none" fill="#161616"/>
+<ellipse cx="196" cy="445" rx="5.4" ry="5.4" stroke="none" fill="#161616"/>
+<ellipse cx="366" cy="445" rx="5.4" ry="5.4" stroke="none" fill="#161616"/>
+</g>
+<g id="front-unit">
+<path d="M97 15H372V176H90Z" stroke-width="5" fill="#cdcdcd"/>
+<path d="M98 133H369M114 24H321V120M338 38V147" stroke-width="4" stroke="#888"/>
+<ellipse cx="129" cy="69" rx="19" ry="22" fill="#666"/>
+<ellipse cx="129" cy="69" rx="11" ry="12" fill="#242424"/>
+<path d="M114 109h30" stroke-width="6"/>
+<ellipse cx="191" cy="69" rx="19" ry="22" fill="#666"/>
+<ellipse cx="191" cy="69" rx="11" ry="12" fill="#242424"/>
+<path d="M176 109h30" stroke-width="6"/>
+<ellipse cx="256" cy="69" rx="19" ry="22" fill="#666"/>
+<ellipse cx="256" cy="69" rx="11" ry="12" fill="#242424"/>
+<path d="M241 109h30" stroke-width="6"/>
+<ellipse cx="315" cy="69" rx="19" ry="22" fill="#666"/>
+<ellipse cx="315" cy="69" rx="11" ry="12" fill="#242424"/>
+<path d="M300 109h30" stroke-width="6"/>
+<ellipse cx="110" cy="151" rx="6.4" ry="6.4" stroke="none" fill="#161616"/>
+<ellipse cx="180" cy="151" rx="6.4" ry="6.4" stroke="none" fill="#161616"/>
+<ellipse cx="267" cy="151" rx="6.4" ry="6.4" stroke="none" fill="#161616"/>
+<ellipse cx="330" cy="151" rx="6.4" ry="6.4" stroke="none" fill="#161616"/>
+</g>
+</g>
+<g id="side" transform="matrix(.713 -.277 -.083 .99 449 226)">
+<g id="side-panel">
+<path d="M0 0H392V466H0Z M32 35V198L163 198L68 35ZM98 35L188 181L283 35ZM317 35L213 198H360V35ZM32 223V385L169 223ZM180 256L32 423H180ZM210 246V423H362ZM356 382V226H224Z" stroke-width="4" fill="#aaa" fill-rule="evenodd"/>
+<path d="M12 13H380V454H12ZM32 31H350M182 238V427M98 30L187 176L280 31M23 207H360" stroke-width="4" stroke="#666"/>
+<path d="M14 25V435M380 30V441" stroke-width="3.8" stroke="white"/>
+<ellipse cx="194" cy="215" rx="46" ry="46" fill="#eee" stroke="#4b4b4b"/>
+<ellipse cx="194" cy="215" rx="28" ry="28" fill="#999"/>
+<ellipse cx="24" cy="22" rx="5.4" ry="5.4" stroke="none" fill="#161616"/>
+<ellipse cx="196" cy="21" rx="5.4" ry="5.4" stroke="none" fill="#161616"/>
+<ellipse cx="369" cy="21" rx="5.4" ry="5.4" stroke="none" fill="#161616"/>
+<ellipse cx="23" cy="215" rx="5.4" ry="5.4" stroke="none" fill="#161616"/>
+<ellipse cx="372" cy="216" rx="5.4" ry="5.4" stroke="none" fill="#161616"/>
+<ellipse cx="22" cy="445" rx="5.4" ry="5.4" stroke="none" fill="#161616"/>
+<ellipse cx="196" cy="445" rx="5.4" ry="5.4" stroke="none" fill="#161616"/>
+<ellipse cx="366" cy="445" rx="5.4" ry="5.4" stroke="none" fill="#161616"/>
+</g>
+<g id="round-socket">
+<ellipse cx="103" cy="87" rx="51" ry="51" fill="#888"/>
+<ellipse cx="103" cy="87" rx="36" ry="36" fill="#383838"/>
+<ellipse cx="78" cy="79" rx="4.2" ry="6" fill="#eee" stroke="none"/>
+<ellipse cx="98" cy="79" rx="4.2" ry="6" fill="#eee" stroke="none"/>
+<ellipse cx="119" cy="79" rx="4.2" ry="6" fill="#eee" stroke="none"/>
+</g>
+</g>
+<g id="upper" transform="matrix(.936 .229 .72 -.208 85 135)">
+<g id="upper-panel">
+<path d="M0 0H392V466H0Z M32 35V198L163 198L68 35ZM98 35L188 181L283 35ZM317 35L213 198H360V35ZM32 223V385L169 223ZM180 256L32 423H180ZM210 246V423H362ZM356 382V226H224Z" stroke-width="4" fill="#ddd" fill-rule="evenodd"/>
+<path d="M12 13H380V454H12ZM32 31H350M182 238V427M98 30L187 176L280 31M23 207H360" stroke-width="4" stroke="#666"/>
+<path d="M14 25V435M380 30V441" stroke-width="3.8" stroke="white"/>
+<ellipse cx="194" cy="215" rx="46" ry="46" fill="#eee" stroke="#4b4b4b"/>
+<ellipse cx="194" cy="215" rx="28" ry="28" fill="#999"/>
+<ellipse cx="24" cy="22" rx="5.4" ry="5.4" stroke="none" fill="#161616"/>
+<ellipse cx="196" cy="21" rx="5.4" ry="5.4" stroke="none" fill="#161616"/>
+<ellipse cx="369" cy="21" rx="5.4" ry="5.4" stroke="none" fill="#161616"/>
+<ellipse cx="23" cy="215" rx="5.4" ry="5.4" stroke="none" fill="#161616"/>
+<ellipse cx="372" cy="216" rx="5.4" ry="5.4" stroke="none" fill="#161616"/>
+<ellipse cx="22" cy="445" rx="5.4" ry="5.4" stroke="none" fill="#161616"/>
+<ellipse cx="196" cy="445" rx="5.4" ry="5.4" stroke="none" fill="#161616"/>
+<ellipse cx="366" cy="445" rx="5.4" ry="5.4" stroke="none" fill="#161616"/>
+</g>
+</g>
+<g id="uprights">
+<path d="M67 102L94 99L111 116L66 587L38 599L21 586Z M421 722L406 707L434 182L480 188L455 695Z M714 78L746 86L713 582L682 594Z" stroke-width="5" fill="#494949"/>
+<path d="M438 702L460 193M731 102L700 567M87 111L40 568" stroke-width="6" stroke="#9a9a9a"/>
+<ellipse cx="457.0" cy="225" rx="7" ry="7" fill="#c9c9c9" stroke="none"/>
+<ellipse cx="453.7" cy="286" rx="7" ry="7" fill="#c9c9c9" stroke="none"/>
+<ellipse cx="450.4" cy="347" rx="7" ry="7" fill="#c9c9c9" stroke="none"/>
+<ellipse cx="447.1" cy="408" rx="7" ry="7" fill="#c9c9c9" stroke="none"/>
+<ellipse cx="443.8" cy="469" rx="7" ry="7" fill="#c9c9c9" stroke="none"/>
+<ellipse cx="440.5" cy="530" rx="7" ry="7" fill="#c9c9c9" stroke="none"/>
+<ellipse cx="437.2" cy="591" rx="7" ry="7" fill="#c9c9c9" stroke="none"/>
+<ellipse cx="433.9" cy="652" rx="7" ry="7" fill="#c9c9c9" stroke="none"/>
+<path d="M401 38L401 12L443 14L443 43L416 41Z" stroke-width="4" fill="#292929"/>
+</g>
+<g id="lower-connector">
+<path d="M460 630L606 574L646 598L485 670L461 666Z" stroke-width="5" fill="#fafafa"/>
+<path d="M485 670L646 598L642 638L487 716L457 711L461 666Z" stroke-width="5" fill="#c0c0c0"/>
+<path d="M491 633l17 13l14 -6l-15 -13Z" stroke-width="5" fill="#454545"/>
+<path d="M547 609l17 13l14 -6l-15 -13Z" stroke-width="5" fill="#454545"/>
+<path d="M600 589l17 13l14 -6l-15 -13Z" stroke-width="5" fill="#454545"/>
+<path d="M538 687L539 707L571 738L567 753L596 770M510 702L501 731L522 758" stroke-width="6"/>
+</g>
+<g id="wire">
+<path d="M289 578Q256 649 207 654Q150 661 150 718L173 783M193 573L166 652Q150 692 210 713L328 724M488 663L420 674Q345 679 274 655" stroke-width="6" fill="none" stroke="#393939"/>
+</g>
+</svg>

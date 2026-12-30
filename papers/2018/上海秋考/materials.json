@@ -1,0 +1,889 @@
+{
+  "year": 2018,
+  "paper": "上海秋考",
+  "category": "主目录",
+  "status": "部分题组",
+  "missing": "语法填空（21–30）、选词填空（31–40）、阅读 B（60–62）、阅读 C（63–66）、听力 · Section B · 第13段（17–20）",
+  "evidence": "有考后材料混入的重排稿",
+  "items": 45,
+  "listeningStatus": "可读 12 组听力原文，以本页已列材料为准",
+  "listeningGroups": 12,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · Section A · 第1段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Good morning. Can I help you?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, this dress is too long. Would you please shorten it for me?"
+        },
+        {
+          "speaker": "N",
+          "text": "Where does the conversation most probably take place?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "Listen and choose.",
+          "choices": [
+            "In a grocery.",
+            "In a cafe.",
+            "At a tailor's.",
+            "At a toy shop."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · Section A · 第2段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Jack, you look tired."
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, I got piles of work to do. But it gives me a great sense of achievement."
+        },
+        {
+          "speaker": "N",
+          "text": "What can we learn about the man?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "Listen and choose.",
+          "choices": [
+            "He is pleased with his job.",
+            "He is not satisfied with his work.",
+            "He finds the huge workload unbearable.",
+            "He finds his office much too big for him."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · Section A · 第3段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "John, what's up? Why are you standing on the desk?"
+        },
+        {
+          "speaker": "A",
+          "text": "The lights suddenly went off. The bulb must have burnt out."
+        },
+        {
+          "speaker": "N",
+          "text": "What is the man most probably doing?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "Listen and choose.",
+          "choices": [
+            "He is most probably checking whether everything is OK.",
+            "He is most probably jumping from the desk.",
+            "He is most probably repairing the desk.",
+            "He is most probably changing the bulb."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · Section A · 第4段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I will take this room, how much is the rent?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, two hundred pounds each month. You need to pay three months' rent in advance, plus a deposit of 100 pounds."
+        },
+        {
+          "speaker": "N",
+          "text": "According to the man, how much should the woman pay in total?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "Listen and choose.",
+          "choices": [
+            "£200.",
+            "£300.",
+            "£600.",
+            "£700."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · Section A · 第5段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I'll take an interview for a part-time librarian tomorrow."
+        },
+        {
+          "speaker": "A",
+          "text": "Don't worry. Others stand no chance if you take the interview."
+        },
+        {
+          "speaker": "N",
+          "text": "How does the man feel about the woman's chance of getting the job?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "Listen and choose.",
+          "choices": [
+            "It's difficult for the woman to get the job if she takes the interview.",
+            "The woman can get the job if she takes the interview.",
+            "The woman has less chance to get the job than others.",
+            "The woman should work harder from now on if she wants to get the job."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6",
+      "section": "听力 · Section A · 第6段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I couldn't sleep at all last night. The bed is not comfortable."
+        },
+        {
+          "speaker": "B",
+          "text": "Don't blame the bed. You should stop drinking wine."
+        },
+        {
+          "speaker": "N",
+          "text": "What does the woman imply?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Listen and choose.",
+          "choices": [
+            "The man drinks too much wine.",
+            "The man drinks little wine.",
+            "The bed is too soft.",
+            "The bed is too hard."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "7",
+      "section": "听力 · Section A · 第7段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Andy, I bought a shirt for you."
+        },
+        {
+          "speaker": "A",
+          "text": "Thank you. I hope you kept the receipt. I've put on some weight."
+        },
+        {
+          "speaker": "N",
+          "text": "What does the man imply?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "Listen and choose.",
+          "choices": [
+            "He may change the shirt because it's too large.",
+            "He may change the shirt because it's too small.",
+            "He doesn't like the color of the shirt.",
+            "He likes the shirt."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "8",
+      "section": "听力 · Section A · 第8段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I'm terribly sorry, but your flight has been canceled."
+        },
+        {
+          "speaker": "A",
+          "text": "What? In that case, I hope you will put me up somewhere tonight."
+        },
+        {
+          "speaker": "N",
+          "text": "What does the man expect the woman to do for him?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "Listen and choose.",
+          "choices": [
+            "To put him to another flight.",
+            "To arrange the next flight.",
+            "To take him to somewhere.",
+            "To arrange his accommodation."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "9",
+      "section": "听力 · Section A · 第9段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "A new hotel is looking for workers. They need three hundred new workers. But over 4,000 people showed up."
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, I saw the news on TV. I still have my job, thank goodness."
+        },
+        {
+          "speaker": "N",
+          "text": "What are the speakers talking about?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "Listen and choose.",
+          "choices": [
+            "The news on TV.",
+            "Many people came to the new hotel.",
+            "It is difficult for people to find a job.",
+            "The man still has got a job."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "10",
+      "section": "听力 · Section A · 第10段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Professor Smith explained the physics problem very clearly."
+        },
+        {
+          "speaker": "A",
+          "text": "Did he? Unfortunately, it is still all Greek to me."
+        },
+        {
+          "speaker": "N",
+          "text": "What can we learn from the conversation?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "Listen and choose.",
+          "choices": [
+            "The woman thinks it easy to learn physics.",
+            "The woman is good at physics.",
+            "The man thinks Professor Smith explained the physics problem very clearly.",
+            "The man can't understand the physics problem."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "11–13",
+      "section": "听力 · Section B · 第11段",
+      "task": "听力",
+      "stem": "Listen to the passage twice and the questions once. Choose the best answer to each question you hear.",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "With a fascinating past and more than four centuries of history, St. Augustine is one of the nation's oldest cities and an American treasure. Located on Florida's Atlantic coast, it is home to many fine examples of European architecture and wild scenic views. In 1513, while looking for the storied fountain of youth, an explorer found this land and called it La Florida, and claimed it for Spain, then in 1565, a Spanish conqueror established a settlement there and named it St. Augustine. Except for a twenty-year period of English rule, Florida remained under Spanish rule until the United States took control in 1821. In the years after its founding, the city of St. Augustine was attacked by the French and English and by Native Americans who are said to have shot flaming arrows at the city's defensive building, setting it on fire. More recently, nature has stricken the region with hurricanes, Matthew in 2016 and Irma in 2017. Still, St. Augustine endures. As the region recovers, visitors shouldn't overlook it. St. Augustine has suffered much in its long history. Hopefully, visitors will come and perhaps support the Florida's coast recovery while discovering its centuries of history and miles of coastal beauty."
+        },
+        {
+          "speaker": "N",
+          "text": "Which country first governed Florida in history?"
+        },
+        {
+          "speaker": "N",
+          "text": "Which of the following statements is true of Saint Augustine?"
+        },
+        {
+          "speaker": "N",
+          "text": "What is the passage mainly about?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Spain.",
+            "France.",
+            "America.",
+            "England."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Visitors shouldn't overlook it because it suffered a lot in history.",
+            "Saint Augustine is the oldest city in the nation.",
+            "Florida was ruled by Spanish until the United States took over it.",
+            "Many visitors support the Florida's coast recovery for its beauty."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Florida's Atlantic coast.",
+            "St. Augustine's history.",
+            "Spanish control over Florida.",
+            "Spanish history."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "no": "14–16",
+      "section": "听力 · Section B · 第12段",
+      "task": "听力",
+      "stem": "Listen to the passage twice and the questions once. Choose the best answer to each question you hear.",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Transport for London has a lost property office which collects the items left behind as people flow through the city's transport system each day. It is the biggest lost property office in Europe, beaten globally only by Tokyo's. 65 staff sort through hundreds of thousands of lost and forgotten items each at the office, which is run by Paul Cowan. According to the latest data, Cowan's team dealt with over three hundred thousand items in the first quarter of the year. As the data reveals, very few are claimed. For example, of the nearly 13,000 keys handed into lost property last year, just under 1,400 were returned to their owners, says Cowan. Overall, twenty percent of stock is claimed within three months. After that time, stock becomes the property of Transport for London. And it's not necessarily the items you'd expect. A wander through the three basement floors that make up the lost property office gives us an idea of what we value enough to recover and what we're happy to let go. Cowan has discovered something interesting about the complexity of lost shoes. He said, if you have one shoe, you are more likely to go looking for the other. If you lose two shoes, well, it's slightly out of sight, out of mind. He guesses many people regard loss as an opportunity to treat themselves to something new."
+        },
+        {
+          "speaker": "N",
+          "text": "What is the passage mainly about?"
+        },
+        {
+          "speaker": "N",
+          "text": "Which of the following is true of the lost items?"
+        },
+        {
+          "speaker": "N",
+          "text": "According to Cowan, why don't some people get their lost shoes back?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "Listen and choose.",
+          "choices": [
+            "A lost property office in Europe.",
+            "A lost property office in London.",
+            "A lost property office in Tokyo.",
+            "Paul Cowan's office."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Lost items become the property of transport for London.",
+            "Lost items are taken good care of by Cowan's team.",
+            "Almost all of the lost items were returned to their owners.",
+            "Twenty percent of the lost items are claimed in three months' time."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Because they think their lost shoes are useless.",
+            "Because they have already bought new shoes.",
+            "Because they would like to get a new pair.",
+            "Because they can't find their lost shoes."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "no": "41–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "Directions: For each blank in the following passage there are four words or phrases marked A, B, C and D. Fill in each blank with the word or phrase that best fits the context.",
+      "score": 15,
+      "passage": "Why are today's teens putting off sex, driving, dating and drinking?\nWhen 17-year-old Quattro Musser hangs out with friends, they don't drink beer or cruise around in cars with their dates. [[Q41]], they stick to G-rated activities such as rock-climbing or talking about books.\nThey are in good company, according to a new study showing that teenagers are increasingly delaying activities that had long been seen as rites of passage into [[Q42]]. The study, published Tuesday in the journal Child Development, found that the percentage of adolescents in the U.S. who have a driver's license, who have tried alcohol, who date, and who work for pay has plummeted since 1976, with the most precipitous [[Q43]] in the past decade. The declines appeared across race, geographic, and socioeconomic lines, and in rural, urban, and suburban areas.\nTo be sure, more than half of teens still engage in these activities, but the [[Q44]] have slimmed considerably. Teens have also reported a steady decline in sexual activity in recent decades, as the portion of high school students who have had sex fell from 54 percent in 1991 to 41 percent in 2015, according to Centers for Disease Control statistics. \"People say, 'Oh, it's because teenagers are more responsible, or more lazy, or more boring,' but they're [[Q45]] the larger trend,\" said Jean Twenge, lead author of the study, which drew on seven large time-lag surveys of Americans. Rather, she said, kids may be less [[Q46]] in activities such as dating, driving or getting jobs because in today's society, they no longer need to.\nAccording to an evolutionary psychology theory that a person's \"life strategy\" slows down or speeds up depending on his or her [[Q47]], exposure to a \"harsh and unpredictable\" environment leads to faster development, while a more resource-rich and secure environment has the [[Q48]] effect, the study said. In the first scenario, \"You'd have a lot of kids and be in survival mode, start having kids young, expect your kids will have kids young, and expect that there will be more [[Q49]] and fewer resources,\" said Twenge, a psychology professor at San Diego State University who is the author of \"iGen: Why Today's Super-Connected Kids Are Growing Up Less Rebellious, More Tolerant, Less Happy - and Completely Unprepared for Adulthood.\"\nIn that model a teenage boy might be thinking more [[Q50]] about marriage, and driving a car and working for pay would be important for \"establishing mate value based on procurement of resources,\" the study said. But America is shifting more toward the [[Q51]] model, and the change is apparent across the socioeconomic spectrum, Twenge said. \"Even in families whose parents didn't have a college [[Q52]]...families are smaller, and the idea that children need to be carefully nurtured has really sunk in.\" The [[Q53]] of \"adult activities\" could not be attributed to more homework or extracurricular activities, the study said, noting that teens today spend fewer hours on homework and the same amount of time on extracurriculars as they did in the 1990s (with the exception of community service, which has risen slightly). Nor could the use of smartphones and the Internet be entirely the [[Q54]], the report said, since the decline began before they were widely available. If the delay is to make room for creative exploration and forming better social and emotional connections, it is a good thing, he said. But it is not the [[Q55]], obviously that's a concern.\"",
+      "parts": [
+        {
+          "key": "Q41",
+          "number": "41",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "Therefore",
+            "Rather",
+            "Moreover",
+            "Besides"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "children",
+            "classmate",
+            "friend",
+            "adulthood"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "escapes",
+            "ends",
+            "decreases",
+            "changes"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "minority",
+            "majorities",
+            "mass",
+            "pack"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "taking",
+            "avoiding",
+            "sending",
+            "missing"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "interested",
+            "envied",
+            "relieved",
+            "realized"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "emotions",
+            "surroundings",
+            "customs",
+            "habits"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "wrong",
+            "same",
+            "opposite",
+            "similar"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "trouble",
+            "questions",
+            "benefits",
+            "diseases"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "deliberately",
+            "delicately",
+            "seriously",
+            "really"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "slower",
+            "better",
+            "smaller",
+            "more"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "economy",
+            "relation",
+            "family",
+            "education"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "implement",
+            "postponement",
+            "achievement",
+            "payment"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "cause",
+            "impact",
+            "fact",
+            "result"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "score": 1,
+          "stem": "空位",
+          "choices": [
+            "event",
+            "issue",
+            "case",
+            "occasion"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "no": "56–59",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "Directions: Read the following passage. Each question or unfinished statement has four choices marked A, B, C and D. Choose the one that fits best according to the information given in the passage you have just read.",
+      "score": 8,
+      "passage": "Bitcoin and other so-called cryptocurrencies have been all over the news lately. Apparently, the idea of money that's not tied to a specific bank — or a specific country — is appealing to many. But it's worth remembering that the banking system that we now all live with is just that: A modern invention. Not so long ago, money was almost always created and used locally, and bartering was common. (In fact, it still is common among many online local networks, like the Buy Nothing Project.)\nIn the past, money's makeup varied from place to place, depending on what was considered valuable there. So while some of the world's first coins were made from a naturally occurring hybrid of gold and silver called electrum, objects other than coins have served as currency, including beads, ivory, livestock, and cowrie shells. In West Africa, bracelets of bronze or copper were used as cash, especially if the transaction was associated with the slave trade there. Throughout the colonial period, tobacco was used in lieu of coins or paper bills in Virginia, Maryland and North Carolina, even though it was used elsewhere in the colonies and extensively throughout Europe and the U.K.\nToday, on an island in the Pacific, a specific type of shell still serves as currency — and some people there are even hoarding it, just like Bitcoin moguls, convinced that one day, it will make them wealthy beyond imagination. On Malaita, the most-populated island that's part of the Solomon Islands, shells are accepted at most places in exchange for goods. “How much tuna you can get for your shells depends on their color and shape,” Mary Bruno, a shop owner from the small town of Auki, on Malaita, told Vice. “One strip of darker shells might get you about two cans of smaller tuna, but the red ones are worth more. For the red ones, one strip might get enough tuna to feed a big family for a long time.”\nJust like a mint that creates coins, there's only one place on the island where the shells, which are polished and strung together to form 3-foot-long ropes, are made. (You can see how that works in the video above.) The strips of red, white, and black shells all come from Langa Langa Lagoon, where artificial islands were long-ago built by locals to escape from the island-dwelling cannibals. Once marooned out on their islands, locals needed a currency to use among themselves, and so the shell currency was born.\nUsing shells for money was common throughout the Pacific islands as late as the early 1900s, but Malaita is unique in that they are still used today. And just like cryptocurrencies, there are those who think the islanders are smart to invest in this type of money, which is reported to have risen in value over the last three decades. It might seem strange to hoard a bunch of processed, strung-together shells, but what is a pile of dollars? Just a specially printed piece of paper and hemp that we've assigned value to — and probably less durable over time than those shells.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "score": 2,
+          "stem": "According to the passage, which of the following is TRUE?",
+          "choices": [
+            "Money was created and was widely used in the world.",
+            "Tobacco was used as coins or paper bills in American in the past.",
+            "The ingredients of world's first coins may be the combination of gold and silver.",
+            "Using shells for money has been out of date in the world."
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "score": 2,
+          "stem": "The word “mint” in paragraph 4 is closest in the meaning to“_______________”.",
+          "choices": [
+            "a kind of money that can exchange",
+            "the leaves of a mint plant used fresh or candied",
+            "a place to produce and polish shells",
+            "a factory that produces currency"
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "score": 2,
+          "stem": "What's opinion of the author towards shells for money?",
+          "choices": [
+            "Reasonable.",
+            "Imaginary.",
+            "Convenient.",
+            "Inventive."
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "score": 2,
+          "stem": "Which of the following might be the best title of the passage?",
+          "choices": [
+            "The History of Bitcoin",
+            "Shells Still Money",
+            "The Currency Is of Great Use",
+            "Some Shells"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 20,
+      "no": "67–70",
+      "section": "六选四",
+      "task": "匹配",
+      "stem": "Directions: Read the following passage. Fill in each blank with a proper sentence given in the box. Each sentence can be used only once. Note that there are two more sentences than you need.\nA. The format of magazines enables children to be exposed to a wide variety of wide subjects.\nB. Magazines and newspapers provide adults with critical news.\nC. Being exposed to magazines and newspapers benefits you a lot.\nD. Keep interesting magazine pictures to give children story ideas.\nE. Magazines are valuable assets for many people, but in particular to children.\nF. Magazines and newspapers are expensive now but out of style",
+      "score": 8,
+      "passage": "Magazine Articles More Valuable Than You May Think\nParents are often surprised when teachers suggest their children read magazines. Read on to learn about the benefits that reading magazines offers to young readers and how to introduce your children to the medium.\nMagazine Benefits\nMagazine articles can provide reluctant readers with a lively, breezy writing style that can inspire them to read more.\nThe articles in magazines are generally short, which allows a child to finish reading a feature article without losing interest due to short attention span. The writing in magazines also tends to be easy to read, especially if it is a children's publication.\nBy allowing your child to read magazines at an early age, you are encouraging development of a useful skill. (a) ________ Getting into the habit of reading periodicals as a child will foster the habit of reading news articles that may continue into adulthood.\n(b) ________ Magazine articles challenge students to think about issues they may have never considered or cause them to rethink their world view. Information is available in a wide variety of reading levels because magazines are written for every audience imaginable. Many publications cover the same material in different writing styles that might make it easier for your child to comprehend.\nMagazine Activities\nReading magazines as a family can be used to introduce each other to the various interests that each family member possesses. When your children are finished with their magazines encourage them to pass their issue on to a sibling or other family member.\nOnce each family member has finished reading each magazine, you can use them for art and writing projects. These projects are for family members of all ages:\n1. Cut out pictures to help your preschool and kindergarten children learn their alphabet, numbers, and colors.\n2. (c) ________ Paste the picture at the top of a page and have them write a story about what is happening or what the picture represents.\n3. Clip pictures to create a collage. Many teenagers love using their artistic talents to collage.\n(d) ________ The skills that students utilize and strengthen when reading magazines can be applied to higher level reading and other academic subjects. Encouraging your child to read by giving them a magazine subscription could cause them to take the leap from being reluctant reader to a voracious page-turner.",
+      "parts": [
+        {
+          "key": "Q67",
+          "number": "67",
+          "score": 2,
+          "stem": "(a) 空"
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "score": 2,
+          "stem": "(b) 空"
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "score": 2,
+          "stem": "(c) 空"
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "score": 2,
+          "stem": "(d) 空"
+        }
+      ]
+    },
+    {
+      "order": 21,
+      "no": "71",
+      "section": "概要写作",
+      "task": "概要写作",
+      "stem": "Directions: Read the following passage. Summarize the main idea and the main point(s) of the passage in no more than 60 words. Use your own words as far as possible.",
+      "score": 10,
+      "passage": "Becoming an Attractive Employee\nThe 2008 financial crisis created an unstable job market. Fast-forward to the present, an economy has not fully recovered. Thus, it's of vital importance for job seekers to carefully strategize their approach to job application. And it's especially important for those new to the work force. They should look at making themselves as attractive as possible to employers.\nFor young people, information technology skills will play an increasing role in the future. As the generation to have grown up in the Information Age, they are quite confident when it comes to showing off their interests and skills in this field. This makes them a natural fit for Companies seeking expertise(专业技能) in technology, marketing and networking. They should emphasize these skills when applying for jobs that require the ability to multitask.\nAnother attractive quality is experience. It's important that an applicant's resume list any activities that involved teamwork and goal-driven responsibilities. Membership in sports or social club and participation as a volunteer are good examples of this. These activities involve goal management and planning along with the ability to focus while competing on a team. When hiring committees see this, they see candidate who is capable of working in a variety of environments.\nFinally, an attractive quality when job-hunting is a great attitude toward potential job. Young job seekers are known to be overconfident because they have been praised for everything they have done. But they must realize that the employment market is about how an employee will be a good fit for a company, not the other way around.\nIn fact, in an interview, an important question to ask is: “ What would be expected of me as an employee?” In today's tough job market, young job seekers need to provide a potential employer with good reasons to hire them.",
+      "parts": [
+        {
+          "key": "Q71",
+          "number": "71",
+          "score": 10,
+          "stem": "按要求完成概要。"
+        }
+      ]
+    },
+    {
+      "order": 22,
+      "no": "72",
+      "section": "翻译",
+      "task": "翻译",
+      "stem": "Directions: Translate the following sentence into English, using the word(s) given in brackets.",
+      "score": 3,
+      "passage": "她们中谁可能当过排球教练？（may）",
+      "parts": [
+        {
+          "key": "Q72",
+          "number": "72",
+          "score": 3,
+          "stem": "按所给提示完成翻译。"
+        }
+      ]
+    },
+    {
+      "order": 23,
+      "no": "73",
+      "section": "翻译",
+      "task": "翻译",
+      "stem": "Directions: Translate the following sentence into English, using the word(s) given in brackets.",
+      "score": 3,
+      "passage": "我看见他换上徒步鞋，向草坪走去。（make for）",
+      "parts": [
+        {
+          "key": "Q73",
+          "number": "73",
+          "score": 3,
+          "stem": "按所给提示完成翻译。"
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "no": "74",
+      "section": "翻译",
+      "task": "翻译",
+      "stem": "Directions: Translate the following sentence into English, using the word(s) given in brackets.",
+      "score": 4,
+      "passage": "妈妈将闹钟设为每六小时响一次，提醒自己该给宝宝量体温了。（reminder）",
+      "parts": [
+        {
+          "key": "Q74",
+          "number": "74",
+          "score": 4,
+          "stem": "按所给提示完成翻译。"
+        }
+      ]
+    },
+    {
+      "order": 25,
+      "no": "75",
+      "section": "翻译",
+      "task": "翻译",
+      "stem": "Directions: Translate the following sentence into English, using the word(s) given in brackets.",
+      "score": 5,
+      "passage": "在这个村落里，人们通常每餐只吃八分饱，但这种健康的饮食习惯最初是为了应对食物短缺的困境。（until）",
+      "parts": [
+        {
+          "key": "Q75",
+          "number": "75",
+          "score": 5,
+          "stem": "按所给提示完成翻译。"
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "no": "76",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "Directions: Write an English composition in 120-150 words according to the instructions given below in Chinese.\n假设你是明启中学高三学生卢平，校英文报向高三学生征文，题目是“My Teachers”，你想要投稿，内容必须包括：\n(1) 把你遇过的老师分类。\n(2) 具体描述每一类老师的特征。",
+      "score": 25,
+      "parts": [
+        {
+          "key": "Q76",
+          "number": "76",
+          "score": 25,
+          "stem": "按要求完成写作。"
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

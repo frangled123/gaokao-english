@@ -1,0 +1,170 @@
+{
+  "year": 2019,
+  "paper": "广东 2019 C",
+  "category": "分场",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "按场次与适用地区对照，见分场及卷型另核表",
+  "items": 10,
+  "listeningStatus": "可读 2 组听力原文，朗读材料见题面",
+  "listeningGroups": 2,
+  "groups": [
+    {
+      "order": 1,
+      "no": "Part A",
+      "section": "英语听说 · 模仿朗读",
+      "task": "口语",
+      "stem": "Watch the video clip and read after the speaker in the video.",
+      "score": 20,
+      "passage": "Exercise. I know I should. But I don't particularly enjoy it, and I never seem to make much progress. So I wanted to find out what I should be doing, how much and why. I have been meeting scientists who are changing our view of exercise. They discovered that we all respond to exercise in very different ways. And I've looked at some extraordinary new research, which suggests we can get many of the health benefits of exercise from just three minutes a week. And research is also showing us how, without breaking a sweat, we can all live healthier and longer lives.",
+      "parts": [
+        {
+          "key": "A1",
+          "number": "A1",
+          "stem": "模仿朗读所给短文。",
+          "score": 20
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "Part B",
+      "section": "英语听说 · 角色扮演",
+      "task": "听力",
+      "stem": "Listen to the conversation. Ask the speaker three questions in English, then answer five questions in English.\n角色：你是 Mary。\n任务：（1） 与同学 Tom 谈论竞选学生会主席的话题；（2）根据谈话内容回答另一同学的提问。\n生词：candidate 候选人；opportunity 机会",
+      "score": 16,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Congratulations, Tom. I heard that you were elected as the president of the student union."
+        },
+        {
+          "speaker": "A",
+          "text": "Thanks. I hope that I could do something for the students."
+        },
+        {
+          "speaker": "B",
+          "text": "I'm sure you can. I know you started preparing for the election at the beginning of last term."
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, it was a nice experience. And I have learned much from it."
+        },
+        {
+          "speaker": "B",
+          "text": "Did you have a team to help you run for the position?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, I had a team of three members. They were really helpful."
+        },
+        {
+          "speaker": "A",
+          "text": "It was a challenging process. For me, the most difficult part was the speech that every candidate had to make to the whole school. You know, I am not good at speaking in public. I spent a whole week preparing for it. It turned out to be a great success."
+        },
+        {
+          "speaker": "A",
+          "text": "I think it's a great opportunity for me to learn to be a leader. You know, if one wants to succeed in his future work, leadership is very important. What's more, I want to make the student union and organization providing more support for the students."
+        },
+        {
+          "speaker": "A",
+          "text": "I am going to reorganize the departments of the student union because there is no clear division of work among the departments. Also, the student union should carry out more interesting activities."
+        },
+        {
+          "speaker": "N",
+          "text": "When did Tom start preparing for the selection?"
+        },
+        {
+          "speaker": "N",
+          "text": "How many members were there in Tom's team?"
+        },
+        {
+          "speaker": "N",
+          "text": "What was the result of Tom's speech in the election?"
+        },
+        {
+          "speaker": "N",
+          "text": "What is important for one's future success?"
+        },
+        {
+          "speaker": "N",
+          "text": "Why will Tom reorganize the departments of the student union?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "BQ1",
+          "number": "BQ1",
+          "stem": "提问　对你来说竞选中最困难的部分是什么？",
+          "score": 2
+        },
+        {
+          "key": "BQ2",
+          "number": "BQ2",
+          "stem": "提问　为什么你想当学生会主席？",
+          "score": 2
+        },
+        {
+          "key": "BQ3",
+          "number": "BQ3",
+          "stem": "提问　你打算如何改进学生会的工作？",
+          "score": 2
+        },
+        {
+          "key": "BA1",
+          "number": "BA1",
+          "stem": "听第一个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA2",
+          "number": "BA2",
+          "stem": "听第二个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA3",
+          "number": "BA3",
+          "stem": "听第三个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA4",
+          "number": "BA4",
+          "stem": "听第四个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA5",
+          "number": "BA5",
+          "stem": "听第五个口播问题，用英语作答。",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "Part C",
+      "section": "英语听说 · 故事复述",
+      "task": "听力",
+      "stem": "Listen to the monologue twice, then retell the story in your own words.\n梗概：地震后，Tom 从音乐学校辍学。修鞋为生，闲时拉琴，引来更多顾客。\n关键词：music school（音乐学校） destroy（摧毁） skill（技术） give（送给） attract（吸引）",
+      "score": 24,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Shoe Repairer and the Violin. Tom was the son of a shoe repairer and was taught to repair shoes by his father. But Tom showed great interest in music and dreamed about becoming a violinist. So he was sent to a music school to learn to play the violin. Unfortunately, an earthquake destroyed everything Tom had. So he could not continue his study at the music school. To make a living, Tom had to repair shoes on the street. Many people liked him because he could repair shoes nicely and quickly. One day, an old lady brought a pair of old boots to Tom. He managed to repair the boots perfectly. They looked as shiny as new ones. The old lady was amazed at Tom's skills and asked him how he could be so good at repairing old shoes. Tom said that repairing shoes with needles and threads was just like playing the violin. The old lady learned that Tom loved playing the violin, so she gave her violin to him. Although it was not a very good one, Tom liked it very much. When he was not busy, Tom would play the violin. His music attracted more and more customers."
+        }
+      ],
+      "parts": [
+        {
+          "key": "C1",
+          "number": "C1",
+          "stem": "用自己的话以英语口头复述故事。",
+          "score": 24
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

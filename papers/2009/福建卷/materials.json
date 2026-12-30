@@ -1,0 +1,1471 @@
+{
+  "year": 2009,
+  "paper": "福建卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "福建卷同期试题、参考及作文思路图",
+  "items": 86,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "What do you think we need to buy for our new kitchen?"
+        },
+        {
+          "speaker": "A",
+          "text": "We've got a fridge and a dinner table already. We need some chairs."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What do the speakers need to buy?",
+          "choices": [
+            "A fridge.",
+            "A dinner table.",
+            "A few chairs."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I'd like to stay two nights, please."
+        },
+        {
+          "speaker": "B",
+          "text": "Do you want full board or half board?"
+        },
+        {
+          "speaker": "A",
+          "text": "What's the difference?"
+        },
+        {
+          "speaker": "B",
+          "text": "Full board includes all meals and half board includes just breakfast and dinner."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "Where are the speakers?",
+          "choices": [
+            "In a restaurant.",
+            "In a hotel.",
+            "In a school."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Shouldn't we invite Cathy to the party tonight?"
+        },
+        {
+          "speaker": "B",
+          "text": "Invite Cathy? She is the one who's planning the whole thing."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What does the woman mean?",
+          "choices": [
+            "Cathy will be at the party.",
+            "Cathy is too busy to come.",
+            "Cathy is going to be invited."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you say you were driving to town this morning?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I have to draw some money from the bank to pay my bookstore bills."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "Why does the woman plan to go to town?",
+          "choices": [
+            "To pay her bills in the bank.",
+            "To buy books in a bookstore.",
+            "To get some money from the bank."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What are you working on so hard?"
+        },
+        {
+          "speaker": "B",
+          "text": "An article for the newspaper. If I'm late, it won't get printed until next week."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What is the woman trying to do?",
+          "choices": [
+            "Finish some writing.",
+            "Print an article.",
+            "Find a newspaper."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Excuse me, I think you're in my seat."
+        },
+        {
+          "speaker": "B",
+          "text": "Sorry, but it says 7A on my boarding card."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, er... right... I asked for a window seat, you see..."
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, so did I. What's your seat number?"
+        },
+        {
+          "speaker": "A",
+          "text": "Let's see... Oh, it's 8A."
+        },
+        {
+          "speaker": "B",
+          "text": "So I guess you're in the seat behind me."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, yes. Sorry about that."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "What is the man doing?",
+          "choices": [
+            "Changing seats on the plane.",
+            "Asking for a window seat.",
+            "Trying to find his seat."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What is the woman's seat number?",
+          "choices": [
+            "6A.",
+            "7A.",
+            "8A."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can I help you?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, how much are these T-shirts?"
+        },
+        {
+          "speaker": "A",
+          "text": "They're $12.50 each."
+        },
+        {
+          "speaker": "B",
+          "text": "I like the green one, but it isn't big enough. Have you got a larger size?"
+        },
+        {
+          "speaker": "A",
+          "text": "Just a minute. No, I'm sorry, we haven't. What about the black one?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, it's too dark. I'd prefer something lighter, yellow or pink."
+        },
+        {
+          "speaker": "A",
+          "text": "How about the pink one?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, that's nice. I'll take it."
+        },
+        {
+          "speaker": "A",
+          "text": "That's $12.50 then, please."
+        },
+        {
+          "speaker": "B",
+          "text": "Here you are."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "Why doesn't the woman take the green T-shirt?",
+          "choices": [
+            "It's too small.",
+            "It's too dark.",
+            "It's too expensive."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What does the woman buy in the end?",
+          "choices": [
+            "A yellow T-shirt.",
+            "A blue T-shirt.",
+            "A pink T-shirt."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–12",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "So, how long have you been living in London?"
+        },
+        {
+          "speaker": "A",
+          "text": "Er, a couple of years. How long have you been working here?"
+        },
+        {
+          "speaker": "B",
+          "text": "Only a few months. I moved down here for the job. There was no work for me where I came from."
+        },
+        {
+          "speaker": "A",
+          "text": "Where did you come from then?"
+        },
+        {
+          "speaker": "B",
+          "text": "I came from a small village called Arnside near Lancaster a year ago. Um, there was nothing to do there, so I moved to London."
+        },
+        {
+          "speaker": "A",
+          "text": "Do you enjoy working here in this restaurant?"
+        },
+        {
+          "speaker": "B",
+          "text": "Very much so."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "How long has the man been in London?",
+          "choices": [
+            "One year.",
+            "A few years.",
+            "A couple of months."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "Why did the woman leave her hometown?",
+          "choices": [
+            "To lead a city life.",
+            "To open a restaurant.",
+            "To find a job."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "Where did the woman come from?",
+          "choices": [
+            "London.",
+            "Arnside.",
+            "Lancaster."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13–16",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I'm sure you've noticed a lot of things that are different about our school."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, yes. In the United States we don't have to carry a big school bag with us like you do."
+        },
+        {
+          "speaker": "A",
+          "text": "Why is that?"
+        },
+        {
+          "speaker": "B",
+          "text": "We have a locker of our own, which is a small box with a lock. We keep textbooks and our personal things in it. I just bring a daypack to school."
+        },
+        {
+          "speaker": "A",
+          "text": "A daypack?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. It's a small bag that you carry on your back."
+        },
+        {
+          "speaker": "A",
+          "text": "What do you carry in it?"
+        },
+        {
+          "speaker": "B",
+          "text": "My notebooks or a few books for homework."
+        },
+        {
+          "speaker": "A",
+          "text": "That's convenient. Is there anything else you've noticed about our school?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. I am surprised that everyone is so silent in class."
+        },
+        {
+          "speaker": "A",
+          "text": "What do you mean?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, we usually ask questions about exams, homework, or textbooks on the first day of the school year. The teacher likes such questions."
+        },
+        {
+          "speaker": "A",
+          "text": "So you felt it different."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. I expected to see a lot of discussions in class, because we learn that way in the United States."
+        },
+        {
+          "speaker": "A",
+          "text": "I see. That'll be a good topic for our school newspaper for the first month of the term. Nice talking with you. See you around. Bye."
+        },
+        {
+          "speaker": "B",
+          "text": "Bye."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What is a daypack?",
+          "choices": [
+            "A box.",
+            "A bag.",
+            "A lock."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What surprises the girl at school?",
+          "choices": [
+            "A lot of discussions in class.",
+            "Teachers giving little homework.",
+            "Few students asking questions in class."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "At what time of the school term does the conversation most probably take place?",
+          "choices": [
+            "At the end of it.",
+            "In the middle of it.",
+            "At the beginning of it."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What do we know about the girl?",
+          "choices": [
+            "She is new to the school.",
+            "She writes for the school newspaper.",
+            "She seldom asks questions in class."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "17–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Good morning, everybody. Today, for our writing class, we are glad to have Mr. Henry Stone with us, a well-known writer in this country. He's going to share with us his writing experiences. Now, Henry, please tell us how you find so many interesting things for your stories."
+        },
+        {
+          "speaker": "A",
+          "text": "OK. I watch people a lot. I do that when I travel. I've been to many countries such as Britain, Italy, and Sweden. So I spend a lot of time at airports. While waiting for my flights, I watch people passing by and start my imagination. For example, the other day, when I was waiting for my flight to Greece, I saw a couple. They were buying magazines at that moment. They were not wearing business clothes, but the man was carrying a suitcase. Every few seconds the woman looked around. I wondered if someone was following them. Perhaps they were running away and... You know, this reminded me of a story in the newspaper that day. A bank clerk stole one million pounds a week before and disappeared with his wife. There was a picture of them in the paper. The couple really looked like the thieves. Maybe I should stop them. Just then, I saw them say goodbye to each other and the woman walked away. Well, sometimes I make mistakes like that. But I find things like that very useful for my writing."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "What does Mr. Henry Stone do?",
+          "choices": [
+            "A bank clerk.",
+            "A teacher.",
+            "A writer."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "What does Henry like doing at airports?",
+          "choices": [
+            "Watching people.",
+            "Telling stories.",
+            "Reading magazines."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "What did Henry learn from the newspaper that day?",
+          "choices": [
+            "A valuable suitcase was missing.",
+            "A man stole money from a bank.",
+            "A woman ran away from home."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "Why was the woman at the airport?",
+          "choices": [
+            "She was traveling on business.",
+            "She was seeing the man off.",
+            "She was leaving for Greece."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Bruce, I really appreciate your handwriting.\n— ________.",
+      "score": 1,
+      "choices": [
+        "I practise every day",
+        "Thank you very much",
+        "No, I don’t think so",
+        "Well, it’s not good enough"
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Why does the lake smell terrible?\n— Because large quantities of water ________.",
+      "score": 1,
+      "choices": [
+        "have polluted",
+        "is being polluted",
+        "has been polluted",
+        "have been polluted"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— How amazing it is that astronauts are exploring outer space!\n— It’s a challenge, I guess, ________ man against nature.",
+      "score": 1,
+      "choices": [
+        "of",
+        "for",
+        "by",
+        "about"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "It’s helpful to put children in a situation ________ they can see themselves differently.",
+      "score": 1,
+      "choices": [
+        "that",
+        "when",
+        "which",
+        "where"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "For a moment nothing happened. Then ________ all shouting together.",
+      "score": 1,
+      "choices": [
+        "voices had come",
+        "came voices",
+        "voices would come",
+        "did voices come"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Your mum is very kind.\n— Yeah. My mum is pretty considerate, you know what ________, she always arranges everything around me.",
+      "score": 1,
+      "choices": [
+        "she means",
+        "you mean",
+        "I mean",
+        "we mean"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "We are at your service. Don’t ________ to turn to us if you have any further problems.",
+      "score": 1,
+      "choices": [
+        "beg",
+        "hesitate",
+        "desire",
+        "seek"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The Somali robbers’ frequent attacks on the sea urged the United Nations to ________ all nations to take immediate action.",
+      "score": 1,
+      "choices": [
+        "fight for",
+        "apply for",
+        "call on",
+        "wait on"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The World Health Organization gave a warning to the public without any ________ when the virus of H1N1 hit Mexico in April, 2009.",
+      "score": 1,
+      "choices": [
+        "delay",
+        "effort",
+        "schedule",
+        "consideration"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "It seems that living green is ________ easy and affordable. A small step makes a big difference.",
+      "score": 1,
+      "choices": [
+        "exactly",
+        "fortunately",
+        "surprisingly",
+        "hardly"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "According to the literary review, Shakespeare ________ his characters live through their language in his plays.",
+      "score": 1,
+      "choices": [
+        "will make",
+        "had made",
+        "was making",
+        "makes"
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "________ not to miss the flight at 15:20, the manager set out for the airport in a hurry.",
+      "score": 1,
+      "choices": [
+        "Reminding",
+        "Reminded",
+        "To remind",
+        "Having reminded"
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "She had just finished her homework ________ her mother asked her to practise playing the piano yesterday.",
+      "score": 1,
+      "choices": [
+        "when",
+        "while",
+        "after",
+        "since"
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "In April, 2009, President Hu inspected the warships in Qingdao, ________ the 60th anniversary of the founding of the PLA Navy.",
+      "score": 1,
+      "choices": [
+        "marking",
+        "marked",
+        "having marked",
+        "being marked"
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "But for the help of my English teacher, I ________ the first prize in the English Writing Competition.",
+      "score": 1,
+      "choices": [
+        "would not win",
+        "would not have won",
+        "would win",
+        "would have won"
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的四个选项中，选出可以填入空白处的最佳选项。\n{{table}}",
+      "table": [
+        [
+          "{{media:001}}"
+        ]
+      ],
+      "score": 30.0,
+      "passage": "Children find meanings in their old family tales.\nWhen Stephen Guyer’s three children were growing up, he told them stories about how his grandfather, a banker, [[Q36]] all in the 1930s, but did not lose sight of what he valued most. In one of the darkest times [[Q37]] his strong-minded grandfather was nearly [[Q38]], he loaded his family into the car and [[Q39]] them to see family members in Canada with a [[Q40]], “There are more important things in life than money.”\nThe [[Q41]] took on a new meaning recently when Mr. Guyer downsized to a [[Q42]] house from a more expensive and comfortable one. He was [[Q43]] that his children, a daughter, 15, and twins, 22, would be upset. To his surprise, they weren’t. [[Q44]], their reaction echoed (共鸣) their great-grandfather’s. What they [[Q45]] was how warm the people were in the house and how [[Q46]] of their heart was accessible.\nMany parents are finding family stories have surprising power to help children [[Q47]] hard times. Storytelling experts say the phenomenon reflects a growing [[Q48]] in telling tales, evidenced by a rise in storytelling events and festivals.\nA university [[Q49]] of 65 families with children aged from 14 to 16 found kids’ ability to [[Q50]] parents’ stories was linked to a lower rate of anger and anxiety.\nThe [[Q51]] is telling the stories in a way children can [[Q52]]. We’re not talking here about the kind of story that [[Q53]], “When I was a kid, I walked to school every day uphill both ways, barefoot in the snow.” Instead, we should choose a story suited to the child’s [[Q54]], and make eye contact (接触) to create “a personal experience”. We don’t have to tell children [[Q55]] they should take from the story and what the moral is.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "missed",
+            "lost",
+            "forgot",
+            "ignored"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "when",
+            "while",
+            "how",
+            "why"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "friendless",
+            "worthless",
+            "penniless",
+            "homeless"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "fetched",
+            "allowed",
+            "expected",
+            "took"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "hope",
+            "promise",
+            "suggestion",
+            "belief"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "tale",
+            "agreement",
+            "arrangement",
+            "report"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "large",
+            "small",
+            "new",
+            "grand"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "surprised",
+            "annoyed",
+            "disappointed",
+            "worried"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "Therefore",
+            "Besides",
+            "Instead",
+            "Otherwise"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "talked about",
+            "cared about",
+            "wrote about",
+            "heard about"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "much",
+            "many",
+            "little",
+            "few"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "beyond",
+            "over",
+            "behind",
+            "through"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "argument",
+            "skill",
+            "interest",
+            "anxiety"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "study",
+            "design",
+            "committee",
+            "staff"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "provide",
+            "retell",
+            "support",
+            "refuse"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "trouble",
+            "gift",
+            "fact",
+            "trick"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "perform",
+            "write",
+            "hear",
+            "question"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "means",
+            "ends",
+            "begins",
+            "proves"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "needs",
+            "activities",
+            "judgements",
+            "habits"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "that",
+            "what",
+            "which",
+            "whom"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "56–59",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Only three local students won Chinese Blog (博客) Competition. And 15 of the 18 awards went to students from China.\n170 students’ task: to get a fully-designed blog up and running, complete with many postings based on a theme of choice—all written in Chinese.\nThemes ranged from local opinions—such as the usage of Singlish, education and whether Singapore can be a cultural centre—to food blogs.\nThe entries were judged on language proficiency (熟练程度) and the quality of writing, as well as the design and level of exchanging ideas with readers.\nAcademics from the National University of Singapore and the SIM University, IT experts, and a journalist from Chinese newspaper Lianhe Zaobao in Singapore made up the judges.\nIn the end, only three Singaporean students made it to the award list—the rest of the awards were swept up by students from China.\n“No surprise,” said Mr. Chow Yaw Long, 37, teacher-in-charge from Innova Junior College, which organized the event. “Although the topics were local subjects, the foreign students were generally better in terms of the content of the posts and their grasp of the Chinese language.”\nOne of the three local students winning the first prize in the Best Language Award was blogger Christina Gao, 19, from the Saint Andrew’s Junior College, who spared no effort in researching for and writing her blog. Each entry took her between five and seven days to produce, complete with pictures and even podcasts (播客).\nHer advice for bloggers is: Be responsible.\n“Some bloggers out there only seek to blame the authorities and other bloggers,” said Miss Gao. “I think they lack responsibilities and there is no value to their posts.”",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "The competition was organized by ________.",
+          "score": 2,
+          "choices": [
+            "the National University of Singapore",
+            "Chinese newspaper Lianhe Zaobao",
+            "Innova Junior College",
+            "the Saint Andrew’s Junior College"
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "Which of the following is TRUE according to the passage?",
+          "score": 2,
+          "choices": [
+            "Chinese students won most of the awards.",
+            "Not all the themes were about local subjects.",
+            "The blogs could be written in Chinese or Singlish.",
+            "The judges were from universities in Singapore and China."
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "What Miss Gao said suggests that ________.",
+          "score": 2,
+          "choices": [
+            "she likes to blame the authorities",
+            "she has a sense of responsibility",
+            "she thinks highly of the others’ blogs",
+            "she loves to read valuable posts"
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "The passage is mainly about ________.",
+          "score": 2,
+          "choices": [
+            "how Chinese students won the awards in the competition",
+            "why bloggers should take responsibility for their blogs",
+            "how Miss Gao won the first prize in the competition",
+            "what the result of the competition was"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "60–63",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Foreign drivers will have to pay on-the-spot fines of up to £900 for breaking the traffic law to be carried out next month.\nIf they do not have enough cash or a working credit card, their vehicles will be clamped (扣留) until they pay—and they will face an additional fee of £80 for getting back their vehicles.\nThe law will also apply to British citizens. The fines will be described officially as “deposits” when the traffic law takes effect, because the money would be returned if the driver went to court and was found not guilty. In practice, very few foreign drivers are likely to return to Britain to deal with their cases.\nForeign drivers are rarely charged because police cannot take action against them if they fail to appear in court. Instead, officers often merely give warnings.\nThree million foreign-registered vehicles enter Britain each year. Polish vehicles make up 36 percent, French vehicles 10 percent and German vehicles 9 percent.\nForeign vehicles are 30 percent more likely to be in a crash than British-registered vehicles. The number of crashes caused by foreign vehicles rose by 47 percent between 2003 and 2008. There were almost 400 deaths and serious injuries and 3,000 slight injuries from accidents caused by foreign vehicles in 2008.\nThe new law is partly intended to settle the problem of foreign lorry drivers ignoring limits on weight and hours at the wheel. Foreign lorries are three times more likely to be in a crash than British lorries. Recent spot checks found that three quarters of lorries that failed safety tests were registered overseas.\nThe standard deposit for a careless driving offence—such as driving too close to the vehicle in front or reading a map at the wheel—will be £300. Deposits for speeding offences and using mobile phones will be £60. Foreign drivers will not get points as punishment added to their licenses, while British drivers will.",
+      "parts": [
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "The first paragraph serves as a(n) ________.",
+          "score": 2,
+          "choices": [
+            "explanation",
+            "introduction",
+            "comment",
+            "background."
+          ]
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "The foreign drivers who break the traffic law and do not pay on the spot are likely to be fined up to ________.",
+          "score": 2,
+          "choices": [
+            "£60",
+            "£300",
+            "£900",
+            "£980"
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "We can learn from the passage that ________.",
+          "score": 2,
+          "choices": [
+            "many foreign drivers have been fined by British police",
+            "300,000 German vehicles enter Britain every year",
+            "25 percent of foreign vehicles entering Britain have failed safety tests",
+            "British drivers will be punished with points and fines for breaking the traffic law"
+          ]
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "The new traffic law is mainly intended to ________.",
+          "score": 2,
+          "choices": [
+            "limit the number of foreign vehicles entering Britain",
+            "increase the British government’s additional income",
+            "lower the rate of traffic accidents and injuries",
+            "get foreign drivers to appear in court"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "64–67",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下面的旅游广告，从每题所给的四个选项中，选出最佳选项。\n{{table}}",
+      "table": [
+        [
+          "{{media:002}}"
+        ]
+      ],
+      "score": 8,
+      "passage": "14 days from just £2,090 pp\nFully inclusive from the UK\nPrice covers: International airfares, departure taxes, fuel charges, local transportation, accommodation, all meals, entrance fees, guides, daily tours and visas for UK citizens.\n• Days 1-3: UK — Shanghai\nFly to the great city of Shanghai and in the evening sample traditional Shanghai food. Visit the beautiful Yu Gardens, Old Town, Shanghai Museum, cross the Great Nanpu Bridge and tour the Pudong area. Also explore Xintiandi with its 1920’s style Shikumen buildings and end your stay in Shanghai with an amazing Huangpu River evening tour.\n• Days 4-7: Shanghai — Yangtze River Tour\nFly to Yichang and change (approx: one hour) to board your Yangtze River ship for the next four nights. Enjoy a tour of the Three Gorges Dam (三峡大坝) before sailing on the grand Yangtze River, passing through the impressive Three Gorges. We take a side trip to the Lesser Three Gorges or travel up the Shennong Stream in a peapod boat and enjoy various shore trips along the way.\n• Day 8: Chongqing — Chengdu\nGet off in Chongqing and drive to Chengdu for an overnight stay.\n• Days 9-10: Chengdu — Xi’an\nVisit the famous Panda Reserve to see the lovely animals. We then fly to the historic city of Xi’an for two nights’ stay and enjoy traditional Shui Jiao. Next day, explore one of the most important discoveries of the 20th century—the Terracotta Warriors (兵马俑), followed by the ancient City Wall and a performance of Tang Dynasty dancing.\n• Days 11-13: Xi’an — Beijing\nVisit Little Wild Goose Pagoda and see the ancient objects at the well-known Shaanxi Provincial Museum before walking through the lively Muslim Quarter to see the Great Mosque. Later fly to Beijing for three nights’ stay and try Peking Duck. During our stay in Beijing, we stroll through Tiananmen Square to the Forbidden City, the largest and best preserved collection of ancient buildings in China, and visit the Summer Palace. Next day we take a walk on the Great Wall, tour the unique Temple of Heaven and enjoy an attractive Chinese Acrobatic Show.\n• Day 14: Beijing — UK\nFly back to the UK, arriving home later the same day filled with happy memories.",
+      "parts": [
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "The underlined word “sample” in the passage probably means “________”.",
+          "score": 2,
+          "choices": [
+            "buy",
+            "reserve",
+            "taste",
+            "make"
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "The first and last scenic spots to be visited in Xi’an are ________.",
+          "score": 2,
+          "choices": [
+            "the Terracotta Warriors and the Great Mosque",
+            "the Terracotta Warriors and Shaanxi Provincial Museum",
+            "Little Wild Goose Pagoda and the Great Mosque",
+            "Little Wild Goose Pagoda and the Muslim Quarter"
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "Which of the following is TRUE according to the ad?",
+          "score": 2,
+          "choices": [
+            "The tourists will have to pay extra for fuel and meals.",
+            "The tourists will visit the 1920’s Shikumen buildings in Beijing.",
+            "The tourists will take a side trip to the Three Gorges Dam during the tour.",
+            "The tourists will stay in Beijing for three nights before leaving for the UK."
+          ]
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "The ad is mainly intended to ________.",
+          "score": 2,
+          "choices": [
+            "encourage the British to travel in China",
+            "attract the British to traditional Chinese food",
+            "offer services of booking air tickets to tourists",
+            "provide the British with a better understanding of China."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "68–71",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Find Which Direction Is South\nDo you have a good sense of direction? If not, please take with you a compass. But if you forget to take a compass, you can still find your way.\nIt’s never a good idea to imagine that the family member who was entrusted（委托）with the job of map-reading actually knows where the family is. You can tell by the slightly confused look on their faces that nothing on the ground seems to match the map. Never mind. The sun is shining and it’s still morning. If you don’t know the exact time, you can still find out where south is, but you’ll need to be patient.\n(1) Find a straight stick and put it in the ground in a place where you can mark its shadow.\n(2) Try to position the stick as vertically（垂直）as you can. You can check this by making a simple plumb line （铅锤线）with a piece of string and a weight. You haven’t got any string? OK, use a thread from your clothes with a button tied at the end to act as a weight.\n(3) Mark the end of the shadow cast by the stick.\n(4) Wait approximately half an hour and mark the end of the shadow again.\n(5) Keep doing this until you have made several marks.\n(6) The mark nearest the stick will represent the shortest shadow, which is cast at midday, when the sun is highest in the sky and pointing to the exact south.\n(7) Pick a point in the distance along the line between the shortest shadow and the stick.\n(8) That point is south of where you are.\n(9) Now you can turn the map, like you did before, and find which way you should be travelling.",
+      "parts": [
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "To find the direction, we ought to be patient probably because ________.",
+          "score": 2,
+          "choices": [
+            "it is not easy to find a proper stick",
+            "it is not easy to position the stick",
+            "it takes hours to make the marks",
+            "it takes about half an hour to make the marks"
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "The passage would probably be most helpful to ________.",
+          "score": 2,
+          "choices": [
+            "those who draw maps",
+            "those who get lost",
+            "those who make compasses",
+            "those who do experiments"
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "Which of the following pictures best shows the way of finding the direction of south?",
+          "score": 2,
+          "choices": [
+            "{{media:003}}",
+            "{{media:004}}",
+            "{{media:005}}",
+            "{{media:006}}"
+          ]
+        },
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "The author presents this passage by ________.",
+          "score": 2,
+          "choices": [
+            "telling an interesting story",
+            "describing an activity in a lively way",
+            "testing an idea by reasoning",
+            "introducing a practical method"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "72–75",
+      "section": "阅读 E",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "We already know the fastest, least expensive way to slow climate change: Use less energy. With a little effort, and not much money, most of us could reduce our energy diets by 25 percent or more—doing the Earth a favor while also helping our wallets.\nNot long ago, my wife, PJ, and I tried a new diet—not to lose a little weight but to answer an annoying question about climate change. Scientists have reported recently that the world is heating up even faster than predicted only a few years ago, and that the consequences could be severe if we don’t keep reducing emissions (排放) of carbon dioxide (CO2)and other greenhouse gases that are trapping heat in our atmosphere.\nWe decided to try an experiment. For one month we recorded our personal emissions of CO2. We wanted to see how much we could cut back, so we went on a strict diet. The average US household (家庭) produces about 150 pounds of CO2 a day by doing commonplace things like turning on air-conditioning or driving cars. That’s more than twice the European average and almost five times the global average, mostly because Americans drive more and have bigger houses. But how much should we try to reduce?\nFor an answer, I checked with Tim Flannery, author of The Weather Makers: How Man Is Changing the Climate and What It Means for Life on Earth. In his book, he had challenged readers to make deep cuts in personal emissions to keep the world from reaching extremely important tipping points, such as the melting (融化) of the ice sheets in Greenland or West Antarctica. “To stay below that point, we need to reduce CO2 emissions by 80 percent,” he said.\nGood advice, I thought. I’d opened our bedroom windows to let in the wind. We’d gotten so used to keeping our air-conditioning going around the clock. I’d almost forgotten the windows even opened. We should not let this happen again. It’s time for us to change our habits if necessary.",
+      "parts": [
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "Why did the author and his wife try a new diet?",
+          "score": 2,
+          "choices": [
+            "To take special kinds of food",
+            "To respond to climate change.",
+            "To lose weight",
+            "To improve their health"
+          ]
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "The underlined words “tipping points” most probably refer to “________”.",
+          "score": 2,
+          "choices": [
+            "freezing points",
+            "burning points",
+            "melting points",
+            "boiling points"
+          ]
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "It can be inferred from the passage that ________.",
+          "score": 2,
+          "choices": [
+            "it is necessary to keep the air-conditioning on all the time",
+            "it seems possible for every household to cut emissions of CO2",
+            "the average US household produces about 3,000 pounds of CO2 a month",
+            "the average European household produces about 1,000 pounds of CO2 a month"
+          ]
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "Which of the following would be the best title for this passage?",
+          "score": 2,
+          "choices": [
+            "Saving Energy Starts at Home",
+            "Changing Our Habits Begins at Work",
+            "Changing Climate Sounds Reasonable",
+            "Reducing Emissions of CO2 Proves Difficult"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "76–85",
+      "section": "短文填词",
+      "task": "语法填空",
+      "stem": "阅读下面短文，根据以下提示，在每个空格内填入一个适当的英语单词。按汉语提示、首字母提示或上下文语境作答。填写完整单词，要求所填单词意义准确，拼写正确。",
+      "score": 10,
+      "passage": "Mr. Smith offers us some advice on how to write a good composition, which [[Q76]] the following steps.\nFirstly, we should read the topic [[Q77]] and organize our ideas. Then we start to shape our thoughts [[Q78]] our own words and finish our writing in the [[Q79]] time. After that, we have to check our compositions, paying attention to [[Q80]] and spelling. It is very important to read them aloud to [[Q81]] or someone else from [[Q82]] to end. Lastly, we had better ask our teachers or classmates for advice on how to improve our writing. If [[Q83]], we may leave them alone for some time before reading again, [[Q84]] will help a great deal. I hope you will [[Q85]] a lot from the advice above.",
+      "parts": [
+        {
+          "key": "Q76",
+          "number": "76",
+          "stem": "首字母 i",
+          "score": 1
+        },
+        {
+          "key": "Q77",
+          "number": "77",
+          "stem": "首字母 c",
+          "score": 1
+        },
+        {
+          "key": "Q78",
+          "number": "78",
+          "stem": "无提示词",
+          "score": 1
+        },
+        {
+          "key": "Q79",
+          "number": "79",
+          "stem": "首字母 g",
+          "score": 1
+        },
+        {
+          "key": "Q80",
+          "number": "80",
+          "stem": "汉语提示 语法",
+          "score": 1
+        },
+        {
+          "key": "Q81",
+          "number": "81",
+          "stem": "汉语提示 自己",
+          "score": 1
+        },
+        {
+          "key": "Q82",
+          "number": "82",
+          "stem": "无提示词",
+          "score": 1
+        },
+        {
+          "key": "Q83",
+          "number": "83",
+          "stem": "汉语提示 可能",
+          "score": 1
+        },
+        {
+          "key": "Q84",
+          "number": "84",
+          "stem": "无提示词",
+          "score": 1
+        },
+        {
+          "key": "Q85",
+          "number": "85",
+          "stem": "首字母 b",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "第四部分第二节",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "某英语报社拟成立“微笑俱乐部”，现向全球征募会员。要求申请者提交一篇题为“I Want to Smile”的英语短文。请你以申请者的身份，根据以下思路图的提示用英语写一篇短文。\n{{table}}\n注意：\n1. 根据思路图适当展开，以使行文连贯；\n2. 词数 120 左右。\nI Want to Smile\n________",
+      "table": [
+        [
+          "{{media:007}}"
+        ]
+      ],
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "001": {
+      "web": "figures/001.png",
+      "print": "figures/001.png"
+    },
+    "002": {
+      "web": "figures/002.png",
+      "print": "figures/002.png"
+    },
+    "003": {
+      "web": "figures/003.svg",
+      "print": "figures/003.pdf"
+    },
+    "004": {
+      "web": "figures/004.svg",
+      "print": "figures/004.pdf"
+    },
+    "005": {
+      "web": "figures/005.svg",
+      "print": "figures/005.pdf"
+    },
+    "006": {
+      "web": "figures/006.svg",
+      "print": "figures/006.pdf"
+    },
+    "007": {
+      "web": "figures/007.svg",
+      "print": "figures/007.pdf"
+    }
+  },
+  "figureHashes": {
+    "figures/001.png": "420124bf134e19bcac2a700397d73a1a3ebc44bd456cea9352039397eb6d260b",
+    "figures/002.png": "59556e116b359e7d1d9f789e368eb8f5f1b2bac4caa6edc938cd79d74df35078",
+    "figures/003.svg": "f2e88cf78e03df523ed744c93080715fc40952c82c78aacb78f4f09c29ee22ef",
+    "figures/003.pdf": "ed97cdb025f0427819ba0b71801d432712e38b52073058326e6ebe997c7f433c",
+    "figures/004.svg": "232ca2f1bfea85ec9fbe1ccbb228af5f12bc8344e825620a967e8bcd724088e5",
+    "figures/004.pdf": "bbf55b854ae591c1e5af4913b011ebcac1fccabac759ddaaaa4a03b5a59f45e2",
+    "figures/005.svg": "e0bdc21d5c6f53b6491db6d89788b53af3aa7eae9dc371dc9f6378766ae7b2ae",
+    "figures/005.pdf": "ff223395aae904f11aded6551b67847b5e0eb192eed4d2e245dd34cd199ae944",
+    "figures/006.svg": "1d68d33be13c63fe410344b64b14a6f3944a1e99a8378e4b58a232871d2f3f5a",
+    "figures/006.pdf": "c63ac698b0455edec73085147c2cfca0065d6259645b944402d3e289b40bb73e",
+    "figures/007.svg": "f2d65e83b6341bf85dac80f17b79e858980acb57ff49c7ea831fd6177b18050e",
+    "figures/007.pdf": "98475f31d3ba9be7cc7c5196e7852cf7ef7834590961e4899478cbbe42060240"
+  }
+}

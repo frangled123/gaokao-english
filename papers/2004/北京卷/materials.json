@@ -1,0 +1,1466 @@
+{
+  "year": 2004,
+  "paper": "北京卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "李达荣、周国彪主编《2004年全国各地12套高考试题评析·英语》，龙门书局，2004年7月，ISBN 7-80191-882-7，北京卷 第34–43 页",
+  "items": 77,
+  "listeningStatus": "可读 11 组听力原文",
+  "listeningGroups": 11,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How are you going to the airport on Wednesday, Betty?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm going to take the bus. I can get off just outside the airport. A taxi is too expensive."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "How is the woman going to the airport?",
+          "choices": [
+            "By taxi.",
+            "By train.",
+            "By bus."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Can you tell us what you like doing in the evenings?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I like music. I listen to a lot of pop music, but most of all I like watching TV. It's much better than reading a book."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What is the man's favorite free-time activity?",
+          "choices": [
+            "Watching TV.",
+            "Reading a book.",
+            "Listening to music."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Wow! Your homework looks great."
+        },
+        {
+          "speaker": "B",
+          "text": "Thanks. I did it on my computer."
+        },
+        {
+          "speaker": "A",
+          "text": "But come to think of it. Didn't Mrs Sawyer tell us we had to write it in our books?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, no. You are right. Oh, what am I going to do now?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What are they talking about?",
+          "choices": [
+            "Homework.",
+            "Computer.",
+            "Books."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you and Ann going straight to the restaurant from work tonight?"
+        },
+        {
+          "speaker": "B",
+          "text": "Actually I am leaving work early because I need to do some shopping in the market, and after that, I am going to meet Ann outside the cinema. She doesn't know where the restaurant is, you know."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "Where will the woman first go after work?",
+          "choices": [
+            "The cinema.",
+            "The market.",
+            "The restaurant."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Excuse me, have you got a minute? Hmm, I've been waiting for ages and I was wondering..."
+        },
+        {
+          "speaker": "A",
+          "text": "The doctors are very busy."
+        },
+        {
+          "speaker": "B",
+          "text": "No, no, no. It's not that. It's just that I'm rather thirsty after all this time. Have you thought of getting a drinks machine put in?"
+        },
+        {
+          "speaker": "A",
+          "text": "Err, I'll speak to the hospital management about that."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What is the woman doing?",
+          "choices": [
+            "Asking for help.",
+            "Making an apology.",
+            "Expressing dissatisfaction."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You're not looking too good. Are you sure you are all right?"
+        },
+        {
+          "speaker": "B",
+          "text": "It was a long flight. I'll be fine after a good night's sleep."
+        },
+        {
+          "speaker": "A",
+          "text": "You look very pale."
+        },
+        {
+          "speaker": "B",
+          "text": "These long flights are just so very boring, and you just have to sit there in your seat without moving and you know I like to get as much exercise as possible. I'm sure I'll be back to normal tomorrow."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "How does the woman feel?",
+          "choices": [
+            "Ill.",
+            "Tired.",
+            "Nervous."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "Where does the conversation take place?",
+          "choices": [
+            "At a hospital.",
+            "At an airport.",
+            "At a station."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "So what happened, madam?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I saw this old man. He was kind of holding his bag like this. He just left the bank and I was still queuing up to collect my money, but I was near the door. Now this young man came running past him and tried to get the bag."
+        },
+        {
+          "speaker": "A",
+          "text": "And they both fell down?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, and the young man ran away, and the poor old man sat on the sidewalk, still holding his bag tightly. And we managed to help him up. Now can I go back in to collect my money?"
+        },
+        {
+          "speaker": "A",
+          "text": "Would you mind coming with us, madam? We need more information."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What did the young man try to do?",
+          "choices": [
+            "Get the old man's bag.",
+            "Help the old man up.",
+            "Collect his money."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "Who is the woman speaking to?",
+          "choices": [
+            "A manager.",
+            "A customer.",
+            "A policeman."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–11",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hello, Susan."
+        },
+        {
+          "speaker": "B",
+          "text": "Mike Mendoza, my favorite customer. How are you?"
+        },
+        {
+          "speaker": "A",
+          "text": "I'm fine. I heard you weren't well."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I was away for a couple of weeks. But I am fine now. Err, you were going to the States, weren't you?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I didn't make it. What I've been doing is reorganizing the whole department nonstop since I saw you, just haven't had a moment to myself. This is the first time I've been in here since Christmas."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, it's good to see you again. Are you ready to order?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "Why haven't they seen each other lately?",
+          "choices": [
+            "The man has been to the States.",
+            "The man has been busy.",
+            "The man has been ill."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "Why does the man come to the place?",
+          "choices": [
+            "To report for duty.",
+            "To do business.",
+            "To have dinner."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "12–14",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Well, I got this as a present from my father when I was fourteen. And I like it very much. But my family thought I might lose my interest soon, and that I'd go off the idea. Mum doesn't believe there will be any money in it, but Dad is quite interested because besides football it's the only thing I can talk to him about at the moment. If you're not going to make the effort to practice it, no one is ever going to be interested in you. I think one of the reasons you see few girls playing in concerts is that they are not willing to do all that work."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What is the father interested in?",
+          "choices": [
+            "Singing and dancing.",
+            "Gift-making.",
+            "Football."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What is the woman talking about?",
+          "choices": [
+            "A piece of sports equipment.",
+            "A musical instrument.",
+            "A computer game."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What do we learn about the family?",
+          "choices": [
+            "The father understands his daughter better.",
+            "The daughter is not hardworking.",
+            "The mother is out of work."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "15–17",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hi, Hugh, can you tell me how it happened?"
+        },
+        {
+          "speaker": "A",
+          "text": "Sure. I was mountain climbing in New Hampshire in 1982. Suddenly the weather became really bad. There was a lot of snow and we couldn't see anything. We got lost. Well, we spent four days on the mountain. The temperature was 20 degrees below zero. We didn't have any equipment or food."
+        },
+        {
+          "speaker": "B",
+          "text": "So what happened? I guess someone found you, right?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, but we were very sick. I couldn't move my legs because of the cold. I spent two months in the hospital. The doctors removed my legs."
+        },
+        {
+          "speaker": "B",
+          "text": "Right. So you lost your legs, but you want to try your best to stay active."
+        },
+        {
+          "speaker": "A",
+          "text": "That's right. In fact, I decided to make some new legs for myself. I realized that no one has to be physically disabled. We can use modern technology to help us."
+        },
+        {
+          "speaker": "B",
+          "text": "And you built these great new legs. Can you go mountain climbing again?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, I can. In fact, these are better than climbing shoes. The spring design means they are much more powerful."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What happened when the man was mountain climbing?",
+          "choices": [
+            "He got trapped in a cave.",
+            "He got lost in bad weather.",
+            "He lost his equipment and food."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What caused the loss of the man's legs?",
+          "choices": [
+            "Low temperature.",
+            "A bad fall in the mountain.",
+            "An unsuccessful operation."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "What did he decide to do after losing his legs?",
+          "choices": [
+            "Design new climbing shoes.",
+            "Set up a club for the disabled.",
+            "Use technology to fight his disability."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "18–20",
+      "section": "听力 · 第11段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "I wasn't too fond of the lecture classes of 400 students in my general courses. Halfway through my second term, when I was considering whether or not to come back in the fall, I went on the Internet and came across AmeriCorps. Then I joined the organization. And that was what I did last school year. I worked on making roads, building a house, serving as a teacher's assistant, and working as a camp officer in several projects in South Carolina and Florida. It's been a great experience. And I've almost learned more than what I could have in college. Since I didn't really want to be at that school and I wasn't interested in my major anyway, I think this was better for me. After 1700 hours of service, I received 4750 dollars. I can use that to pay off the money I borrowed from the bank or for what I need when I go back to school this fall at Columbus State in Ohio. Classes are smaller there, and I'll be majoring in German education. After working with the kids, now I know I want to be a teacher."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "Why did the man decide to leave the college in his second term?",
+          "choices": [
+            "He didn't like the big lecture classes.",
+            "He couldn't afford further education.",
+            "He was not interested in education."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "What does he think of his work experiences?",
+          "choices": [
+            "They were personally rewarding.",
+            "They should be part of school life.",
+            "They gave him a chance to learn German."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "Where is the university he decides to go to in the end?",
+          "choices": [
+            "In South Carolina.",
+            "In Florida.",
+            "In Ohio."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "no": "21",
+      "section": "第二部分 知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从每题所给的 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。\n例：It’s so nice to hear from her again. ______, we last met more than thirty years ago.\nA. What’s more　B. That’s to say　C. In other words　D. Believe it or not\n答案是 D。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q21",
+          "number": "21",
+          "stem": "I invited Joe and Linda to dinner, but ______ of them came.",
+          "score": 1,
+          "choices": [
+            "neither",
+            "either",
+            "none",
+            "both"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "no": "22",
+      "section": "第二部分 知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从每题所给的 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q22",
+          "number": "22",
+          "stem": "—What’s that terrible noise?\n—The neighbors ______ for a party.",
+          "score": 1,
+          "choices": [
+            "have prepared",
+            "are preparing",
+            "prepare",
+            "will prepare"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "no": "23",
+      "section": "第二部分 知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从每题所给的 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q23",
+          "number": "23",
+          "stem": "My advisor encouraged ______ a summer course to improve my writing skills.",
+          "score": 1,
+          "choices": [
+            "for me taking",
+            "me taking",
+            "for me to take",
+            "me to take"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "no": "24",
+      "section": "第二部分 知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从每题所给的 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q24",
+          "number": "24",
+          "stem": "The Foreign Minister said, “______ our hope that the two sides will work towards peace.”",
+          "score": 1,
+          "choices": [
+            "This is",
+            "There is",
+            "That is",
+            "It is"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "no": "25",
+      "section": "第二部分 知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从每题所给的 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q25",
+          "number": "25",
+          "stem": "Now that she is out of a job, Lucy ______ going back to school, but she hasn’t decided yet.",
+          "score": 1,
+          "choices": [
+            "had considered",
+            "has been considering",
+            "considered",
+            "is going to consider"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "no": "26",
+      "section": "第二部分 知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从每题所给的 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q26",
+          "number": "26",
+          "stem": "George Orwell, ______ was Eric Arthur, wrote many political novels and essays.",
+          "score": 1,
+          "choices": [
+            "the real name",
+            "what his real name",
+            "his real name",
+            "whose real name"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "no": "27",
+      "section": "第二部分 知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从每题所给的 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q27",
+          "number": "27",
+          "stem": "The mayor of Beijing says that all construction work for the Beijing Olympics ______ by 2006.",
+          "score": 1,
+          "choices": [
+            "has been completed",
+            "has completed",
+            "will have been completed",
+            "will have completed"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "no": "28",
+      "section": "第二部分 知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从每题所给的 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q28",
+          "number": "28",
+          "stem": "The teacher, with 6 girls and 8 boys of her class, ______ visiting a museum when the earthquake struck.",
+          "score": 1,
+          "choices": [
+            "was",
+            "were",
+            "had been",
+            "would be"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 20,
+      "no": "29",
+      "section": "第二部分 知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从每题所给的 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q29",
+          "number": "29",
+          "stem": "______ in the queue for half an hour, Tom suddenly realized that he had left his wallet at home.",
+          "score": 1,
+          "choices": [
+            "To wait",
+            "Have waited",
+            "Having waited",
+            "To have waited"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 21,
+      "no": "30",
+      "section": "第二部分 知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从每题所给的 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q30",
+          "number": "30",
+          "stem": "There’s ______ cooking oil left in the house. Would you go to the corner store and get ______?",
+          "score": 1,
+          "choices": [
+            "little; some",
+            "little; any",
+            "a little; some",
+            "a little; any"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 22,
+      "no": "31",
+      "section": "第二部分 知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从每题所给的 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q31",
+          "number": "31",
+          "stem": "We cannot figure out ______ quite a number of insects, birds, and animals are dying out.",
+          "score": 1,
+          "choices": [
+            "that",
+            "as",
+            "why",
+            "when"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 23,
+      "no": "32",
+      "section": "第二部分 知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从每题所给的 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q32",
+          "number": "32",
+          "stem": "______ on-going division between English-speaking Canadians and French-speaking Canadians is ______ major concern of the country.",
+          "score": 1,
+          "choices": [
+            "The; 不填",
+            "The; a",
+            "An; the",
+            "An; 不填"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "no": "33",
+      "section": "第二部分 知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从每题所给的 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q33",
+          "number": "33",
+          "stem": "______ two exams to worry about, I have to work really hard this weekend.",
+          "score": 1,
+          "choices": [
+            "With",
+            "Besides",
+            "As for",
+            "Because of"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 25,
+      "no": "34",
+      "section": "第二部分 知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从每题所给的 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q34",
+          "number": "34",
+          "stem": "______ is reported in the newspapers, talks between the two countries are making progress.",
+          "score": 1,
+          "choices": [
+            "It",
+            "As",
+            "That",
+            "What"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "no": "35",
+      "section": "第二部分 知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从每题所给的 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q35",
+          "number": "35",
+          "stem": "I don’t ______ rock’n’roll. It’s much too noisy for my taste.",
+          "score": 1,
+          "choices": [
+            "go after",
+            "go away with",
+            "go into",
+            "go in for"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "36–55",
+      "section": "第二部分 知识运用 第二节 完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，掌握其大意，从每题所给的 A、B、C、D 四个选项中，选出最佳选项。",
+      "score": 30.0,
+      "passage": "Don’t Take the Fun Out of Youth Sports\nWhen I joined a private football league a few years ago, the sport meant everything to me. My coach（教练） said that I had lots of potential（潜力）, and I became captain of my [[Q36]]. That was before all the fun was taken out of [[Q37]].\nAt first, everyone on the team got [[Q38]] playing time. Then the team moved up to the top division after winning all its games, and the [[Q39]] started. Some parents, who had paid the coach extra so their daughters could have [[Q40]] one-on-one training, got angry when she didn’t give them more playing time in our [[Q41]]. The coach was replaced.\nThe new coach, however, took all the fun out of the game. All we did during practice was [[Q42]]. I always wished to God that it would rain so we would not have the [[Q43]]. Of course, all teams run drills; they are [[Q44]]. But we ran so much that, afterwards, we had trouble [[Q45]]. Younger people shouldn’t be doing exercises [[Q46]] for 18-year-olds.\nI was very thin [[Q47]] I started football, but as a member of this team I wouldn’t eat much, because I was afraid of being too [[Q48]] to run. I feared making mistakes, and the added pressure caused me to make more than my usual [[Q49]].\nIs all this pressure necessary? I [[Q50]] up leaving the football team. Four other girls did the same, and two of them stopped playing football completely. That’s [[Q51]], because they had so much potential. They were just burned-out with all the pressure they [[Q52]] from the coach or their parents.\nI continued playing football at school and [[Q53]] my love for it. I joined a private team coached by my school coach. When I started playing [[Q54]] him, he told me I needed to relax because I looked nervous. After I [[Q55]] down, I played better. When you enjoy something, it’s a lot easier to do it well.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "class",
+            "club",
+            "team",
+            "board"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "playing",
+            "living",
+            "learning",
+            "working"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "great",
+            "equal",
+            "right",
+            "extra"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "business",
+            "struggle",
+            "attempt",
+            "pressure"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "free",
+            "private",
+            "good",
+            "basic"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "matches",
+            "courses",
+            "lessons",
+            "programs"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "jump",
+            "play",
+            "run",
+            "shoot"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "duty",
+            "meeting",
+            "operation",
+            "training"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "necessary",
+            "boring",
+            "scientific",
+            "practical"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "speaking",
+            "moving",
+            "sleeping",
+            "breathing"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "used",
+            "intended",
+            "made",
+            "described"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "till",
+            "since",
+            "before",
+            "because"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "full",
+            "tired",
+            "lazy",
+            "big"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "size",
+            "share",
+            "space",
+            "state"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "gave",
+            "kept",
+            "ended",
+            "picked"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "sad",
+            "shameful",
+            "silly",
+            "serious"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "received",
+            "suffered",
+            "brought",
+            "felt"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "reconsidered",
+            "rediscovered",
+            "re-formed",
+            "replaced"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "at",
+            "by",
+            "for",
+            "around"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "fell",
+            "stepped",
+            "slowed",
+            "calmed"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "56–58",
+      "section": "第三部分 阅读理解 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。\nThe Home of My People\n{{table}}",
+      "table": [
+        [
+          "{{media:001}}"
+        ]
+      ],
+      "score": 6,
+      "passage": "When Lewis and Clark stepped onto the Weippe Prairie in present-day Idaho in September 1805, they met the Nez Perce Indians. In the following years, the white explorers（探险者） began to fight with the Indians for their land. Some Nez Perce chiefs signed agreements with the U.S. government, selling part of their lands. But the government always broke those agreements and demanded more land.\nOther chiefs refused to go along with the government’s plans. The most famous was Chief Joseph, whose people lived in the Wallowa Valley (present-day Oregon).\n“In order to have all people understand how much land we owned,” he once explained, “my father planted poles around it and said: ‘Inside is the home of my people.’ It circled around the graves（坟墓） of our fathers, and we will never give up these graves to any man.”\nBut in 1874, the U.S. government declared the valley open for white settlement and ordered the Nez Perce onto a reservation（保留地）. Seeing that resistance was useless, Chief Joseph agreed to move.\nLater, fighting broke out between the Nez Perce and U.S. soldiers. Chief Joseph tried to lead his people to Canada, winning several battles against the soldiers during their flight. But finally, he was forced to give in.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "Which historic site (on the map) lies in the south of today’s Nez Perce Reservation?",
+          "score": 2,
+          "choices": [
+            "Buffalo Eddy.",
+            "Dug Bar.",
+            "Joseph Canyon Viewpoint.",
+            "Chief Looking Glass Camp."
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "What can we learn about the Nez Perce lands from the map?",
+          "score": 2,
+          "choices": [
+            "They were in the state of Oregon.",
+            "They have become a historic site.",
+            "They have become much smaller.",
+            "They were limited to the Wallowa Valley."
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "From Paragraph 3, we know that the Indians wanted to ______.",
+          "score": 2,
+          "choices": [
+            "show off their land",
+            "keep their land",
+            "turn their place into a graveyard",
+            "build their homes around the poles"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "59–62",
+      "section": "第三部分 阅读理解 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。〔〕表示划线范围。",
+      "score": 8,
+      "passage": "It was a warm April day when a big fat envelope came in the mail from the only college I had ever imagined attending. I tore open the packet. My eyes were fixed on the word “congratulations.” I don’t remember ever smiling so wide.\nThen I looked at my financial（财政的） package.\nThe cost of Dream School’s tuition（学费）, room and board was around $40,000—an impossible sum! How could I afford to attend? What good reasons did I have to go there when three other fine colleges were offering me free tuition? My other choices were good, solid schools even if they weren’t as famous as my first choice.\nIn my mind, attending my dream university would be the only way to realize my dream of becoming a world-class writer. My parents understood how I felt. They told me that even though it would be a financial problem, I could go wherever I would be happiest. But as I was always careful with money, I wasn’t sure what to do.\nOne of the schools that 〔offered me a full ride〕 had an informational dinner one night in the spring. Considering my parents’ financial difficulties, I decided to drive the 45 minutes and attend. At first, all I had planned to do was smile politely, eat free food, listen quietly. But I surprised myself.\nAt dinner the president of the university talked about the wonderful activities on campus（校园） including guest lectures and social gatherings. He also made it perfectly clear that free food would be offered at all future events. He continued with explanations of professors, class sizes, activities, and sporting events on campus. As he spoke, I began to realize that this school, though not as good as my first choice, might be the best one for me. It seemed small yet with many great programs. It seemed challenging yet caring.\nAs the president ended his speech, we clapped politely and pushed back our chairs. As I walked out that door, a feeling of comfort washed over me. Looking at the campus that night, I realized that I would be spending the next four years right there.\nIn all honesty, my university is not as well-known as my “dream” university. However, it turned out to be the right choice of schools for me.",
+      "parts": [
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "How did the author feel when he started to read the letter?",
+          "score": 2,
+          "choices": [
+            "He was full of joy.",
+            "He was lost in his dream.",
+            "He was worried about the money.",
+            "He was uncertain which school to go to."
+          ]
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "We can learn from the passage that the parents were ______.",
+          "score": 2,
+          "choices": [
+            "honest",
+            "strict",
+            "supportive",
+            "decisive"
+          ]
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "In Paragraph 5, “offered me a full ride” can be replaced by “______”.",
+          "score": 2,
+          "choices": [
+            "would pay for transport to the school",
+            "would show me around the campus",
+            "would offer free meals at all events",
+            "would charge me nothing for tuition"
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "What does the author mainly want to say?",
+          "score": 2,
+          "choices": [
+            "Your second-choice college may actually be your best fit.",
+            "You should consider comfort in your choice of schools.",
+            "You should try your best to attend your dream school.",
+            "Your choice of schools should be based on their fame."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "63–67",
+      "section": "第三部分 阅读理解 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。〔〕表示划线范围。",
+      "score": 10,
+      "passage": "It seems that some people go out of their way to get into trouble. That’s more or less what happened the night that Nashville Police Officer Floyd Hyde was on duty.\n“I was on the way to a personal-injury accident in West Nashville. As I got onto Highway 40, blue lights and sirens（警笛） going, I fell in behind a gold Pontiac Firebird that suddenly seemed to take off quickly down the highway. The driver somehow 〔panicked〕 at the sight of me. He was going more than a hundred miles an hour and began passing cars on the shoulder.”\nBut Hyde couldn’t go after him. Taking care of injured people is always more important than worrying about speeders, so the officer had to stay on his way to the accident. But he did try to keep the Firebird in sight as he drove, hoping another nearby unit would be able to step in and stop the speeding car. As it turned out, keeping the Firebird in sight was not that difficult. Every turn the Pontiac made was the very turn the officer needed to get to the accident scene.\nHyde followed the Pontiac all the way to his destination（目的地）. At that point he found another unit had already arrived at the accident scene. His help wasn’t needed. Now he was free to try to stop the driver of the Firebird, who by this time had developed something new to panic about.\n“Just about that time,” Hyde says, “I saw fire coming out from under that car, with blue smoke and oil going everywhere. He’d blown his engine. Now he had to stop.”\n“After I arrested him, I asked him why he was running. He told me he didn’t have a driver’s license（执照）.”\nThat accident cost the driver of the Firebird plenty—a thousand dollars for the new engine—not to mention the charges for driving without a license, attempting to run away, and dangerous driving.",
+      "parts": [
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "The meaning of “panicked” in Paragraph 2 is related to ______.",
+          "score": 2,
+          "choices": [
+            "shame",
+            "hate",
+            "anger",
+            "fear"
+          ]
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "Why did the driver of the Firebird suddenly speed down the highway?",
+          "score": 2,
+          "choices": [
+            "Because he was racing with another driver on the road.",
+            "Because he realized he had to hurry to the accident scene.",
+            "Because he thought the police officer wanted to stop him.",
+            "Because he wanted to overtake other cars on the shoulder."
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "Which of the following statements is true?",
+          "score": 2,
+          "choices": [
+            "Someone else was taking care of the injured person.",
+            "The Pontiac reached its destination at the accident scene.",
+            "Hyde knew where he was going by following the right car.",
+            "The policeman was running after a speeder on Highway 40."
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "The driver of the Firebird ______.",
+          "score": 2,
+          "choices": [
+            "took a wrong turn on the way",
+            "had some trouble with his car",
+            "was stopped by the police officer",
+            "paid for the expenses of the accident"
+          ]
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "What is probably the best title for the article?",
+          "score": 2,
+          "choices": [
+            "Losing His Way?",
+            "Going My Way?",
+            "Fun All the Way?",
+            "Help on the Way?"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "68–71",
+      "section": "第三部分 阅读理解 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。〔〕表示划线范围。",
+      "score": 8,
+      "passage": "Grown-ups know that people and objects are solid. At the movies, we know that if we reach out to touch Tom Cruise, all we will feel is air. But does a baby have this understanding?\nTo see whether babies know objects are solid, T. Bower designed a method for projecting an optical illusion（视觉影像） of a hanging ball. His plan was to first give babies a real ball, one they could reach out and touch, and then to show them the illusion. If they knew that objects are solid and they reached out for the illusion and found empty air, they could be expected to show surprise in their faces and movements. All the 16 to 24-week-old babies tested were surprised when they reached for the illusion and found that the ball was not there.\nGrown-ups also have a sense of 〔object permanence〕. We know that if we put a box in a room and lock the door, the box will still be there when we come back. But does a baby realize that a ball that rolls under a chair does not disappear and go to never-never land?\nExperiments done by Bower suggest that babies develop a sense of object permanence when they are about 18 weeks old. In his experiments, Bower used a toy train that went behind a screen. When 16-week-old and 22-week-old babies watched the toy train disappear behind the left side of the screen, they looked to the right, expecting it to reappear. If the experimenter took the train off the table and lifted the screen, all the babies seemed surprised not to see the train. This seems to show that all the babies had a sense of object permanence. But the second part of the experiment showed that this was not really the case. The researcher substituted（替换） a ball for the train when it went behind the screen. The 22-week-old babies seemed surprised and looked back to the left side for the train. But the 16-week-old babies did not seem to notice the switch（更换）. Thus, the 16-week-old babies seemed to have a sense of “something permanence,” while the 22-week-old babies had a sense of object permanence related to a particular object.",
+      "parts": [
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "The passage is mainly about ______.",
+          "score": 2,
+          "choices": [
+            "babies’ sense of sight",
+            "effects of experiments on babies",
+            "babies’ understanding of objects",
+            "different tests on babies’ feelings"
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "In Paragraph 3, “object permanence” means that when out of sight, an object ______.",
+          "score": 2,
+          "choices": [
+            "still exists",
+            "keeps its shape",
+            "still stays solid",
+            "is beyond reach"
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "What did Bower use in his experiments?",
+          "score": 2,
+          "choices": [
+            "A chair.",
+            "A screen.",
+            "A film.",
+            "A box."
+          ]
+        },
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "Which of the following statements is true?",
+          "score": 2,
+          "choices": [
+            "The babies didn’t have a sense of direction.",
+            "The older babies preferred toy trains to balls.",
+            "The younger babies liked looking for missing objects.",
+            "The babies couldn’t tell a ball from its optical illusion."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "72–75",
+      "section": "第三部分 阅读理解 E",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 8,
+      "passage": "How Long Can People Live?\nShe took up skating at age 85, made her first movie appearance at age 114, and held a concert in the neighborhood on her 121st birthday.\nWhen it comes to long life, Jeanne Calment is the world’s recordholder. She lived to the ripe old age of 122. So is 122 the upper limit to the human life span（寿命）? If scientists come up with some sort of pill or diet that would slow aging, could we possibly make it to 150—or beyond?\nResearchers don’t entirely agree on the answers. “Calment lived to 122, so it wouldn’t surprise me if someone alive today reaches 130 or 135,” says Jerry Shay at the University of Texas.\nSteve Austad at the University of Texas agrees. “People can live much longer than we think,” he says. “Experts used to say that humans couldn’t live past 110. When Calment blew past that age, they raised the number to 120. So why can’t we go higher?”\nThe trouble with guessing how old people can live to be is that it’s all just guessing. “Anyone can make up a number,” says Rich Miller at the University of Michigan. “Usually the scientist who picks the highest number gets his name in Time magazine.”\nWon’t new anti-aging techniques keep us alive for centuries? Any cure, says Miller, for aging would probably keep most of us kicking until about 120. Researchers are working on treatments that lengthen the life span of mice by 50 percent at most. So, if the average human life span is about 80 years, says Miller, “adding another 50 percent would get you to 120.”\nSo what can we conclude from this little disagreement among the researchers? That life span is flexible（有弹性的）, but there is a limit, says George Martin of the University of Washington. “We can get flies to live 50 percent longer,” he says. “But a fly’s never going to live 150 years.” Of course, if you became a new species（物种）, one that ages at a slower speed, that would be a different story, he adds.\nDoes Martin really believe that humans could evolve（进化） their way to longer life? “It’s pretty cool to think about,” he says with a smile.",
+      "parts": [
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "What does the story of Jeanne Calment prove to us?",
+          "score": 2,
+          "choices": [
+            "People can live to 122.",
+            "Old people are creative.",
+            "Women are sporty at 85.",
+            "Women live longer than men."
+          ]
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "According to Steve Austad at the University of Texas, ______.",
+          "score": 2,
+          "choices": [
+            "the average human life span could be 110",
+            "scientists cannot find ways to slow aging",
+            "few people can expect to live to over 150",
+            "researchers are not sure how long people can live"
+          ]
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "Who would agree that a scientist will become famous if he makes the wildest guess at longevity?",
+          "score": 2,
+          "choices": [
+            "Jerry Shay.",
+            "Steve Austad.",
+            "Rich Miller.",
+            "George Martin."
+          ]
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "What can we infer from the last three paragraphs?",
+          "score": 2,
+          "choices": [
+            "Most of us could be good at sports even at 120.",
+            "The average human life span cannot be doubled.",
+            "Scientists believe mice are aging at a slower speed than before.",
+            "New techniques could be used to change flies into a new species."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "第四部分 第一节",
+      "section": "第四部分 书面表达 第一节 情景作文",
+      "task": "书面表达",
+      "stem": "某学校对中学生课余活动进行了调查，结果如下。请根据图表 1 提供的信息描述学生每天的课余活动，并针对图表 2 中任何一个数据所反映的情况写出你的一个看法。词数不少于 60。\n生词：图表 chart\n{{table}}",
+      "table": [
+        [
+          "{{media:002}}"
+        ]
+      ],
+      "score": 20,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "请按要求写作。",
+          "score": 20
+        }
+      ]
+    },
+    {
+      "order": 34,
+      "no": "第四部分 第二节",
+      "section": "第四部分 书面表达 第二节 开放作文",
+      "task": "书面表达",
+      "stem": "请根据下面提示，写一篇短文。词数不少于 50。\n{{table}}\nXiao Ming tells you that he had 100 yuan yesterday morning, which he put into the pocket of his jacket. He spent 40 yuan yesterday afternoon. But now when he reaches into the pocket of his jacket, he finds only 10 yuan.\nHe is wondering what has happened to the rest of the money.\nAs his friend, you suggest to him three or four different possibilities concerning the missing money.",
+      "table": [
+        [
+          "{{media:003}}"
+        ]
+      ],
+      "score": 15,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "请按要求写作。",
+          "score": 15
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "001": {
+      "web": "figures/001.svg",
+      "print": "figures/001.pdf"
+    },
+    "002": {
+      "web": "figures/002.svg",
+      "print": "figures/002.pdf"
+    },
+    "003": {
+      "web": "figures/003.svg",
+      "print": "figures/003.pdf"
+    }
+  },
+  "figureHashes": {
+    "figures/001.svg": "333018599b048be324a585e6547cfebe1b45db37887a9b16f3bbebaa04780b52",
+    "figures/001.pdf": "382d34c2c75dee9c1597a45cb516b1680ab739a27e314330df226aeea3ab7540",
+    "figures/002.svg": "9366a39afce6eb25095991525f8cca7503932c0d7ab88decb4a99cd70441d6ca",
+    "figures/002.pdf": "9465403432230b80ab453c73594247b33e51ace099374a44c889acc0802ac16f",
+    "figures/003.svg": "0e6c14341ba8b336fbb255a915f6b866bac12ae2ea876e6c78eb85ac5962d7a8",
+    "figures/003.pdf": "a39b968b379392c7be6c6cf8db3ba4ad2f5e298d45e1716587fb28950797ee92"
+  }
+}

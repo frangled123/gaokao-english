@@ -1,0 +1,1266 @@
+{
+  "year": 2011,
+  "paper": "辽宁卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "高考网同期文档、参考图和完整整理稿",
+  "items": 77,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Jack, how do you like the play?"
+        },
+        {
+          "speaker": "A",
+          "text": "It's a simple story with a happy ending, but luckily they had a very strong actor and he managed to carry the whole play."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What does the man like about the play?",
+          "choices": [
+            "The story.",
+            "The ending.",
+            "The actor."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Have we missed it? The man said it's only 5 blocks away, opposite the bank."
+        },
+        {
+          "speaker": "B",
+          "text": "Wait a minute. The Chinese restaurant, the national bank... There it is, the Radisson Hotel."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "Which place are the speakers trying to find?",
+          "choices": [
+            "A hotel.",
+            "A bank.",
+            "A restaurant."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Let's meet at twenty to five."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, could we make it twenty past five?"
+        },
+        {
+          "speaker": "A",
+          "text": "That's a bit late for me. I could manage ten past."
+        },
+        {
+          "speaker": "B",
+          "text": "OK. See you then."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "At what time will the two speakers meet?",
+          "choices": [
+            "5:20.",
+            "5:10.",
+            "4:40."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What time are we leaving for the outing?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'll phone you tomorrow—I should have everything sorted out by then."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What will the man do?",
+          "choices": [
+            "Change the plan.",
+            "Wait for a phone call.",
+            "Sort things out."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Thanks for all you've done for me. Hey, listen, would you like to go to see a film sometime?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yeah, that'd be great. I'd love it."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What does the woman want to do?",
+          "choices": [
+            "See a film with the man.",
+            "Offer the man some help.",
+            "Listen to some great music."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hey, where is everybody?"
+        },
+        {
+          "speaker": "A",
+          "text": "They took Ben to the park. Where have you been?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sorry I'm late. I picked up the cake and it took me longer than I expected. When will the party start?"
+        },
+        {
+          "speaker": "A",
+          "text": "Ben invited 8 children from school and they'll arrive at about two in the afternoon."
+        },
+        {
+          "speaker": "B",
+          "text": "Okay then, I'll put the candles on the cake and leave it in the kitchen, and then I'll come and help set the table."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Where is Ben?",
+          "choices": [
+            "In the kitchen.",
+            "At school.",
+            "In the park."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What will the children do in the afternoon?",
+          "choices": [
+            "Help set the table.",
+            "Have a party.",
+            "Do their homework."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "So Macy, how was your holiday?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, we loved it. Tom liked Germany best, but France was my favorite."
+        },
+        {
+          "speaker": "A",
+          "text": "So did Rachel finally go with you?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, she wasn't able to. She was called away for a business trip to China."
+        },
+        {
+          "speaker": "A",
+          "text": "That's a pity. So where exactly did you go and visit?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, we traveled all over, Italy, Spain and Holland. We even bathed in a Swiss lake."
+        },
+        {
+          "speaker": "A",
+          "text": "You did? Really?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What are the two speakers talking about?",
+          "choices": [
+            "A family holiday.",
+            "A business trip.",
+            "A travel plan."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "Where did Rachel go?",
+          "choices": [
+            "Spain.",
+            "Italy.",
+            "China."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–12",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Bob, I'm sure you know about second-hand smoke."
+        },
+        {
+          "speaker": "A",
+          "text": "Of course, I do."
+        },
+        {
+          "speaker": "B",
+          "text": "But have you heard about third-hand smoke?"
+        },
+        {
+          "speaker": "A",
+          "text": "Third-hand smoke? I'm afraid not. What is it then?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, it's here in today's paper. “Parents may think they are protecting children from second-hand smoke when they smoke outside their home or only when the children are not there. But now researchers are warning about what they call'third-hand smoke.' When you smoke, dangerous matter from cigarettes gets into your hair and clothing. As babies are the weakest, when you come to a baby, you pass it to the baby and increase the chances of disease in the baby.”"
+        },
+        {
+          "speaker": "A",
+          "text": "Is that so? In that case I have to say that I should never get close to a baby."
+        },
+        {
+          "speaker": "B",
+          "text": "That's right. Actually all smoking parents should do the same. Or, better give it up completely."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "How did the woman get to know about third-hand smoke?",
+          "choices": [
+            "From young smokers.",
+            "From a newspaper article.",
+            "From some smoking parents."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "Why does the man say that he should keep away from babies?",
+          "choices": [
+            "He has just become a father.",
+            "He wears dirty clothes.",
+            "He is a smoker."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What does the woman suggest smoking parents should do?",
+          "choices": [
+            "Stop smoking altogether.",
+            "Smoke only outside their houses.",
+            "Reduce dangerous matter in cigarettes."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13–16",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hello, welcome to our program Today's City. I'm Larry. We're going to Louisville, Kentucky, where our guest Michelle Ray comes from. She is proud of her “middle-sized city with a small-town feel and big-city dreams.” Now Michelle, tell us about your city."
+        },
+        {
+          "speaker": "B",
+          "text": "Thank you Larry. Here's my city. Louisville is my city. The first place I take a visitor from out of town is to the Highlands for shopping and nightlife. When I have delicious Asian food, I always go to the Zen Garden, which provides wonderful, all vegetable dishes."
+        },
+        {
+          "speaker": "A",
+          "text": "Wow, that's interesting. Many people go for healthy food now."
+        },
+        {
+          "speaker": "B",
+          "text": "You can say that again! If I want to go camping and fishing, I go to the Red River area. For complete quiet, I can hide away in my house with a good book from one of our public libraries."
+        },
+        {
+          "speaker": "A",
+          "text": "That all sounds very exciting! I'm sure some of our listeners will include Louisville in their travel plan for their next holiday. Thank you, Michelle."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "Where does Michelle Ray come from?",
+          "choices": [
+            "A middle-sized city.",
+            "A small town.",
+            "A big city."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "Which place would Michelle Ray take her visitors to for shopping?",
+          "choices": [
+            "The Zen Garden.",
+            "The Highlands.",
+            "The Red River area."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What does Michelle Ray do for complete quiet?",
+          "choices": [
+            "Go camping.",
+            "Study in a library.",
+            "Read at home."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What are the speakers talking about in general?",
+          "choices": [
+            "Late-night shopping.",
+            "Asian food.",
+            "Louisville."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "17–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "We are glad to have Dr. Garfield to talk to us today about dreams. Let me start by asking the first question: Does everyone dream?"
+        },
+        {
+          "speaker": "B",
+          "text": "It appears that everyone does. Mostly when people say that they never dream, what they really mean is that they don't remember their dreams or they don't think their dreams are important. The reason behind is that they might have been made fun of as a child when they first reported their dreams or it was so frightening that they just turned off dreaming completely. The other day, someone named Davis came to me and said that he used to be a great dreamer but suddenly he stopped having dreams. I asked him what had happened. It turned out that his brother died of a heart attack and he never expected that such a terrible thing would happen to a young person. Generally, when there was some frightening event, and to dream about it was too terrible, people prefer not to dream about it. Actually, the worst thing you can do is stop dreaming, because it means that the bad experience was too painful to even appear in dreams. As long as you're dreaming about it and even if the dreams are frightening, your mind is working on it. My personal opinion about what dreams do is that they help us deal with our problems. We see certain patterns take place in dreams when a person is hurt deep inside, when a person is seriously ill, or when a person has been really sad. If people turn off their dreams totally, it means they don't allow themselves to even think about it."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "Why do some people say they never have dreams according to Dr. Garfield?",
+          "choices": [
+            "They forget about their dreams.",
+            "They don't want to tell the truth.",
+            "They have no bad experiences."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "Why did Davis stop having dreams?",
+          "choices": [
+            "He got a serious heart attack.",
+            "He was too sad about his brother's death.",
+            "He was frightened by a terrible dream."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "What is Dr. Garfield's opinion about dreaming?",
+          "choices": [
+            "It is very useful.",
+            "It makes things worse.",
+            "It prevents the mind from working."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "Why do some people turn off their dreams completely?",
+          "choices": [
+            "To sleep better.",
+            "To recover from illnesses.",
+            "To stay away from their problems."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "If you ________ go, at least wait until the storm is over.",
+      "score": 1,
+      "choices": [
+        "can",
+        "may",
+        "must",
+        "will"
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "What are you doing out of bed, Tom? You’re ________ to be asleep.",
+      "score": 1,
+      "choices": [
+        "supposed",
+        "known",
+        "thought",
+        "considered"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Twenty students want to attend the class that aims to teach ________ to read fast.",
+      "score": 1,
+      "choices": [
+        "what",
+        "who",
+        "how",
+        "why"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "You are old enough to ________ your own living.",
+      "score": 1,
+      "choices": [
+        "win",
+        "gain",
+        "take",
+        "earn"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "No matter how ________, it is not necessarily lifeless.",
+      "score": 1,
+      "choices": [
+        "a desert may be dry",
+        "dry a desert may be",
+        "may a desert be dry",
+        "dry may a desert be"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The exam results will be ________ on Friday afternoon.",
+      "score": 1,
+      "choices": [
+        "put down",
+        "put off",
+        "put up",
+        "put away"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Would you like tea or coffee?\n— ________, thank you. I’ve just had some water.",
+      "score": 1,
+      "choices": [
+        "Either",
+        "Both",
+        "Any",
+        "Neither"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "I’ll go to the library as soon as I finish what I ________.",
+      "score": 1,
+      "choices": [
+        "was doing",
+        "am doing",
+        "have done",
+        "had been doing"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "He had no sooner finished his speech ________ the students started cheering.",
+      "score": 1,
+      "choices": [
+        "since",
+        "as",
+        "when",
+        "than"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "________ around the fire, the tourists danced with the local people.",
+      "score": 1,
+      "choices": [
+        "Gather",
+        "To gather",
+        "Gathering",
+        "To be gathering"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Bring the flowers into a warm room ________ they’ll soon open.",
+      "score": 1,
+      "choices": [
+        "or",
+        "and",
+        "but",
+        "for"
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "When the news came ________ the war broke out, he decided to serve in the army.",
+      "score": 1,
+      "choices": [
+        "since",
+        "which",
+        "that",
+        "because"
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "________ a strange plant! I’ve never seen it before.",
+      "score": 1,
+      "choices": [
+        "Which",
+        "What",
+        "How",
+        "Whether"
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "By the time Jack returned home from England, his son ________ from college.",
+      "score": 1,
+      "choices": [
+        "graduated",
+        "has graduated",
+        "had been graduating",
+        "had graduated"
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— I probably shouldn’t have any more cake.\n— Oh, ________. It won’t kill you.",
+      "score": 1,
+      "choices": [
+        "go ahead",
+        "hold on, please",
+        "you’re welcome",
+        "that’ll do"
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 30.0,
+      "passage": "This year I decided to do something to regain my good name as a kindly uncle. My [[Q36]], Tony, had never forgiven me for the dictionary I had bought him as a birthday present last year. His [[Q37]] had no reason to be thankful to me either, because the year before, I had [[Q38]] their dear son with a pot of paste (浆糊) and some funny pictures. Instead of [[Q39]] them into a book, Tony had naturally covered every wall in the house with them. This year, [[Q40]], I decided to let him [[Q41]] for himself.\nWe went into a big shop, but Tony was very particular about [[Q42]]. Although I tried to show him toy after toy, he was not to be [[Q43]]. Then I saw he suddenly became [[Q44]]; he had discovered something he really liked: a large tin drum. I was quite happy too— [[Q45]] I thought what Tony’s mother would say when she saw it. Nobody would get any [[Q46]] for weeks! I led Tony away [[Q47]], saying that the drum was too expensive.\nTony asked for permission to go off [[Q48]] and I made the most of my chance to sit down and [[Q49]] my aching feet. Fifteen minutes passed but there was still no sign of Tony. I began to get [[Q50]] and got up to look for him. I asked a young lady if she had seen a little boy in a grey suit. She looked [[Q51]] her helplessly and pointed out that there were so many [[Q52]] in grey suits. I was just going to call the police for help, when I saw a strange [[Q53]] dressed in strange orange clothes. He was wearing a false beard and had a caveman’s axe (斧子) in one hand, and a space gun in the other. It was, of course, Tony, who informed me [[Q54]] that he was the first [[Q55]] to fly into space.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "cousin",
+            "daughter",
+            "grandson",
+            "nephew"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "friends",
+            "parents",
+            "classmates",
+            "brothers"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "presented",
+            "annoyed",
+            "confused",
+            "occupied"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "entering",
+            "dividing",
+            "sticking",
+            "drawing"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "anyhow",
+            "though",
+            "again",
+            "therefore"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "guess",
+            "choose",
+            "pay",
+            "see"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "sweets",
+            "toys",
+            "clothes",
+            "books"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "pleased",
+            "disturbed",
+            "accepted",
+            "disappointed"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "surprised",
+            "hopeful",
+            "patient",
+            "excited"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "after",
+            "until",
+            "unless",
+            "since"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "shock",
+            "trouble",
+            "peace",
+            "time"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "happily",
+            "eagerly",
+            "cautiously",
+            "quickly"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "on his own",
+            "in his way",
+            "now and then",
+            "more or less"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "drag",
+            "rest",
+            "lay",
+            "step"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "ashamed",
+            "angry",
+            "worried",
+            "doubtful"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "about",
+            "to",
+            "at",
+            "across"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "young ladies",
+            "new customers",
+            "loving parents",
+            "small boys"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "figure",
+            "actor",
+            "man",
+            "doll"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "on time",
+            "at once",
+            "just now",
+            "once again"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "policeman",
+            "spaceman",
+            "caveman",
+            "postman"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "56–58",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 6,
+      "passage": "I got my first driver’s license (执照) in 1953 by taking driver education in my first year at Central High School in Charlotte, North Carolina. Four years later when it was time to renew my license I was a married woman. Henry and I were living in Baltimore, Maryland. Two weeks before my 20th birthday, Henry drove me to the motor vehicle office on a hot July afternoon. When I got to the office and showed to the man behind the counter my North Carolina driver’s license, ready to renew, the man told me that I was under age by Maryland law since I was not yet 21. “Mr. Henry Smith, your husband, will have to sign for you,” he said.\nI argued, pointing to a very large belly (肚子) of mine, “I am married. I am having a baby. Why should I have to have someone sign for me to drive?” He answered coldly, “It’s the law, madam.”\nHenry encouraged me to calm down, just go ahead and get the license and be done with it. “No,” I said. I refused to have him sign for me. So I left without a Maryland license.\nI called the North Carolina Motor Vehicle Office and renewed my NC license by mail—using my name Susan Brown. And thus it was for the next twelve years. Since Henry was in the army I could drive under my home state license. By the time Henry left the army we were once again living in Maryland, and I had to take the Maryland driver’s exam. Since then I just go in and renew every four years—sign the name Susan Brown, have my new picture taken, and walk out with a license to drive.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "Susan got her first driver’s license ________.",
+          "score": 2,
+          "choices": [
+            "before she got married to Henry",
+            "when she was twenty years old",
+            "after she finished high school",
+            "when she just moved to Maryland"
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "Susan failed to renew her license the first time in Maryland because ________.",
+          "score": 2,
+          "choices": [
+            "she was forbidden to drive by Maryland law",
+            "she lacked driving experience in Maryland",
+            "she was to give birth to a baby soon",
+            "she insisted on signing for herself"
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "We can infer from the text that in the U.S. ________.",
+          "score": 2,
+          "choices": [
+            "American males should serve in the army",
+            "different states may have different laws",
+            "people have to renew their licenses in their home states",
+            "women should adopt their husbands’ family names after marriage"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "59–62",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "About 21,000 young people in 17 American states do not attend classes in school buildings. Instead, they receive their elementary (初等) and high school education by working at home on computers. The Center for Education Reform says the United States has 67 public “cyberschools”, and that is about twice as many as two years ago.\nThe money for students to attend a cyberschool comes from the governments of the states where they live. Some educators say cyberschools receive money that should support traditional public schools. They also say it is difficult to know if students are learning well.\nOther educators praise this new form of education for letting students work at their own speed. These people say cyberschools help students who were unhappy or unsuccessful in traditional schools. They say learning at home by computer ends long bus rides for children who live far from school.\nWhatever the judgment of cyberschools, they are getting more and more popular. For example, a new cyberschool called Commonwealth Connections Academy will take in students this fall. It will serve children in the state of Pennsylvania from ages five through thirteen.\nChildren get free equipment for their online education. This includes a computer, a printer, books and technical services. Parents and students talk with teachers by telephone or by sending emails through their computers when necessary.\nStudents at cyberschools usually do not know one another. But 56 such students who finished studies at Western Pennsylvania Cyber Charter School recently met for the first time. They were guests of honor at their graduation.",
+      "parts": [
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "What do we know from the text about students of a cyberschool?",
+          "score": 2,
+          "choices": [
+            "They have to take long bus rides to school.",
+            "They study at home rather than in classrooms.",
+            "They receive money from traditional public schools.",
+            "They do well in traditional school programs."
+          ]
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "What is a problem with cyberschools?",
+          "score": 2,
+          "choices": [
+            "Their equipment costs a lot of money.",
+            "They get little support from the state government.",
+            "It is hard to know students’ progress in learning.",
+            "The students find it hard to make friends."
+          ]
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "Cyberschools are getting popular because ________.",
+          "score": 2,
+          "choices": [
+            "they are less expensive for students",
+            "their students can work at their own speed",
+            "their graduates are more successful in society",
+            "they serve students in a wider age range"
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "We can infer that the author of the text is ________.",
+          "score": 2,
+          "choices": [
+            "unprejudiced in his description of cyberschools",
+            "excited about the future of cyberschools",
+            "doubtful about the quality of cyberschools",
+            "disappointed at the development of cyberschools"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "63–66",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Many people believe Henry Ford invented the automobile (汽车). But Henry Ford did not start to build his first car until 1896. That was eleven years after two Germans developed the world’s first automobile. Many people believe Henry Ford invented the production line that moved a car’s parts to the worker, instead of making the worker move to the parts. That is not true, either. Many factory owners used methods of this kind before Ford. What Henry Ford did was to use other people’s ideas and make them better. And he made the whole factory a moving production line.\nIn the early days of the automobile, almost every car maker raced his cars. It was the best way of gaining public notice. Henry Ford decided to build a racing car. Ford’s most famous race was his first one. It was also the last race in which he drove the car himself.\nThe race was in 1901, at a field near Detroit. All of the most famous cars had entered, but only two were left: the Winton and Ford’s. The Winton was famous for its speed. Most people thought the race was over before it began.\nThe Winton took an early lead. But halfway through the race, it began to lose power. Ford started to gain. And near the end of the race, he took the lead. Ford won the race and defeated the Winton. His name appeared in newspapers and he became well-known all over the United States. Within weeks of the race, Henry Ford formed a new automobile company. In 1903, a doctor in Detroit bought the first car from the company. That sale was the beginning of Henry Ford’s dream. Ford said: “I will build a motor car for the great mass of people. It will be large enough for the family, but small enough for one person to operate and care for. It will be built of the best materials. It will be built by the best men to be employed. And it will be built with the simplest plans that modern engineering can produce. It will be so low in price that no man making good money will be unable to own one.”\nThe Model T was a car of that kind. It only cost $850. It was a simple machine that drivers could depend on. Doctors bought the Model T. So did farmers. Even criminals. They considered it the fastest and surest form of transportation. Americans loved the Model T. They wrote stories and songs about it. Thousands of Model T’s were built in the first few years.",
+      "parts": [
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "What do we know about Henry Ford from Paragraph 1?",
+          "score": 2,
+          "choices": [
+            "He made good use of ideas from others.",
+            "He produced the first car in the world.",
+            "He knew how to improve auto parts.",
+            "He invented the production line."
+          ]
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "Why did Henry Ford take part in the 1901 car race?",
+          "score": 2,
+          "choices": [
+            "To show off his driving skills.",
+            "To draw public attention.",
+            "To learn about new technology.",
+            "To raise money for his new company."
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "“That sale” in Paragraph 4 refers to ________.",
+          "score": 2,
+          "choices": [
+            "the selling of Ford cars at reduced prices",
+            "the sale of Model T to the mass of people",
+            "the selling of a car to a Detroit doctor",
+            "the sales target for the Ford Company"
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "What was Henry Ford’s dream according to the text?",
+          "score": 2,
+          "choices": [
+            "Producing cars for average customers.",
+            "Building racing cars of simple design.",
+            "Designing more car models.",
+            "Starting more companies."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "67–70",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "The Coalition for the Homeless is an organization that seeks to address the needs of the homeless population in the United States. It is a network of offices, some of which provide food and houses for the homeless population, and some of which fight for the passing of laws that would give every American the right to a place to call home. According to the Coalition’s studies, of over two hundred million people living in the United States, up to three million are homeless—and the number is still growing. Since the late 1970s, fast-rising house prices, large cuts in government supported housing programs, and economic recession (经济衰退) have made it impossible for many Americans to meet housing costs. Sadly, this has resulted in a number of persons being forced to leave their homes and/or unable to find new affordable homes. According to another research, families with children appear to be the fastest-growing part of the homeless population, making up 39% of it. The old idea of a homeless person, that of the single man who gets drunk all the time, is no longer true. A much larger part of the population now finds itself homeless. Even worse, once a person becomes homeless, he often finds it impossible to find a job, since most employers require anyone who wants a job from them to provide a home address on a job application.",
+      "parts": [
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "The word “address” in the second line probably means “________”.",
+          "score": 2,
+          "choices": [
+            "talk about",
+            "deal with",
+            "fight for",
+            "write to"
+          ]
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "How many people are homeless in the U.S. according to the Coalition studies?",
+          "score": 2,
+          "choices": [
+            "39% of the population.",
+            "200 million people.",
+            "About 3 million people.",
+            "About one-fifth of the population."
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "Homeless people often have difficulty finding a job because ________.",
+          "score": 2,
+          "choices": [
+            "they have no home addresses",
+            "they mostly have a drinking problem",
+            "they aren’t supported by government programs",
+            "they often don’t have enough work experience"
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "What is the main cause of the rising number of the homeless in the U.S.?",
+          "score": 2,
+          "choices": [
+            "The passing of new housing laws.",
+            "The fast growth of family size.",
+            "The slow construction of houses.",
+            "The ever-rising price of housing."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "71–75",
+      "section": "七选五",
+      "task": "七选五",
+      "stem": "根据短文内容，从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。\nA. Focus on the future.\nB. This can be especially harmful to the aged.\nC. It should be something like learning gardening.\nD. So take a few minutes each day to do some reading.\nE. But don’t worry if your schedule isn’t filled with life-changing events.\nF. Luckily, research shows there is a lot you can do to avoid those moments.\nG. In other words, when you take care of your body, you take care of your brain.",
+      "score": 10,
+      "passage": "Easy Ways to Keep Your Brain Sharp\nEveryone is forgetful, but as we age, we start to feel like our brains are slowing down a bit—and that can be a very annoying thing. [[Q71]] Read on for some techniques worth trying.\n1. [[Q72]]\nPeople who regularly made plans and looked forward to upcoming events had a 50 percent reduced chance of Alzheimer’s disease (早老性痴呆症), according to a recent study. [[Q73]] Something as simple as setting a goal to have a weekly coffee date with a friend will do. There’s evidence that people who have a purpose in life or who are working on long or short-term goals appear to do better. In other words, keep your brain looking forward.\n2. Go for a walk.\nMildly raised glucose (葡萄糖) levels can harm the area of the brain that helps you form memories and physical activity can help get blood glucose down to normal levels. In fact, exercise produces chemicals that are good for your brain. [[Q74]]\n3. Learn something new.\nTake a Spanish class online, join a drawing club, or learn to play cards. A study found that mental stimulation (刺激) limits the weakening effects of aging on memory and the mind. But the best thing for your brain is when you learn something new and are physically active at the same time. [[Q75]] Or go dancing with your friends.",
+      "parts": [
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "空位",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "第四部分第一节",
+      "section": "短文改错",
+      "task": "综合运用",
+      "stem": "假定英语课上老师要求同桌之间交换修改作文，请你修改你同桌写的以下作文。文中共有 10 处语言错误，每句中最多有两处。每处错误仅涉及一个单词的增加、删除或修改。\n增加：在缺词处加一个漏字符号（^），并在其下面写出该加的词。\n删除：把多余的词用斜线（＼）划掉。\n修改：在错的词下画一横线，并在该词下面写出修改后的词。\n注意：\n1. 每处错误及其修改均仅限一词；\n2. 只允许修改 10 处，多者（从第 11 处起）不计分。",
+      "score": 10,
+      "passage": "In early January this year, the rate of UFO reports were steady, around three per weeks. When, however, on Monday, January 16, a science fiction film about visitors to outer space was shown on television, there was the immediate increase in reports of sightings from all parts of the States. The commanding officer, Wayne Tyler, who directly responsible for the study of all such reports, decided to making his findings known. They wrote an article, which said that all UFO reports could be explained for quite naturally by aircraft movements. Follow this explanation, there was a rapid drop in the number of reported sightings, because the rate remained above the previous level.",
+      "parts": [
+        {
+          "key": "Edit",
+          "number": "1",
+          "stem": "按要求修改原文中的十处错误。",
+          "score": 10
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "第四部分第二节",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "假定你是李华，将于今年七月从新星外语学校毕业。你从报纸上得知 B&B 公司要招聘一名英文秘书，你很感兴趣。请给该公司写一封求职信，包括下列要点：\n1. 年龄；\n2. 学习情况及英语水平；\n3. 兴趣和特长；\n4. 性格特点。\n注意：\n1. 词数 100 左右；\n2. 可适当增加细节，以使行文连贯；\n3. 开头语和结束语已为你写好。\nJune 8\nDear Sir/Madam,\nI learned from the newspaper that your company needs an English secretary.\n________\nI’m looking forward to your reply.\nSincerely yours,\nLi Hua",
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

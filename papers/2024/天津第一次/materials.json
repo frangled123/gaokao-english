@@ -1,0 +1,571 @@
+{
+  "year": 2024,
+  "paper": "天津第一次",
+  "category": "主目录",
+  "status": "部分题组",
+  "missing": "单项选择 1、2、4、5、7、8、12、15、阅读 A、B（36–45）",
+  "evidence": "《金考卷》增值册仅可核收录部分",
+  "items": 43,
+  "listeningStatus": "不要求随卷听力",
+  "listeningGroups": 0,
+  "groups": [
+    {
+      "order": 3,
+      "no": "3",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The Smiths ________ the online shopping experience in China since they moved back to New Zealand two years ago.",
+      "score": 1,
+      "choices": [
+        "had been missing",
+        "were missing",
+        "have been missing",
+        "will be missing"
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Someone is planning to move out of our building, and their apartment will be ________ for rent at the beginning of March.",
+      "score": 1,
+      "choices": [
+        "available",
+        "normal",
+        "competitive",
+        "expensive"
+      ]
+    },
+    {
+      "order": 9,
+      "no": "9",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "As a symbol of the glorious history of Chinese civilization, the Forbidden City ________ the cultural memory of the country.",
+      "score": 1,
+      "choices": [
+        "invents",
+        "preserves",
+        "acquires",
+        "declares"
+      ]
+    },
+    {
+      "order": 10,
+      "no": "10",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The fence between the two tennis courts ________. Soon children will have enough space for football games.",
+      "score": 1,
+      "choices": [
+        "are removed",
+        "is to be removed",
+        "were to be removed",
+        "was being removed"
+      ]
+    },
+    {
+      "order": 11,
+      "no": "11",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "We were worried that there would be a lot of disagreement at the meeting, but everything went quite ________.",
+      "score": 1,
+      "choices": [
+        "repeatedly",
+        "endlessly",
+        "smoothly",
+        "urgently"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "13",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Caroline doesn’t have a natural talent for music but she ________ it with hard work.",
+      "score": 1,
+      "choices": [
+        "lives up to",
+        "makes up for",
+        "reaches out to",
+        "looks out for"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "14",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The organizers had to cancel the outdoor concert due to the sudden thunderstorm, ________ many eager fans who had been waiting for hours.",
+      "score": 1,
+      "choices": [
+        "disappointing",
+        "to disappoint",
+        "having disappointed",
+        "disappointed"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "16–35",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，掌握其大意，然后从各题所给的 A、B、C、D 四个选项中，选出最佳选项。",
+      "score": 30.0,
+      "passage": "At 23, I applied for my first job and it was not successful. When I received the [[Q16]] email, I felt disappointed and angry. I had spent days [[Q17]] the interview and in the end, I didn’t even know what went wrong.\nMonths later, after a job interview at another company, I got a call from the manager. “[[Q18]], we decided to offer the job to someone else,” he said. “Would you like to hear the feedback (反馈)?”\nThe manager went on to tell me I hadn’t expressed my [[Q19]] for applying for the position. The feedback was [[Q20]] to hear, but he was right. As I just wanted a job in my home city, I didn’t [[Q21]] much whether it fit my interests. The job at the company was something I was capable of doing, but I didn’t feel [[Q22]] about it—and that showed in the interview.\nFrom then on, I decided to carefully evaluate each job opening and only [[Q23]] what I was interested in. In my applications, I also began [[Q24]] clearly why I wanted that particular job. Soon my effort [[Q25]], as I got an offer I was truly excited about.\nYears later, I found myself on the other side of the table, interviewing [[Q26]] for a position in my lab. One of them got my attention. On paper, his application looked [[Q27]], but the interview went badly. He didn’t seem to have done any reading [[Q28]] about my research, which made me wonder [[Q29]] he was truly interested in working with me.\nWhen I called to tell him I couldn’t offer him the [[Q30]], he was disappointed. I then told him where he could [[Q31]] in future interviews. As the [[Q32]] went on, I got the sense that he was grateful for what I said.\nNowadays, when my own trainees apply for positions elsewhere, I encourage them to [[Q33]] feedback. It’s never pleasant to [[Q34]] constructive criticism, but if we are told where we are lagging (落后), we are more likely to avoid making the same [[Q35]] in the future.",
+      "parts": [
+        {
+          "key": "Q16",
+          "number": "16",
+          "choices": [
+            "congratulation",
+            "invitation",
+            "rejection",
+            "complaint"
+          ],
+          "stem": "空位",
+          "score": 1.5
+        },
+        {
+          "key": "Q17",
+          "number": "17",
+          "choices": [
+            "taking up",
+            "preparing for",
+            "calling off",
+            "passing down"
+          ],
+          "stem": "空位",
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "choices": [
+            "Consequently",
+            "Hopefully",
+            "Surprisingly",
+            "Unfortunately"
+          ],
+          "stem": "空位",
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "choices": [
+            "requirement",
+            "motivation",
+            "imagination",
+            "suggestion"
+          ],
+          "stem": "空位",
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "choices": [
+            "tough",
+            "pleasant",
+            "frightening",
+            "reasonable"
+          ],
+          "stem": "空位",
+          "score": 1.5
+        },
+        {
+          "key": "Q21",
+          "number": "21",
+          "choices": [
+            "care",
+            "regret",
+            "doubt",
+            "know"
+          ],
+          "stem": "空位",
+          "score": 1.5
+        },
+        {
+          "key": "Q22",
+          "number": "22",
+          "choices": [
+            "nervous",
+            "enthusiastic",
+            "relaxed",
+            "embarrassed"
+          ],
+          "stem": "空位",
+          "score": 1.5
+        },
+        {
+          "key": "Q23",
+          "number": "23",
+          "choices": [
+            "introduce",
+            "abandon",
+            "pursue",
+            "display"
+          ],
+          "stem": "空位",
+          "score": 1.5
+        },
+        {
+          "key": "Q24",
+          "number": "24",
+          "choices": [
+            "examining",
+            "stating",
+            "judging",
+            "instructing"
+          ],
+          "stem": "空位",
+          "score": 1.5
+        },
+        {
+          "key": "Q25",
+          "number": "25",
+          "choices": [
+            "came about",
+            "faded away",
+            "settled down",
+            "paid off"
+          ],
+          "stem": "空位",
+          "score": 1.5
+        },
+        {
+          "key": "Q26",
+          "number": "26",
+          "choices": [
+            "officials",
+            "candidates",
+            "visitors",
+            "employers"
+          ],
+          "stem": "空位",
+          "score": 1.5
+        },
+        {
+          "key": "Q27",
+          "number": "27",
+          "choices": [
+            "great",
+            "easy",
+            "confusing",
+            "complicated"
+          ],
+          "stem": "空位",
+          "score": 1.5
+        },
+        {
+          "key": "Q28",
+          "number": "28",
+          "choices": [
+            "in advance",
+            "on average",
+            "by contrast",
+            "for free"
+          ],
+          "stem": "空位",
+          "score": 1.5
+        },
+        {
+          "key": "Q29",
+          "number": "29",
+          "choices": [
+            "that",
+            "when",
+            "where",
+            "whether"
+          ],
+          "stem": "空位",
+          "score": 1.5
+        },
+        {
+          "key": "Q30",
+          "number": "30",
+          "choices": [
+            "salary",
+            "degree",
+            "award",
+            "position"
+          ],
+          "stem": "空位",
+          "score": 1.5
+        },
+        {
+          "key": "Q31",
+          "number": "31",
+          "choices": [
+            "continue",
+            "serve",
+            "improve",
+            "participate"
+          ],
+          "stem": "空位",
+          "score": 1.5
+        },
+        {
+          "key": "Q32",
+          "number": "32",
+          "choices": [
+            "conversation",
+            "adventure",
+            "negotiation",
+            "journey"
+          ],
+          "stem": "空位",
+          "score": 1.5
+        },
+        {
+          "key": "Q33",
+          "number": "33",
+          "choices": [
+            "set aside",
+            "ask for",
+            "put off",
+            "contribute to"
+          ],
+          "stem": "空位",
+          "score": 1.5
+        },
+        {
+          "key": "Q34",
+          "number": "34",
+          "choices": [
+            "give away",
+            "insist on",
+            "listen to",
+            "fight for"
+          ],
+          "stem": "空位",
+          "score": 1.5
+        },
+        {
+          "key": "Q35",
+          "number": "35",
+          "choices": [
+            "proposals",
+            "decisions",
+            "comments",
+            "mistakes"
+          ],
+          "stem": "空位",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "no": "46–50",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C、D 四个选项中，选出最佳选项。\n第三段画线词为 squandering。",
+      "score": 12.5,
+      "passage": "Humans have evolved (进化) to spend long periods doing physical exercise. But why doesn’t everyone enjoy exercising? The complexity of the human brain is to blame.\nEvolving an ability doesn’t automatically mean we’ll want to use it. While physical exercise isn’t that bad, it’s still typically unpleasant. It has to be: you’re pushing your body to its physical limits, which leads to significant discomfort.\nAnother issue is that the human brain is highly sensitive to wasted effort. Studies have shown that it calculates the effort required for actions and tends to stop us from squandering vital resources on fruitless efforts, like walking over 30 km for a handful of berries.\nThe thing is, regular exercise to get “in shape” requires constant and considerable effort—all for gradual progress and uncertain rewards. So, your brain’s tendency to ask, “Is it worth it?” will be hard to quieten. This particular feature also means we typically prefer things which offer minimum effort for maximum reward.\nThankfully, the human brain is a complex organ. It isn’t ruled by its more primitive drives. While many species’ thought processes are limited to “Food, eat it!”, “Danger, run!”, “Pain, avoid!”, we’ve evolved beyond that. Our brains can form multiple long-term goals and ambitions. We can imagine a desirable future scenario (情况), figure out how we’d achieve it, and do just that. Or at least work toward it. This directly impacts how our brain processes motivation and willpower. It makes us capable of delayed gratification (满足): we can recognize that rejecting a reward now can lead to a greater reward later, and act accordingly.\nSo how does the brain process motivation? The self-discrepancy (自我差异) theory suggests we have several “selves” active in our minds at any given time: our “actual” self, our “ideal” self, and our “ought” self. Your “actual” self is how you are right now. Your “ideal” self is what you want to be. And your “ought” self is the self that does what you ought to be doing to become your “ideal” self. So, if your “ideal” self is a professional footballer, and your “actual” self isn’t, your “ought” self is the one that spends a lot of time training, exercising, and getting better at football.\nAs far as your brain is concerned, there are processes that discourage exercise, and processes that encourage it. Ideally, you’ll end up putting more weight on the latter than the former.",
+      "parts": [
+        {
+          "key": "Q46",
+          "number": "46",
+          "choices": [
+            "Some people are born physically weaker than others.",
+            "Some people dislike driving themselves too hard physically.",
+            "Most people have the habit of doing physical exercise.",
+            "Most people do physical exercise for comfort and pleasure."
+          ],
+          "stem": "What can be learnt from the first two paragraphs?",
+          "score": 2.5
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "choices": [
+            "Conserving.",
+            "Mixing.",
+            "Misusing.",
+            "Sharing."
+          ],
+          "stem": "Which is closest in meaning to the underlined word “squandering” in Paragraph 3?",
+          "score": 2.5
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "choices": [
+            "To raise a question.",
+            "To provide a definition.",
+            "To make a comparison.",
+            "To further explain a point."
+          ],
+          "stem": "What is the author’s purpose in writing Paragraph 4?",
+          "score": 2.5
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "choices": [
+            "Humans are able to picture a favorable future.",
+            "Humans benefit more from painful experiences.",
+            "Humans care more about immediate rewards.",
+            "Humans are skilled at avoiding dangers."
+          ],
+          "stem": "According to the author, how are humans different from many other species?",
+          "score": 2.5
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "choices": [
+            "A footballer dreaming of becoming a movie star.",
+            "A student eating potato chips while watching TV.",
+            "A professional dancer performing at a theatre.",
+            "A swimmer training to win an Olympic medal."
+          ],
+          "stem": "According to the self-discrepancy theory, who presents the most active “ought” self?",
+          "score": 2.5
+        }
+      ]
+    },
+    {
+      "order": 20,
+      "no": "51–55",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C、D 四个选项中，选出最佳选项。",
+      "score": 12.5,
+      "passage": "Staring at the bookcases in my study, packed with so many great books that had remained unread, I heard a loud voice in my head—“Shame on you! How can you leave these masterpieces unread?”\nThe first book I picked up was Montaigne’s Essays. To my surprise I discovered in the margins (页边空白) what clearly was my own faded handwriting. So I was actually reading it again, but what I was rereading seemed entirely new. I also found sentences underlined. Only this time I wondered: Why did I underline this sentence? It’s the next one that is important!\nClearly, my way of reading the text had shifted, and I myself had changed over the years. This raised the larger question of rereading. It comes in many forms. There’s voluntary rereading, the result of a willful decision to revisit a book one has admired, or a book that has left one with some unanswered questions. This kind of planned revisit could also be for confirming certain details in the text, or for checking on the moves of a given character. A devoted teacher might also wish to refresh his closeness to a work, and thus avoid teaching through the same old written notes with soporific (让人瞌睡的) effects.\nContrarily, there’s involuntary rereading. The original reading was either forgotten or so totally absorbed that the new chance encounter with the text produced surprise and astonishment. My reaction to the renewed reading no longer corresponded to the original experience, and I was no longer sure that I recognized myself as the same reader.\nThen there are what one might call subconscious (潜意识的) rereadings, those that occur without the specific act of reading, much as the memory of a tune can keep coming back to the mind without its actually being heard again. This form of remembered contact with a book can accompany us during a lifetime and continue to strengthen and shape us. Much in the same manner, we may over the years recite to ourselves poems learnt by heart long ago, which have become part of our self-recognition.\nAll of these ways of reading are valuable. Renewed contact with a novel or a poem can activate the search for a better knowledge of the self. The new reading, a form of revision, uncovers the change in us. The newness is not in the text. It is we who have evolved. In the process of rereading, our outlook has also been significantly changed. Rereading makes it possible for us to see the world around us, ourselves included, in a new light.",
+      "parts": [
+        {
+          "key": "Q51",
+          "number": "51",
+          "choices": [
+            "He still couldn’t understand it.",
+            "He had made notes in it.",
+            "It was a brand new copy.",
+            "It was his favorite work."
+          ],
+          "stem": "What did the author find when reading Montaigne’s Essays?",
+          "score": 2.5
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "choices": [
+            "To improve the quality of teaching.",
+            "To learn from admirable characters.",
+            "To collect details for writing novels.",
+            "To help making important decisions."
+          ],
+          "stem": "According to the author, what could be a purpose of voluntary rereading?",
+          "score": 2.5
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "choices": [
+            "unexpected reading experience",
+            "total concentration on new books",
+            "changed preferences for books",
+            "enhanced reading skills"
+          ],
+          "stem": "According to Paragraph 4, involuntary rereading can bring about ________.",
+          "score": 2.5
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "choices": [
+            "It prevents memory from fading.",
+            "It helps make who we are.",
+            "It involves actual reading.",
+            "It works best with poetry and music."
+          ],
+          "stem": "What can be learnt about subconscious rereading?",
+          "score": 2.5
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "choices": [
+            "Accessing Masterpieces through Rereading",
+            "Rereading: Voluntary or Involuntary?",
+            "Rereading: Pursuit of Truth",
+            "Transformative Power of Rereading"
+          ],
+          "stem": "What could be the best title for the passage?",
+          "score": 2.5
+        }
+      ]
+    },
+    {
+      "order": 21,
+      "no": "56–60",
+      "section": "阅读表达",
+      "task": "阅读理解",
+      "stem": "阅读短文，按照题目要求用英语回答问题。\n第二段画线短语为 reminiscing about。",
+      "score": 10,
+      "passage": "Awake from a short sleep in her chair, my grandmother ran her fingers through her wavy white hair, looked out her window at the blue sky, and asked me what I would wish for if I had just one wish.\nShe often asks this, and I always answer the same way—“To have Granddad back”—which usually gets her reminiscing about him. Memories of their 67-year life together would always make her smile.\nMy grandmother was born in Ireland. In her teens, she moved to a poor village in England. At 28, my grandmother walked herself through the snow to birth her first child. When she was 50, she survived an emergency surgery. In her 60s, she suffered from arthritis (关节炎) but still managed to climb Snowdon, Wales’s tallest peak.\nAbout a decade ago, I noticed that she began to lose her hearing. If I asked what she had for lunch, she might say, “Oh, the weather has been lovely today.” She seemed to recycle the same handful of answers to my questions.\nIn recent years, I’ve been trying to show up for her more, in person. One day after I made us coffee, I asked her: “What’s the secret to being successful in your 90s?”\n“Oh Richard, so many people are old at 60. They just want to sit all day. You won’t make it to 90 like that. You have to try.”\n“Try what?”\n“Try walking,” she said. “Try gardening. Try cooking. Trying doesn’t require a lot of trying. Just try a little. Like, with this coffee you’ve made us. I know you tried.”\nEven at 93, my grandmother still knits blankets for the local hospital’s babies and buys books to continue with her French. “Age is just another bother attempting to convince you of the impossible in the world, but actually the world is filled with possibilities,” she once said.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "What does the underlined phrase mean in Paragraph 2? (no more than 2 words)",
+          "score": 2
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "What is the main idea of Paragraph 3? (no more than 10 words)",
+          "score": 2
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "Why did the author’s grandmother recycle the same answers to his questions? (no more than 10 words)",
+          "score": 2
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "How can people be successful in old age according to the author’s grandmother? (no more than 10 words)",
+          "score": 2
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "In your opinion, what can young people do to improve the quality of old people’s life? (no more than 20 words)",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 22,
+      "no": "61",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "假设你是晨光中学的学生李津。一位外国游客近日在 Understanding China 网站上发布短视频，赞叹科技在中国人购物、出行、学习等方面的广泛应用，一位名为 Chris 的网友在评论区询问是否确实如此。请根据以下提示留言：\n（1）对视频反映的情况予以肯定；\n（2）介绍科技在你生活中的应用；\n（3）希望国际友人来中国亲身体验。\n试题词汇：短视频 video clip\n注意：\n（1）词数不少于 100；\n（2）可适当加入细节，使内容充实、行文连贯。\n{{media:001}}",
+      "score": 25,
+      "parts": [
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "按要求完成写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "001": {
+      "web": "figures/001.svg",
+      "print": "figures/001.pdf"
+    }
+  },
+  "figureHashes": {
+    "figures/001.svg": "4fa89d9a650df2344c937643f943093baffc8f71a362aad3bdf3f30564efb561",
+    "figures/001.pdf": "e9f5a95a0c9110f8843389bc3d2b2947db42af2d5cc06be21dced052bb583606"
+  }
+}

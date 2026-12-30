@@ -1,0 +1,1337 @@
+{
+  "year": 2014,
+  "paper": "江西卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "同期媒体分题原图，1–81 题",
+  "items": 81,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Excuse me. This is the address. How do I find it?"
+        },
+        {
+          "speaker": "A",
+          "text": "Right. You'll need a street map. Here's one and I'll show you where it is."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What does the woman want to do?",
+          "choices": [
+            "Find a place.",
+            "Buy a map.",
+            "Get an address."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Oh my! My car broke down and I have to meet my aunt at the railway station before noon."
+        },
+        {
+          "speaker": "A",
+          "text": "You're lucky. I can drop you off on my way."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What will the man do for the woman?",
+          "choices": [
+            "Repair her car.",
+            "Give her a ride.",
+            "Pick up her aunt."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Did you hear that Mr. Peterson is coming next week, Gordon?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes. So I called all the department heads to my office this morning. We need to give him reports on our program."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "Who might Mr. Peterson be?",
+          "choices": [
+            "A new professor.",
+            "A department head.",
+            "A company director."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I hope you like the book I lent you. I wasn't sure if you'd be interested."
+        },
+        {
+          "speaker": "A",
+          "text": "I had the same doubt at first. But once I started, I simply couldn't put it down."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What does the man think of the book?",
+          "choices": [
+            "Quite difficult.",
+            "Very interesting.",
+            "Too simple."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "What is going on? It's May and we still have to wear warm clothes!"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, there's some good news on the radio. You probably can wear shorts tomorrow!"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What are the speakers talking about?",
+          "choices": [
+            "Weather.",
+            "Clothes.",
+            "News."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Harry, let's play some Ping-Pong today."
+        },
+        {
+          "speaker": "A",
+          "text": "I'd love to play a set or two, but my right arm hurts. I've decided to stop playing Ping-Pong until it feels better."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, how about going skating?"
+        },
+        {
+          "speaker": "A",
+          "text": "I'd like to, but my knee hurts, too."
+        },
+        {
+          "speaker": "B",
+          "text": "Harry, stop making excuses! You're just lazy."
+        },
+        {
+          "speaker": "A",
+          "text": "No, I'm not. You know, there's a basketball match on TV today. Let's just stay home and watch it."
+        },
+        {
+          "speaker": "B",
+          "text": "OK, you stay and I'll play with Helen."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Why is Harry unwilling to join the woman?",
+          "choices": [
+            "He has a pain in his knee.",
+            "He wants to watch TV.",
+            "He is too lazy."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What will the woman probably do next?",
+          "choices": [
+            "Stay at home.",
+            "Take Harry to hospital.",
+            "Do some exercise."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "What do you want to do tonight?"
+        },
+        {
+          "speaker": "A",
+          "text": "How about going to the cinema? I should be home from work at 5:45. Then we can go out and eat before we see a film."
+        },
+        {
+          "speaker": "B",
+          "text": "What do you want to see?"
+        },
+        {
+          "speaker": "A",
+          "text": "There's a good art film at the Green House Cinema."
+        },
+        {
+          "speaker": "B",
+          "text": "Let's see... It starts at 6:15. I don't think we can get there in time to see the beginning. How about the action film at the New State Cinema? It starts at 6:50. Perhaps, the 7:00 one at the UME Cinema is even better. It stars Jackie Chan."
+        },
+        {
+          "speaker": "A",
+          "text": "OK, that's fine. I like him, too."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "When will the man be home from work?",
+          "choices": [
+            "At 5:45.",
+            "At 6:15.",
+            "At 6:50."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "Where will the speakers go?",
+          "choices": [
+            "The Green House Cinema.",
+            "The New State Cinema.",
+            "The UME Cinema."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–12",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hey, Lucy. Do you have some time to talk about next week's trip with me?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure, Dave."
+        },
+        {
+          "speaker": "A",
+          "text": "OK. So, we're leaving on Monday from Hartsfield International Airport and returning on Friday. Do we take ourselves to the airport? Maybe we need to book a taxi or just go by bus."
+        },
+        {
+          "speaker": "B",
+          "text": "No, we don't have to. The company car will pick us up and take us there."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, that's good. When?"
+        },
+        {
+          "speaker": "B",
+          "text": "Our flight leaves at 11:00 am, so they should pick us up between 8 and 9 am. Besides, the company pays for our trip, including hotel and food."
+        },
+        {
+          "speaker": "A",
+          "text": "How much will that be?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, New York is a pretty expensive city, so each of us will get $200 a day."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, OK. Thanks for telling me that."
+        },
+        {
+          "speaker": "B",
+          "text": "You're welcome."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "How will the speakers go to New York?",
+          "choices": [
+            "By air.",
+            "By taxi.",
+            "By bus."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "Why are the speakers making the trip?",
+          "choices": [
+            "For business.",
+            "For shopping.",
+            "For holiday."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What is the probable relationship between the speakers?",
+          "choices": [
+            "Driver and passenger.",
+            "Husband and wife.",
+            "Fellow workers."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13–16",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Please sit down. Let's see, you're Mr. Smith. Is that correct?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, John Smith."
+        },
+        {
+          "speaker": "B",
+          "text": "And you're interested in this job?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, I am. I'll graduate from college the coming June. My major is Chinese."
+        },
+        {
+          "speaker": "B",
+          "text": "I see. Have you ever done any work in this field?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, I used to be a tour guide for Chinese travelers."
+        },
+        {
+          "speaker": "B",
+          "text": "Good. Now how much money do you expect to have for a year?"
+        },
+        {
+          "speaker": "A",
+          "text": "From what I've read, it seems that a starting pay would be around $12,000 a year."
+        },
+        {
+          "speaker": "B",
+          "text": "Here you would start at $10,500 for the first year—a kind of training period. Then you would go to $15,000."
+        },
+        {
+          "speaker": "A",
+          "text": "That sounds fair enough. What do you think are the chances for me to get a job here?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I'm talking to three people today and four tomorrow. We'll be hiring two people. You'll hear from us sometime next month. Good luck and thanks for coming in today."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "Where does this conversation probably take place?",
+          "choices": [
+            "In a restaurant.",
+            "In an office.",
+            "In a classroom."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What does John do now?",
+          "choices": [
+            "He's a trainer.",
+            "He's a tour guide.",
+            "He's a college student."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "How much can a new person earn for the first year?",
+          "choices": [
+            "＄10,500.",
+            "＄12,000.",
+            "＄15,000."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "How many people will the woman hire?",
+          "choices": [
+            "Four.",
+            "Three.",
+            "Two."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "17–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Well, I'd love to share with you my personal opinions on city life and life in small towns. I grew up in a small town until I was 18 and then moved to a big city, so I have experienced the good and bad sides of both. I never thought that I would like living in a big city, but I was wrong. After ten years of living in one, I can't imagine ever living in a small town again. Surely, small towns and big cities both have some problems in terms of transport. In a small town, you have to own a car to make life comfortable. You can't get around without one because there isn't any kind of public transport. Big cities generally have heavy traffic and expensive parking, but there you have a choice of taking public transport, which is cheaper than driving. So, if you don't have a car, you'd better live in the city. I also love the exciting life in big cities. I can always enjoy a lot of films, concerts, and other wonderful shows. However, these things are not common in small towns. The final thing I like about large cities is that you can meet different kinds of people. However, you seldom find such a variety of people in a smaller town. I think that living in an area where everyone was just like me would quickly become dull. Of course, safety should be considered, and that's one area where small towns are better than big cities. Still, I would rather be a bit more careful and live in a large city than to feel safe but dull."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "How long has the speaker lived in a big city?",
+          "choices": [
+            "One year.",
+            "Ten years.",
+            "Eighteen years."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "What is the speaker's opinion on public transport?",
+          "choices": [
+            "It's comfortable.",
+            "It's time-saving.",
+            "It's cheap."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "What is good about living in a small town?",
+          "choices": [
+            "It's safer.",
+            "It's healthier.",
+            "It's more convenient."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "What kind of life does the speaker seem to like most?",
+          "choices": [
+            "Busy.",
+            "Colourful.",
+            "Quiet."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Could I use this dictionary?\n— ________. It’s a spare one.",
+      "score": 1,
+      "choices": [
+        "Good idea",
+        "Just go ahead",
+        "You’re welcome",
+        "You’d better not"
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "They chose Tom to be ________ captain of the team because they knew he was ________ smart leader.",
+      "score": 1,
+      "choices": [
+        "a; the",
+        "the; the",
+        "the; a",
+        "a; a"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Thanks for your directions to the house; we wouldn’t have found it ________.",
+      "score": 1,
+      "choices": [
+        "nowhere",
+        "however",
+        "otherwise",
+        "instead"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Tony, why are your eyes red?\n— I ________ up peppers for the last five minutes.",
+      "score": 1,
+      "choices": [
+        "cut",
+        "was cutting",
+        "had cut",
+        "have been cutting"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Starting your own business could be a way to achieving financial independence. ________, it could just put you in debt.",
+      "score": 1,
+      "choices": [
+        "In other words",
+        "All in all",
+        "As a result",
+        "On the other hand"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "When it comes to ________ in public, no one can match him.",
+      "score": 1,
+      "choices": [
+        "speak",
+        "speaking",
+        "being spoken",
+        "be spoken"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Anyway, we’re here now, so let’s ________ some serious work.",
+      "score": 1,
+      "choices": [
+        "come up with",
+        "get down to",
+        "do away with",
+        "live up to"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Among the many dangers ________ sailors have to face, probably the greatest of all is fog.",
+      "score": 1,
+      "choices": [
+        "which",
+        "what",
+        "where",
+        "when"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "I don’t believe what you said, but if you can prove it, you may be able to ________ me.",
+      "score": 1,
+      "choices": [
+        "convince",
+        "inform",
+        "guarantee",
+        "refuse"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Life is unpredictable; even the poorest ________ become the richest.",
+      "score": 1,
+      "choices": [
+        "shall",
+        "must",
+        "need",
+        "might"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "________ nearly all our money, we couldn’t afford to stay at a hotel.",
+      "score": 1,
+      "choices": [
+        "Having spent",
+        "To spend",
+        "Spent",
+        "To have spent"
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— When shall I call, in the morning or afternoon?\n— ________. I’ll be in all day.",
+      "score": 1,
+      "choices": [
+        "Any",
+        "None",
+        "Neither",
+        "Either"
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "It is unbelievable that Mr. Lucas leads a simple life ________ his great wealth.",
+      "score": 1,
+      "choices": [
+        "without",
+        "despite",
+        "in",
+        "to"
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "He is thought ________ foolishly. Now he has no one but himself to blame for losing the job.",
+      "score": 1,
+      "choices": [
+        "to act",
+        "to have acted",
+        "acting",
+        "having acted"
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "It was the middle of the night ________ my father woke me up and told me to watch the football game.",
+      "score": 1,
+      "choices": [
+        "that",
+        "as",
+        "which",
+        "when"
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 30.0,
+      "passage": "“Mum, can I invite my classmate Brett over to stay tomorrow night, please? It’s Friday, and we don’t have any [[Q36]]. Can I, please?” Mum was sitting at the kitchen table. Dad was [[Q37]] next to her, resting his head on his arms. Mum could [[Q38]] that James wanted so badly to have his friend over.\n“I’m so sorry, James,” she said.\n“I’m never allowed to have friends come to the house? Why, Mum?” James asked sadly, almost in [[Q39]].\n“I know it’s [[Q40]] for you,” Mum said softly. “But I’m just worried other people might think we’re a little… strange. And then they would make fun of you.”\n“No, they wouldn’t, Mum,” James protested. “We’re not [[Q41]] at all. We’re just ordinary people.”\nMum sighed heavily. “To tell you the truth, James, my neck has been so painful that it’s given me a heavy [[Q42]]. And your poor father —he doesn’t feel [[Q43]]. He really needs a rest.”\n“I can help, Mum!” James said. “[[Q44]] I can make you and Dad feel better, can Brett come over? Please?”\n“Well…” Mum began.\n“Great! Thanks, Mum!” James almost shouted. “Just sit there, don’t move.” He rushed over to the kitchen drawer and [[Q45]] what he needed —two spanners (扳手). “Hang on, Mum,” he said. “This won’t take a second.” After some [[Q46]], James was finished. With a smile of [[Q47]] on his face he said, “There! How does that feel?”\n“Oh, James,” Mum said. “That’s much better! How did you do it?”\n“Easy,” James said [[Q48]]. “Dad had tightened your neck bolts (螺栓) too much! I just [[Q49]] them slightly! I learned that in robotic science at school.”\n“What about your father? Can you [[Q50]] him?” asked Mum.\n“I’ll try,” James replied. He [[Q51]] up Dad’s hair at the back of his neck and plugged the electric wire into Dad’s head. Then he turned the [[Q52]] on. Dad opened his eyes and [[Q53]] immediately. “He just let his [[Q54]] run too low, that’s all,” James said, “Shall I tell Brett to come over straight after school tomorrow?”\n“I guess so,” replied Mum. “Your friends will just have to [[Q55]] that we are a very unusual family. Thanks, son!”",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "chance",
+            "message",
+            "homework",
+            "difficulty"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "asleep",
+            "reading",
+            "alone",
+            "standing"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "explain",
+            "see",
+            "agree",
+            "doubt"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "terror",
+            "tears",
+            "surprise",
+            "silence"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "fair",
+            "easy",
+            "good",
+            "hard"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "strange",
+            "normal",
+            "popular",
+            "anxious"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "headache",
+            "loss",
+            "task",
+            "day"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "ill",
+            "funny",
+            "sorry",
+            "well"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "As",
+            "If",
+            "Since",
+            "Before"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "kept",
+            "controlled",
+            "found",
+            "returned"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "requests",
+            "thoughts",
+            "repairs",
+            "instructions"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "sympathy",
+            "satisfaction",
+            "bitterness",
+            "politeness"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "embarrassedly",
+            "gratefully",
+            "impatiently",
+            "proudly"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "adjusted",
+            "collected",
+            "produced",
+            "covered"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "greet",
+            "accompany",
+            "help",
+            "ask"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "lifted",
+            "caught",
+            "gave",
+            "filled"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "television",
+            "power",
+            "light",
+            "gas"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "grew up",
+            "lay down",
+            "broke down",
+            "sat up"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "food",
+            "temperature",
+            "battery",
+            "blood"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "prove",
+            "expect",
+            "suspect",
+            "accept"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "56–60",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 10,
+      "passage": "Larry was on another of his underwater expeditions (探险) but this time, it was different. He decided to take his daughter along with him. She was only ten years old. This would be her first trip with her father on what he had always been famous for.\nLarry first began diving when he was his daughter’s age. Similarly, his father had taken him along on one of his expeditions. Since then, he had never looked back. Larry started out by renting diving suits from the small diving shop just along the shore. He had hated them. They were either too big or too small. Then, there was the instructor. He gave him a short lesson before allowing him into the water with his father. He had made an exception. Larry would never have been able to go down without at least five hours of theory and another similar number of hours on practical lessons with a guide. Children his age were not even allowed to dive.\nAfter the first expedition, Larry’s later diving adventures only got better and better. There was never a dull moment. In his black and blue suit and with an oxygen tank fastened on his back, Larry dived from boats into the middle of the ocean. Dangerous areas did not prevent him from continuing his search. Sometimes, he was limited to a cage underwater but that did not bother him. At least, he was still able to take photographs of the underwater creatures.\nLarry’s first expedition without his father was in the Cayman Islands. There were numerous diving spots in the area and Larry was determined to visit all of them. Fortunately for him, a man offered to take him around the different spots for free. Larry did not even know what the time was, how many spots he dived into or how many photographs he had taken. The diving spots afforded such a wide array of fish and sea creatures that Larry saw more than thirty varieties of creatures.\nLarry looked at his daughter. She looked as excited as he had been when he was her age. He hoped she would be able to continue the family tradition. Already, she looked like she was much braver than Larry had been then. This was the key to a successful underwater expedition.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "In what way was this expedition different for Larry?",
+          "score": 2,
+          "choices": [
+            "His daughter had grown up.",
+            "He had become a famous diver.",
+            "His father would dive with him.",
+            "His daughter would dive with him."
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "What can be inferred from Paragraph 2?",
+          "score": 2,
+          "choices": [
+            "Larry had some privileges.",
+            "Larry liked the rented diving suits.",
+            "Divers had to buy diving equipment.",
+            "Ten-year-old children were permitted to dive."
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "Why did Larry have to stay in a cage underwater sometimes?",
+          "score": 2,
+          "choices": [
+            "To protect himself from danger.",
+            "To dive into the deep water.",
+            "To admire the underwater view.",
+            "To take photos more conveniently."
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "What can be learned from the underlined sentence? (“Larry did not even know what the time was, how many spots he dived into or how many photographs he had taken.”)",
+          "score": 2,
+          "choices": [
+            "Larry didn’t wear a watch.",
+            "Larry was not good at math.",
+            "Larry had a poor memory.",
+            "Larry enjoyed the adventure."
+          ]
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "What did Larry expect his daughter to do?",
+          "score": 2,
+          "choices": [
+            "Become a successful diver.",
+            "Make a good diving guide.",
+            "Take a lot of photos underwater.",
+            "Have longer hours of training."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "61–64",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "HOLIDAY FUN AT THE POWERHOUSE\n500 HARRIS STREET ULTIMO · TELEPHONE (02) 9217 0111\nJoin in the holiday fun at the Powerhouse this month linked to our new exhibition, Evolution & Revolution: Chinese dress 1700s to now. DON’T FORGET our other special event, the Club Med Circus School which is part of the Circus （马戏团）!150 years of circus in Australia exhibition experience!\nChinese Folk Dancing: Colorful Chinese dance and musical performances by The Chinese Folk Dancing School of Sydney. Dances include: the Golden stick dance and the Chinese drum dance. A feature will be the Qin dynasty Emperor’s court dance. Also included is a show of face painting for Beijing opera performances.\nSunday 29 June and Wednesday 2 July in the Turbine Hall, at 11.30 am & 1.30 pm.\nAustralian Chinese Children’s Arts Theatre: Well-known children’s play experts from Shanghai lead this dynamic youth group. Performances include Chinese fairy tales and plays.\nThursday 3 to Sunday 6 July in the Turbine Hall, at 11.30 am & 1.30 pm.\nChinese Youth League: A traditional performing arts group featuring performance highlights such as Red scarf and Spring flower dances, and a musician playing Er Hu.\nSunday 6 to Tuesday 8 July in the Turbine Hall, 11.30 am to 1.30 pm.\nKids Activity: Make a Paper Horse: Young children make a paper horse cut-out. (The horse is a frequent theme in Chinese painting, indicating a kind of advancement.) Suitable for ages 8-12 years.\nSaturday 28 June to Tuesday 8 July in the Turbine Hall, 12.00 pm to 1.00 pm.\nClub Med Circus School: Learn circus skills, including the trapeze, trampolining and magic. Note only for children over 5.There are 40 places available in each 1 hour session and these must be booked at the front desk, level 4, on the day.\nTuesday 1 to Saturday 5 July at 11.30 am & 1.00 pm.\nEnjoy unlimited free visits and many other benefits by becoming a Family member of the Powerhouse. Our family memberships cover two adults and all children under the age of 16 years at the one address.\nMembers receive Powerline, our monthly magazine, discounts in the shops and restaurants, as well as free admission to the Museum. All this for as little as $50.00 a year! Call (02)9217 0600 for more details.",
+      "parts": [
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "When can you watch the Chinese drum dance?",
+          "score": 2,
+          "choices": [
+            "On July 2.",
+            "On July 3.",
+            "On July 6.",
+            "On July 8."
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "To learn the magic tricks, you can go to ________.",
+          "score": 2,
+          "choices": [
+            "Kids Activity.",
+            "Chinese Youth League.",
+            "Club Med Circus School.",
+            "Children’s Arts Theatre."
+          ]
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "what is required if you want to enjoy free visits to the Museum?",
+          "score": 2,
+          "choices": [
+            "Calling (02)92170600.",
+            "Gaining family membership.",
+            "Coming for the holiday fun.",
+            "Paying Powerline ＄50.00 a year."
+          ]
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "What is the main purpose of the text?",
+          "score": 2,
+          "choices": [
+            "To attract visitors.",
+            "To present schedules.",
+            "To report the performances.",
+            "To teach kids Chinese arts."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "65–69",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 10,
+      "passage": "Close your eyes for a minute and imagine what life would be like if you had a hundred dollars less. Also imagine what it would be like spending the rest of your life with your eyes closed. Imagine having to read this page, not with your eyes but with your finger-tips.\nWith existing medical knowledge and skills, two-thirds of the world’s 42 million blind should not have to suffer. Unfortunately, rich countries possess most of this knowledge, while developing countries do not.\nORBIS is an international non-profit organization which operates the world’s only flying teaching eye hospital. ORBIS intends to help fight blindness worldwide. Inside a DC-8 aircraft, there is a fully-equipped teaching hospital with television studio and classroom. Doctors are taught the latest techniques of bringing sight back to people there. Project ORBIS also aims at promoting peaceful cooperation (合作) among countries.\nORBIS tries to help developing countries by providing training during three-week medical programs. ORBIS has taught sight-saving techniques to over 35,000 doctors and nurses, who continue to cure tens of thousands of blind people every year. ORBIS has conducted 17 plane programs in China so far. For the seven to ten million blind in China ORBIS is planning to do more for them. At the moment an ORBIS team is working on a long-term plan to develop a training center and to provide eye care service to Shanxi Province. ORBIS needs your help to continue their work and free people from blindness.\nFor just US$38, you can help one person see; for $380 you can bring sight to 10 people; $1,300 helps teach a doctor new skills; and for $13,000 you can provide a training program for a group of doctors who can make thousands of blind people see again. Your money can open their eyes to the world. Please help ORBIS improve the quality of life for so many people less fortunate than ourselves.",
+      "parts": [
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "The first paragraph is intended to ______.",
+          "score": 2,
+          "choices": [
+            "introduce a new way of reading",
+            "advise the public to lead a simple life",
+            "direct the public’s attention to the blind",
+            "encourage the public to use imagination"
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "What do we learn about existing medical knowledge and skills in the world?",
+          "score": 2,
+          "choices": [
+            "They are adequate",
+            "They have not been updated.",
+            "They are not equally distributed",
+            "They have benefited most of the blind"
+          ]
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "ORBIS aims to help the blind by ______.",
+          "score": 2,
+          "choices": [
+            "teaching medical students",
+            "training doctors and nurses",
+            "running flying hospitals globally",
+            "setting up non-profit organization"
+          ]
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "What does the author try to do in the last paragraph?",
+          "score": 2,
+          "choices": [
+            "Appeal for donations",
+            "Make an advertisement",
+            "Promote training programs",
+            "Show sympathy for the blind"
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "What can be the best title for the passage?",
+          "score": 2,
+          "choices": [
+            "ORBIS in China",
+            "Fighting Blindness",
+            "ORBIS Flying Hospital",
+            "Sight-saving Techniques"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "70–75",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 12,
+      "passage": "Everyone looks forward to progress, whether in one’s personal life or in the general society. Progress indicates a person’s ability to change the way he is living at the moment. Progress must lead to a better life and a better way of doing things. All these, however, remain true only in so far as people want to accept technology and move forward by finding new and more efficient ways of doing things.\nHowever, at the back of the minds of many people, especially those who miss the “good old days”, efficiency comes with a price. When communication becomes efficient, people are able to contact one another no matter where they are and at whatever time they wish to. The click of a button allows people miles apart to talk or to see each other without even leaving their homes. With the communication gadgets, such as mobile phones and ipads, people often do not take the effort to visit one another personally. A personal visit carries with it the additional feature of having to be in the person’s presence for as long as the visit lasts. We cannot unnecessarily excuse ourselves or turn the other person off.\nWith efficiency also comes mass production. Such is the nature of factories and the success of industrialization today. Factories have improved efficiency. Unskillful tasks are left to machines and products are better made and produced with greater accuracy than any human hand could ever have done. However, with the improvements in efficiency also comes the loss of the personal touch when making these products. For example, many handicrafts (手工艺品) are now produced in a factory. Although this means that supply is better able to increase demand, now that the supply is quick and efficient, the demand might fall because mass production lowers the quality of the handicraft and it is difficult to find unique designs on each item.\nNevertheless, we must not commit the mistake of analyzing progress only from one point of view. In fact, progress has allowed tradition to keep up. It is only with progress and the invention of new technology that many old products can be brought back to their old state. New technology is required for old products to stay old.\nIt is people’s attitude towards progress that causes the type of influence that technology has on society. Technology is flexible. There is no fixed way of making use of it. Everything depends on people’s attitude. The worst effects of progress will fall on those who are unable to rethink their attitudes and views of society. When we accept progress and adapt it to suit our needs, a new “past” is created.",
+      "parts": [
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "According to Paragraph 1, progress can benefit people when they are willing to _______.",
+          "score": 2,
+          "choices": [
+            "live a better life",
+            "look for better methods",
+            "change ways of living",
+            "accept technology and advance steadily"
+          ]
+        },
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "The underlined word “gadgets” is closest in meaning to _______.",
+          "score": 2,
+          "choices": [
+            "tools",
+            "messages",
+            "barriers",
+            "skills"
+          ]
+        },
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "The author explains “efficiency comes with a price” by _______.",
+          "score": 2,
+          "choices": [
+            "describing a process",
+            "using examples",
+            "following time order",
+            "making classification"
+          ]
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "Compared with home-made handicrafts, machine-made products _______.",
+          "score": 2,
+          "choices": [
+            "lack great accuracy",
+            "lack the personal touch",
+            "are of high value",
+            "are quite welcome"
+          ]
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "What can be learned about technology from Paragraph 4?",
+          "score": 2,
+          "choices": [
+            "It can destroy old traditions.",
+            "It can lead to social progress.",
+            "It can be used to correct mistakes.",
+            "It can be used to preserve old products."
+          ]
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "What can be concluded from the last paragraph?",
+          "score": 2,
+          "choices": [
+            "Progress can suit the needs of daily life.",
+            "People review the past with great regret.",
+            "Technology should be introduced in a fixed way.",
+            "People’s attitude decides the use of technology."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "76–80",
+      "section": "阅读表达",
+      "task": "阅读理解",
+      "stem": "阅读下面短文，并按照题目要求用英语回答问题。",
+      "score": 10,
+      "passage": "[1] A safari park is a park in which wild animals are kept. They are mainly located in east or central Africa. They often occupy a very wide area, with mountains and rivers. To visit the park and look at the animals, people have to drive around in a car for a few hours because the park is huge.\n[2] In South Africa there is a safari park, which contains all sorts of wild animals like lions, elephants, rhinoceroses (犀牛), zebras, wild pigs, deer and giraffes.\n[3] There is a wide road leading through the park, but nobody is permitted to walk on the road. Anyone traveling in the park has to go in a car because wild animals may fiercely attack people. From the car he may see almost every type of African wildlife. Some of these are getting scarce (稀有的) because people kill them for various reasons. For example, rhinoceroses are killed for their horns (角), which are used in traditional Chinese medicines for colds and headaches. Perhaps they will be seen only in museums and books one day.\n[4] Travelers may purchase food for the animals. They can feed them when they tour the park. Of course, they should not feed them in a close distance because the wild animals may attack people. In addition, they should only give proper food to the animals.\n[5] A traveler may carry a gun with him in his journey. The gun is given to him by the government. However, it is not used for hunting. In fact, a seal is fixed to it. The traveler may fire at a wild beast to defend himself in case he is attacked. However, he has to prove to the government that he has been attacked and that he has not fired at a harmless animal.",
+      "parts": [
+        {
+          "key": "Q76",
+          "number": "76",
+          "stem": "List one of the reasons why travelers have to stay in a car during their visit. (no more than 6 words)",
+          "score": 2
+        },
+        {
+          "key": "Q77",
+          "number": "77",
+          "stem": "Why are rhinoceroses getting scarce? (no more than 7 words)",
+          "score": 2
+        },
+        {
+          "key": "Q78",
+          "number": "78",
+          "stem": "What warnings are given to travelers when they feed the animals? (no more than 15 words)",
+          "score": 2
+        },
+        {
+          "key": "Q79",
+          "number": "79",
+          "stem": "How does the government know the gun is fired? (no more than 10 words)",
+          "score": 2
+        },
+        {
+          "key": "Q80",
+          "number": "80",
+          "stem": "What is the passage mainly about? (no more than 6 words)",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "第四部分第二节",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "假定你是星光中学的高中毕业生李华，母校将为高一新生举办主题为“What to learn in senior high school?”的英语沙龙活动，特邀请你结合自身经历谈谈自己的体会。请根据以下提示准备一份英语发言稿。\n1. 学会学习：方法、习惯等；\n2. 学会做人：真诚、友善等；\n3. 其他方面：考生自拟。\n注意：\n1. 词数 120 左右；\n2. 发言稿开头和结尾已给出，不须抄在答题卡上，不计入总词数。\nGood morning, everyone! It is my honor to be here to share with you my opinions on what to learn in senior high school.\n________\nThank you!",
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

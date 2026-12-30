@@ -1,0 +1,1431 @@
+{
+  "year": 2013,
+  "paper": "湖北卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "高考英语真题数据库、斐然英语地方合编稿",
+  "items": 81,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Wake up, John. It's time for school."
+        },
+        {
+          "speaker": "A",
+          "text": "No school today. Oh, I'm so tired. I will not get up yet."
+        },
+        {
+          "speaker": "B",
+          "text": "No school? Why?"
+        },
+        {
+          "speaker": "A",
+          "text": "It's Saturday."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "Why doesn't John go to school today?",
+          "choices": [
+            "It's the weekend.",
+            "He's too tired for school.",
+            "His school is closed down."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Did you feed Frank today?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, I did. I also gave him a bath."
+        },
+        {
+          "speaker": "B",
+          "text": "Thank you, honey. Could you take him to the vet tomorrow? His appointment is at 10:00 in the morning."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What will the man do tomorrow morning?",
+          "choices": [
+            "Give Frank a bath.",
+            "Cook Frank a meal.",
+            "Take Frank to a vet."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Have you heard our president is starting a new program?"
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, really? How will it benefit us?"
+        },
+        {
+          "speaker": "B",
+          "text": "The program requires professors to take on students in their research projects. Then, we'll have more chance of gathering research experience."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What is the male speaker?",
+          "choices": [
+            "A student.",
+            "A president.",
+            "A professor."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Dear me! Somebody's been leaving the lab door unlocked."
+        },
+        {
+          "speaker": "A",
+          "text": "Don't look at me."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What does the man mean?",
+          "choices": [
+            "The door is unlocked.",
+            "He is not the one to blame.",
+            "Somebody has just left the lab."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hello, Max. Come in, please."
+        },
+        {
+          "speaker": "A",
+          "text": "Gosh, I'm finally here. I'm nearly worn out. My apartment is only on the 2nd floor."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I wish my apartment were 4 floors lower like yours."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "On which floor is the woman's apartment?",
+          "choices": [
+            "The second.",
+            "The fourth.",
+            "The sixth."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Sorry about the wait. I'm Doctor Green."
+        },
+        {
+          "speaker": "A",
+          "text": "How do you do?"
+        },
+        {
+          "speaker": "B",
+          "text": "Hi, I see that you're experiencing some back pain."
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, I am. My doctor is away on vacation. He always gives me this to reduce my pain. But I've run out of my pills. I wonder if you might be able to give me some."
+        },
+        {
+          "speaker": "B",
+          "text": "You really should have a thorough checkup. But you are the most polite patient I've seen all week. So I'll break the rule for you."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "What is the man's problem?",
+          "choices": [
+            "He is too busy to wait.",
+            "He cannot find his pills.",
+            "He has a pain in his back."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "Why does Doctor Green break the rule for the man?",
+          "choices": [
+            "He is very polite.",
+            "He is going on a vacation.",
+            "He is unable to afford a full checkup."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hello?"
+        },
+        {
+          "speaker": "B",
+          "text": "Mr. Anderson?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes."
+        },
+        {
+          "speaker": "B",
+          "text": "This is Temporary Jobs Agency. You called us several weeks ago about a job position."
+        },
+        {
+          "speaker": "A",
+          "text": "Uh-huh."
+        },
+        {
+          "speaker": "B",
+          "text": "We have a two-day job for you, if you're still available. It's a fundraising party at Grand Hotel."
+        },
+        {
+          "speaker": "A",
+          "text": "Absolutely yes."
+        },
+        {
+          "speaker": "B",
+          "text": "They need you there at 12:30 tomorrow. If you don't drive, they'll pick you up at 11:00 at the City Hall."
+        },
+        {
+          "speaker": "A",
+          "text": "I'll drive there myself. Thank you very much."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "Why does the woman call?",
+          "choices": [
+            "To offer a job.",
+            "To raise money.",
+            "To make an appointment."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "Where is the man expected to go tomorrow?",
+          "choices": [
+            "The agency.",
+            "Grand Hotel.",
+            "The City Hall."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–12",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Have you decided how much you're going to ask for a flat, ma'am?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not yet. Oh, I'm totally at a loss where to start."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, you need to consider several factors, like the size, location, condition. Emm... How big is your flat?"
+        },
+        {
+          "speaker": "B",
+          "text": "Two bedrooms."
+        },
+        {
+          "speaker": "A",
+          "text": "That's not very big. Is it downtown?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, it's just a block away from the finance center."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, that certainly adds to its value. Is it in good shape?"
+        },
+        {
+          "speaker": "B",
+          "text": "It was built in the 90s, but we've just had it redecorated."
+        },
+        {
+          "speaker": "A",
+          "text": "You also need to consider the prices of other flats in the neighborhood."
+        },
+        {
+          "speaker": "B",
+          "text": "Sure, sure."
+        },
+        {
+          "speaker": "A",
+          "text": "Can you decide on the offer price now?"
+        },
+        {
+          "speaker": "B",
+          "text": "Emm... Probably not. I'd better talk with my husband first. Thanks for the information though. I'll contact you when we have decided."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "How does the woman feel when asked about the offer price of her flat?",
+          "choices": [
+            "Stressed.",
+            "Uncertain.",
+            "Embarrassed."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What is the greatest advantage of the woman's flat?",
+          "choices": [
+            "Its size.",
+            "Its condition.",
+            "Its location."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "Who will the woman consult later?",
+          "choices": [
+            "Her agent.",
+            "Her husband.",
+            "Her neighbour."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13–16",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Oh, I hope Alexander likes this. It's a bit of risk serving fish and shrimps to a guest who comes to visit us for the first time. Maybe I should also prepare a steak."
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, it's not a bad idea. Alexander is the new director of my department, and I don't know much about his preference. He came from another department of the company early this year."
+        },
+        {
+          "speaker": "A",
+          "text": "I've never met him before. But I've heard a lot about him from you in the past few days. It seems that he's a very good boss with rich business experience."
+        },
+        {
+          "speaker": "B",
+          "text": "Absolutely. He's the one who comes to save the department."
+        },
+        {
+          "speaker": "A",
+          "text": "Really? Why do you say so?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, you know, last year when economy was not good, our profit was far from satisfying. The company even thought about closing down this department."
+        },
+        {
+          "speaker": "A",
+          "text": "So, what about the situation this year?"
+        },
+        {
+          "speaker": "B",
+          "text": "Alexander introduced a brand new system for sales and management, and it's quite effective and efficient. The profit has even doubled in the last month."
+        },
+        {
+          "speaker": "A",
+          "text": "Wow, that's fantastic. I cannot wait to meet him for dinner."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "Who is Alexander?",
+          "choices": [
+            "The woman's boss.",
+            "The woman's host.",
+            "The woman's cook."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What extra dish is to be prepared?",
+          "choices": [
+            "Fish.",
+            "Steak.",
+            "Shrimps."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What happened in the woman's department last year?",
+          "choices": [
+            "It faced a risk of being shut down.",
+            "It introduced a new system.",
+            "It fired a sales manager."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What is the man's attitude towards the preparation for the dinner?",
+          "choices": [
+            "He is critical.",
+            "He is practical.",
+            "He is enthusiastic."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "17–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "The coming next program is One Man Show by David Mellor. The guy David Mellor needs no introduction. He's so famous, not only because of his talent, but because of his looks. Neither pretty nor ugly, but strange, especially his face. It's like a flat board. On the board, eyes, nose, mouth and ears are all in their places. But each of them possesses easily recognized characteristics. Take eyes for example. When they are open, what you can see are two very narrow lines. And nose, a little bit raised and shaped like a badminton bat. And his mouth is, well, let me say this way: each corner could reach the ear. As the saying goes, \"Smile from ear to ear\" or \"Wear a big smile.\" But our guy never smiles. Actually, he doesn't know how to smile, not to say laugh. His full and very black mustache covers his upper lip. Whenever he wants to start a speech, he bites his lips for a while. During his talk, he clears his throat from time to time. Although he pretends to be gentle, he may make you feel very tense and worried. Before I invite him onto the stage, one thing I should warn you of: listen to his talk, don't watch his face or his show. Ladies and Gentlemen, now Mr. David Mellor."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "What does the speaker say about David Mellor's eyes?",
+          "choices": [
+            "They are red.",
+            "They are small.",
+            "They are round."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "What is special about David Mellor's mouth?",
+          "choices": [
+            "Very big.",
+            "Rather flat.",
+            "A bit raised."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "What does David Mellor always do before he begins a speech?",
+          "choices": [
+            "Smooths his moustache.",
+            "Clears his throat.",
+            "Bites his lips."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "What kind of person is David Mellor according to the speaker?",
+          "choices": [
+            "Gentle and ugly.",
+            "Humorous and aggressive.",
+            "Well-known and funny-looking."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "Poetry written from the ________ of the urban youth tends to reveal their anxiety over a lack of sense of belonging.",
+      "score": 1,
+      "choices": [
+        "perspective",
+        "priority",
+        "participation",
+        "privilege"
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "Carbon dioxide, which makes a ________ between us and the sun, prevents heat from getting out of the atmosphere easily, so the earth is becoming warmer.",
+      "score": 1,
+      "choices": [
+        "difference",
+        "comparison",
+        "connection",
+        "barrier"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "While intelligent people can often ________ the complex, a fool is more likely to complicate the simple.",
+      "score": 1,
+      "choices": [
+        "sacrifice",
+        "substitute",
+        "simplify",
+        "survive"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "According to the law, all foreigners have to ________ with the local police within two weeks of arrival.",
+      "score": 1,
+      "choices": [
+        "associate",
+        "dispute",
+        "negotiate",
+        "register"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "Butterflies ________ a sweet liquid produced by flowers, which bees and other insects collect.",
+      "score": 1,
+      "choices": [
+        "carry on",
+        "feed on",
+        "put on",
+        "focus on"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "In much of the animal world, night is the time ________ for sleep — pure and simple.",
+      "score": 1,
+      "choices": [
+        "set aside",
+        "set down",
+        "set off",
+        "set up"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "People complain that decisions to approve or deny a permit are often ________ rather than based on fixed criteria.",
+      "score": 1,
+      "choices": [
+        "appropriate",
+        "conscious",
+        "arbitrary",
+        "controversial"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "He didn’t selfishly keep for himself the money inherited from his uncle. Instead, he made a ________ contribution to help the community.",
+      "score": 1,
+      "choices": [
+        "commercial",
+        "generous",
+        "comparable",
+        "profitable"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "Don’t defend him any more. It’s obvious that he ________ destroyed the fence of the garden even without apology.",
+      "score": 1,
+      "choices": [
+        "accidentally",
+        "carelessly",
+        "deliberately",
+        "clumsily"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "An artist who was recently traveling on a ferry to the southern island discovered ________ a long lost antique Greek vase.",
+      "score": 1,
+      "choices": [
+        "at random",
+        "by chance",
+        "in turn",
+        "on occasion"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31–50",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 20,
+      "passage": "Zigfried, a little mouse, blew his breath on the frosty window of the farmhouse and rubbed it to see the outside. Still nobody came. Maybe today, he thought [[Q31]]. It was only a few days before Christmas and he was watching for a miracle （奇迹）.\nThis farmhouse had been [[Q32]] too long. It needed a family. Zigfried’s [[Q33]] made a noise. He realized that he hadn’t eaten anything since yesterday. He jumped from the windowsill （窗沿）, grabbed a [[Q34]] from his home, and went next door to Farmer Mike’s.\nFarmer Mike’s house had been a great place for the little mouse [[Q35]] the farmer married a wife who had a cat. Zigfried [[Q36]] when he thought of it. He looked around cautiously as he [[Q37]] into the room where grain was stored and was quite [[Q38]] as he filled his bag with wheat. He was turning to leave when suddenly he [[Q39]] a hot breath about his ear. His heart beat [[Q40]], and without thinking he started to run and luckily [[Q41]] the cat’s paws （爪子）.\nThe next afternoon Zigfried heard some good news: a [[Q42]] family would be moving into the farmhouse soon. Zigfried’s granny would arrive on Christmas Eve to [[Q43]] with him. He hoped that the family would come before his granny came. Before long, a car came [[Q44]] the road leading to the house, with butter sandwiches, cheese and chocolate. Zigfried’s Christmas miracle did arrive!\nThe house came [[Q45]] the next few days. Zigfried [[Q46]] every single hour of them. [[Q47]], the day before Christmas when he was drinking hot chocolate with a [[Q48]] smile at the door of his home, he heard the [[Q49]] of the children of the family about what they might get for Christmas. What? A cat? The [[Q50]] froze on his face; his mouth fell wide open. After a long while, he at last found his voice: “Hey! Whose Christmas miracle is this?”",
+      "parts": [
+        {
+          "key": "Q31",
+          "number": "31",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "carefully",
+            "excitedly",
+            "hopefully",
+            "proudly"
+          ]
+        },
+        {
+          "key": "Q32",
+          "number": "32",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "shabby",
+            "noisy",
+            "messy",
+            "empty"
+          ]
+        },
+        {
+          "key": "Q33",
+          "number": "33",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "mouth",
+            "nose",
+            "stomach",
+            "throat"
+          ]
+        },
+        {
+          "key": "Q34",
+          "number": "34",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "bag",
+            "stick",
+            "bowl",
+            "coat"
+          ]
+        },
+        {
+          "key": "Q35",
+          "number": "35",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "although",
+            "until",
+            "whereas",
+            "unless"
+          ]
+        },
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "leapt",
+            "sniffed",
+            "trembled",
+            "withdrew"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "broke",
+            "marched",
+            "paced",
+            "stole"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "curious",
+            "nervous",
+            "pitiful",
+            "sensible"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "took",
+            "released",
+            "felt",
+            "drew"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "strongly",
+            "irregularly",
+            "slowly",
+            "wildly"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "escaped",
+            "seized",
+            "rubbed",
+            "scratched"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "close",
+            "happy",
+            "new",
+            "young"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "celebrate",
+            "communicate",
+            "compete",
+            "compromise"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "across",
+            "from",
+            "off",
+            "up"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "alive",
+            "loose",
+            "open",
+            "still"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "counted",
+            "enjoyed",
+            "missed",
+            "wasted"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "However",
+            "Instead",
+            "Moreover",
+            "Therefore"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "bitter",
+            "forced",
+            "polite",
+            "satisfied"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "introduction",
+            "discussion",
+            "comment",
+            "debate"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "blood",
+            "smile",
+            "tear",
+            "sweat"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 22,
+      "no": "51–54",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Some years ago, writing in my diary used to be a usual activity. I would return from school and spend the expected half hour recording the day’s events, feelings, and impressions in my little blue diary. I did not really need to express my emotions by way of words, but I gained a certain satisfaction from seeing my experiences forever recorded on paper. After all, isn’t accumulating memories a way of preserving the past?\nWhen I was thirteen years old, I went on a long journey on foot in a great valley, well-equipped with pens, a diary, and a camera. During the trip, I was busy recording every incident, name and place I came across. I felt proud to be spending my time productively, dutifully preserving for future generations a detailed description of my travels. On my last night there, I wandered out of my tent, diary in hand. The sky was clear and lit by the glare of the moon, and the walls of the valley looked threatening behind their screen of shadows. I automatically took out my pen…\nAt that point, I understood that nothing I wrote could ever match or replace the few seconds I allowed myself to experience the dramatic beauty of the valley. All I remembered of the previous few days were the dull characterizations I had set down in my diary.\nNow, I only write in my diary when I need to write down a special thought or feeling. I still love to record ideas and quotations that strike me in books, or observations that are particularly meaningful. I take pictures, but not very often—only of objects I find really beautiful. I’m no longer blindly satisfied with having something to remember when I grow old. I realize that life will simply pass me by if I stay behind the camera, busy preserving the present so as to live it in the future.\nI don’t want to wake up one day and have nothing but a pile of pictures and notes. Maybe I won’t have as many exact representations of people and places; maybe I’ll forget certain facts, but at least the experiences will always remain inside me. I don’t live to make memories—I just live, and the memories form themselves.",
+      "parts": [
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "Before the age of thirteen, the author regarded keeping a diary as a way of ______.",
+          "score": 2,
+          "choices": [
+            "observing her school routine",
+            "expressing her satisfaction",
+            "impressing her classmates",
+            "preserving her history"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "What caused a change in the author’s understanding of keeping a diary?",
+          "score": 2,
+          "choices": [
+            "A dull night on the journey.",
+            "The beauty of the great valley.",
+            "A striking quotation from a book.",
+            "Her concerns for future generations."
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "What does the author put in her diary now?",
+          "score": 2,
+          "choices": [
+            "Notes and beautiful pictures.",
+            "Special thoughts and feelings.",
+            "Detailed accounts of daily activities.",
+            "Descriptions of unforgettable events."
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "The author comes to realize that to live a meaningful life is ______.",
+          "score": 2,
+          "choices": [
+            "to experience it",
+            "to live the present in the future",
+            "to make memories",
+            "to give accurate representations of it"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 23,
+      "no": "55–58",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Mothers and daughters go through so much—yet when was the last time a mother and daughter sat down to write a book together about it all? Perri Klass and her mother, Sheila Solomon Klass, both gifted professional writers, prove to be ideal co-writers as they examine their decades of motherhood, daughterhood, and the wonderful ways their lives have overlapped （重叠）.\nPerri notes with amazement how closely her own life has mirrored her mother’s: both have full-time careers; both have published books, articles, and stories; each has three children; they both love to read. They also love to travel—in fact, they often take trips together. But in truth, the harder they look at their lives, the more they acknowledge their big differences in circumstance and basic nature.\nA child of the Depression （大萧条）, Sheila was raised in Brooklyn by parents who considered education a luxury for girls. Starting with her college education, she has fought for everything she’s ever accomplished. Perri, on the other hand, grew up privileged in the New Jersey suburbs of the 1960s and 1970s. For Sheila, wasting time or money is a crime, and luxury is unthinkable while Perri enjoys the occasional small luxury, but has not been successful at trying to persuade her mother into enjoying even the tiniest thing she likes.\nEach writing in her own unmistakable voice, Perri and Sheila take turns exploring the joys and pains, the love and bitterness, the minor troubles and lasting respect that have always bonded them together. Sheila describes the adventure of giving birth to Perri in a tiny town in Trinidad where her husband was doing research fieldwork. Perri admits that she can’t sort out all the mess in the households, even though she knows it drives her mother crazy. Together they compare thoughts on bringing up children and working, admit long-hidden sorrows, and enjoy precious memories.\nLooking deep into the lives they have lived separately and together, Perri and Sheila tell their mother-daughter story with honesty, humor, enthusiasm, and admiration for each other. A written account in two voices, Every Mother Is a Daughter is a duet （二重奏） that produces a deep, strong sound with the experiences that all mothers and daughters will recognize.",
+      "parts": [
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "Why does Perri think that her own life has mirrored her mother’s?",
+          "score": 2,
+          "choices": [
+            "They both have gone through difficult times.",
+            "They have strong emotional ties with each other.",
+            "They have the same joys and pains, and love and bitterness.",
+            "They both have experiences as daughter, mother and writer."
+          ]
+        },
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "The word “luxury” in Paragraph 3 means ______.",
+          "score": 2,
+          "choices": [
+            "something rare but not pleasant",
+            "something that cannot be imagined",
+            "something expensive but not necessary",
+            "something that can only be enjoyed by boys"
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "What is Paragraph 4 mainly about?",
+          "score": 2,
+          "choices": [
+            "The content of the book.",
+            "The purpose of the book.",
+            "The influence of the book.",
+            "The writing style of the book."
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "How are women’s lives explored in this book?",
+          "score": 2,
+          "choices": [
+            "In a musical form.",
+            "Through field research.",
+            "With unique writing skills.",
+            "From different points of view."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "no": "59–62",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "We’ve reached a strange—some would say unusual—point. While fighting world hunger continues to be the matter of vital importance according to a recent report from the World Health Organization （WHO）, more people now die from being overweight, or say, from being extremely fat, than from being underweight. It’s the good life that’s more likely to kill us these days.\nWorse, nearly 18 million children under the age of five around the world are estimated to be overweight. What’s going on?\nWe really don’t have many excuses for our weight problems. The dangers of the problem have been drilled into us by public-health campaigns since 2001 and the message is getting through—up to a point.\nIn the 1970s, Finland, for example, had the highest rate of heart disease in the world and being overweight was its main cause. Not any more. A public-health campaign has greatly reduced the number of heart disease deaths by 80 per cent over the past three decades.\nMaybe that explains why the percentage of people in Finland taking diet pills doubled between 2001 and 2005, and doctors even offer surgery of removing fat inside and change the shape of the body. That has become a sort of fashion. No wonder it ranks as the world’s most body-conscious country.\nWe know what we should be doing to lose weight—but actually doing it is another matter. By far the most popular excuse is not taking enough exercise. More than half of us admit we lack willpower.\nOthers blame good food. They say: it’s just too inviting and it makes them overeat. Still others lay the blame on the Americans, complaining that pounds have piled on thanks to eating too much American-style fast food.\nSome also blame their parents—their genes. But unfortunately, the parents are wronged because they’re normal in shape, or rather slim.\nIt’s a similar story around the world, although people are relatively unlikely to have tried to lose weight. Parents are eager to see their kids shape up. Do as I say—not as I do.",
+      "parts": [
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "What is the “strange” point mentioned in the first sentence?",
+          "score": 2,
+          "choices": [
+            "The good life is a greater risk than the bad life.",
+            "Starvation is taking more people’s lives in the world.",
+            "WHO report shows people’s unawareness of food safety.",
+            "Overweight issue remains unresolved despite WHO’s efforts."
+          ]
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "Why does the author think that people have no excuse for being overweight?",
+          "score": 2,
+          "choices": [
+            "A lot of effective diet pills are available.",
+            "Body image has nothing to do with good food.",
+            "They have been made fully aware of its dangers.",
+            "There are too many overweight people in the world."
+          ]
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "The example of Finland is used to illustrate ______.",
+          "score": 2,
+          "choices": [
+            "the cause of heart disease",
+            "the fashion of body shaping",
+            "the effectiveness of a campaign",
+            "the history of a body-conscious country"
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "Which would be the best title for the passage?",
+          "score": 2,
+          "choices": [
+            "Actions or Excuses?",
+            "Overweight or Underweight?",
+            "WHO in a Dilemma",
+            "No Longer Dying of Hunger"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 25,
+      "no": "63–66",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "The technology is great. Without it we wouldn’t have been able to put a man on the moon, explore the ocean’s depths or eat microwave sausages. Computers have revolutionized our lives and they have the power to educate and pass on knowledge. But sometimes this power can create more problems than it solves.\nEvery doctor has had to try their best to calm down patients who’ve come into their surgery waving an Internet print-out, convinced that they have some rare incurable disease, say, throat cancer. The truth is usually far more ordinary, though: they don’t have throat cancer, and it’s just that their throats are swollen. Being a graduate of the Internet “school” of medicine does not guarantee accurate self-health-checks.\nOne day Mrs. Almond came to my hospital after feeling faint at work. While I took her blood sample and tried to find out what was wrong, she said calmly, “I know what’s wrong; I’ve got throat cancer. I know there’s nothing you doctors can do about it and I’ve just got to wait until the day comes.”\nAs a matter of routine I ordered a chest X-ray. I looked at it and the blood results an hour later. Something wasn’t right. “Did your local doctor do an X-ray?” I asked. “Oh, I haven’t been to the doctor for years,” she replied. “I read about it on a website and the symptoms fitted, so I knew that’s what I had.”\nHowever, some of her symptoms, like the severe cough and weight loss, didn’t fit with it—but she’d just ignored this.\nI looked at the X-ray again, and more tests confirmed it wasn’t the cancer but tuberculosis （肺结核）—something that most certainly did need treating, and could be deadly. She was lucky we caught it when we did.\nMrs. Almond went pale when I explained she would have to be on treatment for the next six months to ensure that she was fully recovered. It was certainly a lesson for her. “I’m so embarrassed,” she said, shaking her head, as I explained that all the people she had come into close contact with would have to be found out and tested. She listed up to about 20, and then I went to my office to type up my notes. Unexpectedly, the computer was not working, so I had to wait until someone from the IT department came to fix it. Typical. Maybe I should have a microwave sausage while I waited?",
+      "parts": [
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "Mrs. Almond talked about her illness calmly because ______.",
+          "score": 2,
+          "choices": [
+            "she thought she knew it well",
+            "she had purchased medicine online",
+            "she graduated from a medical school",
+            "she had been treated by local doctors"
+          ]
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "It was lucky for Mrs. Almond ______.",
+          "score": 2,
+          "choices": [
+            "to have contacted many friends",
+            "to have recovered in a short time",
+            "to have her assumption confirmed",
+            "to have her disease identified in time"
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "Mrs. Almond said “I’m so embarrassed” （Para. 7） because ______.",
+          "score": 2,
+          "choices": [
+            "she had distrusted her close friends",
+            "she had caused unnecessary trouble",
+            "she had to refuse the doctor’s advice",
+            "she had to tell the truth to the doctor"
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "By mentioning the breakdown of the computer, the author probably wants to prove ______.",
+          "score": 2,
+          "choices": [
+            "it’s a must to take a break at work",
+            "it’s vital to believe in IT professionals",
+            "it’s unwise to simply rely on technology",
+            "it’s a danger to work long hours on computers"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "no": "67–70",
+      "section": "阅读 E",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "A German study suggests that people who were too optimistic about their future actually faced greater risk of disability or death within 10 years than those pessimists who expected their future to be worse.\nThe paper, published this March in Psychology and Aging, examined health and welfare surveys from roughly 40,000 Germans between ages 18 and 96. The surveys were conducted every year from 1993 to 2003.\nSurvey respondents （受访者） were asked to estimate their present and future life satisfaction on a scale of 0 to 10, among other questions.\nThe researchers found that young adults （age 18 to 39） routinely overestimated their future life satisfaction, while middle-aged adults （age 40 to 64） more accurately predicted how they would feel in the future. Adults of 65 and older, however, were far more likely to underestimate their future life satisfaction. Not only did they feel more satisfied than they thought they would, the older pessimists seemed to suffer a lower ratio （比率） of disability and death for the study period.\n“We observed that being too optimistic in predicting a better future than actually observed was associated with a greater risk of disability and a greater risk of death within the following decade,” wrote Frieder R. Lang, a professor at the University of Erlangen-Nuremberg.\nLang and his colleagues believed that people who were pessimistic about their future may be more careful about their actions than people who expected a rosy future.\n“Seeing a dark future may encourage positive evaluations of the actual self and may contribute to taking improved precautions （预防措施）,” the authors wrote.\nSurprisingly, compared with those in poor health or who had low incomes, respondents who enjoyed good health or income were associated with expecting a greater decline. Also, the researchers said that higher income was related to a greater risk of disability.\nThe authors of the study noted that there were limitations to their conclusions. Illness, medical treatment and personal loss could also have driven health outcomes.\nHowever, the researchers said a pattern was clear. “We found that from early to late adulthood, individuals adapt their expectations of future life satisfaction from optimistic, to accurate, to pessimistic,” the authors concluded.",
+      "parts": [
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "According to the study, who made the most accurate prediction of their future life satisfaction?",
+          "score": 2,
+          "choices": [
+            "Optimistic adults.",
+            "Middle-aged adults.",
+            "Adults in poor health.",
+            "Adults of lower income."
+          ]
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "Pessimism may be positive in some way because it causes people ______.",
+          "score": 2,
+          "choices": [
+            "to fully enjoy their present life",
+            "to estimate their contribution accurately",
+            "to take measures against potential risks",
+            "to value health more highly than wealth"
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "How do people of higher income see their future?",
+          "score": 2,
+          "choices": [
+            "They will earn less money.",
+            "They will become pessimistic.",
+            "They will suffer mental illness.",
+            "They will have less time to enjoy life."
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "What is the clear conclusion of the study?",
+          "score": 2,
+          "choices": [
+            "Pessimism guarantees chances of survival.",
+            "Good financial condition leads to good health.",
+            "Medical treatment determines health outcomes.",
+            "Expectations of future life satisfaction decline with age."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "71",
+      "section": "完成句子",
+      "task": "综合运用",
+      "stem": "阅读下列句子，根据汉语提示，用句末括号内的英语单词完成句子。",
+      "score": 2,
+      "passage": "Knowing ________ reduces the risks of failure and it works like an insurance policy for your own ability. （do）\n知道你正在干什么，能降低失败的风险，这就像给自己的能力买了份保险。",
+      "parts": [
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "填写所缺的英语部分。",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "72",
+      "section": "完成句子",
+      "task": "综合运用",
+      "stem": "阅读下列句子，根据汉语提示，用句末括号内的英语单词完成句子。",
+      "score": 2,
+      "passage": "Not ________ my parents, I failed to go to a drama school, where my interest lay. （persuade）\n由于没有说服我父母，我没能上戏剧学校，而那才是我的兴趣所在。",
+      "parts": [
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "填写所缺的英语部分。",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "73",
+      "section": "完成句子",
+      "task": "综合运用",
+      "stem": "阅读下列句子，根据汉语提示，用句末括号内的英语单词完成句子。",
+      "score": 2,
+      "passage": "The chief engineer together with his colleagues ________ new scientific methods of farming since five years ago. （look）\n五年以来，总工程师和他的同事们一起一直在寻找新的科学农耕方法。",
+      "parts": [
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "填写所缺的英语部分。",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "74",
+      "section": "完成句子",
+      "task": "综合运用",
+      "stem": "阅读下列句子，根据汉语提示，用句末括号内的英语单词完成句子。",
+      "score": 2,
+      "passage": "When I work on the farmland in the daytime, I always ________ to a tree on the riverbank. （keep）\n白天干农活的时候，我总是把羊拴在河边的树上。",
+      "parts": [
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "填写所缺的英语部分。",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "75",
+      "section": "完成句子",
+      "task": "综合运用",
+      "stem": "阅读下列句子，根据汉语提示，用句末括号内的英语单词完成句子。",
+      "score": 2,
+      "passage": "As time is pressing, I think ________ is the best way to get from here to the conference centre. （take）\n由于时间紧迫，我认为从这里去会议中心最好的办法是乘出租车。",
+      "parts": [
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "填写所缺的英语部分。",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "76",
+      "section": "完成句子",
+      "task": "综合运用",
+      "stem": "阅读下列句子，根据汉语提示，用句末括号内的英语单词完成句子。",
+      "score": 2,
+      "passage": "So fast ________ that we can hardly imagine its speed. （travel）\n光传播的速度快到我们难以想象。",
+      "parts": [
+        {
+          "key": "Q76",
+          "number": "76",
+          "stem": "填写所缺的英语部分。",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "77",
+      "section": "完成句子",
+      "task": "综合运用",
+      "stem": "阅读下列句子，根据汉语提示，用句末括号内的英语单词完成句子。",
+      "score": 2,
+      "passage": "Through the course of my schooling, I met many teachers, two ________ me greatly.（influence）\n上学时我遇到过很多老师，其中两位对我影响很大。",
+      "parts": [
+        {
+          "key": "Q77",
+          "number": "77",
+          "stem": "填写所缺的英语部分。",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 34,
+      "no": "78",
+      "section": "完成句子",
+      "task": "综合运用",
+      "stem": "阅读下列句子，根据汉语提示，用句末括号内的英语单词完成句子。",
+      "score": 2,
+      "passage": "I don’t often lose things, so I was quite surprised ________ my wallet and found it wasn’t there. （reach）\n我不常丢东西，所以当我拿钱包却发现钱包不在时，大吃一惊。",
+      "parts": [
+        {
+          "key": "Q78",
+          "number": "78",
+          "stem": "填写所缺的英语部分。",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 35,
+      "no": "79",
+      "section": "完成句子",
+      "task": "综合运用",
+      "stem": "阅读下列句子，根据汉语提示，用句末括号内的英语单词完成句子。",
+      "score": 2,
+      "passage": "It is reported in the newspaper that several new subway lines ________ in Wuhan.（build）\n据报纸报道，武汉正在建设几条新的地铁线路。",
+      "parts": [
+        {
+          "key": "Q79",
+          "number": "79",
+          "stem": "填写所缺的英语部分。",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 36,
+      "no": "80",
+      "section": "完成句子",
+      "task": "综合运用",
+      "stem": "阅读下列句子，根据汉语提示，用句末括号内的英语单词完成句子。",
+      "score": 2,
+      "passage": "Most believe he ________ for England last week, but for a serious injury which put him out of football. （play）\n多数人认为，要不是受了重伤而告别足球，上周他本会为英格兰踢球的。",
+      "parts": [
+        {
+          "key": "Q80",
+          "number": "80",
+          "stem": "填写所缺的英语部分。",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 37,
+      "no": "第四部分第二节",
+      "section": "短文写作",
+      "task": "书面表达",
+      "stem": "请根据以下提示，并结合事例，用英语写一篇短文。\nWe all know that “sticks and stones may break our bones”, but we should also be aware that words can hurt people, too.\n注意：\n1. 无须写标题，不得照抄英语提示语；\n2. 除诗歌外，文体不限；\n3. 文中不得透露个人姓名和学校名称；\n4. 词数为 120 左右。",
+      "score": 30,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 30
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

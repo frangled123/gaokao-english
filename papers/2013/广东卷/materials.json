@@ -1,0 +1,594 @@
+{
+  "year": 2013,
+  "paper": "广东卷",
+  "category": "主目录",
+  "status": "部分题组",
+  "missing": "信息匹配（46–50）",
+  "evidence": "同期媒体分题原图，1–52 题",
+  "items": 47,
+  "listeningStatus": "不要求随卷听力",
+  "listeningGroups": 0,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1–15",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 30,
+      "passage": "Number sense is not the ability to count. It is the ability to recognize a [[Q01]] in number. Human beings are born with this ability. [[Q02]], experiments show that many animals are, too. For example, many birds have good number sense. If a nest has four eggs and you remove one, the bird will not [[Q03]]. However, if you remove two, the bird [[Q04]] leaves. This means that the bird knows the [[Q05]] between two and three.\nAnother interesting experiment showed a bird's [[Q06]] number sense. A man was trying to take a photo of a crow (乌鸦) that had a nest in a tower, but the crow always left when she saw him coming. The bird did not [[Q07]] until the man left the tower. The man had an [[Q08]]. He took another man with him to the tower. One man left and the other stayed, but they did not [[Q09]] the bird. The crow stayed away until the second man left, too. The experiment was [[Q10]] with three men and then with four men. But the crow did not return to the nest until all the men were [[Q11]]. It was not until five men went into the tower and only four left that they were [[Q12]] able to fool the crow.\nHow good is a human's number sense? It's not very good. For example, babies about fourteen months old almost always notice if something is taken away from a [[Q13]] group. But when the number goes beyond three or four, the children are [[Q14]] fooled.\nIt seems that number sense is something we have in common with many animals in this world, and that our human [[Q15]] is not much better than a crow's.",
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "rise",
+            "pattern",
+            "change",
+            "trend"
+          ]
+        },
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "Importantly",
+            "Surprisingly",
+            "Disappointedly",
+            "Fortunately"
+          ]
+        },
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "survive",
+            "care",
+            "hatch",
+            "notice"
+          ]
+        },
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "generally",
+            "sincerely",
+            "casually",
+            "deliberately"
+          ]
+        },
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "distance",
+            "range",
+            "difference",
+            "interval"
+          ]
+        },
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "amazing",
+            "annoying",
+            "satisfying",
+            "disturbing"
+          ]
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "relax",
+            "recover",
+            "react",
+            "return"
+          ]
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "appointment",
+            "excuse",
+            "idea",
+            "explanation"
+          ]
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "fool",
+            "hurt",
+            "catch",
+            "kill"
+          ]
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "reported",
+            "repeated",
+            "designed",
+            "approved"
+          ]
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "confused",
+            "gone",
+            "tired",
+            "drunk"
+          ]
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "gradually",
+            "luckily",
+            "strangely",
+            "finally"
+          ]
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "single",
+            "small",
+            "local",
+            "new"
+          ]
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "seldom",
+            "temporarily",
+            "merely",
+            "often"
+          ]
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "sight",
+            "nature",
+            "ability",
+            "belief"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "16–25",
+      "section": "语法填空",
+      "task": "语法填空",
+      "stem": "阅读下面短文，在空白处填入 1 个适当的单词或括号内单词的正确形式。",
+      "score": 15.0,
+      "passage": "One day, Nick invited his friends to supper. He was cooking some delicious food in the kitchen. Suddenly, he [[Q16]] that he had run out of salt. So Nick called to his son, “Go to the village and buy some salt, but pay a fair price for it: neither too much [[Q17]] too little.”\nHis son looked surprised. “I can understand why I shouldn’t pay too much, Father, but if I can pay less, [[Q18]] not save a bit of money?”\n“That would be a very [[Q19]] thing to do in a big city, but it could destroy a small village like ours,” Nick said.\nNick’s guests, [[Q20]] had heard their conversation, asked why they should not buy salt more cheaply if they could. Nick replied, “The only reason a man would sell salt [[Q21]] a lower price would be because he was desperate for money. And anyone who took advantage of that situation would be showing a lack of respect [[Q22]] the sweat and struggle of the man who worked very hard to produce it.”\n“But such a small thing couldn’t [[Q23]] destroy a village.”\n“In the beginning, there was only [[Q24]] very small amount of unfairness in the world, but everyone added a little, always [[Q25]] that it was only small and not very important, and look where we have ended up today.”",
+      "parts": [
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "find",
+          "score": 1.5
+        },
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "reason",
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q21",
+          "number": "21",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q22",
+          "number": "22",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q23",
+          "number": "23",
+          "stem": "possible",
+          "score": 1.5
+        },
+        {
+          "key": "Q24",
+          "number": "24",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q25",
+          "number": "25",
+          "stem": "think",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "26–30",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 10,
+      "passage": "Imagination and fantasy can play an important role in achieving the things we fear. Children know this very well. Fred Epstein, in his book If I Make It to Five, tells a story he heard from one of his friends about Tom, a four-year-old boy with a cancer in his back bone. He came through several operations and a lot of pain by mastering his imagination.\nTom loved to pretend, and he particularly loved to play superheroes. Dr. Epstein explained that it was actually a brilliant way for his young mind to handle the terrifying and painful life he led.\nThe day before his third trip to the operating room, Tom was terribly afraid. “Maybe I could go as Superman,” he whispered to his mom. Hearing this, the mother hesitated for a while. She had avoided buying the expensive costume (戏装), but finally she agreed.\nThe next day Tom appeared as the powerful Superman, showing off through the hospital halls and coolly waving his hand to the people greeting him along the way. And Tom, with the strength of his fantasy, successfully made it through the operation.\nThe power of imagination need not be reserved for children only. We all have the power to use our fantasies to attempt things we never thought possible, to go through those things that seem impossible, and to achieve what we never believed we could. Just as Dr. Epstein puts it, “If you can dream it, you can do it.”\nIt doesn’t mean that you should dress as a superhero for your next job interview. But, next time you are tested in a way that seems impossible, imagine what it would take to overcome it. Become the person you need to become to win over your challenge and do it in your mind first. So, let your imagination run wild, and dare to dream.",
+      "parts": [
+        {
+          "key": "Q26",
+          "number": "26",
+          "stem": "What do we know about Tom?",
+          "score": 2,
+          "choices": [
+            "He was seriously ill.",
+            "He was a dishonest boy.",
+            "He was crazy about magic.",
+            "He was Dr. Epstein’s patient."
+          ]
+        },
+        {
+          "key": "Q27",
+          "number": "27",
+          "stem": "What can be inferred about Tom’s mother?",
+          "score": 2,
+          "choices": [
+            "She was a rich lady.",
+            "She refused Tom’s request.",
+            "She wanted Tom to be a superhero.",
+            "She wanted to get Tom through the pain."
+          ]
+        },
+        {
+          "key": "Q28",
+          "number": "28",
+          "stem": "When Tom went for the third operation, he ________.",
+          "score": 2,
+          "choices": [
+            "pretended to be painful",
+            "acted like a superhero",
+            "appeared in poor spirits",
+            "argued with his mother"
+          ]
+        },
+        {
+          "key": "Q29",
+          "number": "29",
+          "stem": "In the last paragraph, you are advised ________.",
+          "score": 2,
+          "choices": [
+            "to go through some difficult tests",
+            "to wake up from your wild dreams",
+            "to become a powerful person in your mind",
+            "to wear expensive clothes for job interviews"
+          ]
+        },
+        {
+          "key": "Q30",
+          "number": "30",
+          "stem": "What is the purpose of the passage?",
+          "score": 2,
+          "choices": [
+            "To tell us an interesting story.",
+            "To help us make right decisions.",
+            "To advise us to care about children.",
+            "To encourage us to use our imagination."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "31–35",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 10,
+      "passage": "Some people think that success is only for those with talent or those who grow up in the right family, and others believe that success mostly comes down to luck. I’m not going to say luck, talent, and circumstances don’t come into play because they do. Some people are born into the right family while others are born with great intelligence, and that’s just the reality of how life is.\nHowever, to succeed in life, one first needs to set a goal and then gradually make it more practical. And, in addition to that, in order to get really good at something, one needs to spend at least 10,000 hours studying and practising. To become great at certain things, it’ll require even more time, time that most people won’t put in.\nThis is a big reason why many successful people advise you to do something you love. If you don’t enjoy what you do, it is going to feel like unbearable pain and will likely make you quit well before you ever become good at it.\nWhen you see people exhibiting some great skills or having achieved great success, you know that they have put in a huge part of their life to get there at a huge cost. It’s sometimes easy to think they got lucky or they were born with some rare talent, but thinking that way does you no good, and there’s a huge chance that you’re wrong anyway.\nWhatever you do, if you want to become great at it, you need to work day in and day out, almost to the point of addiction, and over a long period of time. If you’re not willing to put in the time and work, don’t expect to receive any rewards. Consistent, hard work won’t guarantee you the level of success you may want, but it will guarantee that you will become really good at whatever it is you put all that work into.",
+      "parts": [
+        {
+          "key": "Q31",
+          "number": "31",
+          "stem": "Paragraph 1 mainly talks about ________.",
+          "score": 2,
+          "choices": [
+            "the reasons for success",
+            "the meaning of success",
+            "the standards of success",
+            "the importance of success"
+          ]
+        },
+        {
+          "key": "Q32",
+          "number": "32",
+          "stem": "In Paragraph 2, the underlined word that refers to ______.",
+          "score": 2,
+          "choices": [
+            "being good at something",
+            "setting a practical goal",
+            "putting in more time",
+            "succeeding in life"
+          ]
+        },
+        {
+          "key": "Q33",
+          "number": "33",
+          "stem": "Successful people suggest doing what one loves because ______.",
+          "score": 2,
+          "choices": [
+            "work makes one feel pain",
+            "one tends to enjoy his work",
+            "one gives up his work easily",
+            "it takes a lot of time to succeed"
+          ]
+        },
+        {
+          "key": "Q34",
+          "number": "34",
+          "stem": "What can we infer from Paragraph 4?",
+          "score": 2,
+          "choices": [
+            "Successful people like to show their great skills.",
+            "People sometimes succeed without luck or talent.",
+            "People need to achieve success at the cost of life.",
+            "It helps to think that luck or talent leads to success."
+          ]
+        },
+        {
+          "key": "Q35",
+          "number": "35",
+          "stem": "What is the main theme of the passage?",
+          "score": 2,
+          "choices": [
+            "Having a goal is vital to success.",
+            "Being good is different from being great.",
+            "One cannot succeed without time and practice.",
+            "Luck, talent and family help to achieve success."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "36–40",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 10,
+      "passage": "One day, when I was working as a psychologist in England, an adolescent boy showed up in my office. It was David. He kept walking up and down restlessly, his face pale, and his hands shaking slightly. His head teacher had referred him to me. “This boy has lost his family,” he wrote. “He is understandably very sad and refuses to talk to others, and I'm very worried about him. Can you help?”\nI looked at David and showed him to a chair. How could I help him? There are problems psychology doesn’t have the answer to, and which no words can describe. Sometimes the best thing one can do is to listen openly and sympathetically.\nThe first two times we met, David didn't say a word. He sat there, only looking up to look at the children's drawings on the wall behind me. I suggested we play a game of chess. He nodded. After that he played chess with me every Wednesday afternoon—in complete silence and without looking at me. It's not easy to cheat in chess, but I admit I made sure David won once or twice.\nUsually, he arrived earlier than agreed, took the chess board and pieces from the shelf and began setting them up before I even got a chance to sit down. It seemed as if he enjoyed my company. But why did he never look at me?\n“Perhaps he simply needs someone to share his pain with,” I thought. “Perhaps he senses that I respect his suffering.” Some months later, when we were playing chess, he looked up at me suddenly.\n“It’s your turn,” he said.\nAfter that day, David started talking. He got friends in school and joined a bicycle club. He wrote to me a few times, about his biking with some friends, and about his plan to get into university. Now he had really started to live his own life.\nMaybe I gave David something. But I also learned that one—without any words—can reach out to another person. All it takes is a hug, a shoulder to cry on, a friendly touch, and an ear that listens.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "When he first met the author, David ________.",
+          "score": 2,
+          "choices": [
+            "felt a little excited",
+            "walked energetically",
+            "looked a little nervous",
+            "showed up with his teacher"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "As a psychologist, the author ________.",
+          "score": 2,
+          "choices": [
+            "was ready to listen to David",
+            "was skeptical about psychology",
+            "was able to describe David's problem",
+            "was sure of handling David's problem"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "David enjoyed being with the author because he ________.",
+          "score": 2,
+          "choices": [
+            "wanted to ask the author for advice",
+            "needed to share sorrow with the author",
+            "liked the children’s drawings in the office",
+            "beat the author many times in the chess game"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "What can be inferred about David?",
+          "score": 2,
+          "choices": [
+            "He recovered after months of treatment.",
+            "He liked biking before he lost his family.",
+            "He went into university soon after starting to talk.",
+            "He got friends in school before he met the author."
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "What made David change?",
+          "score": 2,
+          "choices": [
+            "His teacher’s help.",
+            "The author’s friendship.",
+            "His exchange of letters with the author.",
+            "The author’s silent communication with him."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "41–45",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 10,
+      "passage": "While Jennifer was at home taking an online exam for her business law class, a monitor （监控器） a few hundred miles away was watching her every move.\nUsing a web camera equipped in Jennifer’s Los Angeles apartment, the monitor in Phoenix tracked how frequently her eyes moved from the computer screen and listened for the secret sounds of a possible helper in the room. Her Internet access was locked—remotely—to prevent Internet searches, and her typing style was analyzed to make sure she was who she said she was: Did she enter her student number at the same speed as she had in the past? Or was she slowing down?\nIn the battle against cheating, this is the cutting edge and a key to encourage honesty in the booming field of online education. The technology gives trust to the entire system, to the institution and to online education in general. Only with solid measures against cheating, experts say, can Internet universities show that their exams and diplomas are valid—that students haven’t just searched the Internet to get the right answers.\nAlthough online classes have existed for more than a decade, the concern over cheating has become sharper in the last year with the growth of “open online courses.” Private colleges, public universities and corporations are jumping into the online education field, spending millions of dollars to attract potential students, while also taking steps to help guarantee honesty at a distance.\nAside from the web cameras, a number of other high-tech methods are becoming increasingly popular. Among them are programs that check students’ identities using personal information, such as the telephone numbers they once used.\nOther programs can produce unique exams by drawing on a large list of questions and can recognize possible cheaters by analyzing whether difficult test questions are answered at the same speed as easy ones. As in many university classes, term papers are scanned against some large Internet data banks for cheating.",
+      "parts": [
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "Why was Jennifer watched in an online exam?",
+          "score": 2,
+          "choices": [
+            "To correct her typing mistakes.",
+            "To find her secrets in the room.",
+            "To prevent her from slowing down.",
+            "To keep her from dishonest behaviors."
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "The underlined expression cutting edge in Paragraph 3 is closest in meaning to ____.",
+          "score": 2,
+          "choices": [
+            "advanced technique",
+            "sharpening tool",
+            "effective rule",
+            "dividing line"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "For Internet universities, exams and diplomas will be valid if _____.",
+          "score": 2,
+          "choices": [
+            "they can attract potential students",
+            "they can defeat academic cheating",
+            "they offer students online help",
+            "they offer many online courses"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "Some programs can find out possible cheaters by _____.",
+          "score": 2,
+          "choices": [
+            "checking the question answering speed",
+            "producing a large number of questions",
+            "scanning the Internet test questions",
+            "giving difficult test questions"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "Which of the following is the best title of this passage?",
+          "score": 2,
+          "choices": [
+            "The Advantages of Online Exams",
+            "The High-tech Methods in Online Courses",
+            "The Fight against Cheating in Online Education",
+            "The War against the Booming of Online Education"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "第三部分第一节",
+      "section": "基础写作",
+      "task": "书面表达",
+      "stem": "你接受了一项写作任务，要为英语校报写一篇时事快讯。\n【写作内容】\n请根据以下信息，写一篇关于移民火星的快讯。\n志愿者的选拔\n到2015 年，在全球选出约30 名去火星的志愿者\n志愿者的条件\n至少18 岁\n做好不回地球的准备\n愿与他人保持良好的关系\n专家观点\n火星生活条件太艰苦\n面临严寒气候、孤独和恐惧\n志愿者观点\n厌倦地球生活，想体验火星生活\n如果成功，就是人类英雄\n*火星：the Mars\n【写作要求】\n只能用5 个句子表达全部内容\n【评分标准】\n句子结构准确，信息内容完整，篇章连贯",
+      "score": 15,
+      "parts": [
+        {
+          "key": "Write1",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 15
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "第三部分第二节",
+      "section": "读写任务",
+      "task": "综合读写",
+      "stem": "阅读下面短文，然后按要求写一篇150 词左右的英语短文。\n【写作内容】\n1． 以约30 个词概括上文的主要内容\n2． 以约120 个词谈谈你对平凡工作的想法，内容包括：\n（1）描述清洁工工作的艰辛\n（2）假如没有清洁工，环境会变得如何？\n（3）你对平凡工作的看法。\n【写作要求】\n1． 作文中可以使用亲身经历或虚构的故事，也可以参照阅读材料的内容，但不得直接引用原文中的句子。\n2． 作文中不能出现真实姓名和学校名称\n【评分标准】\n概括准确，语言规范，内容合适，语篇连贯。",
+      "score": 25,
+      "passage": "To many people even the word “work” sounds unpleasant, not necessarily because they are lazy. The same man, who dislikes his job in the factory or even in the office, may work hard at the weekend, painting the house or digging the garden.\nWhat is the reason, then? In most cases, it is because these people simply do not enjoy the job they are doing. It does not give them any real satisfaction. It may be quite easy, like making up wooden boxes, but it is very boring. Very often they are doing a job which is just a small part of a much larger one, such as attaching a door handle to a car. But the part they play in actually making the car is so small that they can never say: I have made something!\nYet in modern society somebody has to do ordinary jobs such as cleaning streets because this is the way society is organized. No matter how ordinary a job is, it plays a part in society and therefore deserves our due respect. Society cannot function a single day without the “dull and boring” jobs.",
+      "parts": [
+        {
+          "key": "Write2",
+          "number": "1",
+          "stem": "请概括材料并按要求谈谈对平凡工作的看法。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

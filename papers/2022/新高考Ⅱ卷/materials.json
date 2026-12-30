@@ -1,0 +1,1103 @@
+{
+  "year": 2022,
+  "paper": "新高考Ⅱ卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "《金考卷》10 真第 12 套",
+  "items": 67,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "We have to find a parking space. Let's drive around the block one more time. Did you say the restaurant has no off-street parking at all?"
+        },
+        {
+          "speaker": "B",
+          "text": "None, I checked it. Look, there is a space."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What will the speakers do next?",
+          "choices": [
+            "Check the map.",
+            "Leave the restaurant.",
+            "Park the car."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You have to go now, Judy, or you'll miss your flight. It's an hour's drive to the airport."
+        },
+        {
+          "speaker": "B",
+          "text": "I'm leaving. Don't forget to water my flowers. Just a minute, where is my ticket, Dad?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "Where are the speakers?",
+          "choices": [
+            "At a bus stop.",
+            "At home.",
+            "At the airport."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Laura, what's in the mailbox?"
+        },
+        {
+          "speaker": "B",
+          "text": "It's a thank-you note from our neighbor. They thank us for visiting them last week when the baby was born. They also invite us to have dinner next Friday."
+        },
+        {
+          "speaker": "A",
+          "text": "Are they back home now?"
+        },
+        {
+          "speaker": "B",
+          "text": "Should be."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What did the speakers do last week?",
+          "choices": [
+            "They had a celebration dinner.",
+            "They went to see a newborn baby.",
+            "They sent a mail to their neighbors."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Good afternoon, Paper Museum."
+        },
+        {
+          "speaker": "A",
+          "text": "Hello, could you tell me your opening hours for Saturday?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, we're open from 10:00 in the morning to 5:00 in the afternoon."
+        },
+        {
+          "speaker": "A",
+          "text": "Thanks."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "Why does the man make the phone call?",
+          "choices": [
+            "To cancel a weekend trip.",
+            "To make an appointment.",
+            "To get some information."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Excuse me. Where is the hotel gym, please?"
+        },
+        {
+          "speaker": "B",
+          "text": "It's on the top floor. You can take the lift over there."
+        },
+        {
+          "speaker": "A",
+          "text": "Do I have to pay extra?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, sir. You just need to take your room key with you."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What does the man probably want to do?",
+          "choices": [
+            "Do some exercise.",
+            "Get an extra key.",
+            "Order room service."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Mr. Wilson, students from Class 2 want to visit the history museum. Will it be all right if I take them there this weekend?"
+        },
+        {
+          "speaker": "A",
+          "text": "How about their revision test? Are they through with it?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, they are."
+        },
+        {
+          "speaker": "A",
+          "text": "In that case, you can go ahead. Try to finish it within one day so that the students still have a whole day to rest on Sunday."
+        },
+        {
+          "speaker": "B",
+          "text": "All right, I'll manage."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Why does the woman come to the man?",
+          "choices": [
+            "To ask for permission.",
+            "To extend an invitation.",
+            "To express thanks."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "When are the students going to the museum?",
+          "choices": [
+            "On Friday.",
+            "On Saturday.",
+            "On Sunday."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–10",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hi, Linda. Fancy seeing you here. How long have you been shopping?"
+        },
+        {
+          "speaker": "B",
+          "text": "Almost an hour. I have a lot to buy. My daughter Melissa's birthday is coming. I'm trying to get her a good gift, but I don't know what to choose. She seems to have everything she loves."
+        },
+        {
+          "speaker": "A",
+          "text": "Yeah, the same as Clara. We've already had bags of toys she's no longer playing with. So this year, we didn't buy her material things. We gave her an experience gift."
+        },
+        {
+          "speaker": "B",
+          "text": "What's that?"
+        },
+        {
+          "speaker": "A",
+          "text": "A city pass, with which she can visit 12 different attractions, including the National History Museum, the Science Museum, the zoo and more."
+        },
+        {
+          "speaker": "B",
+          "text": "How much is it?"
+        },
+        {
+          "speaker": "A",
+          "text": "50 dollars per person for a year-long pass. I bought three for the whole family."
+        },
+        {
+          "speaker": "B",
+          "text": "So you can have a different outing every month for the entire year? What a great idea!"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What are the speakers talking about?",
+          "choices": [
+            "Buying groceries.",
+            "Choosing gifts.",
+            "Seeing friends."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "Who is Clara?",
+          "choices": [
+            "The man's wife.",
+            "The man's sister.",
+            "The man's daughter."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "How much did the man spend on the city passes?",
+          "choices": [
+            "＄36.",
+            "＄50.",
+            "＄150."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "11–13",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Helen, busy doing anything?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, Kevin. I'm preparing a presentation for the city library. It's about a girl named Tracey Woods."
+        },
+        {
+          "speaker": "A",
+          "text": "What's special about her?"
+        },
+        {
+          "speaker": "B",
+          "text": "It was an amazing story. She brought specially trained dogs to special education schools and helped children to build confidence. She believes that dogs can help children in ways we can't. Dogs don't judge and they don't care who you are or what you look like."
+        },
+        {
+          "speaker": "A",
+          "text": "But putting dogs into a school? Aren't they going to mess up the school?"
+        },
+        {
+          "speaker": "B",
+          "text": "Don't worry. All the dogs are assessed and trained properly. There are now forty dogs working with children aged from six to eighteen."
+        },
+        {
+          "speaker": "A",
+          "text": "I hope the children love them."
+        },
+        {
+          "speaker": "B",
+          "text": "Of course they do. I've got some pictures. I'll show them at my presentation tomorrow morning."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "Why did Tracey bring dogs to the children?",
+          "choices": [
+            "To teach them to love animals.",
+            "To help them gain confidence.",
+            "To protect them from dangers."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What is Kevin's concern about the dogs?",
+          "choices": [
+            "They may misbehave.",
+            "They may get hurt.",
+            "They may carry diseases."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What will Helen do tomorrow morning?",
+          "choices": [
+            "Give a talk.",
+            "Meet the children.",
+            "Take some photos."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "14–17",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Emily, thank you for taking time out of your busy schedule to answer a few questions."
+        },
+        {
+          "speaker": "B",
+          "text": "It's my pleasure."
+        },
+        {
+          "speaker": "A",
+          "text": "People say you're doing unpaid work in the new season of My Fair Lady. Is this what the show business has become?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, not really. All of my acting in the new season is unpaid, but the crew is paid. This is to raise money for the postproduction of the show."
+        },
+        {
+          "speaker": "A",
+          "text": "I notice you've tried many different kinds of things: film, TV, and even theater."
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, that's how I was trained at university. I work on anything that excites me."
+        },
+        {
+          "speaker": "A",
+          "text": "Tell us about the six months you recently spent at the workshop of the film center."
+        },
+        {
+          "speaker": "B",
+          "text": "It was an unbelievable experience — teaching young actors and actresses and working with some great acting artists. It was also great to work in various labs, such as directors, writers and so on. It's very helpful for making you a really well-rounded and active member of the film and television industry."
+        },
+        {
+          "speaker": "A",
+          "text": "Thank you very much, Emily. We look forward to your new season."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What is the man doing?",
+          "choices": [
+            "Attending a lecture.",
+            "Hosting a workshop.",
+            "Conducting an interview."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "Why is Emily doing unpaid work in the new season of the show?",
+          "choices": [
+            "To follow the latest trend.",
+            "To help raise the crew's pay.",
+            "To support the post-production."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What enables Emily to try different things in her field?",
+          "choices": [
+            "Her college education.",
+            "Her teaching experience.",
+            "Her family tradition."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "What does Emily think of her work at the Film Centre?",
+          "choices": [
+            "Boring.",
+            "Rewarding.",
+            "Demanding."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "18–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Hi, everyone. This is the monthly meeting of our club. We've been fortunate to have got good advice from some famous athletes on how to improve our skills and build up our body. Today, we'll hear something different. We're honored to have Emma Wilson here. Emma is a health expert and lecturer from UBC, the University of British Columbia. Emma worked for a football team in Manchester, then for a very successful rugby team in Dublin, and finally ended up working here in Vancouver. Emma says it's challenging to be a health expert, because people can be easily influenced by advertisements that lack scientific support. Also, people aren't willing to change their views about food and nutrition as there is so much confusing information online. It's really important to hear what experts say and that's why we've invited Emma here. She isn't going to tell us about everything we should eat, but she will teach us to make better choices. Let's welcome Emma Wilson."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "Who is the speaker talking to?",
+          "choices": [
+            "Sports club members.",
+            "International tourists.",
+            "University students."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "Where did Emma work for a rugby team?",
+          "choices": [
+            "In Manchester.",
+            "In Dublin.",
+            "In Vancouver."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "What can be a challenge to Emma's work?",
+          "choices": [
+            "Competition in the health care industry.",
+            "Discrimination against female scientists.",
+            "Influence of misinformation on the public."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21–23",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+      "score": 7.5,
+      "passage": "Children’s Discovery Museum\n\nGeneral Information about Group Play\n\nPricing\n\nGroup Play $7/person\n\nScholarships\n\nWe offer scholarships to low-income schools and youth organizations, subject to availability. Participation in a post-visit survey is required.\n\nScholarships are for Group Play admission fees and/or transportation. Transportation invoices (发票) must be received within 60 days of your visit to guarantee the scholarship.\n\nGroup Size\n\nWe require one chaperone (监护人) per ten children. Failure to provide enough chaperones will result in an extra charge of $50 per absent adult.\n\nGroup Play is for groups of 10 or more with a limit of 35 people. For groups of 35 or more, please call to discuss options.\n\nHours\n\nThe Museum is open daily from 9:30 am to 4:30 pm.\n\nGroup Play may be scheduled during any day or time the Museum is open.\n\nRegistration Policy\n\nRegistration must be made at least two weeks in advance.\n\nRegister online or fill out a Group Play Registration Form with multiple date and start time options.\n\nOnce the registration form is received and processed, we will send a confirmation email within two business days.\n\nGuidelines\n\n• Teachers and chaperones should model good behavior for the group and remain with students at all times.\n\n• Children are not allowed unaccompanied in all areas of the Museum.\n\n• Children should play nicely with each other and exhibits.\n\n• Use your indoor voice when at the Museum.",
+      "parts": [
+        {
+          "key": "Q21",
+          "number": "21",
+          "stem": "What does a group need to do if they are offered a scholarship?",
+          "score": 2.5,
+          "choices": [
+            "Prepay the admission fees.",
+            "Use the Museum’s transportation.",
+            "Take a survey after the visit.",
+            "Schedule their visit on weekdays."
+          ]
+        },
+        {
+          "key": "Q22",
+          "number": "22",
+          "stem": "How many chaperones are needed for a group of 30 children to visit the Museum?",
+          "score": 2.5,
+          "choices": [
+            "One.",
+            "Two.",
+            "Three.",
+            "Four."
+          ]
+        },
+        {
+          "key": "Q23",
+          "number": "23",
+          "stem": "What are children prohibited from doing at the Museum?",
+          "score": 2.5,
+          "choices": [
+            "Using the computer.",
+            "Talking with each other.",
+            "Touching the exhibits.",
+            "Exploring the place alone."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "no": "24–27",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C、D 四个选项中选出最佳选项。第 2 段画线词为 hit home for me。",
+      "score": 10.0,
+      "passage": "We journalists live in a new age of storytelling, with many new multimedia tools. Many young people don’t even realize it’s new. For them, it’s just normal.\n\nThis hit home for me as I was sitting with my 2-year-old grandson on a sofa over the Spring Festival holiday. I had brought a children’s book to read. It had simple words and colorful pictures — a perfect match for his age.\n\nPicture this: my grandson sitting on my lap as I hold the book in front so he can see the pictures. As I read, he reaches out and pokes (戳) the page with his finger.\n\nWhat’s up with that? He just likes the pictures, I thought. Then I turned the page and continued. He poked the page even harder. I nearly dropped the book. I was confused: Is there something wrong with this kid?\n\nThen I realized what was happening. He was actually a stranger to books. His father frequently amused the boy with a tablet computer which was loaded with colorful pictures that come alive when you poke them. He thought my storybook was like that.\n\nSorry, kid. This book is not part of your high-tech world. It’s an outdated, lifeless thing. An antique, like your grandfather. Well, I may be old, but I’m not hopelessly challenged, digitally speaking. I edit video and produce audio. I use mobile payment. I’ve even built websites.\n\nThere’s one notable gap in my new-media experience, however: I’ve spent little time in front of a camera, since I have a face made for radio. But that didn’t stop China Daily from asking me last week to share a personal story for a video project about the integration of Beijing, Tianjin and Hebei province.\n\nAnyway, grandpa is now an internet star — two minutes of fame! I promise not to let it go to my head. But I will make sure my 2-year-old grandson sees it on his tablet.",
+      "parts": [
+        {
+          "key": "Q24",
+          "number": "24",
+          "stem": "What do the underlined words “hit home for me” mean in paragraph 2?",
+          "score": 2.5,
+          "choices": [
+            "Provided shelter for me.",
+            "Became very clear to me.",
+            "Took the pressure off me.",
+            "Worked quite well on me."
+          ]
+        },
+        {
+          "key": "Q25",
+          "number": "25",
+          "stem": "Why did the kid poke the storybook?",
+          "score": 2.5,
+          "choices": [
+            "He took it for a tablet computer.",
+            "He disliked the colorful pictures.",
+            "He was angry with his grandpa.",
+            "He wanted to read it by himself."
+          ]
+        },
+        {
+          "key": "Q26",
+          "number": "26",
+          "stem": "What does the author think of himself?",
+          "score": 2.5,
+          "choices": [
+            "Socially ambitious.",
+            "Physically attractive.",
+            "Financially independent.",
+            "Digitally competent."
+          ]
+        },
+        {
+          "key": "Q27",
+          "number": "27",
+          "stem": "What can we learn about the author as a journalist?",
+          "score": 2.5,
+          "choices": [
+            "He lacks experience in his job.",
+            "He seldom appears on television.",
+            "He manages a video department.",
+            "He often interviews internet stars."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "no": "28–31",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C、D 四个选项中选出最佳选项。第 6 段画线词为 something。",
+      "score": 10.0,
+      "passage": "Over the last seven years, most states have banned texting by drivers, and public service campaigns have tried a wide range of methods to persuade people to put down their phones when they are behind the wheel.\n\nYet the problem, by just about any measure, appears to be getting worse. Americans are still texting while driving, as well as using social networks and taking photos. Road accidents, which had fallen for years, are now rising sharply.\n\nThat is partly because people are driving more, but Mark Rosekind, the chief of the National Highway Traffic Safety Administration, said distracted （分心） driving was \"only increasing, unfortunately.\"\n\n\"Big change requires big ideas.\" he said in a speech last month, referring broadly to the need to improve road safety. So to try to change a distinctly modern behavior, lawmakers and public health experts are reaching back to an old approach: They want to treat distracted driving like drunk driving.\n\nAn idea from lawmakers in New York is to give police officers a new device called the Textalyzer. It would work like this: An officer arriving at the scene of a crash could ask for the phones of the drivers and use the Textalyzer to check in the operating system for recent activity. The technology could determine whether a driver had just texted, emailed or done anything else that is not allowed under New York's hands-free driving laws.\n\n\"We need something on the books that can change people's behavior,\" said Félix W. Ortiz, who pushed for the state's 2001 ban on hand-held devices by drivers. If the Textalyzer bill becomes law, he said, \"people are going to be more afraid to put their hands on the cell phone.\"",
+      "parts": [
+        {
+          "key": "Q28",
+          "number": "28",
+          "stem": "Which of the following best describes the ban on drivers' texting in the US?",
+          "score": 2.5,
+          "choices": [
+            "Ineffective.",
+            "Unnecessary.",
+            "Inconsistent.",
+            "Unfair."
+          ]
+        },
+        {
+          "key": "Q29",
+          "number": "29",
+          "stem": "What can the Textalyzer help a police officer find out?",
+          "score": 2.5,
+          "choices": [
+            "Where a driver came from.",
+            "Whether a driver used their phone.",
+            "How fast a driver was going.",
+            "When a driver arrived at the scene."
+          ]
+        },
+        {
+          "key": "Q30",
+          "number": "30",
+          "stem": "What does the underlined word \"something\" in the last paragraph refer to?",
+          "score": 2.5,
+          "choices": [
+            "Advice.",
+            "Data.",
+            "Tests.",
+            "Laws."
+          ]
+        },
+        {
+          "key": "Q31",
+          "number": "31",
+          "stem": "What is a suitable title for the text?",
+          "score": 2.5,
+          "choices": [
+            "To Drive or Not to Drive? Think Before You Start",
+            "Texting and Driving? Watch Out for the Textalyzer",
+            "New York Banning Hand-Held Devices by Drivers",
+            "The Next Generation Cell Phone: The Textalyzer"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "no": "32–35",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+      "score": 10.0,
+      "passage": "As we age, even if we’re healthy, the heart just isn’t as efficient in processing oxygen as it used to be. In most people the first signs show up in their 50s or early 60s. And among people who don’t exercise, the changes can start even sooner.\n\n“Think of a rubber band. In the beginning, it is flexible, but put it in a drawer for 20 years and it will become dry and easily broken,” says Dr. Ben Levine, a heart specialist at the University of Texas. That’s what happens to the heart. Fortunately for those in midlife, Levine is finding that even if you haven’t been an enthusiastic exerciser, getting in shape now may help improve your aging heart.\n\nLevine and his research team selected volunteers aged between 45 and 64 who did not exercise much but were otherwise healthy. Participants were randomly divided into two groups. The first group participated in a program of nonaerobic (无氧) exercise—balance training and weight training—three times a week. The second group did high-intensity aerobic exercise under the guidance of a trainer for four or more days a week. After two years, the second group saw remarkable improvements in heart health.\n\n“We took these 50-year-old hearts and turned the clock back to 30- or 35-year-old hearts,” says Levine. “And the reason they got so much stronger and fitter was that their hearts could now fill a lot better and pump (泵送) a lot more blood during exercise.” But the hearts of those who participated in less intense exercise didn’t change, he says.\n\n“The sweet spot in life to start exercising, if you haven’t already, is in late middle age when the heart still has flexibility,” Levine says. “We put healthy 70-year-olds through a yearlong exercise training program, and nothing happened to them at all.”\n\nDr. Nieca Goldberg, a spokeswoman for the American Heart Association, says Levine’s findings are a great start. But the study was small and needs to be repeated with far larger groups of people to determine exactly which aspects of an exercise routine make the biggest difference.",
+      "parts": [
+        {
+          "key": "Q32",
+          "number": "32",
+          "stem": "What does Levine want to explain by mentioning the rubber band?",
+          "score": 2.5,
+          "choices": [
+            "The right way of exercising.",
+            "The causes of a heart attack.",
+            "The difficulty of keeping fit.",
+            "The aging process of the heart."
+          ]
+        },
+        {
+          "key": "Q33",
+          "number": "33",
+          "stem": "In which aspect were the two groups different in terms of research design?",
+          "score": 2.5,
+          "choices": [
+            "Diet plan.",
+            "Professional background.",
+            "Exercise type.",
+            "Previous physical condition."
+          ]
+        },
+        {
+          "key": "Q34",
+          "number": "34",
+          "stem": "What does Levine’s research find?",
+          "score": 2.5,
+          "choices": [
+            "Middle-aged hearts get younger with aerobic exercise.",
+            "High-intensity exercise is more suitable for the young.",
+            "It is never too late for people to start taking exercise.",
+            "The more exercise we do the stronger our hearts get."
+          ]
+        },
+        {
+          "key": "Q35",
+          "number": "35",
+          "stem": "What does Dr. Nieca Goldberg suggest?",
+          "score": 2.5,
+          "choices": [
+            "Making use of the findings.",
+            "Interviewing the study participants.",
+            "Conducting further research.",
+            "Clarifying the purpose of the study."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "no": "36–40",
+      "section": "阅读第二节",
+      "task": "七选五",
+      "stem": "阅读下面短文，从短文后的选项中选出可以填入空白处的最佳选项。选项中有两项为多余选项。\nA. Make sure your handwriting is neat.\nB. Let your pen follow the waves of thought.\nC. The second draft of the essay should be better.\nD. First of all, learn the technique of nonstop writing.\nE. Too many writers try to get their drafts right the first time.\nF. Many beginning writers don’t leave enough space to revise.\nG. Then you can print out a fresh draft, again setting your text on triple-space.",
+      "score": 12.5,
+      "passage": "Writing an essay is a difficult process for most people. However, the process can be made easier if you learn to practice three simple techniques.\n\n[[Q36]] When you are first trying to think of ideas for an essay, put your pen to your paper and write nonstop for ten or fifteen minutes without letting your pen leave the paper. Stay loose and free. [[Q37]] Don’t worry about grammar or spelling. Even though this technique won’t work for everyone, it helps many people get a good store of ideas to draw on.\n\nThe next technique is to write your draft rapidly without worrying about being perfect. [[Q38]] Yet, by learning to live with imperfection, you will save yourself headaches and a wastepaper basket full of crumpled (弄皱) paper. Think of your first draft as a path cut out of the jungle—as part of an exploration, not as a complete highway.\n\nThe third technique is to try printing out a triple-spaced (三倍行距) copy to allow space for revision. [[Q39]] As a result, these writers never get in the habit of crossing out chunks (大块) of their draft and writing revisions in the blank space. After you have revised your draft until it is too messy to work from anymore, you can enter your changes into your word processor. [[Q40]] The resulting blank space invites you to revise.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 2.5
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 2.5
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 2.5
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 2.5
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 2.5
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "no": "41–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从每题所给的 A、B、C、D 四个选项中选出可以填入空白处的最佳选项。",
+      "score": 15,
+      "passage": "Like many young people, Jessica wants to travel the globe. Unlike most of them, this 25-year-old is doing it [[Q41]]. She and her husband have spent the last two years traveling the world, stopping everywhere from Paris to Singapore. It might sound like one long, expensive [[Q42]], but the couple has an unusual way to make their travel [[Q43]].\n\nThey’re part of a new form of the [[Q44]] economy: an online group of house sitters. Throughout their no-cost stays in [[Q45]] homes, they feed pets and water plants in the homeowner’s [[Q46]].\n\nIt’s not all sightseeing. The two travelers carefully [[Q47]] their trips, scheduling their days around the pets that are sometimes difficult to [[Q48]]. But house sitting also offers a level of [[Q49]] they can’t find in a hotel. “It’s like [[Q50]] at a friend’s house,” Jessica says.\n\nThe couple has a high [[Q51]] rate in getting accepted as house sitters and they always go beyond the homeowner’s [[Q52]]. For Jessica, that means [[Q53]] plenty of pictures of happy pets, keeping the house [[Q54]] and leaving a nice small gift before heading to the next house. “You want to make the homeowner feel that they made the right [[Q55]],” she says.",
+      "parts": [
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "indoors",
+            "online",
+            "single-handed",
+            "full-time"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "game",
+            "service",
+            "vacation",
+            "procedure"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "safe",
+            "busy",
+            "helpful",
+            "affordable"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "local",
+            "private",
+            "sharing",
+            "agricultural"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "strangers’",
+            "parents’",
+            "co-workers’",
+            "neighbors’"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "favor",
+            "defense",
+            "honor",
+            "absence"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "plan",
+            "explain",
+            "compare",
+            "complete"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "buy",
+            "transport",
+            "choose",
+            "please"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "support",
+            "comfort",
+            "control",
+            "attention"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "cooking",
+            "staying",
+            "waiting",
+            "studying"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "success",
+            "survival",
+            "growth",
+            "unemployment"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "budget",
+            "abilities",
+            "expectations",
+            "understanding"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "admiring",
+            "donating",
+            "sending",
+            "borrowing"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "clean",
+            "open",
+            "simple",
+            "empty"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "guess",
+            "decision",
+            "response",
+            "impression"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "no": "56–65",
+      "section": "语法填空",
+      "task": "语法填空",
+      "stem": "阅读下面短文，在空白处填入 1 个适当的单词或括号内单词的正确形式。",
+      "score": 15.0,
+      "passage": "Henry Tyler made the catch of the year on the weekend. When he saw a young child hanging from a sixth-floor apartment balcony (阳台), Henry ran one hundred metres, jumped over a 1.2-metre fence, and held out his arms to catch the [[Q56]] child.\n\nEric Brown, only three years old, knocked Henry down when he fell. The boy is in the hospital and doctors say he'll be OK.\n\n[[Q57]] Brown family live in an apartment building outside Toronto. On the day of the accident, Mrs. Brown was at work and Eric was at home with his father. They both fell [[Q58]] while watching TV.\n\nEric woke up a little later when he heard children playing outside. He pushed a chair onto the balcony, and climbed up [[Q59]] them. When he looked down, he [[Q60]] slipped and fell over the edge. He hung on for a few minutes [[Q61]] screamed for his father, but his father didn't hear him.\n\nHenry [[Q62]] his car when he heard the screams. He looked up and saw Eric hanging from the balcony. He quickly [[Q63]] his tools aside, and started running, arms out.\n\n“He saved my [[Q64]] life,” said Mrs. Brown. “I don't know [[Q65]] to thank him.”\n\n\"I just didn't want the boy to be hurt,\" said Henry.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "fall",
+          "score": 1.5
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "sleep",
+          "score": 1.5
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "see",
+          "score": 1.5
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "accidental",
+          "score": 1.5
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "fix",
+          "score": 1.5
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "throw",
+          "score": 1.5
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "son",
+          "score": 1.5
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "无提示词",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "no": "第四部分第一节",
+      "section": "写作第一节",
+      "task": "书面表达",
+      "stem": "假定你是校广播站英语节目“Talk and Talk”的负责人李华，请给外教Caroline写邮件邀请她做一次访谈。内容包括：\n1. 节目介绍；\n2. 访谈的时间和话题。\n注意：\n1. 写作词数应为80左右；\n2. 请按如下格式作答。\nDear Caroline,\n______\nYours sincerely,\nLi Hua",
+      "score": 15,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 15
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "no": "第四部分第二节",
+      "section": "读后续写",
+      "task": "读后续写",
+      "stem": "阅读下面材料，根据其内容和所给段落开头语续写两段，使之构成一篇完整的短文。\n注意：\n1. 续写词数应为150左右；\n2. 请按如下格式作答。\n\nParagraph 1:\nWe sat down next to each other, but David wouldn’t look at me. ______\nParagraph 2:\nI watched as David moved up to the starting line with the other runners. ______",
+      "score": 25,
+      "passage": "It was the day of the big cross-country run. Students from seven different primary schools in and around the small town were warming up and walking the route (路线) through thick evergreen forest.\n\nI looked around and finally spotted David, who was standing by himself off to the side by a fence. He was small for ten years old. His usual big toothy smile was absent today. I walked over and asked him why he wasn’t with the other children. He hesitated and then said he had decided not to run.\n\nWhat was wrong? He had worked so hard for this event!\n\nI quickly searched the crowd for the school’s coach and asked him what had happened. “I was afraid that kids from other schools would laugh at him,” he explained uncomfortably. “I gave him the choice to run or not, and let him decide.”\n\nI bit back my frustration (懊恼). I knew the coach meant well—he thought he was doing the right thing. After making sure that David could run if he wanted, I turned to find him coming towards me, his small body rocking from side to side as he swung his feet forward.\n\nDavid had a brain disease which prevented him from walking or running like other children, but at school his classmates thought of him as a regular kid. He always participated to the best of his ability in whatever they were doing. That was why none of the children thought it unusual that David had decided to join the cross-country team. It just took him longer—that’s all. David had not missed a single practice, and although he always finished his run long after the other children, he did always finish. As a special education teacher at the school, I was familiar with the challenges David faced and was proud of his strong determination.",
+      "parts": [
+        {
+          "key": "Continue",
+          "number": "1",
+          "stem": "根据给出的段落开头语完成续写。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

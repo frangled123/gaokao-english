@@ -1,0 +1,178 @@
+{
+  "year": 2013,
+  "paper": "广东 2013 C",
+  "category": "分场",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "按场次与适用地区对照，见分场及卷型另核表",
+  "items": 10,
+  "listeningStatus": "可读 2 组听力原文，朗读材料见题面",
+  "listeningGroups": 2,
+  "groups": [
+    {
+      "order": 1,
+      "no": "Part A",
+      "section": "英语听说 · 模仿朗读",
+      "task": "口语",
+      "stem": "Watch the video clip and read after the speaker in the video.",
+      "score": 20,
+      "passage": "Isaac Newton has always been a hero of mine, and probably every physicist you'll ever meet. He wasn't an easy character. He arrived in Cambridge in 1661 after a difficult childhood. His father had died before he was born and his mother had abandoned him at the age of three. But the young Newton showed his genius at an early age. He wondered what light might be made of and wanted to know how vision worked, and he was prepared to try anything to find out. One night in his darkened laboratory, he decided to experiment on his own eye.",
+      "parts": [
+        {
+          "key": "A1",
+          "number": "A1",
+          "stem": "模仿朗读所给短文。",
+          "score": 20
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "Part B",
+      "section": "英语听说 · 角色扮演",
+      "task": "听力",
+      "stem": "Listen to the conversation. Ask the speaker three questions in English, then answer five questions in English.\n角色：你是学生 Tom。\n任务：（1） 与外国留学生 Mary 谈论体育运动；（2） 根据谈话内容回答同学的提问。\n生词：facilities（设施）；competitive（竞争的）",
+      "score": 16,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Tell me, Mary, what sports do you play?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm absolutely mad about tennis."
+        },
+        {
+          "speaker": "A",
+          "text": "I love watching tennis matches."
+        },
+        {
+          "speaker": "B",
+          "text": "I also enjoy playing volleyball from time to time. But you may be surprised to hear that in my student days I used to play on a women's football team."
+        },
+        {
+          "speaker": "A",
+          "text": "What? Football is a man's game."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, women's football is not at all uncommon in Britain. After all, why should football be limited to man?"
+        },
+        {
+          "speaker": "A",
+          "text": "But I think football is too rough a game for a woman to play."
+        },
+        {
+          "speaker": "B",
+          "text": "Perhaps. But, you know, sports are strong tradition."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. All of our schools in universities provide ample facilities for sports like football and swimming. We think sports will enable the students to better face everyday life in a highly competitive society we are living in."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, there can be no doubt that football is at the top of the list. The game had its origin in Britain and was played in the middle ages, or even earlier. Though as an organized game it dates only from the beginning of the 19th century."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, yes. In fact, I think it's safe to say that apart from the weather, it's the thing most talked about in Britain. So if we want to start a conversation with a stranger, we'd better start talking about the weather or recent football match. If you try that, you'll find it usually works."
+        },
+        {
+          "speaker": "N",
+          "text": "What sport is Mary crazy about?"
+        },
+        {
+          "speaker": "N",
+          "text": "What sport does Mary play sometimes?"
+        },
+        {
+          "speaker": "N",
+          "text": "What do sports enable students to do?"
+        },
+        {
+          "speaker": "N",
+          "text": "When did football begin to be played as an organized game?"
+        },
+        {
+          "speaker": "N",
+          "text": "How do British people usually start a conversation?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "BQ1",
+          "number": "BQ1",
+          "stem": "提问　体育运动在英国中学和大学里重要吗？",
+          "score": 2
+        },
+        {
+          "key": "BQ2",
+          "number": "BQ2",
+          "stem": "提问　哪些体育运动在英国最流行？",
+          "score": 2
+        },
+        {
+          "key": "BQ3",
+          "number": "BQ3",
+          "stem": "提问　体育运动是不是谈话中的常用话题？",
+          "score": 2
+        },
+        {
+          "key": "BA1",
+          "number": "BA1",
+          "stem": "听第一个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA2",
+          "number": "BA2",
+          "stem": "听第二个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA3",
+          "number": "BA3",
+          "stem": "听第三个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA4",
+          "number": "BA4",
+          "stem": "听第四个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA5",
+          "number": "BA5",
+          "stem": "听第五个口播问题，用英语作答。",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "Part C",
+      "section": "英语听说 · 故事复述",
+      "task": "听力",
+      "stem": "Listen to the monologue twice, then retell the story in your own words.\n梗概：为了给妈妈过生日，Tom 从法国餐厅叫了外卖，结果他弄错生日日期。\n关键词：birthday dinner（生日宴） French restaurant（法国餐厅） make a reservation（预订） cook（厨师） practice（练习）",
+      "score": 24,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Birthday Dinner. The birthday of Tom's mother was coming up. Tom planned to take her out for her birthday dinner. He knew that his mom loved French food more than anything else, so he called the only French restaurant in town to make a reservation. But there were no tables available. Tom decided to cook a French meal for his mom by himself. He knew that his mom got very happy whenever he made an effort. But Tom wasn't a good cook. In fact, he was a terrible cook. Every time he tried to make dinner, even the neighbors smelt how bad it was. Then Tom got another idea, “Why not order some French food? I can serve that food instead of my bad cooking!” The day finally arrived. While mom was still at work, Tom ordered the food, picked it up, and brought it home. As he laid down the knives and forks, and lit the candles, mom walked in. “Happy Birthday! Mom!” Tom showed off the beautiful dinner, smiling. Mom looked a little confused. Then she responded happily, “You are so sweet, my dear. But my birthday is tomorrow, and I guess it's always good to practice!”"
+        }
+      ],
+      "parts": [
+        {
+          "key": "C1",
+          "number": "C1",
+          "stem": "用自己的话以英语口头复述故事。",
+          "score": 24
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

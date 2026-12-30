@@ -1,0 +1,170 @@
+{
+  "year": 2022,
+  "paper": "广东 2022 F",
+  "category": "分场",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "按场次与适用地区对照，见分场及卷型另核表",
+  "items": 10,
+  "listeningStatus": "可读 2 组听力原文，朗读材料见题面",
+  "listeningGroups": 2,
+  "groups": [
+    {
+      "order": 1,
+      "no": "Part A",
+      "section": "英语听说 · 模仿朗读",
+      "task": "口语",
+      "stem": "Watch the video clip and read after the speaker in the video.",
+      "score": 20,
+      "passage": "The Internet is the network of computers around the world. It is estimated that nearly a quarter of the world's population use the Internet. That's over one and a half billion people going online and surfing the Web. This figure has grown by over 300 percent since the year 2000. It is predicted that this figure will continue to grow for many years. Today it is difficult to imagine a world without the Internet. The Internet is growing all the time. And the way we use it is also changing. Many people now surf the Web on the move using wireless connections.",
+      "parts": [
+        {
+          "key": "A1",
+          "number": "A1",
+          "stem": "模仿朗读所给短文。",
+          "score": 20
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "Part B",
+      "section": "英语听说 · 角色扮演",
+      "task": "听力",
+      "stem": "Listen to the conversation. Ask the speaker three questions in English, then answer five questions in English.\n角色：你是 Mary。\n任务：（1）与同学 Tom 谈论观星旅游的话题；（2）根据谈话内容回答另一同学的提问。\n生词：dark-sky park 暗夜公园；the naked eye 肉眼；astronomer 天文学家。",
+      "score": 16,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Tom, you look a little tired. Is everything alright?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, everything is fine. I just stayed up late last night. I didn't go to bed until around 11:30."
+        },
+        {
+          "speaker": "B",
+          "text": "Were you busy with anything important?"
+        },
+        {
+          "speaker": "A",
+          "text": "Not really. I was just reading a book. It was so interesting that I simply couldn't put it down."
+        },
+        {
+          "speaker": "B",
+          "text": "What was the book about?"
+        },
+        {
+          "speaker": "A",
+          "text": "It was about the wonder of the universe. It reminded me of a trip I took to the southwest of China last summer. It was quite special."
+        },
+        {
+          "speaker": "A",
+          "text": "It was a star-viewing trip to a dark-sky park. I spent three nights there watching stars. Many stars looked so bright that they were visible to the naked eye. The park also provided telescopes for viewers to watch less shiny stars. The beauty of the starry night at the park just took my breath away."
+        },
+        {
+          "speaker": "A",
+          "text": "Of course not. There were also activities like astronomy classes and a photo contest for beginners. I took part in the contest and won the prize for the best photo of the night sky. You can see the photo on the official website of the park. You can't imagine how much fun I had there. I wish I could have stayed there for more days. Actually I have already made a plan for a second trip there."
+        },
+        {
+          "speaker": "A",
+          "text": "This summer holiday. After reading the book, I've now learned a lot more about the universe, and I have known more about how to appreciate the beauty of the night sky. Besides, a large star-viewing gathering will be held at the park this summer. Some astronomers will give talks about how ancient people understood the stars. I'm looking forward to learning more about this exciting topic."
+        },
+        {
+          "speaker": "N",
+          "text": "When did Tom go to sleep last night?"
+        },
+        {
+          "speaker": "N",
+          "text": "Where did Tom go for a trip last summer?"
+        },
+        {
+          "speaker": "N",
+          "text": "What did the park provide telescopes for?"
+        },
+        {
+          "speaker": "N",
+          "text": "What prize did Tom win?"
+        },
+        {
+          "speaker": "N",
+          "text": "What will some astronomers talk about?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "BQ1",
+          "number": "BQ1",
+          "stem": "提问　那次旅行有什么特别之处？",
+          "score": 2
+        },
+        {
+          "key": "BQ2",
+          "number": "BQ2",
+          "stem": "提问　你只是观看夜空吗？",
+          "score": 2
+        },
+        {
+          "key": "BQ3",
+          "number": "BQ3",
+          "stem": "提问　你计划什么时候去那里呢？",
+          "score": 2
+        },
+        {
+          "key": "BA1",
+          "number": "BA1",
+          "stem": "听第一个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA2",
+          "number": "BA2",
+          "stem": "听第二个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA3",
+          "number": "BA3",
+          "stem": "听第三个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA4",
+          "number": "BA4",
+          "stem": "听第四个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA5",
+          "number": "BA5",
+          "stem": "听第五个口播问题，用英语作答。",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "Part C",
+      "section": "英语听说 · 故事复述",
+      "task": "听力",
+      "stem": "Listen to the monologue twice, then retell the story in your own words.\n梗概：Mary 给爸爸买礼物钱不够，获商场经理帮助，为爸爸带来生意机会。\n关键词：shoemaker（鞋匠） wallet（钱包） manager（经理） noticed（注意到） note（便条）",
+      "score": 24,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "A Wallet. Mary's father was a skilled shoemaker. When Mary was twelve, her family moved into a big town. Her father's business didn't go well there and her father was worried. On Father's Day, Mary decided to buy her father a present to cheer him up. She thought her savings of 20 dollars would be enough for a nice wallet. Then she went to the biggest department store in the town. After looking through the wallets there, she felt disappointed. It seemed impossible to find a wallet below 20 dollars. She stood there, feeling like crying. The manager saw her. He went up and asked her what happened. While hearing Mary out, the manager noticed that Mary was wearing a pair of quality leather shoes. He asked where Mary bought her shoes. After he learned that the shoes were made by Mary's father, he took out a nice wallet and said Mary could have it for 20 dollars. A bit surprised, Mary hurried home with the wallet happily. When her father opened it, he found a note, which said he could sell his handmade shoes in the department store. What a pleasant surprise. He told Mary that the wallet was the best present he had ever received."
+        }
+      ],
+      "parts": [
+        {
+          "key": "C1",
+          "number": "C1",
+          "stem": "用自己的话以英语口头复述故事。",
+          "score": 24
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

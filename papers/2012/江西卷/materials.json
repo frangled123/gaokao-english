@@ -1,0 +1,1357 @@
+{
+  "year": 2012,
+  "paper": "江西卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "卷文及网站分题页对照",
+  "items": 81,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Excuse me, Madam."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes?"
+        },
+        {
+          "speaker": "A",
+          "text": "How long can I keep the book?"
+        },
+        {
+          "speaker": "B",
+          "text": "For one month. Please make sure you return the book before it's due."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "Where does this conversation probably take place?",
+          "choices": [
+            "In a bookstore.",
+            "In a classroom.",
+            "In a library."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hurry up, Jenny! It's already 7. We'll be late for the film."
+        },
+        {
+          "speaker": "B",
+          "text": "Don't worry, dear. We still have 20 minutes, and it takes us only 15 minutes to get there. We'll be there just in time."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "At what time will the film begin?",
+          "choices": [
+            "7:20.",
+            "7:15.",
+            "7:00."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I heard on the radio that it'll be sunny during the holiday weekend. Maybe we can take a trip to Boston."
+        },
+        {
+          "speaker": "B",
+          "text": "That sounds great! I'll call Jane to see if she'd like to join us."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What are the two speakers mainly talking about?",
+          "choices": [
+            "Their friend Jane.",
+            "A weekend trip.",
+            "A radio programme."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "It's nearly eight. If you want to catch the 9 o'clock train, you'd better go now."
+        },
+        {
+          "speaker": "A",
+          "text": "Don't worry. I'll drive to the station."
+        },
+        {
+          "speaker": "B",
+          "text": "In that case, let me go with you and you drop me off at the City Center. I'll go to the open market."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What will the woman probably do?",
+          "choices": [
+            "Catch a train.",
+            "See the man off.",
+            "Go shopping."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I'm sorry the cake is late. We'll do better next time, I promise."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I'm sorry too. You'll have to take it back. The birthday party is over and we don't need the cake any more."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "Why did the woman apologize?",
+          "choices": [
+            "She made a late delivery.",
+            "She went to the wrong place.",
+            "She couldn't take the cake back."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Oh, it's broken! Jack is not going to be happy when he sees this. It's his favorite CD. He'll tell Mum."
+        },
+        {
+          "speaker": "A",
+          "text": "Please, Kathy, can I borrow ten dollars? I'll buy him a new one, and I'll clean up your room."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Whose CD is broken?",
+          "choices": [
+            "Kathy's.",
+            "Mum's.",
+            "Jack's."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What does the boy promise to do for the girl?",
+          "choices": [
+            "Buy her a new CD.",
+            "Do some cleaning.",
+            "Give her 10 dollars."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "How did you like the dishes, Sir?"
+        },
+        {
+          "speaker": "A",
+          "text": "Delicious! Everything was excellent here, thank you!"
+        },
+        {
+          "speaker": "B",
+          "text": "Do you want some coffee? Tea, sir?"
+        },
+        {
+          "speaker": "A",
+          "text": "No thanks. I'm fine. I'll just have the bill, please. How much is your service charge?"
+        },
+        {
+          "speaker": "B",
+          "text": "15% and it's included in your bill. Thank you very much, sir. We look forward to seeing you again."
+        },
+        {
+          "speaker": "A",
+          "text": "Sure, good night."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What did the man think of the meal?",
+          "choices": [
+            "Just so-so.",
+            "Quite satisfactory.",
+            "A bit disappointing."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What was the 15% on the bill paid for?",
+          "choices": [
+            "The food.",
+            "The drinks.",
+            "The service."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–12",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Can I help you?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, my daughter bought this camera here for my wife's birthday, but it doesn't work, so I'd like to change it for another one."
+        },
+        {
+          "speaker": "B",
+          "text": "I see. Let me have a look... Well, we'll be happy to change it for you, but I am afraid we don't have another pink one."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, what will I do then?"
+        },
+        {
+          "speaker": "B",
+          "text": "Would you like to choose a different colour? We do have this camera in black and orange."
+        },
+        {
+          "speaker": "A",
+          "text": "My wife doesn't like either of those colours."
+        },
+        {
+          "speaker": "B",
+          "text": "If you want, we can order another camera just like this one. There wouldn't be any extra charge for it."
+        },
+        {
+          "speaker": "A",
+          "text": "That sounds fine. Would you please go ahead and do that?"
+        },
+        {
+          "speaker": "B",
+          "text": "We'd be very happy to. But it'll take at least a week, maybe ten days. We'll call you when it comes in."
+        },
+        {
+          "speaker": "A",
+          "text": "Thank you very much."
+        },
+        {
+          "speaker": "B",
+          "text": "You're welcome."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "Why is the man at the shop?",
+          "choices": [
+            "To order a camera for his wife.",
+            "To have a camera repaired.",
+            "To get a camera changed."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What colour does the man want?",
+          "choices": [
+            "Pink.",
+            "Black.",
+            "Orange."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What will the man do afterwards?",
+          "choices": [
+            "Make a phone call.",
+            "Wait until further notice.",
+            "Come again the next day."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13–16",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hi, Joe. Many people in our department are leaving for Thanksgiving. What are you going to do?"
+        },
+        {
+          "speaker": "A",
+          "text": "I think I'll just stay at home. I may see some friends and watch a few DVDs. And I probably would go to the Ottawa Car Show. What about you, Ariel? What's your plan?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm going to do some traveling with my family."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, where to?"
+        },
+        {
+          "speaker": "B",
+          "text": "Toronto. And on our way we're going to visit my aunt Betty in Kingston."
+        },
+        {
+          "speaker": "A",
+          "text": "That's exciting. How long do you plan to stay?"
+        },
+        {
+          "speaker": "B",
+          "text": "Two days. I have a get-together party with my college friends on the 10th in Toronto. Oh, I'm afraid I've got to go now. My husband is waiting for me and we'll have to pick up Daniel from school. Have a nice holiday, Joe!"
+        },
+        {
+          "speaker": "A",
+          "text": "Thank you. You too!"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What would Joe probably do during the Thanksgiving holiday?",
+          "choices": [
+            "Go to a play.",
+            "Stay at home.",
+            "Visit Kingston."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What is Ariel going to do in Toronto?",
+          "choices": [
+            "Attend a party.",
+            "Meet her aunt.",
+            "See a car show."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "Why is Ariel in a hurry to leave?",
+          "choices": [
+            "To call up Betty.",
+            "To buy some DVDs.",
+            "To pick up Daniel."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What might be the relationship between the speakers?",
+          "choices": [
+            "Classmates.",
+            "Fellow workers.",
+            "Guide and tourist."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "17–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Where can you look if you want to know how tall the tallest person in the world is, or who the oldest person in the world is? There's only one place where you'll find all this information and that's in The Guinness Book of Records. This morning, we have someone from the Guinness Company that produced that famous book, Thomas Manning. Welcome to the program, Thomas."
+        },
+        {
+          "speaker": "A",
+          "text": "Thanks, Sue, it's a pleasure to be here."
+        },
+        {
+          "speaker": "B",
+          "text": "Perhaps you could start by telling us where the idea for the book came from."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, it was first suggested in the early 1950s. Sir Hugh Beaver, the managing director of Guinness, was out shooting birds with some friends. A bird flew away so quickly that no one was able to shoot it. Sir Hugh wondered whether this bird was the fastest bird in Europe, and if it wasn't the fastest, he wondered what was."
+        },
+        {
+          "speaker": "B",
+          "text": "So, I suppose he went to the nearest library to look for the information and he couldn't find it?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, that's exactly what happened and this made Sir Hugh think there must be other people in the same situation who wanted this kind of information. He thought that, like himself, people would be interested in finding facts about records to satisfy their curiosity."
+        },
+        {
+          "speaker": "B",
+          "text": "So the idea for a book of records was born. And when did the first book come out?"
+        },
+        {
+          "speaker": "A",
+          "text": "A few years later, in 1955. So, to answer your first question, the tallest person in the world is 231.7 cm tall. And the oldest person is Jeanne L. Calment who was born in February, 1875."
+        },
+        {
+          "speaker": "B",
+          "text": "There are also some rather strange records, aren't there, Thomas?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, that's right. Did you know, Sue, that the shortest time it has taken..."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "Where does Thomas Manning work?",
+          "choices": [
+            "In the Guinness Company.",
+            "At a radio station.",
+            "In a museum."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "Where did the idea of a book of records come from?",
+          "choices": [
+            "A bird-shooting trip.",
+            "A visit to Europe.",
+            "A television talk show."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "When did Sir Hugh's first book of records appear?",
+          "choices": [
+            "In 1875.",
+            "In 1950.",
+            "In 1955."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "What are the two speakers going to talk about next?",
+          "choices": [
+            "More records of unusual facts.",
+            "The founder of the company.",
+            "The oldest person in the world."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The Smiths don’t usually like staying at ________ hotels, but last summer they spent a few days at a very nice hotel by ________ sea.",
+      "score": 1,
+      "choices": [
+        "/; a",
+        "the; the",
+        "/; the",
+        "the; a"
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "We ________ have bought so much food now that Suzie won’t be with us for dinner.",
+      "score": 1,
+      "choices": [
+        "may not",
+        "needn’t",
+        "can’t",
+        "mustn’t"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "My brother would like to buy a good watch but ________ was available from that shop.",
+      "score": 1,
+      "choices": [
+        "nothing",
+        "none",
+        "no one",
+        "neither"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "I’ve ________ the habit of calling in on my grandparents on my way home from school.",
+      "score": 1,
+      "choices": [
+        "come into",
+        "gone into",
+        "got into",
+        "run into"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "It suddenly occurred to him ________ he had left his keys in the office.",
+      "score": 1,
+      "choices": [
+        "whether",
+        "where",
+        "which",
+        "that"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Look! Somebody ________ the sofa.\n— Well, it wasn’t me. I didn’t do it.",
+      "score": 1,
+      "choices": [
+        "is cleaning",
+        "was cleaning",
+        "has cleaned",
+        "had cleaned"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Have you paid? What’s my share of the bill?\n— ________. It wasn’t very much.",
+      "score": 1,
+      "choices": [
+        "Don’t worry about it",
+        "It’s my share",
+        "None of your business",
+        "It’s up to you"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "By 16:30, ________ was almost closing time, nearly all the paintings had been sold.",
+      "score": 1,
+      "choices": [
+        "which",
+        "when",
+        "what",
+        "that"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "You’d better write down the phone number of that restaurant for future ________.",
+      "score": 1,
+      "choices": [
+        "purpose",
+        "reference",
+        "progress",
+        "memory"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "We were all agreed that the cottage would ________ a perfect holiday home for the family.",
+      "score": 1,
+      "choices": [
+        "make",
+        "turn",
+        "take",
+        "have"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "You can borrow my car ________ you promise not to drive too fast.",
+      "score": 1,
+      "choices": [
+        "unless",
+        "even if",
+        "in case",
+        "as long as"
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Never before ________ seen anybody who can play tennis as well as Robert.",
+      "score": 1,
+      "choices": [
+        "had she",
+        "she had",
+        "has she",
+        "she has"
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Having finished her project, she was invited by the school ________ to the new students.",
+      "score": 1,
+      "choices": [
+        "speaking",
+        "having spoken",
+        "to speak",
+        "to have spoken"
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "He seems to be giving the impression that he didn’t enjoy himself in Paris. ________, he had a wonderful time.",
+      "score": 1,
+      "choices": [
+        "Above all",
+        "What’s more",
+        "As a result",
+        "On the contrary"
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "John has really got the job because he showed me the official letter ________ him it.",
+      "score": 1,
+      "choices": [
+        "offered",
+        "offering",
+        "to offer",
+        "to be offered"
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 30.0,
+      "passage": "That holiday morning I didn’t have to attend school. Usually, on holidays, Mother [[Q36]] me to sleep in. And I would certainly take full advantage of it. On this particular morning, [[Q37]], I felt like getting up early.\nI stood by my window overlooking the [[Q38]], having nothing better to do. But as it turned out, I was soon to learn about something [[Q39]] in life.\nAs I watched several people go by, get into their cars and drive off, I [[Q40]] an old man on a bicycle with a bucket on its [[Q41]] and a basket of rags and bottles on its back-carriage. He [[Q42]] from one car to another, washing and cleaning them. From the water on the ground, it seemed that he had already [[Q43]] washing and cleaning about a dozen or more cars. He must have begun to work quite early in the morning.\nSeveral thoughts [[Q44]] my mind as I watched him work. He wasn’t well-dressed. He had on a pair of shorts and a(n) [[Q45]] T-shirt. The bicycle he rode was not by any means the kind modern [[Q46]] would want to be seen riding on. But he seemed [[Q47]] with life. There he was, working hard at his small business, [[Q48]] at passers-by and stopping to chat now and then [[Q49]] elderly men and women on their way to the market nearby.\nThere was a noticeable touch of [[Q50]] in the way he seemed to be doing things— [[Q51]] the windscreen (挡风玻璃), then standing back to admire it; scrubbing (擦净) the wheels and [[Q52]], standing back to see what they looked like after the scrub.\nIt was a [[Q53]] to learn, I felt. At no age need one have to beg for a [[Q54]] if one has good health and is willing to work hard. For a while I felt [[Q55]] of myself. Young as I am—just sixteen, and there was this old man who must have been usefully engaged perhaps before the sun appeared above the horizon.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "forces",
+            "allows",
+            "causes",
+            "forbids"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "otherwise",
+            "therefore",
+            "however",
+            "besides"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "parking lot",
+            "bus stop",
+            "school",
+            "market"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "interesting",
+            "surprising",
+            "awful",
+            "useful"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "noticed",
+            "recognized",
+            "called",
+            "assisted"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "back",
+            "handle",
+            "wheel",
+            "seat"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "searched",
+            "left",
+            "moved",
+            "wandered"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "stopped",
+            "started",
+            "intended",
+            "finished"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "crossed",
+            "slipped",
+            "disturbed",
+            "inspired"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "attractive",
+            "shiny",
+            "simple",
+            "expensive"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "repairmen",
+            "businessmen",
+            "drivers",
+            "cyclists"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "busy",
+            "content",
+            "careful",
+            "bored"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "waving",
+            "looking",
+            "laughing",
+            "pointing"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "about",
+            "for",
+            "with",
+            "like"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "worry",
+            "respect",
+            "sympathy",
+            "pride"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "cleaning",
+            "fixing",
+            "replacing",
+            "covering"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "still",
+            "yet",
+            "again",
+            "soon"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "lesson",
+            "subject",
+            "skill",
+            "fact"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "business",
+            "living",
+            "success",
+            "right"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "tired",
+            "doubtful",
+            "fearful",
+            "ashamed"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "56–60",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 10,
+      "passage": "Mark and his brother Jason both were looking at the shining new computer enviously. Jason was determined not to go against their father’s wishes but Mark was more adventurous than his brother. He loved experimenting and his aim was to become a scientist like his father.\n“Dad will be really mad if he finds out you’ve been playing with his new computer.” Jason said, “He told us not to touch it.”\n“He won’t find out,” Mark said, “I’ll just have a quick look and shut it down.”\nMark had been scolded before for touching his father’s equipment. But his curiosity was difficult to control and this new computer really puzzled him.\nIt was a strange-looking machine—one his dad had brought home from the laboratory where he worked. “It’s an experimental model,” his father had explained, “so don’t touch it under any circumstances.” But his father’s warning only served to make Mark more curious. Without any further thought, Mark turned on the power switch. The computer burst into life and seconds later, the screen turned into colors, shifting and changing and then two big white words appeared in the centre of the screen: “SPACE TRANSPORTER.”\n“Yes!” Mark cried excitedly, “It’s a computer game. I knew it! Dad’s only been pretending to work. He’s really been playing games instead.” A new message appeared on the screen:\n“ENTER NAMES\nVOYAGER 1:…\nVOYAGER 2:…”\nMark’s fingers flew across the keyboard as he typed in both of their names.\n“INPUT ACCEPTED. START TRANSPORT PROGRAM. AUTO-RETRIEVE INITIATED (自动回收程序已启动).”\nThe screen turned even brighter and a noise suddenly rose in volume.\n“I think we’d better shut it off, Mark,” Jason yelled, reaching for the power switch. He was really frightened.\nBut his hand never reached the switch. A single beam of dazzling white light burst out of the computer screen, wrapping the boys in its glow (光芒), until they themselves seemed to be glowing. Then it died down just as suddenly as it had burst into life. And the boys were no longer there. On the screen, the letters changed.\n“TRANSPORT SUCCESSFUL. DESTINATION (目的地): MARS. RETRIEVE DATE: 2025.”",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "Why did Mark touch the computer against his father’s warning?",
+          "score": 2,
+          "choices": [
+            "He wanted to take a voyage.",
+            "He wanted to practice his skill.",
+            "He was so much attracted by it.",
+            "He was eager to do an experiment."
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "Where did the boys’ father most likely work?",
+          "score": 2,
+          "choices": [
+            "In an electronic factory.",
+            "In a computer company.",
+            "In a scientific research center.",
+            "In an information processing center."
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "Mark thought “SPACE TRANSPORTER” on the screen was the name of ________.",
+          "score": 2,
+          "choices": [
+            "a computer game",
+            "a company website",
+            "a software producer",
+            "an astronomy program"
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "Why did Jason want to shut off the computer?",
+          "score": 2,
+          "choices": [
+            "He was afraid of being scolded.",
+            "He didn’t like the loud noise and light.",
+            "He didn’t want to play games any more.",
+            "He was afraid something dangerous might happen."
+          ]
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "What happened to the boys at the end of the story?",
+          "score": 2,
+          "choices": [
+            "They were blown into the air.",
+            "They were sent to another planet.",
+            "They were hidden in the strong light.",
+            "They were carried away to another country."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "61–65",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 10,
+      "passage": "A Book Review—The Snake-Stone by Berlie Doherty\nThe setting: Urban England (the cities), but also rural England (the countryside) including remote English villages.\nThe theme: The main theme is a teenage search of self-discovery, in this case the search for a mother from whom the hero was separated at an early age. Its other concerns are love, getting on with others, being persistent and courageous and trying to deal with doubts, troubles and worries. As the book moves to a close, James’ swimming coach says to him: “You are not like a kid obeying instructions any more. You are diving like a young man who knows where he is going.”\nThe characters: James is the hero of the story. He is a championship diver, and has a comfortable life with his foster parents (养父母). Yet he also has the qualities to take him on a long journey to find his birth mother. The other characters in The Snake-Stone, James’ parents, his diving instructor, best friend, the villagers, people he meets on his journey, are pictured realistically.\nThe turning point: The turning point in the story comes while James’ foster parents are away in London, and he wonders about the identity of his birth mother. The only clue he has is a fossil, “the snake stone” which she left behind along with a note on which she had written, “Take good care of Sammie.” It was written on a torn envelope with parts of an address still there.\nThe journey: Instead of going to London, James decides to find his birth mother. With help from his geography teacher, James sets out for the remote country village where his mother might be found. James has painful, challenging, but also humorous and happy travels. The mother he finally meets, Anne, has a minor yet powerful voice in the novel. He comes to understand why she left him at a stranger’s door fifteen years before. Although the meeting is not long, it leaves him with a feeling of completeness. As a journey of self-discovery The Snake-Stone also provides its readers with a happy ending. Its hero says, on returning to his foster parents, “I was home.”",
+      "parts": [
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "What is the main theme of the novel?",
+          "score": 2,
+          "choices": [
+            "Life with foster parents.",
+            "Life in the world of diving.",
+            "A journey of self-discovery.",
+            "A travel around the country."
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "What do the coach’s words in Paragraph 2 suggest?",
+          "score": 2,
+          "choices": [
+            "James is a successful diver.",
+            "James is a hopeful swimmer.",
+            "James is an outgoing young man.",
+            "James is an independent young man."
+          ]
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "The snake stone in the novel is ________.",
+          "score": 2,
+          "choices": [
+            "a stone with an address on it",
+            "a clue left by the birth mother",
+            "a gift from the swimming coach",
+            "a fossil left by the foster parents"
+          ]
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "Which of the following is true about the novel?",
+          "score": 2,
+          "choices": [
+            "The story has a sad ending.",
+            "The story takes place in the city of London.",
+            "The characters are vividly described.",
+            "The turning point comes after the hero meets his birth mother."
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "It can be concluded that James’ journey is ________.",
+          "score": 2,
+          "choices": [
+            "worthwhile",
+            "boring",
+            "comfortable",
+            "disappointing"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "66–70",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 10,
+      "passage": "Big Brothers Big Sisters is based on the simplicity and power of friendship. It is a program which provides friendship and fun by matching vulnerable young people (ages 7-17) with a volunteer adult who can be both a role model and a supportive friend.\nVolunteer tutors come from all walks of life—married, single, with or without children. Big Brothers and Big Sisters are not replacement parents or social workers. They are tutors: someone to trust, to have fun with, to talk and go to when needed.\nA Big Sister and Little Sister will generally spend between one and four hours together three or four times each month for at least twelve months. They enjoy simple activities such as a picnic at a park, cooking, playing sport or going to a football match. These activities improve the friendship and help the young person develop positive self-respect, confidence and life direction.\nBig Brothers Big Sisters organizations exist throughout the world. It is the largest and most well-known provider of tutor services internationally and has been operating for 25 years.\nEmily and Sarah have been matched since March 2008. Emily is a 10-year-old girl who has experienced some difficulties being accepted by her schoolmates at school. “I was pretty sure there was something wrong with me.”\nEmily’s mum came across Big Brothers Big Sisters and thought it would be of benefit to Emily by “providing different feedback (反馈) about herself other than just relying on schoolmates to measure her self-worth.”\nSarah wanted to get involved in a volunteer program. “I googled it and found out how to be a part of it. I thought it would be fun for me to get involved in making time to do something because sometimes it’s all work and no play.”\nBig Brothers Big Sisters has been of great benefit and enjoyment to both Emily and Sarah. They love and look forward to their time together and the partnership has certainly helped Emily be more comfortable in being the wonderful, happy and unique girl she is!",
+      "parts": [
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "What is the aim of Big Brothers Big Sisters?",
+          "score": 2,
+          "choices": [
+            "To offer students public services.",
+            "To help students improve their grades.",
+            "To organize sport activities for young people.",
+            "To provide partnership and fun for young people."
+          ]
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "A volunteer is usually expected to work within a year for at least ________.",
+          "score": 2,
+          "choices": [
+            "24 hours",
+            "36 hours",
+            "48 hours",
+            "72 hours"
+          ]
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "According to Emily’s mother, this program may provide Emily with ________.",
+          "score": 2,
+          "choices": [
+            "advice from her teachers",
+            "a new way to assess herself",
+            "a new way to judge her schoolmates",
+            "more comments from her schoolmates"
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "Why did Sarah want to get involved in the program?",
+          "score": 2,
+          "choices": [
+            "She used to be a volunteer.",
+            "She needed a part-time job.",
+            "She felt a bit bored with her life.",
+            "She wanted to get a challenging job."
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "According to the passage, “vulnerable young people” are probably those who are ________.",
+          "score": 2,
+          "choices": [
+            "popular at school",
+            "rather weak physically",
+            "easily hurt emotionally",
+            "confident in themselves"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "71–75",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 10,
+      "passage": "For those who make journeys across the world, the speed of travel today has turned the countries into a series of villages. Distances between them appear no greater to a modern traveler than those which once faced men as they walked from village to village. Jet planes fly people from one end of the earth to the other, allowing them a freedom of movement undreamt of a hundred years ago.\nYet some people wonder if the revolution in travel has gone too far. A price has been paid, they say, for the conquest (征服) of time and distance. Travel is something to be enjoyed, not endured (忍受). The boat offers leisure and time enough to appreciate the ever-changing sights and sounds of a journey. A journey by train also has a special charm about it. Lakes and forests and wild, open plains sweeping past your carriage window create a grand view in which time and distance mean nothing. On board a plane, however, there is just the blank blue of the sky filling the narrow windows of the airplane. The soft lighting, in-flight films and gentle music make up the only world you know, and the hours progress slowly.\nThen there is the time spent being “processed” at a modern airport. People are conveyed like robots along walkways; baggage is weighed, tickets produced, examined and produced yet again before the passengers move to another waiting area. Journeys by rail and sea take longer, yes, but the hours devoted to being “processed” at departure and arrival in airports are luckily absent. No wonder, then, that the modern high-speed trains are winning back passengers from the airlines.\nMan, however, is now a world traveler and cannot turn his back on the airplane. The working lives of too many people depend upon it; whole new industries have been built around its design and operation. The holiday-maker, too, with limited time to spend, patiently endures the busy airports and the limited space of the flight to gain those extra hours and even days, relaxing in the sun. Speed controls people’s lives; time saved, in work or play, is the important thing—or so we are told. Perhaps those first horsemen, riding free across the wild, open plains, were enjoying a better world than the one we know today. They could travel at will, and the clock was not their master.",
+      "parts": [
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "What does the writer try to express in Paragraph 1?",
+          "score": 2,
+          "choices": [
+            "Travel by plane has speeded up the growth of villages.",
+            "The speed of modern travel has made distances relatively short.",
+            "The freedom of movement has helped people realize their dreams.",
+            "Man has been fond of traveling rather than staying in one place."
+          ]
+        },
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "How does the writer support the underlined statement in Paragraph 2? (“Travel is something to be enjoyed, not endured.”)",
+          "score": 2,
+          "choices": [
+            "By giving instructions.",
+            "By analyzing cause and effect.",
+            "By following the order of time.",
+            "By giving examples."
+          ]
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "According to Paragraph 3, passengers are turning back to modern high-speed trains because ________.",
+          "score": 2,
+          "choices": [
+            "they pay less for the tickets",
+            "they feel safer during the travel",
+            "they can enjoy higher speed of travel",
+            "they don’t have to waste time being “processed”"
+          ]
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "What does the last sentence of the passage mean?",
+          "score": 2,
+          "choices": [
+            "They could enjoy free and relaxing travel.",
+            "They needed the clock to tell the time.",
+            "They preferred traveling on horseback.",
+            "They could travel with their master."
+          ]
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "What is the main idea of the passage?",
+          "score": 2,
+          "choices": [
+            "Air travel benefits people and industries.",
+            "Train travel has some advantages over air travel.",
+            "Great changes have taken place in modern travel.",
+            "The high speed of air travel is gained at a cost."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "76–80",
+      "section": "阅读表达",
+      "task": "阅读理解",
+      "stem": "阅读下面的短文并用英语回答问题。请注意问题后的词数要求。",
+      "score": 10,
+      "passage": "[1] Stamp collectors usually collect stamps only from certain countries or regions. The traditional method of stamp collecting is to organize stamp collection according to the issue dates.\n[2] Of course, there are many ________. You can collect stamps relating to a particular theme. For example, sport lovers may choose the Olympic theme. They try their best to find Olympic stamps issued by various parts of the world every four years. Some of them may want to concentrate on even more specific sport activities like ball games, gymnasium, swimming, etc.\n[3] If you like astronomy, you may be keen on collecting stamps describing the stars, planets, spacecraft, spacemen, etc. Once you have fixed the topic, you no longer need to bother about stamps other than the theme you selected. Then, you can put all your effort to collect the stamps around it.\n[4] China issues zodiac animal stamps (十二生肖邮票) every year to celebrate the Lunar New Year. They are extremely popular and a lot of collectors wait patiently for 12 years to collect a full set of them. Hong Kong’s Lunar New Year special stamp series began in 2000 with the Year of Dragon and the twelfth and final set was issued in 2011, the Year of Rabbit. Recently some Western countries have issued zodiac animal stamps, which attract a lot of attention as well.\n[5] You may choose any theme you like. However, you should bear in mind an essential point. The topic you choose should not be too narrow. Otherwise, it is very difficult to accumulate stamps around the topic. You will be depressed and even lose your interest in collecting stamps.\n[6] Collecting stamps with themes is especially popular among teenagers because there is a wide range of choices for them. The main challenge is how you organize and expand your collection around your theme.",
+      "parts": [
+        {
+          "key": "Q76",
+          "number": "76",
+          "stem": "What is the main idea of the passage?(no more than 5 words)",
+          "score": 2
+        },
+        {
+          "key": "Q77",
+          "number": "77",
+          "stem": "Fill in the blank in Paragraph 2 with proper words.(no more than 5 words) Of course, there are many ________.",
+          "score": 2
+        },
+        {
+          "key": "Q78",
+          "number": "78",
+          "stem": "What should you do if you want to collect a full set of zodiac animal stamps?(no more than 7 words)",
+          "score": 2
+        },
+        {
+          "key": "Q79",
+          "number": "79",
+          "stem": "List the three general themes in collecting stamps mentioned in the passage.(3 words)",
+          "score": 2
+        },
+        {
+          "key": "Q80",
+          "number": "80",
+          "stem": "What does the word \"them\" (Line 3, Paragraph 6) probably refer to?(1 word)",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "第四部分第二节",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "某英文报社举办以“I Like Reading”为主题的征文活动，你打算投稿。请根据以下要点写一篇短文。\n1. 你为什么喜欢读书？\n2. 你喜欢读哪一类的书（例如历史、科学、文学等）？请给出至少两个理由。\n注意：词数 120 左右。",
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

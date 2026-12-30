@@ -1,0 +1,595 @@
+{
+  "year": 2020,
+  "paper": "山东 2020 第1次",
+  "category": "分场",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "按场次与适用地区对照，见分场及卷型另核表",
+  "items": 20,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I'm looking for a plain blue sweater."
+        },
+        {
+          "speaker": "B",
+          "text": "How about this one?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, that's nice. Could I try it on?"
+        },
+        {
+          "speaker": "B",
+          "text": "Certainly. The fitting rooms are over there."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "Where does the conversation take place?",
+          "choices": [
+            "At a store.",
+            "At a gym.",
+            "At home."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "David's going to meet us at the club around six."
+        },
+        {
+          "speaker": "A",
+          "text": "Good. How will he get there? I don't think driving is a good choice in the rush hour."
+        },
+        {
+          "speaker": "B",
+          "text": "David said he'll take the underground. What about us?"
+        },
+        {
+          "speaker": "A",
+          "text": "Let's go by bike."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "How will David get to the club?",
+          "choices": [
+            "By car.",
+            "By train.",
+            "By bike."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Jane, wait a second. I'm going with you."
+        },
+        {
+          "speaker": "B",
+          "text": "Okay. I'm going to Professor Wang's calligraphy class."
+        },
+        {
+          "speaker": "A",
+          "text": "I know. It's in the chemistry building, right? My biology class is in the same building."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What is Jane studying?",
+          "choices": [
+            "Biology.",
+            "Chemistry.",
+            "Calligraphy."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Is there anything else you want?"
+        },
+        {
+          "speaker": "A",
+          "text": "No, thank you. By the way, in case there's a problem with this air conditioner, can I return it?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, but you must return it within thirty days."
+        },
+        {
+          "speaker": "A",
+          "text": "Thank you."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What is the man doing?",
+          "choices": [
+            "Buying an air conditioner.",
+            "Returning an air conditioner.",
+            "Fixing an air conditioner."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Stop checking emails! We are in the middle of a vacation!"
+        },
+        {
+          "speaker": "A",
+          "text": "Okay! One more minute and I'll switch it off."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "How does the woman probably feel?",
+          "choices": [
+            "Excited.",
+            "Annoyed.",
+            "Puzzled."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hello, Global Travel Agency. May I help you?"
+        },
+        {
+          "speaker": "A",
+          "text": "Hello. Do you have a package tour to Seattle? If you do, how many days will it last?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, we do. Four days and three nights. It's available every Monday and Wednesday."
+        },
+        {
+          "speaker": "A",
+          "text": "Please help me register two people for the tour for this Wednesday."
+        },
+        {
+          "speaker": "B",
+          "text": "I'm sorry. This Wednesday is already fully booked. It's the traveling season, you know. Would you go for next week?"
+        },
+        {
+          "speaker": "A",
+          "text": "Okay. Can I book it now?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, of course. Now, when will you start your holiday, Monday or Wednesday?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I'm teaching on Monday. So Wednesday, please."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "How many people will be travelling?",
+          "choices": [
+            "Four.",
+            "Three.",
+            "Two."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "When will the man leave for Seattle?",
+          "choices": [
+            "This Wednesday.",
+            "Next Monday.",
+            "Next Wednesday."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I have been trying hard to choose a gift for Kate for her birthday."
+        },
+        {
+          "speaker": "A",
+          "text": "That's been hard for me too."
+        },
+        {
+          "speaker": "B",
+          "text": "Would you like to go in with me and choose something together?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, two heads are better than one. So, what does Kate like doing? That might help us choose something."
+        },
+        {
+          "speaker": "B",
+          "text": "She seems to enjoy listening to music, reading novels, and going to the movies."
+        },
+        {
+          "speaker": "A",
+          "text": "Maybe we could get her a concert ticket. What do you think?"
+        },
+        {
+          "speaker": "B",
+          "text": "That's a good idea. But we don't know what concert she likes."
+        },
+        {
+          "speaker": "A",
+          "text": "Jane can help us. She knows Kate very well."
+        },
+        {
+          "speaker": "B",
+          "text": "You're right. Let's see Jane this afternoon after class."
+        },
+        {
+          "speaker": "A",
+          "text": "Okay."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What are the speakers mainly talking about?",
+          "choices": [
+            "Buying a present.",
+            "Attending a concert.",
+            "Planning a birthday party."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What will the speakers do later?",
+          "choices": [
+            "See a movie.",
+            "Read a novel.",
+            "Meet up with Jane."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–12",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hey, I think I found a job that might interest Lisa. Where is she?"
+        },
+        {
+          "speaker": "B",
+          "text": "She went to Liverpool visiting friends, I think. What is it?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, it's from London Week, which claims to be the only newspaper for visitors to London."
+        },
+        {
+          "speaker": "B",
+          "text": "What do they want, a reporter?"
+        },
+        {
+          "speaker": "A",
+          "text": "No, it's what they call a sales representative."
+        },
+        {
+          "speaker": "B",
+          "text": "Hmm. Could be interesting. How much does it pay?"
+        },
+        {
+          "speaker": "A",
+          "text": "Not bad. Three thousand pounds a month. That's five hundred pounds more than what she made in her last job."
+        },
+        {
+          "speaker": "B",
+          "text": "Not bad at all. Any requirement?"
+        },
+        {
+          "speaker": "A",
+          "text": "Salespeople with no less than two years of experience, not necessarily in advertising. Lisa's got plenty of that."
+        },
+        {
+          "speaker": "B",
+          "text": "Any other details about the job?"
+        },
+        {
+          "speaker": "A",
+          "text": "No, just the paid trips to Paris on top of the salary."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, let's tell Lisa. She'll be back tomorrow I expect."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "Where is Lisa?",
+          "choices": [
+            "Liverpool.",
+            "London.",
+            "Paris."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What kind of people does London Week need?",
+          "choices": [
+            "Reporters.",
+            "Sales representatives.",
+            "Advertisers."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "How much did Lisa earn monthly in her last job?",
+          "choices": [
+            "3,500 pounds.",
+            "3,000 pounds.",
+            "2,500 pounds."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13–16",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hi, I'm Sarah."
+        },
+        {
+          "speaker": "A",
+          "text": "Hello, Sarah. My name's Ricky."
+        },
+        {
+          "speaker": "B",
+          "text": "Hi Ricky. Are you a new student here?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, I just had my first lesson this morning. Are you a new student too?"
+        },
+        {
+          "speaker": "B",
+          "text": "No. I've been here for a year."
+        },
+        {
+          "speaker": "A",
+          "text": "A year? That's a long time."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, it is. I went through three months of language training after I first arrived in this college, and now I'm a psychology student here. Today I've come to visit my teacher in the language centre. How long have you been here?"
+        },
+        {
+          "speaker": "A",
+          "text": "Only a week."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, not long. Where do you live, with a family?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, I'm staying with a retired couple at the moment. They're very nice, but I'm looking for a new place where I can hang out with more people of my age. Do you know of any good places?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Actually, my friend John has a spare room in his apartment. And he is looking for a roommate. Would you like his phone number?"
+        },
+        {
+          "speaker": "A",
+          "text": "That would be great! Thanks for your help."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What's the relationship between the speakers?",
+          "choices": [
+            "Good friends.",
+            "Fellow students.",
+            "Roommates."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "When did Sarah start college?",
+          "choices": [
+            "A year ago.",
+            "Three months ago.",
+            "A week ago."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "Why does Ricky want to move?",
+          "choices": [
+            "He wants younger company.",
+            "He wants to be nearer college.",
+            "He doesn't get along with the host family."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What will Ricky probably do next?",
+          "choices": [
+            "Visit a teacher.",
+            "Hang out with friends.",
+            "Give John a phone call."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "17–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Good morning, everybody. Before we start the class today, I need to give you some information about our field trip on the 27th of May. As you know, we're spending the day at The Science Museum in London. A coach will pick us up in the school car park. We'll leave at 8 o'clock, so plan to be there at least fifteen minutes before that, 7:45 at the latest. You'd better set your alarms for 6:30, okay? If you've visited The Science Museum before, you'll know that it's enormous, and we can't possibly see everything in one day. The Welcome Wing has three galleries which deal only with contemporary science. We're going to have a guided tour of one of them. We've ordered lunch at the café, so we'll all meet up there at 12:30. And don't be late. We have to go to the cinema at 1:15. I think that's all for now. Oh, one last thing. Check out The Science Museum website before we go. The more you read about it, the more interesting the visit will be."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "Who is the speaker?",
+          "choices": [
+            "A guide.",
+            "A teacher.",
+            "A coach."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "When will the students leave for the museum?",
+          "choices": [
+            "6:30.",
+            "7:45.",
+            "8:00."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "What will the students do at 1:15?",
+          "choices": [
+            "See a film.",
+            "Meet at a cafe.",
+            "Visit a gallery."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "Where can the students find more information?",
+          "choices": [
+            "From teachers.",
+            "From a website.",
+            "From a book."
+          ],
+          "score": 1.5
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

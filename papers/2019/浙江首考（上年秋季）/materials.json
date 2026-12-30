@@ -1,0 +1,1100 @@
+{
+  "year": 2019,
+  "paper": "浙江首考（上年秋季）",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "《金考卷》10 真，第 26 套",
+  "items": 67,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "The Internet is down again. Oh, what can I do?"
+        },
+        {
+          "speaker": "A",
+          "text": "You can read a book, watch TV, take a walk... There are a lot of things to do."
+        },
+        {
+          "speaker": "B",
+          "text": "I don't mean that. I mean, how can I reconnect to it?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What does the woman want to do?",
+          "choices": [
+            "Watch TV.",
+            "Go for a walk.",
+            "Access the Internet."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Brad, I've got this list of Chinese names here. Could you help me pick one?"
+        },
+        {
+          "speaker": "A",
+          "text": "So you are serious about having a Chinese name for your job in China?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, two of my friends in the team have already got theirs."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "Why would the woman like to have a Chinese name?",
+          "choices": [
+            "She is taking a Chinese class.",
+            "She will be working in China.",
+            "She has made some Chinese friends."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "What's the score now?"
+        },
+        {
+          "speaker": "A",
+          "text": "It's 3-2 at the moment in England's favor. But Spain seems to be taking the upper hand on the field."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What are the speakers talking about?",
+          "choices": [
+            "A travel plan.",
+            "An exam result.",
+            "A sports game."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Oops! My pen is out of ink. I haven't finished it yet."
+        },
+        {
+          "speaker": "B",
+          "text": "You can borrow mine."
+        },
+        {
+          "speaker": "A",
+          "text": "Thank you. I'll buy a new one tomorrow."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What has the man been doing?",
+          "choices": [
+            "Writing something.",
+            "Repairing his pen.",
+            "Shopping."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "John, could you give me a lift home this evening? My car's at the garage."
+        },
+        {
+          "speaker": "A",
+          "text": "I'd love to help you. But I promised to meet someone at the airport after work. Harry goes your way, though. Why don't you ask him?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What does John suggest the woman do?",
+          "choices": [
+            "Meet his friend.",
+            "Ask Harry for help.",
+            "Go to the airport with him."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Good afternoon, sir. Can I help you?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, we need a room for the night. Have you got any rooms available?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, would you like a single room or a double room?"
+        },
+        {
+          "speaker": "A",
+          "text": "A double room."
+        },
+        {
+          "speaker": "B",
+          "text": "How many nights would you like to stay?"
+        },
+        {
+          "speaker": "A",
+          "text": "We are only staying overnight. We'll check out tomorrow morning. How much is it?"
+        },
+        {
+          "speaker": "B",
+          "text": "It's $68 per night."
+        },
+        {
+          "speaker": "A",
+          "text": "OK. Do you accept credit cards?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, we do. Now your room number is 204. Here is the key."
+        },
+        {
+          "speaker": "A",
+          "text": "Thank you."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Where are the speakers?",
+          "choices": [
+            "In a bank.",
+            "In a hotel.",
+            "In a restaurant."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "How much does the man need to pay?",
+          "choices": [
+            "＄68.",
+            "＄136.",
+            "＄204."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–10",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Michael, what time is it? We are going to be late for the party."
+        },
+        {
+          "speaker": "A",
+          "text": "It's a quarter past six. Don't worry, Rebecca. We will be fine."
+        },
+        {
+          "speaker": "B",
+          "text": "But we have to be at Sarah's house by 6:30 for her surprise birthday party. The traffic is getting heavier."
+        },
+        {
+          "speaker": "A",
+          "text": "Relax. The party starts at 7:00. We're not far from her house now. But I do need help with finding a place to park the car. So Sarah doesn't see it. Can you phone her husband and ask him where it is best to park our car?"
+        },
+        {
+          "speaker": "B",
+          "text": "OK. I'm calling him now."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "Whose birthday is it?",
+          "choices": [
+            "Sarah's.",
+            "Michael's.",
+            "Rebecca's."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "When will the birthday party begin?",
+          "choices": [
+            "At 6:15.",
+            "At 6:30.",
+            "At 7:00."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What does the man want to know?",
+          "choices": [
+            "What to buy.",
+            "Who to call.",
+            "Where to park."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "11–13",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hi, Julia. It's Robert. How are you? I didn't see you in class today and I wondered if you were all right."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, yes. I'm better now, but I decided to take the day off as I woke up with a slight cold. It's really so nice you called."
+        },
+        {
+          "speaker": "A",
+          "text": "Julia, I've got you a copy of the main points of the lecture. It was just an introduction to French impressionist paintings."
+        },
+        {
+          "speaker": "B",
+          "text": "I see. I can read it then before the next class."
+        },
+        {
+          "speaker": "A",
+          "text": "Er, Julia, I'm calling as I wonder if you are free on Saturday night. My friend Max is having a party and I'd like to know if you want to go."
+        },
+        {
+          "speaker": "B",
+          "text": "That would be really nice. I'll be free then. What time shall we go?"
+        },
+        {
+          "speaker": "A",
+          "text": "How about meeting in the Student Union Bar at 7:00?"
+        },
+        {
+          "speaker": "B",
+          "text": "That'll be fine. But shouldn't we buy a present for Max?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, we can stop at the gift shop on the way."
+        },
+        {
+          "speaker": "B",
+          "text": "Fine, I'll see you then."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "Why was Julia absent from the class?",
+          "choices": [
+            "She was ill.",
+            "She got up late.",
+            "She went to a party."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What has Robert got for Julia?",
+          "choices": [
+            "Textbooks.",
+            "Oil paintings.",
+            "Lecture notes."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "Where will the speakers meet on Saturday?",
+          "choices": [
+            "At Robert's home.",
+            "At a bar.",
+            "At a shop."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "14–17",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Excuse me. I'm doing research on bus service. Could I get you to answer a few questions? It won't take long."
+        },
+        {
+          "speaker": "A",
+          "text": "OK. I'd like to help."
+        },
+        {
+          "speaker": "B",
+          "text": "Thanks. How often do you take a bus, every day, less than once a week or somewhere in between?"
+        },
+        {
+          "speaker": "A",
+          "text": "I go to school by bus. So it's usually twice daily, Line Four."
+        },
+        {
+          "speaker": "B",
+          "text": "I see. Could you rate its service? If 1 is poor, 2 is fair, and 3 is good, which number would you choose?"
+        },
+        {
+          "speaker": "A",
+          "text": "I would say 2. The drivers are nice. The buses are clean and the seats are comfortable, but it's sometimes unreliable. There should be a bus every ten minutes. But yesterday morning I waited almost twenty minutes before the bus came and was almost late for school."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, that's too bad. Do you have some suggestions for the bus company?"
+        },
+        {
+          "speaker": "A",
+          "text": "Try to have the buses arrive on time, of course, and um, there can be a map on the bus. You know some passengers can not use the guidebook very well."
+        },
+        {
+          "speaker": "B",
+          "text": "Thank you very much for your help."
+        },
+        {
+          "speaker": "A",
+          "text": "You are welcome."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What is the woman doing?",
+          "choices": [
+            "Attending a seminar.",
+            "Giving some advice.",
+            "Doing an interview."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "How often does the man travel by bus?",
+          "choices": [
+            "Twice a day.",
+            "Every other day.",
+            "Once a week."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "How does the man feel about the bus service?",
+          "choices": [
+            "It's good.",
+            "It's fair.",
+            "It's poor."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "What improvement should the bus company make?",
+          "choices": [
+            "Buses should be more punctual.",
+            "Drivers should be more polite.",
+            "Seats should be more comfortable."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "18–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Hello, everyone. It is indeed a great pleasure to have this chance to address such a large audience this evening. I'm Pierre Chabrol from the University of Marseille. At the moment I'm carrying out research in Senegal for the United Nations as part of a project to increase world food production. Before I get on to what exactly we did in our research, I would like to explain briefly the purpose behind it. Quite simply my subject is rice. As you all know, rice is the main food for millions of people in the world. So if the rice crops fail, millions of people starve and die. And they do fail, very often through disease. Now what my colleagues and I have been doing out in the field in Senegal as well as in the university laboratories is to try to produce a disease-resisting variety of rice, a particular kind of rice, which will resist disease, in other words, a stronger type of rice."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "Who is Pierre?",
+          "choices": [
+            "A doctor from Senegal.",
+            "A university researcher.",
+            "A United Nations official."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "What does Pierre mainly talk about?",
+          "choices": [
+            "Food supplies in the world.",
+            "The role that the UN plays.",
+            "The purpose of his study."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "What is the expected outcome of Pierre's work?",
+          "choices": [
+            "A new medicine.",
+            "A new type of rice.",
+            "A new farming method."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21–23",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+      "score": 7.5,
+      "passage": "The most welcome sight on a cold, wet winter night in London is the familiar shape of a London taxi cab approaching with its yellow \"for hire\" sign shining brightly. That shows it is ready to pick you up. Travelling by taxi in London is not just a way of going from one place to another. It is an experience to be enjoyed and remembered.\n\nThe main reason for this is the drivers, who are called \"cabbies. \" Many of them are true Cockneys. This means they were born in the heart of London and speak their own special dialect (方言) of English. All of them know every street and famous building in the city, and all of them love to talk. A simple twenty- minute journey across town can become very interesting. You may have a discussion about the government and its leaders or a friendly talk about the driver’s Aunty Nellie! One thing is for sure, it will never be boring. Cabbies know all the latest news about film stars, the Royal Family, government leaders, and popular singers or actors and actresses.\n\nThey also know the best places to eat, shop and relax. And they can take you straight to any large hotel, department store, theatre or museum. They know the shortest way possible without even looking at a map, because everyone who wants to become a taxi driver must pass a very difficult examination in order to get a license to drive a taxi. The exam is called “The Knowledge.” It is a written test, and in it drivers are asked the shortest way from one place to another. They must take into account the time of day - in rush hour, a longer route (路线) may be quicker - and describe the best way. Moreover, they must never forget the one-way streets!",
+      "parts": [
+        {
+          "key": "Q21",
+          "number": "21",
+          "stem": "From what can we tell that someone is a Cockney?",
+          "score": 2.5,
+          "choices": [
+            "Their interest.",
+            "Their manners.",
+            "Their speech.",
+            "Their appearance."
+          ]
+        },
+        {
+          "key": "Q22",
+          "number": "22",
+          "stem": "What does the author suggest by mentioning \"Aunty Nellie\" in paragraph 2?",
+          "score": 2.5,
+          "choices": [
+            "Passengers are full of curiosity.",
+            "Cabbies' topics are wide-ranging.",
+            "Aunty Nellie is popular in London.",
+            "Londoners are friendly to each other."
+          ]
+        },
+        {
+          "key": "Q23",
+          "number": "23",
+          "stem": "What is the purpose of \"The Knowledge\"?",
+          "score": 2.5,
+          "choices": [
+            "To qualify one to drive a taxi.",
+            "To assess one's driving skills.",
+            "To test drivers' ability to write.",
+            "To check taxi drivers' memory."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "no": "24–26",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+      "score": 7.5,
+      "passage": "This month millions of American kids can forget about classroom bells and set off for grandparents’ homes, sleep-away camps and lifeguard stands. But summer vacation hasn't always been a birthright of U.S. schoolchildren. Before the Civil War, schools operated on one of two calendars (日历), neither of which included a summer vacation. Rural (农村的) schooling was divided into summer and winter terms, leaving kids free to help with the farm work in the spring planting and fall harvest seasons. Urban students, meanwhile, regularly had as many as 48 weeks of study a year, with one break per quarter.\n\nIn the 1840s, however, educational reformers like Horace Mann moved to combine the two calendars out of concern that rural schooling was not enough and that overusing of young minds could lead to nervous disorders. Summer appeared as the obvious time for a break: it offered a rest for teachers, fit in the farming calendar and reduced doctors’ concern that packing students into hot classrooms would promote the spread of disease.\n\nBut people's opinion about the modern U.S. school year, which averages 180 days, is still divided. Some experts say its pleasant but lazy summer break, which took hold in the early 20th century, is one of the reasons math skills and graduation rates of U.S. high schoolers ranked well below average in two international education reports published in 2007. Others insist that with children under increasing pressure to devote their downtime to internships (实习) or study, there's still room for an institution that protects the lazy days of childhood.",
+      "parts": [
+        {
+          "key": "Q24",
+          "number": "24",
+          "stem": "What did the rural school calendar before the Civil War allow children to do?",
+          "score": 2.5,
+          "choices": [
+            "Enjoy a summer vacation.",
+            "Take a break each quarter.",
+            "Have 48 weeks of study a year.",
+            "Assist their parents with farm work."
+          ]
+        },
+        {
+          "key": "Q25",
+          "number": "25",
+          "stem": "What did the educational reformers do in the 1840s?",
+          "score": 2.5,
+          "choices": [
+            "They introduced summer vacation.",
+            "They shortened rural school terms",
+            "They promoted the study of farming.",
+            "They advocated higher pay for teachers."
+          ]
+        },
+        {
+          "key": "Q26",
+          "number": "26",
+          "stem": "Why are some people unhappy about the modern U.S. school year?",
+          "score": 2.5,
+          "choices": [
+            "It pushes the teachers too hard.",
+            "It reduces the quality of education.",
+            "It ignores science instruction.",
+            "It includes no time for internships."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "no": "27–30",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C、D 四个选项中选出最佳选项。第 2 段画线词为 get bogged down。",
+      "score": 10.0,
+      "passage": "I start every summer with the best of intentions: to attack one big book from the past, a classic that I was supposed to have read when young and ambitious. Often the pairings of books and settings have been purely accidental: \"Moby Dick\" on a three-day cross-country train trip: \"The Magic Mountain\" in a New England beachside cottage with no locks on the doors, no telephones or televisions in the rooms, and little to do beyond row on the salt pond. Attempting \"The Man Without Qualities\" on a return to Hawaii, my native state, however, was less fruitful: I made it through one and a quarter volumes (册), then decided that I'd got the point and went swimming instead.\n\nBut this summer I find myself at a loss. I'm not quite interested in Balzac, say, or \"Tristram Shandy.” There's always \"War and Peace”, which I've covered some distance several times, only to get bogged down in the \"War\" part, set it aside for a while, and realize that I have to start over from the beginning again, having forgotten everyone’s name and social rank. How appealing to simply fall back on a favorite - once more into \"The Waves\" or “Justine,\" which feels almost like cheating, too exciting and too much fun to, properly belong in serious literature.\n\nAnd then there’s Stendhals \"The Red and the Black,\" which happens to be the name of my favorite cocktail (鸡尾酒) of the summer, created by Michael Cecconi at Savoy and Back Forty. It is easy to drink, and knocking back three or four seems like such a delightful idea. Cecconi's theory: “I take whatever's fresh at the greenmarket and tum it into liquid.\" The result is a pure shot of afternoon in the park, making one feel cheerful and peaceful all at once, lying on uncut grass with eyes shut, sun beating through the lids…",
+      "parts": [
+        {
+          "key": "Q27",
+          "number": "27",
+          "stem": "What can we infer about the author from the first paragraph?",
+          "score": 2.5,
+          "choices": [
+            "He has a cottage in New England.",
+            "He shows talents for literature.",
+            "He enjoys reading when traveling.",
+            "He admires a lot of great writers."
+          ]
+        },
+        {
+          "key": "Q28",
+          "number": "28",
+          "stem": "What do the underlined words \"get bogged down\" in paragraph 2 mean?",
+          "score": 2.5,
+          "choices": [
+            "Get confused.",
+            "Be carried away.",
+            "Be interrupted.",
+            "Make no progress."
+          ]
+        },
+        {
+          "key": "Q29",
+          "number": "29",
+          "stem": "Why does the author say reading his favorite books feels like cheating?",
+          "score": 2.5,
+          "choices": [
+            "He finishes them quickly.",
+            "He should read something serious.",
+            "He barely understands them.",
+            "He has read them many times before."
+          ]
+        },
+        {
+          "key": "Q30",
+          "number": "30",
+          "stem": "What can be a suitable title for the text?",
+          "score": 2.5,
+          "choices": [
+            "The Books of Summer.",
+            "My Summer Holidays.",
+            "To Read or Not to Read.",
+            "It's Never Too Late to read."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "no": "31–35",
+      "section": "阅读第二节",
+      "task": "七选五",
+      "stem": "阅读下面短文，从短文后的选项中选出可以填入空白处的最佳选项。选项中有两项为多余选项。\nA. Then there is voice mail.\nB. Others, like me, want no reply.\nC. But people still ask these things.\nD. Don't these people realize that they’re wasting your time?\nE. Won't new technology bring about changes in our daily life?\nF. Face-to-face communication makes comprehension much easier.\nG. When the telephone was invented, people didn't know how to greet a caller.",
+      "score": 10,
+      "passage": "Some people are so rude. Who sends an e-mail or a text message that just says \"Thank you\"? Who leaves a voice mail message rather than texts you? Who asks for a fact easily found on the Internet? [[Q31]]\n\nMaybe I'm the rude one for not appreciating life's little courtesies (礼节). But many social norms (规范) just don't make sense to people drowning in digital communication.\n\nTake the thank-you note. Daniel Post Senning, a coauthor of Emily Post s Etiquette asked, \"At what point does showing appreciation outweigh the cost?\"\n\n[[Q32]] Think of how long it takes to listen to one of those messages. In texts, you don't have to declare who you are or even say hello. E-mail, too, is slower than a text. The worst are those who leave a voice mail and then send an e-mail message to tell you they left a voice mail.\n\nThis isn't the first time technology has changed our manners. [[Q33]] Alexander Graham Bell, the inventor, suggested that people say, \"Ahoy!\" Finally, hello won out, and the victory sped up the greeting’s use in face-to-face communications.\n\nIn the age of the smart phone, there is no reason to ask once-acceptable questions about the weather forecast, a business’s phone number, or directions to a house, a restaurant, or an office, which can be easily found on a digital map. [[Q34]] And when you answer, they respond with a thank-you e-mail.\n\nHow to handle these differing standards? Easy: Consider your audience. Some people, especially older ones, appreciate a thank-you message. [[Q35]] In traditional societies, the young learn from the old. But in modern societies, the old can also learn from the young. Here's hoping that politeness never goes out of fashion but that time-wasting forms of communication do.",
+      "parts": [
+        {
+          "key": "Q31",
+          "number": "31",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q32",
+          "number": "32",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q33",
+          "number": "33",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q34",
+          "number": "34",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q35",
+          "number": "35",
+          "stem": "空位",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "no": "36–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从每题所给的 A、B、C、D 四个选项中选出可以填入空白处的最佳选项。",
+      "score": 30.0,
+      "passage": "I had a student today who got his finger stuck inside a test tube in science class. It was really quite stuck. This young man's finger [[Q36]] to get whiter and whiter right before my eyes.\n\nRemaining [[Q37]], I suggested he carefully rotate (转动) the tube. It wouldn't move a bit. He [[Q38]] soap and cold water. Still stuck. Meanwhile [[Q39]] was breaking out in the class. Finally, I [[Q40]] the young man to our secretary, who was a miracle (奇迹) worker [[Q41]] three kids of her own. With her in charge, I was [[Q42]] all would be OK.\n\nTo get the students back in order, I [[Q43]] my own story of getting my [[Q44]] stuck between the rails of a balcony. Same kind of curiosity, I remembered [[Q45]] then how far I could thrust (塞) my knee between the rails. Inch by inch, I kept [[Q46]] and before I knew it, my knee was stuck and [[Q47]] before my eyes and in front of lots of [[Q48]] at a popular Las Vegas hotel!\n\nHearing my story, many students followed with their own [[Q49]] of heads, arms, fingers stuck in places they shouldn't [[Q50]]. A few minutes later, the young man came back, test tube unbroken and finger [[Q51]] to a lovely shade of pink.\n\nI just couldn't [[Q52]] this kid. He's only twelve. I too got my knee unstuck, but not without great [[Q53]]. The excuse for me, however, was not [[Q54]] but plain stupidity. I was [[Q55]] fifty years old when this happened.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "used",
+            "needed",
+            "happened",
+            "continued"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "calm",
+            "silent",
+            "cheerful",
+            "active"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "lost",
+            "fetched",
+            "tried",
+            "accepted"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "fire",
+            "chaos",
+            "violence",
+            "argument"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "described",
+            "carried",
+            "introduced",
+            "sent"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "raising",
+            "observing",
+            "saving",
+            "teaching"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "happy",
+            "doubtful",
+            "surprised",
+            "confident"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "shared",
+            "wrote",
+            "read",
+            "heard"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "head",
+            "knee",
+            "arm",
+            "foot"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "calculating",
+            "explaining",
+            "wondering",
+            "reporting"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "pushing",
+            "climbing",
+            "walking",
+            "kicking"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "shaking",
+            "lifting",
+            "resting",
+            "swelling"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "doctors",
+            "strangers",
+            "managers",
+            "students"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "findings",
+            "conclusions",
+            "stories",
+            "news"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "be",
+            "exist",
+            "stay",
+            "stop"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "pointing",
+            "returning",
+            "belonging",
+            "growing"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "get along with",
+            "get rid of",
+            "get used to",
+            "get mad at"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "encouragement",
+            "disappointment",
+            "embarrassment",
+            "achievement"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "ambition",
+            "youth",
+            "bravery",
+            "experiment"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "in the end",
+            "in total",
+            "after all",
+            "at any rate"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "no": "56–65",
+      "section": "语法填空",
+      "task": "语法填空",
+      "stem": "阅读下面短文，在空白处填入 1 个适当的单词或括号内单词的正确形式。",
+      "score": 15.0,
+      "passage": "The Caffeine Catch\n\nCaffeine, a chemical typically found in coffee, has caused a lot of concern because it is one of the few drugs that show up regularly in our food supply. You probably [[Q56]] caffeine since childhood. Caffeine [[Q57]] in your first Coke. If you ever enjoyed a chocolate bar, you ate caffeine. Soft drinks are the major source (来源) of caffeine for most children and even some adults. [[Q58]], caffeine has found its way into orange, apple, and other flavored drinks.\n\nSmall amounts of caffeine — a cup [[Q59]] two of coffee a day — seem safe for most people. However, some people have trouble with even small amounts. One cup of coffee [[Q60]] the late afternoon or evening will cause [[Q61]] to stay awake almost all night. Larger amounts of caffeine can cause a problem [[Q62]] caffeinism. You get very nervous and you can't sleep.\n\nIt is possible [[Q63]] caffeine may cause birth defects (缺陷) in humans, too. One study showed that [[Q64]] who drank a lot of coffee, like eight or more cups per day, while they were pregnant were more likely [[Q65]] children with birth defects.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "use",
+          "score": 1.5
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "be",
+          "score": 1.5
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "recent",
+          "score": 1.5
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "they",
+          "score": 1.5
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "call",
+          "score": 1.5
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "woman",
+          "score": 1.5
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "have",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "no": "第四部分第一节",
+      "section": "应用文写作",
+      "task": "书面表达",
+      "stem": "假定你是李华，乘坐 FL753 航班抵达伦敦后发现钱包遗失。请给航空公司写一封邮件说明情况并寻求帮助。内容包括：\n1. 行程信息；\n2. 钱包特征；\n3. 联系方式。\n注意：\n1. 词数 80 左右；\n2. 可以适当增加细节，以使行文连贯。",
+      "score": 15,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 15
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "no": "第四部分第二节",
+      "section": "概要写作",
+      "task": "概要写作",
+      "stem": "阅读下面短文，根据其内容写一篇 60 词左右的内容概要。",
+      "score": 25,
+      "passage": "It's a really good idea to visit colleges before you apply because their websites can all start to look and sound the same. Nothing will give you the sense of what it will actually be like to live on a college campus (校园) like visiting and seeing for yourself the dorms, classrooms and athletic equipment and, of course, the students. It seems a little crazy once senior year hits to find the time to visit college campuses, and it can also be pricey if the schools you are applying to happen to be more than a car ride away. But keep in mind that you are making a decision about the next four years of your life, and do all the research you can to make sure you are making the right one.\n\nThere’s no excuse not to visit the schools in your local area. In fact, a lot of college applications even ask if you have visited campus, and obviously, if you live across the country that won't be as much of a possibility, but if you live nearby, go check it out!\n\nIf campus visits aren’t going to happen before you apply, at the very least you should find some time between applying and getting your acceptance letters to visit the schools you’d like to attend. It can save you a lot of headache if you rule out now the things that you don’t like about certain campuses, things that you wouldn’t know unless you actually visit.\n\nNow, if time and money are making it impossible, then check out the online college fairs at CollegeWeekLive. It’s a chance to chat online with admissions officers, students, and college counselors (顾问), and it won't cost you a penny! You can register for its online college fair at collegeweeklive.com. While visiting an online college fair can’t take the place of an actual campus visit, it can be a very useful tool that along with all your other research will help you make an informed decision about which colleges or universities you’d like to attend.",
+      "parts": [
+        {
+          "key": "Summary",
+          "number": "1",
+          "stem": "按要求概述短文内容。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

@@ -1,0 +1,1313 @@
+{
+  "year": 2009,
+  "paper": "新课标卷",
+  "category": "主目录",
+  "status": "部分题组",
+  "missing": "短文改错（第四部分第一节）",
+  "evidence": "沪江英语、高考英语真题数据库",
+  "items": 76,
+  "listeningStatus": "可读 10 组听力原文，以本页已列材料为准",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "What do you think we need to buy for our new kitchen?"
+        },
+        {
+          "speaker": "A",
+          "text": "We've got a fridge and a dinner table already. We need some chairs."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What do the speakers need to buy?",
+          "choices": [
+            "A fridge.",
+            "A dinner table.",
+            "A few chairs."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I'd like to stay two nights, please."
+        },
+        {
+          "speaker": "B",
+          "text": "Do you want full board or half board?"
+        },
+        {
+          "speaker": "A",
+          "text": "What's the difference?"
+        },
+        {
+          "speaker": "B",
+          "text": "Full board includes all meals and half board includes just breakfast and dinner."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "Where are the speakers?",
+          "choices": [
+            "In a restaurant.",
+            "In a hotel.",
+            "In a school."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Shouldn't we invite Cathy to the party tonight?"
+        },
+        {
+          "speaker": "B",
+          "text": "Invite Cathy? She is the one who's planning the whole thing."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What does the woman mean?",
+          "choices": [
+            "Cathy will be at the party.",
+            "Cathy is too busy to come.",
+            "Cathy is going to be invited."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you say you were driving to town this morning?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I have to draw some money from the bank to pay my bookstore bills."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "Why does the woman plan to go to town?",
+          "choices": [
+            "To pay her bills in the bank.",
+            "To buy books in a bookstore.",
+            "To get some money from the bank."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What are you working on so hard?"
+        },
+        {
+          "speaker": "B",
+          "text": "An article for the newspaper. If I'm late, it won't get printed until next week."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What is the woman trying to do?",
+          "choices": [
+            "Finish some writing.",
+            "Print an article.",
+            "Find a newspaper."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Excuse me, I think you're in my seat."
+        },
+        {
+          "speaker": "B",
+          "text": "Sorry, but it says 7A on my boarding card."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, er... right... I asked for a window seat, you see..."
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, so did I. What's your seat number?"
+        },
+        {
+          "speaker": "A",
+          "text": "Let's see... Oh, it's 8A."
+        },
+        {
+          "speaker": "B",
+          "text": "So I guess you're in the seat behind me."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, yes. Sorry about that."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "What is the man doing?",
+          "choices": [
+            "Changing seats on the plane.",
+            "Asking for a window seat.",
+            "Trying to find his seat."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What is the woman's seat number?",
+          "choices": [
+            "6A.",
+            "7A.",
+            "8A."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can I help you?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, how much are these T-shirts?"
+        },
+        {
+          "speaker": "A",
+          "text": "They're $12.50 each."
+        },
+        {
+          "speaker": "B",
+          "text": "I like the green one, but it isn't big enough. Have you got a larger size?"
+        },
+        {
+          "speaker": "A",
+          "text": "Just a minute. No, I'm sorry, we haven't. What about the black one?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, it's too dark. I'd prefer something lighter, yellow or pink."
+        },
+        {
+          "speaker": "A",
+          "text": "How about the pink one?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, that's nice. I'll take it."
+        },
+        {
+          "speaker": "A",
+          "text": "That's $12.50 then, please."
+        },
+        {
+          "speaker": "B",
+          "text": "Here you are."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "Why doesn't the woman take the green T-shirt?",
+          "choices": [
+            "It's too small.",
+            "It's too dark.",
+            "It's too expensive."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What does the woman buy in the end?",
+          "choices": [
+            "A yellow T-shirt.",
+            "A blue T-shirt.",
+            "A pink T-shirt."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–12",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "So, how long have you been living in London?"
+        },
+        {
+          "speaker": "A",
+          "text": "Er, a couple of years. How long have you been working here?"
+        },
+        {
+          "speaker": "B",
+          "text": "Only a few months. I moved down here for the job. There was no work for me where I came from."
+        },
+        {
+          "speaker": "A",
+          "text": "Where did you come from then?"
+        },
+        {
+          "speaker": "B",
+          "text": "I came from a small village called Arnside near Lancaster a year ago. Um, there was nothing to do there, so I moved to London."
+        },
+        {
+          "speaker": "A",
+          "text": "Do you enjoy working here in this restaurant?"
+        },
+        {
+          "speaker": "B",
+          "text": "Very much so."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "How long has the man been in London?",
+          "choices": [
+            "One year.",
+            "A few years.",
+            "A couple of months."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "Why did the woman leave her hometown?",
+          "choices": [
+            "To lead a city life.",
+            "To open a restaurant.",
+            "To find a job."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "Where did the woman come from?",
+          "choices": [
+            "London.",
+            "Arnside.",
+            "Lancaster."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13–16",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I'm sure you've noticed a lot of things that are different about our school."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, yes. In the United States we don't have to carry a big school bag with us like you do."
+        },
+        {
+          "speaker": "A",
+          "text": "Why is that?"
+        },
+        {
+          "speaker": "B",
+          "text": "We have a locker of our own, which is a small box with a lock. We keep textbooks and our personal things in it. I just bring a daypack to school."
+        },
+        {
+          "speaker": "A",
+          "text": "A daypack?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. It's a small bag that you carry on your back."
+        },
+        {
+          "speaker": "A",
+          "text": "What do you carry in it?"
+        },
+        {
+          "speaker": "B",
+          "text": "My notebooks or a few books for homework."
+        },
+        {
+          "speaker": "A",
+          "text": "That's convenient. Is there anything else you've noticed about our school?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. I am surprised that everyone is so silent in class."
+        },
+        {
+          "speaker": "A",
+          "text": "What do you mean?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, we usually ask questions about exams, homework, or textbooks on the first day of the school year. The teacher likes such questions."
+        },
+        {
+          "speaker": "A",
+          "text": "So you felt it different."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. I expected to see a lot of discussions in class, because we learn that way in the United States."
+        },
+        {
+          "speaker": "A",
+          "text": "I see. That'll be a good topic for our school newspaper for the first month of the term. Nice talking with you. See you around. Bye."
+        },
+        {
+          "speaker": "B",
+          "text": "Bye."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What is a daypack?",
+          "choices": [
+            "A box.",
+            "A bag.",
+            "A lock."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What surprises the girl at school?",
+          "choices": [
+            "A lot of discussions in class.",
+            "Teachers giving little homework.",
+            "Few students asking questions in class."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "At what time of the school term does the conversation most probably take place?",
+          "choices": [
+            "At the end of it.",
+            "In the middle of it.",
+            "At the beginning of it."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What do we know about the girl?",
+          "choices": [
+            "She is new to the school.",
+            "She writes for the school newspaper.",
+            "She seldom asks questions in class."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "17–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Good morning, everybody. Today, for our writing class, we are glad to have Mr. Henry Stone with us, a well-known writer in this country. He's going to share with us his writing experiences. Now, Henry, please tell us how you find so many interesting things for your stories."
+        },
+        {
+          "speaker": "A",
+          "text": "OK. I watch people a lot. I do that when I travel. I've been to many countries such as Britain, Italy, and Sweden. So I spend a lot of time at airports. While waiting for my flights, I watch people passing by and start my imagination. For example, the other day, when I was waiting for my flight to Greece, I saw a couple. They were buying magazines at that moment. They were not wearing business clothes, but the man was carrying a suitcase. Every few seconds the woman looked around. I wondered if someone was following them. Perhaps they were running away and... You know, this reminded me of a story in the newspaper that day. A bank clerk stole one million pounds a week before and disappeared with his wife. There was a picture of them in the paper. The couple really looked like the thieves. Maybe I should stop them. Just then, I saw them say goodbye to each other and the woman walked away. Well, sometimes I make mistakes like that. But I find things like that very useful for my writing."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "What does Mr. Henry Stone do?",
+          "choices": [
+            "A bank clerk.",
+            "A teacher.",
+            "A writer."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "What does Henry like doing at airports?",
+          "choices": [
+            "Watching people.",
+            "Telling stories.",
+            "Reading magazines."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "What did Henry learn from the newspaper that day?",
+          "choices": [
+            "A valuable suitcase was missing.",
+            "A man stole money from a bank.",
+            "A woman ran away from home."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "Why was the woman at the airport?",
+          "choices": [
+            "She was traveling on business.",
+            "She was seeing the man off.",
+            "She was leaving for Greece."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— It looks heavy. Can I give you a hand?\n— ________.",
+      "score": 1,
+      "choices": [
+        "No, thanks",
+        "Yes, my pleasure",
+        "No, never mind",
+        "Yes, I do"
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Let’s go to ________ cinema — that’ll take your mind off the problem for ________ while.",
+      "score": 1,
+      "choices": [
+        "the; the",
+        "the; a",
+        "a; the",
+        "a; a"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "How much ________ she looked without her glasses!",
+      "score": 1,
+      "choices": [
+        "well",
+        "good",
+        "best",
+        "better"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Could I speak to ________ is in charge of International Sales please?",
+      "score": 1,
+      "choices": [
+        "who",
+        "what",
+        "whoever",
+        "whatever"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "What do you mean, there are only ten tickets? There ________ be twelve.",
+      "score": 1,
+      "choices": [
+        "should",
+        "would",
+        "will",
+        "shall"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "His sister left home in 1998, and ________ since.",
+      "score": 1,
+      "choices": [
+        "had not been heard of",
+        "has not been heard of",
+        "had not heard of",
+        "has not heard of"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "I tried phoning her office, but I couldn’t ________.",
+      "score": 1,
+      "choices": [
+        "get along",
+        "get on",
+        "get to",
+        "get through"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "She brought with her three friends, none of ________ I had ever met before.",
+      "score": 1,
+      "choices": [
+        "them",
+        "who",
+        "whom",
+        "these"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Edward, you play so well. But I ________ you played the piano.",
+      "score": 1,
+      "choices": [
+        "didn’t know",
+        "hadn’t known",
+        "don’t know",
+        "haven’t known"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The children all turned ________ the famous actress as she entered the classroom.",
+      "score": 1,
+      "choices": [
+        "looked at",
+        "to look at",
+        "to looking at",
+        "look at"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The computer was used in teaching. As a result, not only ________, but students became more interested in the lessons.",
+      "score": 1,
+      "choices": [
+        "saved was teachers’ energy",
+        "was teachers’ energy saved",
+        "teachers’ energy was saved",
+        "was saved teachers’ energy"
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Encourage your children to try new things, but try not to ________ them too hard.",
+      "score": 1,
+      "choices": [
+        "draw",
+        "strike",
+        "rush",
+        "push"
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "One of the most important questions they had to consider was ________ of public health.",
+      "score": 1,
+      "choices": [
+        "what",
+        "this",
+        "that",
+        "which"
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Everybody was touched ________ words after they heard her moving story.",
+      "score": 1,
+      "choices": [
+        "beyond",
+        "without",
+        "of",
+        "in"
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Now that we’ve discussed our problem, are people happy with the decisions ________?",
+      "score": 1,
+      "choices": [
+        "taking",
+        "take",
+        "taken",
+        "to take"
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 30.0,
+      "passage": "The True Story of Treasure Island\nIt was always thought that Treasure Island was the product of Robert Louis Stevenson’s imagination. [[Q36]], recent research has found the true story of this exciting work.\nStevenson, a Scotsman, had lived [[Q37]] for many years. In 1881 he returned to Scotland for a [[Q38]]. With him were his American wife Fanny and his son [[Q39]].\nEach morning Stevenson would take them out for a long [[Q40]] over the hills. They had been [[Q41]] this for several days before the weather suddenly took a turn for the worse. Kept indoors by the heavy rain, Lloyd felt the days [[Q42]]. To keep the boy happy, Robert asked the boy to do some [[Q43]].\nOne morning, the boy came to Robert with a beautiful map of an island. Robert [[Q44]] that the boy had drawn a large cross in the middle of [[Q45]]. “What’s that?” he asked. “That’s the [[Q46]] treasure,” said the boy. Robert suddenly [[Q47]] something of an adventure story in the boy’s [[Q48]]. While the rain was pouring, Robert sat down by the fire to write a story. He would make the [[Q49]] a twelve-year-old boy, just like Lloyd. But who would be the pirate（海盗）?\nRobert had a good friend named Henley, who walked around with the [[Q50]] of a wooden leg. Robert had always wanted to [[Q51]] such a man in a story. [[Q52]] Long John Silver, the pirate with a wooden leg, was [[Q53]].\nSo, thanks to a [[Q54]] September in Scotland, a friend with a wooden leg, and the imagination of a twelve-year-old boy, we have one of the greatest [[Q55]] stories in the English language.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "However",
+            "Therefore",
+            "Besides",
+            "Finally"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "alone",
+            "next door",
+            "at home",
+            "abroad"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "meeting",
+            "story",
+            "holiday",
+            "job"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "Lloyd",
+            "Robert",
+            "Henley",
+            "John"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "talk",
+            "rest",
+            "walk",
+            "game"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "attempting",
+            "missing",
+            "planning",
+            "enjoying"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "quiet",
+            "dull",
+            "busy",
+            "cold"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "cleaning",
+            "writing",
+            "drawing",
+            "exercising"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "doubted",
+            "noticed",
+            "decided",
+            "recognized"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "the sea",
+            "the house",
+            "Scotland",
+            "the island"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "forgotten",
+            "buried",
+            "discovered",
+            "unexpected"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "saw",
+            "drew",
+            "made",
+            "learned"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "book",
+            "reply",
+            "picture",
+            "mind"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "star",
+            "hero",
+            "writer",
+            "child"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "help",
+            "problem",
+            "use",
+            "bottom"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "praise",
+            "produce",
+            "include",
+            "accept"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "Yet",
+            "Also",
+            "But",
+            "Thus"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "read",
+            "born",
+            "hired",
+            "written"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "rainy",
+            "sunny",
+            "cool",
+            "windy"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "news",
+            "love",
+            "real-life",
+            "adventure"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "56–59",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "I suddenly heard an elephant crying as though frightened. Looking down, I immediately recognized that something was wrong and ran down to the edge of the near bank. There I saw Ma Shwe with her three-month-old calf struggling in the fast-rising water, and it was a life-and-death struggle. Her calf was floating and screaming with fear. Ma Shwe was as near to the far bank as she could get, holding her whole body against the rushing water, and keeping the calf pressed against her huge body. Every now and then the rushing water would sweep the calf away.\nThere was a sudden rise in the water and the calf was washed clean over the mother’s body and was gone. Ma Shwe turned quickly to reach it and pressed the calf with her head and trunk（象鼻）against the rocky bank. Then with a huge effort, she picked it up in her trunk and tried until she was able to place it on a narrow shelf of rock.\nJust at this moment she fell back into the river. If she were carried down, it would be certain death. I knew, as well as she did, that there was one spot（地点）where she could get up the bank, but it was on the other side from where she had put her calf.\nWhile I was wondering what I could do next, I heard the sound of a mother’s love. Ma Shwe had crossed the river and got up the bank and was making her way back as fast as she could, roaring（吼叫）all the time, but to her calf it was music.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "The moment the author got down to the river bank he saw ________.",
+          "score": 2,
+          "choices": [
+            "the calf was about to fall into the river",
+            "Ma Shwe was placing the calf on the rock",
+            "the calf was washed away by the rising water",
+            "Ma Shwe was holding the calf against the rushing water"
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "How did Ma Shwe manage to save her calf from the fast-flowing water?",
+          "score": 2,
+          "choices": [
+            "By putting it on a safe spot.",
+            "By pressing it against her body.",
+            "By taking it away with her.",
+            "By carrying it on her back."
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "How did the calf feel about the mother elephant’s roaring?",
+          "score": 2,
+          "choices": [
+            "It was a great comfort.",
+            "It was a sign of danger.",
+            "It was a call for help.",
+            "It was a musical note."
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "What can be the best title for the text?",
+          "score": 2,
+          "choices": [
+            "A Mother’s Love",
+            "A Brave Act",
+            "A Deadly River",
+            "A Matter of Life and Death"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "60–63",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Computer programmer David Jones earns £35,000 a year designing new computer games, yet he cannot find a bank ready to let him have a credit card（信用卡）. Instead, he has been told to wait another two years, until he is 18. The 16-year-old works for a small firm in Liverpool, where the problem of most young people of his age is finding a job. David’s firm releases（推出）two new games for the fast growing computer market each month.\nBut David’s biggest headache is what to do with his money. Even though he earns a lot, he cannot drive a car, take out a mortgage（抵押贷款）, or get credit cards. David got his job with the Liverpool-based company four months ago, a year after leaving school with six O-levels and working for a time in a computer shop. “I got the job because the people who run the firm knew I had already written some programs,” he said. David spends some of his money on records and clothes, and gives his mother 50 pounds a week. But most of his spare time is spent working.\n“Unfortunately, computing was not part of our studies at school,” he said. “But I had been studying it in books and magazines for four years in my spare time. I knew what I wanted to do and never considered staying on at school. Most people in this business are fairly young, anyway.” David added: “I would like to earn a million and I suppose early retirement（退休）is a possibility. You never know when the market might disappear.”",
+      "parts": [
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "In what way is David different from people of his age?",
+          "score": 2,
+          "choices": [
+            "He often goes out with friends.",
+            "He lives with his mother.",
+            "He has a handsome income.",
+            "He graduated with six O-levels."
+          ]
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "What is one of the problems that David is facing now?",
+          "score": 2,
+          "choices": [
+            "He is too young to get a credit card.",
+            "He has no time to learn driving.",
+            "He has very little spare time.",
+            "He will soon lose his job."
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "Why was David able to get the job in the company?",
+          "score": 2,
+          "choices": [
+            "He had done well in all his exams.",
+            "He had written some computer programs.",
+            "He was good at playing computer games.",
+            "He had learnt to use computers at school."
+          ]
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "Why did David decide to leave school and start working?",
+          "score": 2,
+          "choices": [
+            "He received lots of job offers.",
+            "He was eager to help his mother.",
+            "He lost interest in school studies.",
+            "He wanted to earn his own living."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "64–67",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "We have met the enemy, and he is ours. We bought him at a pet shop. When monkey-pox, a disease usually found in the African rain forest, suddenly turns up in children in the American Midwest, it’s hard not to wonder if the disease that comes from foreign animals is homing in on human beings. “Most of the infections（感染）we think of as human infections started in other animals,” says Stephen Morse, director of the Center for Public Health Preparedness at Columbia University.\nIt’s not just that we’re going to where the animals are; we’re also bringing them closer to us. Popular foreign pets have brought a whole new disease to this country. A strange illness killed Isaksen’s pets, and she now thinks that keeping foreign pets is a bad idea. “I don’t think it’s fair to have them as pets when we have such a limited knowledge of them,” says Isaksen.\n“Laws allowing these animals to be brought in from deep forest areas without stricter control need changing,” says Peter Schantz. Monkey-pox may be the wake-up call. Researchers believe infected animals may infect their owners. We know very little about these new diseases. A new bug（病毒）may be kind at first. But it may develop into something harmful（有害的）. Monkey-pox doesn’t look a major infectious disease. But it is not impossible to pass the disease from person to person.",
+      "parts": [
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "We learn from Paragraph 1 that the pet sold at the shop may ________.",
+          "score": 2,
+          "choices": [
+            "come from Columbia",
+            "prevent us from being infected",
+            "enjoy being with children",
+            "suffer from monkey-pox"
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "Why did Isaksen advise people not to have foreign pets?",
+          "score": 2,
+          "choices": [
+            "They attack human beings.",
+            "We need to study native animals.",
+            "They can’t live out of the rain forest.",
+            "We do not know much about them yet."
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "What does the phrase “the wake-up call” in Paragraph 3 most probably mean?",
+          "score": 2,
+          "choices": [
+            "a new disease",
+            "a clear warning",
+            "a dangerous animal",
+            "a morning call"
+          ]
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "The text suggests that in the future we ________.",
+          "score": 2,
+          "choices": [
+            "may have to fight against more new diseases",
+            "may easily get infected by diseases from dogs",
+            "should not be allowed to have pets",
+            "should stop buying pets from Africa"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "68–70",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 6,
+      "passage": "It’s not easy being a teenager（13至19岁青少年）— nor is it easy being the parent of a teenager. You can make your child feel angry, hurt, or misunderstood by what you say without realizing it yourself. It is important to give your child the space he needs to grow while gently letting him know that you’ll still be there for him when he needs you.\nExpect a lot from your child, just not everything. Except for health and safety problems, such as drug use or careless driving, consider everything else open to discussion. If your child is unwilling to discuss something, don’t insist he tell you what’s on his mind. The more you insist, the more likely that he’ll clam up. Instead, let him attempt to solve（解决）things by himself. At the same time, remind him that you’re always there for him should he seek advice or help. Show respect for your teenager’s privacy（隐私）. Never read his mail or listen in on personal conversations.\nTeach your teenager that the family phone is for the whole family. If your child talks on the family’s telephone for too long, tell him he can talk for 15 minutes, but then he must stay off the phone for at least an equal period of time. This not only frees up the line so that other family members can make and receive calls, but teaches your teenager moderation（节制）. Or if you are open to the idea, allow your teenager his own phone that he pays for with his own pocket money or a part-time job.",
+      "parts": [
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "The main purpose of the text is to tell parents ________.",
+          "score": 2,
+          "choices": [
+            "how to get along with a teenager",
+            "how to respect a teenager",
+            "how to understand a teenager",
+            "how to help a teenager grow up"
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "What does the phrase “clam up” in Paragraph 2 probably mean?",
+          "score": 2,
+          "choices": [
+            "become excited",
+            "show respect",
+            "refuse to talk",
+            "seek help"
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "What should parents do in raising a teenager according to the text?",
+          "score": 2,
+          "choices": [
+            "Not allow him to learn driving or take drugs.",
+            "Give him advice only when necessary.",
+            "Let him have his own telephone.",
+            "Not talk about personal things with him."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "71–75",
+      "section": "七选五",
+      "task": "七选五",
+      "stem": "根据短文内容，从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。\nA. Pick a place where your children can study properly.\nB. Hold them to the schedule they create for themselves.\nC. Finally, spend time with your kids when they’re studying.\nD. Keep the atmosphere light and offer lots of encouragement, too.\nE. Instead, use TV as a treat or a reward when the homework is completed.\nF. Try to stop this bad habit by offering some sort of reward.\nG. One of the best ways to form good study habits for your kids is to design a schedule that they keep to.",
+      "score": 10,
+      "passage": "Getting your children to study can be a little like getting them to eat their vegetables.\n[[Q71]] Make a study time and have it at the same time every day. This will help your kids to learn to schedule their day and will give them a sense of control over how they spend their time.\nAllow them to study in blocks of time, such as for half an hour with a five-minute break in the middle. [[Q72]] Ideal （理想的）study times are after dinner or right after school before dinner.\nNever allow your children to study in front of the television, as that will encourage passive activity. [[Q73]]\nYou’ll also need to help your kids find the right place to study. After you’ve set up a good study time for little learners, set up a good place where they can get those creative juices flowing.\n[[Q74]] Make sure there is a table or a desk and a comfortable chair.\n[[Q75]] This includes helping them out with their homework sometimes and being there for them with the answers to any questions. The input you give your children during study periods will help form a bond and help make studying enjoyable.",
+      "parts": [
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "空位",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "第四部分第二节",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "假定你是李华，正在英国接受英语培训，住在一户英国人家里。今天你的房东 Mrs Wilson 不在家，你准备外出，请给 Mrs Wilson 写一留言条，内容包括：\n1. 外出购物\n2. 替房东还书\n3. Tracy 来电话留言：\n1）咖啡屋（Bolton Coffee）见面取消\n2）此事已告知 Susan\n3）尽快回电\n注意：\n1. 词数 100 左右；\n2. 可以适当增加细节，以使行文连贯。\nMrs Wilson,\n________\nLi Hua",
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

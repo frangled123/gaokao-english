@@ -1,0 +1,186 @@
+{
+  "year": 2026,
+  "paper": "广东 2026 A",
+  "category": "分场",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "按场次与适用地区对照，见分场及卷型另核表",
+  "items": 10,
+  "listeningStatus": "可读 2 组听力原文，朗读材料见题面",
+  "listeningGroups": 2,
+  "groups": [
+    {
+      "order": 1,
+      "no": "Part A",
+      "section": "英语听说 · 模仿朗读",
+      "task": "口语",
+      "stem": "Watch the video clip and read after the speaker in the video.",
+      "score": 20,
+      "passage": "Today, Mars is dry, desolate and cold. But billions of years ago, the planet was much warmer and had a watery surface. Lake beds and river valleys snake along the face of Mars, indicating that liquid water was present. Water on the Red Planet still exists today, but mostly in the form of polar ice caps. Because of factors such as the presence of water, some scientists believe life may have existed on the Red Planet, and may exist again. Space programs from around the world have launched missions to Mars in attempts to understand the planet's past, present, and potential for sustaining life.",
+      "parts": [
+        {
+          "key": "A1",
+          "number": "A1",
+          "stem": "模仿朗读所给短文。",
+          "score": 20
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "Part B",
+      "section": "英语听说 · 角色扮演",
+      "task": "听力",
+      "stem": "Listen to the conversation. Ask the speaker three questions in English, then answer five questions in English.\n角色：你是 Mary。\n任务：（1） 与朋友 Tom 谈论油纸伞的话题；（2） 根据谈话内容回答另一朋友的提问。\n参考词汇：oil-paper umbrella 油纸伞",
+      "score": 16,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Your oil-paper umbrella looks fantastic, Tom. Thank you for inviting me to your workshop."
+        },
+        {
+          "speaker": "A",
+          "text": "It's my pleasure."
+        },
+        {
+          "speaker": "B",
+          "text": "Your workshop is bigger than I thought."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, there are 50 people working in my workshop."
+        },
+        {
+          "speaker": "B",
+          "text": "Did you start this business?"
+        },
+        {
+          "speaker": "A",
+          "text": "Not really, my dad founded the workshop years ago."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, I see, it's a family business."
+        },
+        {
+          "speaker": "A",
+          "text": "Indeed, my dad had always wanted me to take over the business, so he started training me when I was only 8 years old."
+        },
+        {
+          "speaker": "B",
+          "text": "Did you enjoy making umbrellas at such a young age?"
+        },
+        {
+          "speaker": "A",
+          "text": "To be honest, I hated it at that time."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, for a kid, it was hard and boring. I had to spend almost all my spare time learning to make umbrellas. I had little time to play with my friends. So whenever my dad wasn't around, I'd just slip away. Running the umbrella business, that was absolutely not for me. To escape from the family business, I chose to study in a university far away from home."
+        },
+        {
+          "speaker": "A",
+          "text": "One of my university projects. The project required students to design things that mixed tradition with modern technology. While I was searching for ideas, my dad happened to send me some photos of his newly made umbrellas. This gave me a clue. I decided to design an oil-paper umbrella that could shine in the dark. I told my dad about it and asked for his help."
+        },
+        {
+          "speaker": "A",
+          "text": "At first, my dad said no. So I went home and persuaded him to give it a try. After researching and testing for days, we found a special paint that shines in the dark. I applied the paint to an oil-paper umbrella, and handed it in for the project. My professor said the shiny umbrella was a piece of modern art. And my dad was very proud."
+        },
+        {
+          "speaker": "N",
+          "text": "How many people are there working in Tom's workshop?"
+        },
+        {
+          "speaker": "N",
+          "text": "Who founded the workshop years ago?"
+        },
+        {
+          "speaker": "N",
+          "text": "What did Tom choose to do to escape from the family business?"
+        },
+        {
+          "speaker": "N",
+          "text": "What did the project require students to design?"
+        },
+        {
+          "speaker": "N",
+          "text": "What did Tom's professor say?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "BQ1",
+          "number": "BQ1",
+          "stem": "提问　为什么那时候你不喜欢做伞？",
+          "score": 2
+        },
+        {
+          "key": "BQ2",
+          "number": "BQ2",
+          "stem": "提问　什么让你后来改变主意了呢？",
+          "score": 2
+        },
+        {
+          "key": "BQ3",
+          "number": "BQ3",
+          "stem": "提问　你爸爸同意帮助你了吗？",
+          "score": 2
+        },
+        {
+          "key": "BA1",
+          "number": "BA1",
+          "stem": "听第一个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA2",
+          "number": "BA2",
+          "stem": "听第二个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA3",
+          "number": "BA3",
+          "stem": "听第三个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA4",
+          "number": "BA4",
+          "stem": "听第四个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA5",
+          "number": "BA5",
+          "stem": "听第五个口播问题，用英语作答。",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "Part C",
+      "section": "英语听说 · 故事复述",
+      "task": "听力",
+      "stem": "Listen to the monologue twice, then retell the story in your own words.\n梗概：Tom 喜欢写歌，机缘巧合，歌手 Mary 演唱他的歌并获奖，Tom 因此成名。\n关键词：songs（歌曲） attracted（被吸引） contest（比赛） won（赢得） famous（著名的）",
+      "score": 24,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "A Dream Driver. Tom was a taxi driver. He was very fond of writing songs in his spare time. He dreamed that his songs could be heard by more people, so he recorded his songs and played them in the taxi. One day, Tom picked up a passenger from the airport. As usual, Tom turned on the music. It was one of his new songs. The passenger was immediately attracted to it. She asked Tom what was the title of the song. Tom proudly said it was called Driven by Dreams, a song that he wrote and sang himself. The passenger became very excited. She told Tom that her name was Mary, and she was a singer. She asked Tom whether she could sing the song in an upcoming national singing contest. Tom gladly agreed. A month later, he was invited by Mary to watch the singing contest. Tom was overjoyed to see that Mary won the championship by singing his song Driven by Dreams. When Mary received her award on the stage, she shared how she met Tom and got the chance to sing the song. The story was later widely reported. Tom became famous as the “dream driver.”"
+        }
+      ],
+      "parts": [
+        {
+          "key": "C1",
+          "number": "C1",
+          "stem": "用自己的话以英语口头复述故事。",
+          "score": 24
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

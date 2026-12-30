@@ -1,0 +1,1240 @@
+{
+  "year": 2017,
+  "paper": "上海春考",
+  "category": "主目录",
+  "status": "部分题组",
+  "missing": "阅读 B（60–62）",
+  "evidence": "公开项目题文",
+  "items": 73,
+  "listeningStatus": "可读 13 组听力原文，以本页已列材料为准",
+  "listeningGroups": 13,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · Section A · 第1段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What would you like, Linda? I think I'll have pie and ice-cream."
+        },
+        {
+          "speaker": "B",
+          "text": "The chocolate cake looks wonderful. But I'll have cheese cake for a change."
+        },
+        {
+          "speaker": "N",
+          "text": "What will the woman most probably have?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Pie.",
+            "Ice cream.",
+            "Chocolate cake.",
+            "Cheese cake."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · Section A · 第2段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Does the sign say the museum is open every day from 10 to 8?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sorry, I haven't got my glasses."
+        },
+        {
+          "speaker": "N",
+          "text": "What does the woman mean?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "Listen and choose.",
+          "choices": [
+            "The museum opens at 8 every day.",
+            "She can't see the sign clearly.",
+            "The glass museum closes too early.",
+            "She can't understand the sign."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · Section A · 第3段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You know what, Betty? I've decided to give up smoking."
+        },
+        {
+          "speaker": "B",
+          "text": "Once again?"
+        },
+        {
+          "speaker": "N",
+          "text": "How does the woman feel about the man's decision?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Delighted.",
+            "Doubtful.",
+            "Relieved.",
+            "Respectful."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · Section A · 第4段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Don't you ever go home? Every time I see you, you are here in the library browsing through your books."
+        },
+        {
+          "speaker": "B",
+          "text": "What do you mean? I thought this was home."
+        },
+        {
+          "speaker": "N",
+          "text": "What can we learn about the woman?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "Listen and choose.",
+          "choices": [
+            "She works as a librarian.",
+            "She does a lot of reading at home.",
+            "She spends much time reading in the library.",
+            "She wants to borrow some books from the library."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · Section A · 第5段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Are you skiing this afternoon?"
+        },
+        {
+          "speaker": "A",
+          "text": "I doubt it. The weather forecast is pretty bad."
+        },
+        {
+          "speaker": "N",
+          "text": "What does the man mean?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "Listen and choose.",
+          "choices": [
+            "He isn't sure if the weather will be good.",
+            "He probably won't go skiing.",
+            "The weather won't be as bad as forecast.",
+            "The weather forecast isn't reliable."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6",
+      "section": "听力 · Section A · 第6段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "The fridge is empty. What happened to all that food we bought?"
+        },
+        {
+          "speaker": "A",
+          "text": "My little brother has a big appetite. He really cleaned these out."
+        },
+        {
+          "speaker": "N",
+          "text": "What does the man mean?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Listen and choose.",
+          "choices": [
+            "His brother ate up the food.",
+            "His brother helped him clean the fridge.",
+            "His brother lost his appetite.",
+            "His brother went out to dine with him."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "7",
+      "section": "听力 · Section A · 第7段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I'm taking my nephew to a concert for his birthday tonight."
+        },
+        {
+          "speaker": "B",
+          "text": "In this T-shirt? You'd better change."
+        },
+        {
+          "speaker": "N",
+          "text": "What does the woman suggest the man do?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Keep some small change.",
+            "Buy another T-shirt.",
+            "Invite someone else to the concert.",
+            "Dress himself properly."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "8",
+      "section": "听力 · Section A · 第8段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Martin, my car is at the repair shop. Could you give me a ride to school?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I would. But I'm supposed to be at the clinic in 5 minutes."
+        },
+        {
+          "speaker": "N",
+          "text": "What is the man most probably going to do?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "Listen and choose.",
+          "choices": [
+            "See a doctor.",
+            "Repair his car.",
+            "Go to school.",
+            "Give the woman a ride."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "9",
+      "section": "听力 · Section A · 第9段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Psychologists have studied thousands of pictures by kids and matched them up."
+        },
+        {
+          "speaker": "B",
+          "text": "I'm sorry. But I don't quite follow you."
+        },
+        {
+          "speaker": "N",
+          "text": "What does the woman mean?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "Listen and choose.",
+          "choices": [
+            "She has no interest in the man's words.",
+            "She doesn't understand the man.",
+            "She doesn't want to follow the man.",
+            "She hates to study pictures by kids."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "10",
+      "section": "听力 · Section A · 第10段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I really enjoyed that quiz show last night. Did you see it?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, yes. But I wish I could've stayed awake long enough to see the whole thing."
+        },
+        {
+          "speaker": "N",
+          "text": "What does the woman mean?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "Listen and choose.",
+          "choices": [
+            "She missed the beginning of the program.",
+            "She was awakened during the quiz.",
+            "She fell asleep before the program ended.",
+            "She wishes she had gone to sleep earlier."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "11–13",
+      "section": "听力 · Section B · 第11段",
+      "task": "听力",
+      "stem": "Listen to the passage twice and the questions once. Choose the best answer to each question you hear.",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Ladies and Gentlemen, may I have your attention, please. I'm sorry to tell you that the police have asked us to tell everyone to move out from this building as quickly as possible. A handbag possibly containing an explosive device has been found in one of the dressing rooms backstage. Experts are on their way to examine it. We ask you to leave in a quiet and orderly way. There is absolutely no need for panic. Please make your way out by Exit One. Leave your seats row by row as directed by our staff and give any assistance necessary to elderly and disabled people. If you have children with you, make sure you do not become separated from them. Hold small children firmly by the hand. If you forget anything, please do not try to go back for it. This will only cause unnecessary confusion and delay. If you see any suspect object, do not touch it but inform one of our staff members as you leave. Please extinguish all cigarettes. We rely on your cooperation and hope that you will be able to return to your seats shortly to enjoy the last act of the play."
+        },
+        {
+          "speaker": "N",
+          "text": "According to the speaker, what has been found?"
+        },
+        {
+          "speaker": "N",
+          "text": "What are the listeners advised to do when making their way out?"
+        },
+        {
+          "speaker": "N",
+          "text": "Where is the announcement most probably made?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "Listen and choose.",
+          "choices": [
+            "dangerous room.",
+            "An explosive device.",
+            "A suspect handbag.",
+            "A fire extinguisher."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Hand in valuable items to the police.",
+            "Help elderly and disabled people.",
+            "Let children and women go first.",
+            "Leave by the nearest exit."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "Listen and choose.",
+          "choices": [
+            "At a theatre.",
+            "At a police station.",
+            "At an airport.",
+            "At a department store."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "no": "14–16",
+      "section": "听力 · Section B · 第12段",
+      "task": "听力",
+      "stem": "Listen to the passage twice and the questions once. Choose the best answer to each question you hear.",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Welcome to Inventors' Corner. This week, we take a look at an invention that may well change the way in which you listen to your television set. 4 years and 20,000 pounds later, Susan Scofield believes she has the answer to that problem of listening to advertisements at twice the volume of the program you're watching. She was so annoyed at having to reach for the remote control every time an advertisement comes on the screen to avoid being deafened. She came up with the idea of a small device that detects when an advertisement is being shown and automatically reduces the volume to a preset lower level. Just how the device works is a patented secret. But together with her husband, she was able to create an electronic box no bigger than your thumb that attaches to the back of the remote control itself. The only shortcoming is the remote control must always be pointed directly at the TV set. However, Susan doesn't think this will reduce its selling power, and Susan ought to know. It was she who invented the telephone answering machine. Looks like Susan's done it again with what she calls the \"Ad Subtractor\"."
+        },
+        {
+          "speaker": "N",
+          "text": "What new invention is the talk mainly about?"
+        },
+        {
+          "speaker": "N",
+          "text": "What can we learn about Susan from the talk?"
+        },
+        {
+          "speaker": "N",
+          "text": "According to the speaker, what is the shortcoming of Susan's new invention?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "Listen and choose.",
+          "choices": [
+            "An ad-blocking device.",
+            "A patented screen.",
+            "A telephone answering machine.",
+            "A sound controller."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "Listen and choose.",
+          "choices": [
+            "She spent twenty years on the new invention.",
+            "She designed the new invention for the deaf.",
+            "She invested four thousand pounds in the new invention.",
+            "She worked with her husband on the new invention."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "Listen and choose.",
+          "choices": [
+            "It is similar to her previous invention.",
+            "It can be used just to control the TV set.",
+            "It must be kept at a particular angle.",
+            "It is too big to hold."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "no": "17–20",
+      "section": "听力 · Section B · 第13段",
+      "task": "听力",
+      "stem": "Listen to the conversation twice and the questions once. Choose the best answer to each question you hear.",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "For your speaking assignment, you will want to follow a logical series of steps in making preparations for your speech. The first step, of course, is to realize the importance of the speech to you."
+        },
+        {
+          "speaker": "A",
+          "text": "But isn't that always the same in this class? After all, you give us an assignment and we want to get a good grade for it."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, that's true. But the grade isn't the only thing that's important."
+        },
+        {
+          "speaker": "A",
+          "text": "So what is more important?"
+        },
+        {
+          "speaker": "B",
+          "text": "Think of your listeners. They want you to believe in what you are saying."
+        },
+        {
+          "speaker": "A",
+          "text": "Sorry I didn't think of it. What's next?"
+        },
+        {
+          "speaker": "B",
+          "text": "Next, of course, you select your subject. Then decide on your purpose. Do you simply want to inform us about your subject? Or do you want to influence us in some way? Write down a statement of exactly what you wish to accomplish in the speech. This is the first step on organizing your thoughts."
+        },
+        {
+          "speaker": "A",
+          "text": "Is entertainment a purpose?"
+        },
+        {
+          "speaker": "B",
+          "text": "It could be. Yes, your purpose could be to make your audience laugh."
+        },
+        {
+          "speaker": "A",
+          "text": "After that, I suppose I can develop my ideas interestingly and soundly."
+        },
+        {
+          "speaker": "B",
+          "text": "Right. But you'd better take the next few minutes to start brainstorming. Write down ideas that come to mind, things that matter to you. Things you feel strongly about."
+        },
+        {
+          "speaker": "A",
+          "text": "I see. Many thanks."
+        },
+        {
+          "speaker": "N",
+          "text": "What is the conversation mainly about?"
+        },
+        {
+          "speaker": "N",
+          "text": "According to the woman, what is more important than getting a good grade?"
+        },
+        {
+          "speaker": "N",
+          "text": "According to the woman, what should be focused on right after the selection of the subject?"
+        },
+        {
+          "speaker": "N",
+          "text": "What does the woman suggest the man do at the end of the conversation?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "Listen and choose.",
+          "choices": [
+            "How to organize thoughts for a speech.",
+            "How to get an expected grade.",
+            "How to give a speaking assignment.",
+            "How to prepare a speech."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Bearing listeners in mind.",
+            "Developing ideas soundly.",
+            "Adding a sense of humour.",
+            "Being informative."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "Listen and choose.",
+          "choices": [
+            "The purpose of the speech.",
+            "The speaker's influence.",
+            "The instructor's advice.",
+            "The structure of the speech."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "Listen and choose.",
+          "choices": [
+            "List interesting examples.",
+            "Read a model speech.",
+            "Put down all the related ideas.",
+            "Start to write the whole speech."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "no": "21–30",
+      "section": "语法填空",
+      "task": "语法填空",
+      "stem": "Directions: After reading the passage below, fill in the blanks to make the passage coherent and grammatically correct. For the blanks with a given word, fill in each blank with the proper form of the given word; for the other blanks, use one word that best fits each blank.",
+      "score": 10,
+      "passage": "“Zootopia” Broke Disney Records\nLast weekend, the latest Disney movie, “Zootopia,” broke records. The movie had the largest opening weekend for a Disney animation (动画片). People across the United States bought more than $75 million worth of tickets.\n“Zootopia” is a city of animals. The movie stars a rabbit police officer and a fox criminal [[Q21]] team up to find a missing otter (水獭). He is among several animals that have suddenly disappeared from the city.\n“Zootopia” [[Q22]] for its sharp humor and strong message since its release. The film explores racism and other issues in its description of relations [[Q23]] two kinds of animals in the city.\nJared Bush and Phil Johnston wrote “Zootopia.” They told reporters that it started out as a spy movie [[Q24]] in several different contexts. But they changed the story [[Q25]] they found the animal world especially interesting. They said to [[Q26]] something like this. “What’s this world like? What’s the history of this world?” And then, Bush said, they went to the experts. Not only [[Q27]] the writers speak with people who study culture and group behavior, but also they talked with animal experts like zookeepers.\nThe creators have noted that the variety of animals was not easy [[Q28]] in drawings. In the movie, 64 species live in multiple neighborhoods [[Q29]] different animals’ living environments. Disney says “Zootopia” is its [[Q30]] animation yet. The extra effort is certainly paying off at the box office.",
+      "parts": [
+        {
+          "key": "Q21",
+          "number": "21",
+          "stem": "无提示词",
+          "score": 1
+        },
+        {
+          "key": "Q22",
+          "number": "22",
+          "stem": "praise",
+          "score": 1
+        },
+        {
+          "key": "Q23",
+          "number": "23",
+          "stem": "无提示词",
+          "score": 1
+        },
+        {
+          "key": "Q24",
+          "number": "24",
+          "stem": "set",
+          "score": 1
+        },
+        {
+          "key": "Q25",
+          "number": "25",
+          "stem": "无提示词",
+          "score": 1
+        },
+        {
+          "key": "Q26",
+          "number": "26",
+          "stem": "无提示词",
+          "score": 1
+        },
+        {
+          "key": "Q27",
+          "number": "27",
+          "stem": "无提示词",
+          "score": 1
+        },
+        {
+          "key": "Q28",
+          "number": "28",
+          "stem": "produce",
+          "score": 1
+        },
+        {
+          "key": "Q29",
+          "number": "29",
+          "stem": "represent",
+          "score": 1
+        },
+        {
+          "key": "Q30",
+          "number": "30",
+          "stem": "complex",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "no": "31–40",
+      "section": "选词填空",
+      "task": "匹配",
+      "stem": "Directions: After reading the passage below, fill in each blank with a proper word given in the box. Each word can be used only once. Note that there is one more word than you need.\nA. acknowledgement   B. actually   C. commonly   D. confirm\nE. conscious   F. crack   G. eliminate   H. independent\nI. log   J. shortcut   K. unimaginative",
+      "score": 10,
+      "passage": "Why Your Password May Not Be As Safe As It Seems\nDoes “qaz2ws” strike you as a nice safe password? What about “adgjmptw”? An analysis has found them to be among the passwords that are most (a) ________ used, which of course means they are not secure at all.\nWhen ten million passwords were leaked on to the internet, they appeared to (b) ________ that attempts by internet security experts to make us improve our password strength had been successful, even if, in the specific case of the leaked passwords, they are also completely pointless.\nWhile many of the passwords were still single words, such as “password”, there was also a clear attempt by many to make them harder to (c) ________. The problem was that people seemed to do so in the same way.\n“Users are becoming slightly more (d) ________ of what makes a password strong,” explained WP Engine, an internet company that performed the analysis. “For instance, adding a number or two at the end of a text phrase. That makes it better, right?”\nBut (e) ________ no. They found that almost half a million passwords did this—and in 20 per cent of those all people did was put the number “1” at the end.\nPerhaps this is why some companies are now trying to move gradually beyond passwords. Yahoo! is giving users the option to associate their mobile phone with an account, and have a single-use password texted to it each time they want to (f) ________ on.\nAlthough the service is voluntary, Dylan Casey, an executive at Yahoo!, said that it was “the first step to (g) ________ passwords”. He said it was a(n) (h) ________ that it was increasingly hard for people to remember all the passwords they had. “I don’t think we, as an industry, have done a good enough job of putting ourselves in the shoes of the people using our products,” he said.\nIt would certainly be a more sensible strategy than some people’s improving upon “password” by using “wasspord” or, tran5p053d numb3r5 f0r 13tt3r5.\n“We are, for the most part, predictably (i) ________ when it comes to choosing passwords, despite a decade of warnings from password strength checkers during sign-ups,” said WP Engine. “We love taking a(n) (j) ________, and so do password crackers.”",
+      "parts": [
+        {
+          "key": "Q31",
+          "number": "31",
+          "stem": "(a) 空",
+          "score": 1
+        },
+        {
+          "key": "Q32",
+          "number": "32",
+          "stem": "(b) 空",
+          "score": 1
+        },
+        {
+          "key": "Q33",
+          "number": "33",
+          "stem": "(c) 空",
+          "score": 1
+        },
+        {
+          "key": "Q34",
+          "number": "34",
+          "stem": "(d) 空",
+          "score": 1
+        },
+        {
+          "key": "Q35",
+          "number": "35",
+          "stem": "(e) 空",
+          "score": 1
+        },
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "(f) 空",
+          "score": 1
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "(g) 空",
+          "score": 1
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "(h) 空",
+          "score": 1
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "(i) 空",
+          "score": 1
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "(j) 空",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "no": "41–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "Directions: For each blank in the following passage there are four words or phrases marked A, B, C and D. Fill in each blank with the word or phrase that best fits the context.",
+      "score": 15,
+      "passage": "Ever been just about to call someone when the phone rings and the person in question is on the other end? Or have you experienced a sudden feeling of unease or danger even though you’re in a(n) [[Q41]] situation? If you don’t believe in it, you’ll put it down to [[Q42]] and an overactive imagination. But some people believe it is [[Q43]] that there is a sixth sense beyond smell, taste, touch, hearing and sight. Now, scientists are carrying out experiments not only to prove that it exists, but also to find out how you can [[Q44]] it to your advantage.\nDean Radin, a researcher in California, has set up the Boundary Institute in Los Altos and is currently using its website to recruit (招募) 4,000 people in 57 countries to find out if there are any [[Q45]] instances of sixth sense or, as he calls it, “precognition”—the ability to predict outcomes. The results so far are [[Q46]]. In a card test, where you have to [[Q47]] which of the five cards on a computer screen will be turned over to reveal a picture, the top scorers hit the right card 48% of the time—the [[Q48]] of this happening are 2,669 to 1.\n[[Q49]], Radin’s most famous study involves participants looking at a variety of images that are designed to stimulate a specific response. In the experiment, participants sit alone in a room in front of a computer, with devices attached to their bodies to measure changes in skin resistance and blood flow, which are measures of emotional arousal. Radin has found that one in six people has a rise in arousal before they see the road accident-type pictures, while remaining [[Q50]] before the tree-type pictures.\nBut even if you do accept that a sixth sense exists, the question is, does it actually [[Q51]]? Radin says it does. “The future of our civilisation depends on [[Q52]] that are being made now, whether it’s about how we farm our food, how we get rid of our waste or whether we allow chemicals to be included in everyday products. We don’t have answers to these important questions, yet what we decide on will [[Q53]] our lives for decades or longer. Anything we can do to improve our ability to predict future events is well worth the [[Q54]],” he says. “If it turns out that some people can genuinely forecast the future some of the time, as I believe the data shows, then [[Q55]] this ability is as important as cutting-edge science.”",
+      "parts": [
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "unfamiliar",
+            "tough",
+            "harmless",
+            "ridiculous"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "coincidence",
+            "resistance",
+            "innovation",
+            "distraction"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "mystery",
+            "evidence",
+            "falsehood",
+            "innocence"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "alter",
+            "define",
+            "find",
+            "use"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "historical",
+            "strange",
+            "mistaken",
+            "true"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "extraordinary",
+            "inevitable",
+            "alarming",
+            "disappointing"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "ask",
+            "guess",
+            "recall",
+            "learn"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "figures",
+            "methods",
+            "scores",
+            "chances"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "However",
+            "Otherwise",
+            "Meanwhile",
+            "Consequently"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "active",
+            "calm",
+            "silent",
+            "alert"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "serve any purpose",
+            "take any advantage",
+            "make any progress",
+            "win any support"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "inquiries",
+            "decisions",
+            "donations",
+            "comparisons"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "ruin",
+            "improve",
+            "affect",
+            "wait"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "expense",
+            "risk",
+            "effort",
+            "wait"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "proving",
+            "challenging",
+            "limiting",
+            "understanding"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "no": "56–59",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "Directions: Read the following passage. Each question or unfinished statement has four choices marked A, B, C and D. Choose the one that fits best according to the information given in the passage you have just read.",
+      "score": 8,
+      "passage": "What happens in a particular class on a particular day depends on the interactions that occur between the teacher, the students, and the material being studied. The classroom context, generally speaking, includes all those factors that influence what happens during teaching and learning. These factors operate on different levels.\nThe physical context, for example, influences what happens in the classroom. Space may restrict participation, depending on how a teacher interprets the situation. Some teachers use their surroundings to promote learning. Notice boards reflect themes or topics being studied; a display area presents students’ written work for others to read. Of course, some teachers remain unaware of the physical environment that they and their students inhabit together. A room, after all, is just a room. Yet the physical environment of the classroom affects the nature and types of interactions that will occur. Straight rows of tables, for example, are favourable to classroom lectures and turn-taking routines in which students one by one, recite answers to a teacher’s questions.\nA room isn’t just a room for teachers who seek to make the physical environment suitable for interactive learning. Interactive learning invites thinking, reading, writing, speaking, listening, and sharing. Such classrooms are arranged for individuals rather than for the “class” as a whole; they welcome students as active participants. Various physical arrangements encourage interactive learning, but they depend on the size of the room and the furniture that is available.\nA class can be organized for individual, group, or whole-class activities. Students are initially assigned seats at a combination of small and large tables. However, when the students work individually or in groups, they are free to abandon the assigned seating. The chalkboard occupies a central position in the room to accommodate whole-class study.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "According to the passage, “the physical context” (paragraph 2) may include ________.",
+          "score": 2,
+          "choices": [
+            "teachers’ roles",
+            "themes being studied",
+            "a display area",
+            "students’ participation"
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "Which of the following is the most suitable for a classroom lecture?",
+          "score": 2,
+          "choices": [
+            "{{media:001}}",
+            "{{media:002}}",
+            "{{media:003}}",
+            "{{media:004}}"
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "From the last paragraph, we can learn that ________.",
+          "score": 2,
+          "choices": [
+            "classrooms should be arranged for the class as a whole",
+            "the chalkboard should be abandoned during group work",
+            "seating can be changed for different classroom activities",
+            "interaction can be encouraged by combining small and large tables"
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "What is the passage mainly about?",
+          "score": 2,
+          "choices": [
+            "The physical classroom environment varies with different types of interaction.",
+            "The physical environment is a deciding factor for a successful lesson.",
+            "Interactive learning depends on individuals’ active involvement.",
+            "Group work has become a trend in classroom teaching."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "no": "63–66",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "Directions: Read the following passage. Each question or unfinished statement has four choices marked A, B, C and D. Choose the one that fits best according to the information given in the passage you have just read.",
+      "score": 8,
+      "passage": "We’ve all heard the dangers of helicopter parenting. Remaining too involved in a kid’s life, especially throughout college, can lead to depression, lack of self-reliance and feelings of entitlement.\nThis wisdom seems sound. But some academics and educators now say they see signs of a troubling resistance. The concern: that too much of warnings and horror stories—the cover of Julie Lythcott-Haims’ bestseller How to Raise an Adult instructs moms and dads to avoid “the overparenting trap” —is discouraging parents from getting involved at all.\n“Yes, parents can be intruders,” says Marjorie Savage, a researcher in the University of Minnesota. “At the same time, there are increasing examples of parents refusing to step up when students genuinely need their family.” At Hofstra University, for example, parents now ask embarrassedly about mental-health and campus-safety resources, as if bringing up those topics were forbidden, says Branka Kristic, who heads the family-outreach programs. And Savage recalls talking to a mom who kept quiet about her son’s signs of depression until right before he failed a semester. She did not want to “helicopter in.”\nThat means colleges, which have spent the past decade learning to cope with parents who get too involved, now have a different problem. In recent years, hundreds of colleges have either launched or increased their parent offices, which serve as one-stop shops for moms and dads looking to make complaints, report problems and generally stay in touch.\nMuch of this began, of course, because schools were forced to cope with a generation of students connected with their parents like never before. On average, they communicate 22.1 times per week, according to research from Barbara Hofer, a psychology professor at Middlebury College. That’s more than twice the rate of a decade ago, before almost every student had a smartphone.\nWith some moms and dads thinking twice of contacting the school in the first place, some programs are being used to encourage a more balanced approach, often through email and other social media. Hofstra’s Kristic advises parents to “be a guide, while granting that the student owns the journey.” That means asking questions, listening to answers, being patient and trusting kids to resolve their own problems. But if issues persist, or if a student is in serious mental or physical danger, it also means hopping in the chopper, at least for a little while.",
+      "parts": [
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "In paragraph 3, parents of Hofstra University students are mentioned to ________.",
+          "score": 2,
+          "choices": [
+            "show that parents have gone to the other extreme of overparenting",
+            "provide educators with a new understanding of overparenting",
+            "give a further example of supportive overparenting",
+            "place emphasis on the necessity of overparenting"
+          ]
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "The phrase “hopping in the chopper” in the last paragraph refers to ________.",
+          "score": 2,
+          "choices": [
+            "having trust in kids",
+            "stepping in to solve kids’ problems",
+            "joining a family-outreach program",
+            "turning to social media for help"
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "What can be inferred from the passage?",
+          "score": 2,
+          "choices": [
+            "Mental-health and campus-safety resources are forbidden topics among parents.",
+            "How to Raise an Adult encourages parents to get engaged in family education.",
+            "Overparenting is no longer a problem because of students’ self-reliance.",
+            "There was less student-parent communication in the past than today."
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "Which of the following is the best title for the passage?",
+          "score": 2,
+          "choices": [
+            "Why Colleges Need Helicopter Parents",
+            "How to Improve Parent-school Relations",
+            "Why Overparenting Is in Question",
+            "How to Communicate More as Parents"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 20,
+      "no": "67–70",
+      "section": "六选四",
+      "task": "匹配",
+      "stem": "Directions: Read the following passage. Fill in each blank with a proper sentence given in the box. Each sentence can be used only once. Note that there are two more sentences than you need.\nA. The two types of comics are created in very different ways.\nB. But for people who love comic books, they can be a fantastic escape from the tough realities of modern life.\nC. They find it hard to understand why comic books appeal so many people.\nD. Comics have lost its charm in America.\nE. In Japan, the contrast couldn’t be greater.\nF. Manga heroes look smaller, younger than all-conquering American heroes who have large muscles and lots of themed clothes.",
+      "score": 8,
+      "passage": "Japanese and American Comic Book Heroes\nTo some people, the idea of reading comic books seems childish. (a) ________ Comics are published globally, but Japanese and American versions dominate the market despite the fact—or perhaps because—they differ in a number of ways.\n(b) ________ American comics are a group effort, beginning with the story-writing team and the artist who produces drawings of initial ideas. When these drafts are finalized, the outlines, dialogue, and color are added. Also, creators of comic superheroes sometimes sell their titles to other creative teams, who keep the superhero “alive.” This is in sharp contrast to manga (日本漫画) creators, who are often individual authors merely responsible for the storylines, dialogue, and artwork. When a manga creator decides to stop, so does the hero.\nAnother difference is the appearance of the heroes. (c) ________ Also, manga heroes rarely look Japanese, and the stories do not typically take place in a Japanese context. However, American comic heroes, despite their masks, are proudly American and are admired for their readiness to defend U.S. cities.\nProbably the biggest difference is the readership. Up until the 1950s, American comic books were read by both children and adults, with popular titles such as Superman selling as many as half a million copies per month. The arrival of TV, however, led to a decline in sales so that now the average reader of an American comic book is a teenage boy with an interest in superheroes. (d) ________ There manga sales are still booming, reaching as high as $7 billion each year largely because readers range from young boys and girls up to middle-aged men and women. Manga for men and boys, like the American comics, tend to be action-oriented, while manga for women and girls tend to be focused on relationships.",
+      "parts": [
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "(a) 空",
+          "score": 2
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "(b) 空",
+          "score": 2
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "(c) 空",
+          "score": 2
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "(d) 空",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 21,
+      "no": "71",
+      "section": "概要写作",
+      "task": "概要写作",
+      "stem": "Directions: Read the following passage. Summarize the main idea and the main point(s) of the passage in no more than 60 words. Use your own words as far as possible.",
+      "score": 10,
+      "passage": "Shyness\nIf you suffer from shyness, you are not alone, for shyness is a universal phenomenon. It is not surprising that social scientists are exploring its environmental causes.\nThe first environmental cause of shyness may be a child’s home and family life. Today’s children are growing up in smaller and smaller families, with fewer and fewer relatives living nearby. Growing up in homes in which both parents work full time, children may not have the socializing experience of frequent visits by neighbors and friends. Because of their lack of social skills, they may begin to feel shy when they start school.\nA second environmental cause of shyness in an individual may be one’s culture. In a large study conducted in Japan, 57 percent of participants rated themselves as shy. Researchers Lynne Henderson and Philip Zimbardo say, “One explanation is that in Japan, an individual’s performance success is credited externally to parents, grandparents, teachers, coaches, and others, while failure is entirely blamed on the person.” Therefore, Japanese learn not to take risks in public and rely instead on group-shared decisions.\nTechnology may also play a role. In the United States, the number of young people who report being shy has risen from 40 percent to 50 percent in recent years. Due to our huge advances in technology, watching television, playing video games, and surfing the Web have replaced recreational activities that involve social interaction for many young people. Adults, too, are becoming more isolated as a result of technology. Face-to-face interactions with bank clerks, gas station attendants, and shop assistants are no longer necessary because people can use machines to do their banking, fill their gas tanks, and order goods. In short, they become shy.\nIt appears that most people have experienced shyness at some time in their lives. Therefore, if you are shy, you have lots of company.",
+      "parts": [
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "按要求概括短文。",
+          "score": 10
+        }
+      ]
+    },
+    {
+      "order": 22,
+      "no": "72",
+      "section": "翻译",
+      "task": "翻译",
+      "stem": "Directions: Translate the following sentences into English, using the words given in the brackets.",
+      "score": 3,
+      "passage": "你不必在乎他人对你的评论。(care)",
+      "parts": [
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "请用所给词完成翻译。",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "order": 23,
+      "no": "73",
+      "section": "翻译",
+      "task": "翻译",
+      "stem": "Directions: Translate the following sentences into English, using the words given in the brackets.",
+      "score": 3,
+      "passage": "大量阅读书籍有助于我们的成长。(expose)",
+      "parts": [
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "请用所给词完成翻译。",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "no": "74",
+      "section": "翻译",
+      "task": "翻译",
+      "stem": "Directions: Translate the following sentences into English, using the words given in the brackets.",
+      "score": 4,
+      "passage": "你的网站内容越实用，使用起来越方便，就越有可能成功。(the more…, the more…)",
+      "parts": [
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "请用所给词完成翻译。",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "order": 25,
+      "no": "75",
+      "section": "翻译",
+      "task": "翻译",
+      "stem": "Directions: Translate the following sentences into English, using the words given in the brackets.",
+      "score": 5,
+      "passage": "正因为她按部就班地实现了每一个短期目标，才会在科学领域不断有所突破。(It)",
+      "parts": [
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "请用所给词完成翻译。",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "no": "76",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "Directions: Write an English composition in 120-150 words according to the instructions given below in Chinese.\n假设你是明启中学的学生王磊，你的好友李宏今年暑期将赴英国参加为期两个月的海外交流活动。如果选择主办方安排的住宿，他需要额外支付较高的费用。但他也可以通过为当地社区养老院提供每月三十小时的义工服务，获得在养老院免费住宿的机会。李宏通过邮件向你征求意见。写一封回信，内容须包括：\n1. 你对此事的明确态度；\n2. 你的理由。",
+      "score": 25,
+      "parts": [
+        {
+          "key": "Q76",
+          "number": "76",
+          "stem": "按要求完成写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "001": {
+      "web": "figures/001.svg",
+      "print": "figures/001.pdf"
+    },
+    "002": {
+      "web": "figures/002.svg",
+      "print": "figures/002.pdf"
+    },
+    "003": {
+      "web": "figures/003.svg",
+      "print": "figures/003.pdf"
+    },
+    "004": {
+      "web": "figures/004.svg",
+      "print": "figures/004.pdf"
+    }
+  },
+  "figureHashes": {
+    "figures/001.svg": "8063add6067a69e511d745a0d478228a71a60bd4813857bcf1971f477ccd31ba",
+    "figures/001.pdf": "d6eac332c80e9c9a992cc812c8ee42e4fb2b4e7d6a88d249bf93d53355c80912",
+    "figures/002.svg": "5277a53e9d92939521cc90a79490bfbaafeead639f36c6b987abe036ed8d94e2",
+    "figures/002.pdf": "cc5a5c96a9895242c3af4bf8aa2b26c9ae5563117278abbf0194fd1e92d3a377",
+    "figures/003.svg": "e63edb71ca4f81332fd2b1c9456dba726f121176fb0686fcf988e62b5848ab9d",
+    "figures/003.pdf": "c7b17767955ffa5de3f59061d3d0fb75e10cf1d311256fc2393911e64141dabd",
+    "figures/004.svg": "8bdd7a562f52d9e919c09281466efab285db90f14134c9685f84708a384325bd",
+    "figures/004.pdf": "24c2a3482372eba59538f7906ac3b0309ca8267b55c6edb09b48f7bd91a73d61"
+  }
+}

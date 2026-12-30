@@ -1,0 +1,134 @@
+{
+  "year": 2024,
+  "paper": "北京 2024 届第 1 次英语听说 第 3、4 场（2023-12-16，考后整理）",
+  "category": "北京听说附卷",
+  "status": "部分题组",
+  "missing": "听后选择 1–14、未核实考场录音",
+  "evidence": "按场次核对的考后书面材料。没有可确认的考场原声，未采用教学录音转写。",
+  "items": 9,
+  "listeningStatus": "可读 1 组听力原文，朗读材料见题面，以本页已列材料为准",
+  "listeningGroups": 1,
+  "groups": [
+    {
+      "order": 10,
+      "no": "15–18及转述",
+      "section": "第二大题 · 听后记录并转述",
+      "task": "听力",
+      "stem": "先听短文两遍，根据所听内容和提示将表中缺少的关键信息补全，每空只填一个词。再听一遍，用英语转述短文内容。\n{{table}}",
+      "table": [
+        [
+          {
+            "text": "How to Correct Misunderstandings Between Friends",
+            "colspan": 2
+          }
+        ],
+        [
+          {
+            "text": "(a) ______ the cause of the problem.",
+            "rowspan": 2
+          },
+          "Find out the root"
+        ],
+        [
+          "Be ready to take the responsibility"
+        ],
+        [
+          {
+            "text": "Find the right time and place",
+            "rowspan": 2
+          },
+          "Pick a proper time to (b) ______ to your friends"
+        ],
+        [
+          "Choose a private and quiet place"
+        ],
+        [
+          {
+            "text": "Admit your (c) ______",
+            "rowspan": 2
+          },
+          "Apologize in a(n) (d) ______ way"
+        ],
+        [
+          "Focus on making up with your friends..."
+        ]
+      ],
+      "score": 15.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Hello everyone, I am Sam Smith. Misunderstandings sometimes happen between friends. Here are some tips to correct them. First, know the cause of the problem. Take time to find out the root of the problem. This is the first step to work out the solutions. Then, you must be ready to take the responsibility if you have caused the problem. Second, find the right time and place. You'd better try to pick a proper time to talk to your friends, never deal with the problem while you are still angry. Also, it's necessary to choose a private and quiet place, and this also helps to solve the problem effectively. Third, admit your mistake. If you realize that it's your fault, apologize to your friends in a direct way, even if you've made no mistake, it's okay to say sorry. It's better to focus on making up with your friends rather than looking for the mistakes. Hope you'll find these tips helpful."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "(a) … the cause of the problem",
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "(b) Pick a proper time to … to your friends",
+          "score": 1.5
+        },
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "(c) Admit your …",
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "(d) Apologize in a(n) … way",
+          "score": 1.5
+        },
+        {
+          "key": "RT",
+          "number": "5",
+          "stem": "从下面的提示开始口头转述。\nSam Smith gives some tips on how to correct misunderstandings between friends, According to Sam, ...",
+          "score": 9
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "短文朗读及回答1–3",
+      "section": "第三大题 · 短文朗读和回答问题",
+      "task": "口语",
+      "stem": "准备时阅读短文和三个问题。先朗读短文，再根据短文内容依次用英语口头回答问题。",
+      "score": 14,
+      "passage": "City walk is a form of urban tour that started in the United Kingdom. Nowadays, it's becoming a trend in China. City walk puts strong stress on going deep into a city's history, culture and many other things.\n\nUnlike traditional tours, city walk is special because its routes focus on less well-known spots in a city. For example, city walkers may choose a route and move on foot, seeking interactions with locals on their way.\n\nWhy is city walk popular? First, by taking city walks, tourists can know more about a city. This allows them to connect personally with it. Second, local people can explore their own city more deeply. Finally, city walk is good for both mental and physical health, because it involves walking for a long time.",
+      "parts": [
+        {
+          "key": "RD",
+          "number": "1",
+          "stem": "朗读短文。",
+          "score": 8
+        },
+        {
+          "key": "OR1",
+          "number": "OR1",
+          "stem": "Where was city walk started?",
+          "score": 2
+        },
+        {
+          "key": "OR2",
+          "number": "OR2",
+          "stem": "Why is city walk special?",
+          "score": 2
+        },
+        {
+          "key": "OR3",
+          "number": "OR3",
+          "stem": "Please list two reasons why city walk is popular.",
+          "score": 2
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

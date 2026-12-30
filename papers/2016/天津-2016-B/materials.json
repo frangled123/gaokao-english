@@ -1,0 +1,408 @@
+{
+  "year": 2016,
+  "paper": "天津 2016 B",
+  "category": "分场",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "按场次与适用地区对照，见分场及卷型另核表",
+  "items": 15,
+  "listeningStatus": "可读 8 组听力原文",
+  "listeningGroups": 8,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Have you got any plan for the weekend?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. I'm going to buy a dress for my sister's wedding."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What is the woman going to do this weekend?",
+          "choices": [
+            "Go shopping.",
+            "Get married.",
+            "Make a plan."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Did you see last night's film on Channel 9?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I meant to see it, but a friend of mine came to see me. We had a long talk about our business."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What did the man do last night?",
+          "choices": [
+            "He went to see a film.",
+            "He talked with his friend.",
+            "He watched TV at home."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Excuse me. Do you know the name of this painting?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm not sure, but I think it's by a Spanish artist. You can look it up in the catalog."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "Where does the conversation most probably take place?",
+          "choices": [
+            "In a travel agency.",
+            "In a lecture hall.",
+            "In an art gallery."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I heard you caught a cold. How are you doing today?"
+        },
+        {
+          "speaker": "A",
+          "text": "I can't complain. At least I'm out of bed."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "How is the man today?",
+          "choices": [
+            "He is cold.",
+            "He is better.",
+            "He is sick in bed."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Would you mind if I used your phone?"
+        },
+        {
+          "speaker": "A",
+          "text": "Help yourself. It's on the table over there."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What does the man tell the woman to do?",
+          "choices": [
+            "Use the phone on the table.",
+            "Help herself to some food.",
+            "Bring some food to the table."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–8",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Good morning. What can I do for you?"
+        },
+        {
+          "speaker": "B",
+          "text": "Good morning. I want to get in shape and I need some help."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, you've come to the right place. Have you been doing any exercise lately?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm afraid not."
+        },
+        {
+          "speaker": "A",
+          "text": "OK. Then, we'll start off slow. Which type of exercise do you enjoy doing?"
+        },
+        {
+          "speaker": "B",
+          "text": "I like dancing, but I hate jogging. I don't mind doing some weight-lifting, though."
+        },
+        {
+          "speaker": "A",
+          "text": "Great. That gives us plenty to work with. How often can you work out?"
+        },
+        {
+          "speaker": "B",
+          "text": "Twice or three times a week would be good."
+        },
+        {
+          "speaker": "A",
+          "text": "Why don't we start with a dancing class twice a week followed by a little weight-lifting, and then build up gradually?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sounds fine to me. How do I sign up for the classes?"
+        },
+        {
+          "speaker": "A",
+          "text": "We'll need you to join the gym and then you can choose the classes that fit your schedule best."
+        },
+        {
+          "speaker": "B",
+          "text": "Great! I can't wait to get started. Thanks for your advice."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "What exercise does the woman dislike?",
+          "choices": [
+            "Dancing",
+            "Jogging",
+            "Weight-lifting."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What is the woman advised to do first?",
+          "choices": [
+            "Join the gym.",
+            "Make a training plan.",
+            "Choose suitable classes."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "How does the woman feel about the classes?",
+          "choices": [
+            "She is doubtful.",
+            "She is disappointed.",
+            "She is eager to start."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "9–11",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hey, Cathy. Are you going to the football game on Saturday?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, Tim. I'm not a big football fan."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, you'll regret it."
+        },
+        {
+          "speaker": "B",
+          "text": "Why, are you going?"
+        },
+        {
+          "speaker": "A",
+          "text": "Of course. It should be a really good game. Neither team has been defeated so far and this game will decide who can go to the final."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, that sounds like it could be an exciting game. What time does it start?"
+        },
+        {
+          "speaker": "A",
+          "text": "At two o'clock, but it's good to get there an hour early. Everyone likes to hang out before the game actually begins."
+        },
+        {
+          "speaker": "B",
+          "text": "And how much are the tickets?"
+        },
+        {
+          "speaker": "A",
+          "text": "The tickets are free with your student card; you just have to pick them up at the stadium by the end of the day today."
+        },
+        {
+          "speaker": "B",
+          "text": "I'm glad I ran into you. I think my first football game will be this weekend!"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "Why is the game worth watching?",
+          "choices": [
+            "It is free.",
+            "It is the final.",
+            "It could be exciting."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What time does the man suggest arriving for the game?",
+          "choices": [
+            "At one.",
+            "At two.",
+            "At three."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What will the woman probably do on Saturday?",
+          "choices": [
+            "Watch a football game.",
+            "Study for the whole day.",
+            "Pick up a ticket for the game."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "12–15",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Now, ladies and gentlemen, just a few safety rules before you drive off. The most important one is to stay in your car at all times. Otherwise you might end up as fast food; and you mustn't feed the animals; sometimes the deer come close if they see you eating, but they don't need any more food, believe me! Now, never use flash when you take pictures, not even with the little bears hidden in the trees; they might be frightened. Also, you should keep your car windows closed; animals can be very curious! Last week, a monkey jumped into a car and the people were bitten. You are allowed to eat and drink in your cars, of course, but please remember that every car has been given rubbish bags. So throw any rubbish in there and not out of the window. And finally, please, don't make too much noise. If you listen, you will..."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What is the main focus of the speaker?",
+          "choices": [
+            "Scenery.",
+            "Safety.",
+            "Environment."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What are people allowed to do there?",
+          "choices": [
+            "Feed animals.",
+            "Roll down car windows.",
+            "Take pictures without flash."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "Which animal was involved in the accident?",
+          "choices": [
+            "A deer.",
+            "A bear.",
+            "A monkey."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What is probably the speaker?",
+          "choices": [
+            "A headmaster",
+            "A tour guide.",
+            "An animal doctor."
+          ],
+          "score": 1.5
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

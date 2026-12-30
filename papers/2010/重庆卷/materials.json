@@ -1,0 +1,1443 @@
+{
+  "year": 2010,
+  "paper": "重庆卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "同期媒体分题原图，1–86 题",
+  "items": 86,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Your red and green T-shirt looks nice."
+        },
+        {
+          "speaker": "B",
+          "text": "Thank you, but I like blue best."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What color does the woman like best?",
+          "choices": [
+            "Red.",
+            "Green.",
+            "Blue."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Jane, did Tom borrow your book?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, Peter did."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "Who borrowed the book?",
+          "choices": [
+            "Jane.",
+            "Tom.",
+            "Peter."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The music and the flowers are lovely."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, but most importantly of all, the food is delicious."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "Where does the conversation most probably take place?",
+          "choices": [
+            "In a restaurant.",
+            "In a flower shop.",
+            "At a concert."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you still work for the government?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, I am teaching English in the school. I like it very much."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What is the conversation mainly about?",
+          "choices": [
+            "The woman's job.",
+            "The woman's study.",
+            "The woman's hobby."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Excuse me. Would you mind if I use your phone?"
+        },
+        {
+          "speaker": "B",
+          "text": "Help yourself. It's on the table over there."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What does the woman mean?",
+          "choices": [
+            "The man should help himself.",
+            "The man may use the phone.",
+            "The man should sit at the table."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–8",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Excuse me, have you been waiting long?"
+        },
+        {
+          "speaker": "B",
+          "text": "About ten minutes."
+        },
+        {
+          "speaker": "A",
+          "text": "Did you notice whether the No. 7 bus has gone by?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not yet. I am waiting for the bus myself. It's always a little late."
+        },
+        {
+          "speaker": "A",
+          "text": "Good, thanks."
+        },
+        {
+          "speaker": "B",
+          "text": "You are not American, are you?"
+        },
+        {
+          "speaker": "A",
+          "text": "No, I am from Spain."
+        },
+        {
+          "speaker": "B",
+          "text": "Wow, your English is very good. How long have you learned it?"
+        },
+        {
+          "speaker": "A",
+          "text": "Nine months."
+        },
+        {
+          "speaker": "B",
+          "text": "Just nine months? That's excellent."
+        },
+        {
+          "speaker": "A",
+          "text": "Thank you. But there's still a lot for me to learn."
+        },
+        {
+          "speaker": "B",
+          "text": "How long are you going to stay in this country?"
+        },
+        {
+          "speaker": "A",
+          "text": "Another two months. Then I'll have to go back to Spain to start work."
+        },
+        {
+          "speaker": "B",
+          "text": "My daughter went to Spain five months ago. She is a doctor you know."
+        },
+        {
+          "speaker": "A",
+          "text": "Really? What does she think of Spain?"
+        },
+        {
+          "speaker": "B",
+          "text": "It's beautiful. She likes it very much."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, look, here comes the bus."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Where does the conversation probably take place?",
+          "choices": [
+            "In a school.",
+            "At a bus stop.",
+            "In a hospital."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "How long has the man learned English?",
+          "choices": [
+            "Two months.",
+            "Five months.",
+            "Nine months."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What is the relationship between the two speakers?",
+          "choices": [
+            "Strangers.",
+            "Friends.",
+            "Couple."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "9–11",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hi, Tina."
+        },
+        {
+          "speaker": "B",
+          "text": "Hi, Frank. How is everything?"
+        },
+        {
+          "speaker": "A",
+          "text": "Nothing special. I was just wondering if you want to go out tonight."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I was thinking of studying in the library. What exactly have you got in mind?"
+        },
+        {
+          "speaker": "A",
+          "text": "I thought we could just go for a walk, maybe down to the park."
+        },
+        {
+          "speaker": "B",
+          "text": "Tonight? You must be joking, it's so cold."
+        },
+        {
+          "speaker": "A",
+          "text": "Or... there is a new movie in town. How about that?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sounds great. What time does it start?"
+        },
+        {
+          "speaker": "A",
+          "text": "8:50."
+        },
+        {
+          "speaker": "B",
+          "text": "Good. Where are we going to meet?"
+        },
+        {
+          "speaker": "A",
+          "text": "It will be easier if we meet at the cinema."
+        },
+        {
+          "speaker": "B",
+          "text": "OK, which cinema?"
+        },
+        {
+          "speaker": "A",
+          "text": "Err... the one near the town hall. You know, opposite the bank."
+        },
+        {
+          "speaker": "B",
+          "text": "I see, let's meet there at 8:30."
+        },
+        {
+          "speaker": "A",
+          "text": "Sure, see you then."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What did the woman plan to do at first?",
+          "choices": [
+            "Study at the library.",
+            "Walk in the park.",
+            "Go to the cinema."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "When does the movie start?",
+          "choices": [
+            "At 8:15.",
+            "At 8:30.",
+            "At 8:50."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "Where are the two speakers going to meet?",
+          "choices": [
+            "At the cinema.",
+            "In the Town Hall.",
+            "In the bank."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "12–14",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Mary, don't forget tomorrow is your mom's birthday."
+        },
+        {
+          "speaker": "B",
+          "text": "Goodness me. I almost forgot it. I have been terribly busy lately. How shall we celebrate it, dad?"
+        },
+        {
+          "speaker": "A",
+          "text": "First of all, a birthday present. I bought her a nice watch."
+        },
+        {
+          "speaker": "B",
+          "text": "Then I will get mom a beautiful dress. It will make her look younger."
+        },
+        {
+          "speaker": "A",
+          "text": "I am sure she'll love it. And I am going to bake a big birthday cake for her."
+        },
+        {
+          "speaker": "B",
+          "text": "Great. Shall we have a special dinner?"
+        },
+        {
+          "speaker": "A",
+          "text": "Sure, what about a French dinner? Your mom loves French food."
+        },
+        {
+          "speaker": "B",
+          "text": "Good idea. Where shall we have it?"
+        },
+        {
+          "speaker": "A",
+          "text": "At home. I've learned to cook a few French dishes. I want it to be a surprise."
+        },
+        {
+          "speaker": "B",
+          "text": "That will surely surprise mom."
+        },
+        {
+          "speaker": "A",
+          "text": "When are you going to buy the gift, Mary?"
+        },
+        {
+          "speaker": "B",
+          "text": "This afternoon after I finish my work."
+        },
+        {
+          "speaker": "A",
+          "text": "All right. And tonight I'll take her to a concert. I've got the tickets."
+        },
+        {
+          "speaker": "B",
+          "text": "How sweet."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What will the woman probably buy?",
+          "choices": [
+            "A watch.",
+            "A dress.",
+            "A cake."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What is the man going to do tonight?",
+          "choices": [
+            "Buy tickets.",
+            "Attend a concert.",
+            "Prepare a dinner."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What is the conversation mainly about?",
+          "choices": [
+            "Buying a surprise gift.",
+            "Preparing a dinner party.",
+            "Planning a birthday celebration."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "15–17",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Good evening, everyone. Welcome to our environmental protection club. It's a pleasure to see many new faces here. I am Mike Johnson, president of this club. Our club was set up in 1992 and the aim of the club is to make our life greener. So every member of this club is supposed to take some actions to protect our environment. We will have different activities to achieve our aim. As for the first month this term, we are going to do three things. On Friday afternoon this week, all members are supposed to plant trees in the east park. The next day, Jack Smith, professor of environmental science will give us a lecture. Besides, we may visit a farm nearby next Sunday if weather permits. Usually we have meetings on Mondays, but this week we will have another one on Wednesday to discuss the arrangements in detail."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "Who is Mike Johnson?",
+          "choices": [
+            "A new member of a club.",
+            "A president of a club.",
+            "A professor of environmental science."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What are the club members going to do on Friday?",
+          "choices": [
+            "Plant trees.",
+            "Attend a lecture.",
+            "Visit a farm."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "When is the next meeting for this week?",
+          "choices": [
+            "On Monday.",
+            "On Wednesday.",
+            "On Sunday."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "18–20",
+      "section": "听力 · 第三节",
+      "task": "听力",
+      "stem": "请听下面一段独白，用所听到的独白中的词或数填空，每空限填一个词或一个数。\n{{table}}",
+      "table": [
+        [
+          {
+            "text": "Weather Forecast for Europe",
+            "colspan": 3
+          }
+        ],
+        [
+          "Place",
+          "Weather Description",
+          "Temperature"
+        ],
+        [
+          "(a) ______",
+          "clear",
+          "23°C"
+        ],
+        [
+          "Rome",
+          "sunny",
+          "(b) ______ °C"
+        ],
+        [
+          "London",
+          "(c) ______",
+          "17°C"
+        ]
+      ],
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "And now the weather forecast for other parts of the world. First, let's take a look at Europe. As you can see from the weather map, tomorrow will be another warm day generally in all parts of the continent. Here is the forecast for some selected cities. The sky of Paris is clear and it's 23 degrees centigrade, a nice day for an outing. In Berlin, Germany, the temperature is a warm 18 degrees. The sun is shining. Rome enjoys the warm sunshine for a third day with the high temperature of 26 degrees. It's raining in Madrid, Spain, but it's not cold. The temperature is 20 degrees. While in London the rain finally stops, but it's quite windy. The temperature is 17 degrees. Well, that's all for Europe. Now, let's move to Asia."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "(a) clear",
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "(b) Rome",
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "(c) London",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "You ________ park here! It’s an emergency exit.",
+      "score": 1,
+      "choices": [
+        "wouldn’t",
+        "needn’t",
+        "couldn’t",
+        "mustn’t"
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The dictionary is what I want, but I don’t have enough money ________ me.",
+      "score": 1,
+      "choices": [
+        "by",
+        "for",
+        "in",
+        "with"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "He had lost his temper and his health in the war and never found ________ of them again.",
+      "score": 1,
+      "choices": [
+        "neither",
+        "either",
+        "each",
+        "all"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The book has been translated into thirty languages since it ________ on the market in 1973.",
+      "score": 1,
+      "choices": [
+        "had come",
+        "has come",
+        "came",
+        "comes"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "To improve the quality of our products, we asked for suggestions ________ had used the products.",
+      "score": 1,
+      "choices": [
+        "whoever",
+        "who",
+        "whichever",
+        "which"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Honey, let’s go out for dinner.\n— ________ I don’t have to cook.",
+      "score": 1,
+      "choices": [
+        "Forget it!",
+        "That’s great!",
+        "Why?",
+        "Go ahead."
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Everything comes with ________ price; there is no such ________ thing as a free lunch in the world.",
+      "score": 1,
+      "choices": [
+        "a, a",
+        "the, /",
+        "the, a",
+        "a, /"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "In China, the number of cities is increasing ________ development is recognized across the world.",
+      "score": 1,
+      "choices": [
+        "where",
+        "which",
+        "whose",
+        "that"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The palace caught fire three times in the last century, and little of the original building ________ now.",
+      "score": 1,
+      "choices": [
+        "remains",
+        "is remained",
+        "is remaining",
+        "has been remained"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The news shocked the public, ________ to great concern about students’ safety at school.",
+      "score": 1,
+      "choices": [
+        "having led",
+        "led",
+        "leading",
+        "to lead"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Why do you want to work for our company?\n— This is the job that I ________ for.",
+      "score": 1,
+      "choices": [
+        "looked",
+        "am to look",
+        "had looked",
+        "have been looking"
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Today, we will begin ________ we stopped yesterday so that no point will be left out.",
+      "score": 1,
+      "choices": [
+        "when",
+        "where",
+        "how",
+        "what"
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "At the meeting place of the Yangtze River and Jialing River ________, one of the largest cities in China.",
+      "score": 1,
+      "choices": [
+        "lies Chongqing",
+        "Chongqing lies",
+        "does lie Chongqing",
+        "does Chongqing lie"
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Many buildings in the city need repairing, but the one ________ first is the library.",
+      "score": 1,
+      "choices": [
+        "repaired",
+        "being repaired",
+        "repairing",
+        "to be repaired"
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Have you played baseball before? We need one more player.\n— ________. I like ball games, so I believe it will be fun to learn baseball.",
+      "score": 1,
+      "choices": [
+        "Sometimes",
+        "Not really",
+        "Never mind",
+        "That’s cool"
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 30.0,
+      "passage": "Introduction to Letters to Sam\nDear Reader，\nPlease allow me to tell you something before you read this book. When my [[Q36]],Sam, was born, my heart was filled with joy. I had been sitting in a wheelchair for 20 years before then, and I have been [[Q37]] ill many times. So I wondered if I would have the [[Q38]] to tell Sam what I had [[Q39]].\nFor years I have been hosting a program on the [[Q40]] and writing articles for a magazine. Being [[Q41]] to move freely, I have learned to sit still and keep my heart [[Q42]], exchanging thoughts with thousands of listeners and [[Q43]]. So when Sam was born, I [[Q44]] to tell him about school and friendship, romance and work, love and everything else. That’s how I started to write these [[Q45]]. I hoped that Sam would [[Q46]] them sooner or later.\nHowever, that expectation [[Q47]] when Sam showed signs of autism (自闭症) at the age of two. He had actually stopped talking before the discovery of the signs. He [[Q48]] to communicate with others, even the family members. That was [[Q49]] for me but didn’t stop me writing on. I realized that I had even [[Q50]] now to tell him. I wanted him to [[Q51]] what it means to be “different” from others, and learn how to fight against the misfortune he’ll [[Q52]] as I myself, his grandfather, did. I just [[Q53]] if I could write all that I wanted to say in the rest of my life.\nNow, [[Q54]] the book has been published, I have been given the chance. Every chapter in the book is a letter to Sam: some about my life, and all about what it means to be a [[Q55]].\nDaniel Gottlieb",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "son",
+            "nephew",
+            "brother",
+            "grandson"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "seriously",
+            "mentally",
+            "slightly",
+            "quietly"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "ability",
+            "time",
+            "courage",
+            "responsibility"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "written",
+            "suffered",
+            "observed",
+            "lost"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "Radio",
+            "television",
+            "stage",
+            "bed"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "ready",
+            "unable",
+            "anxious",
+            "eager"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "warm",
+            "broken",
+            "closed",
+            "open"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "hosts",
+            "visitors",
+            "readers",
+            "reporters"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "Began",
+            "stopped",
+            "forgot",
+            "decided"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "Letters",
+            "emails",
+            "books",
+            "diaries"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "find",
+            "read",
+            "collect",
+            "keep"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "developed",
+            "disappeared",
+            "changed",
+            "arrived"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "tried",
+            "refused",
+            "regretted",
+            "hoped"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "exciting",
+            "acceptable",
+            "strange",
+            "heartbreaking"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "less",
+            "everything",
+            "more",
+            "nothing"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "understand",
+            "explain",
+            "believe",
+            "question"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "fear",
+            "face",
+            "know",
+            "cause"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "felt",
+            "guessed",
+            "saw",
+            "doubted"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "as",
+            "once",
+            "though",
+            "if"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "teacher",
+            "child",
+            "man",
+            "writer"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "56–59",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "One morning more than thirty years ago, I entered the Track Kitchen, a restaurant where everyone from the humblest (卑微的)to the most powerful came for breakfast. I noticed an empty chair next to an elderly, unshaven man, who looked somewhat disheveled. He was wearing a worn-out hat and was alone. I asked if I might join him. He agreed quietly and I sat down to have my breakfast.\nWe cautiously began a conversation and spoke about a wide range of things. We never introduced ourselves. I was concerned that he might have no money and not be able to afford something to eat. So as I rose to go back to the counter and buy a second cup of coffee, I asked,\n“May I get you something ?”\n“A coffee would be nice.”\nThen I bought him a cup of coffee. We talked more ,and he accepted another cup of coffee. Finally, I rose to leave, wished him well, and headed for the exit. At the door I met one of my friends. He asked,\n“How did you get to know Mr. Galbreath?”\n“Who?”\n“The man you were sitting with. He is chairman of the Board of Churchill Downs.”\nI could hardly believe it. I was buying, offering a free breakfast, and feeling pity for one of the world’s richest and most powerful men!\nMy few minutes with Mr. Galbreath changed my life. Now I try to treat everyone with respect, no matter who I think they are, and to meet another human being with kindness and sincerity.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "What does the underlined word “disheveled” mean?",
+          "score": 2,
+          "choices": [
+            "Unfriendly.",
+            "Untidy.",
+            "Gentle.",
+            "Kind."
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "The author bought coffee for the old man because_____.",
+          "score": 2,
+          "choices": [
+            "he thought the old man was poor",
+            "he wanted to start a conversation",
+            "he intended to show his politeness",
+            "he would like to thank the old man"
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "How did the author probably feel after he talked with his friend?",
+          "score": 2,
+          "choices": [
+            "Proud.",
+            "Pitiful.",
+            "Surprised.",
+            "Regretful"
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "What is the message mainly expressed in the story?",
+          "score": 2,
+          "choices": [
+            "We should learn to be generous.",
+            "It is honorable to help those in need.",
+            "People in high positions are not like what we expect.",
+            "We should avoid judging people by their appearances."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "60–63",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Love, success, happiness, family and freedom—how important are these values to you? Here is one interview which explores the fundamental questions in life.\nQuestion: Could you introduce yourself first?\nAnswer: My name is Misbah, 27 years old. I was born in a war-torn area. Right now I’m a web designer.\nQ: What are your great memories?\nA: My parents used to take us to hunt birds, climb trees, and play in the fields. For me it was like a holiday because we were going to have fun all day long. Those are my great memories.\nQ: Does your childhood mean a lot to you?\nA: Yes. As life was very hard, I used to work to help bring money in for the family. I spent my childhood working, with responsibilities beyond my age. However, it taught me to deal with problems all alone. I learnt to be independent.\nQ: What changes would you like to make in your life?\nA: If I could change something in my life, I’d change it so that my childhood could have taken place in another area. I would have loved to live with my family in freedom. Who cares whether we have much money, or whether we have a beautiful house? It doesn’t matter as long as I can live with my family and we are safe.\nQ: How do you get along with your parents?\nA: My parents supported me until I came of age. I want to give back what I’ve got. That’s our way. But I am working in another city. My only contact with my parents now is through the phone, but I hate using it. It filters（过滤）out your emotion and leaves your voice only. My deepest feelings should be passed through sight, hearing and touch.",
+      "parts": [
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "In Misbah’s childhood, _____.",
+          "score": 2,
+          "choices": [
+            "he was free from worry",
+            "he liked living in the countryside",
+            "he was fond of getting close to nature",
+            "he often spent holidays with his family"
+          ]
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "What did Misbah desire most in his childhood?",
+          "score": 2,
+          "choices": [
+            "A colorful life.",
+            "A beautiful house.",
+            "Peace and freedom.",
+            "Money for his family."
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "How would Misbah prefer to communicate with his parents?",
+          "score": 2,
+          "choices": [
+            "By chatting on the Internet.",
+            "By calling them sometimes.",
+            "By paying weekly visits.",
+            "By writing them letters."
+          ]
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "If there were only one question left, what would it most probably be?",
+          "score": 2,
+          "choices": [
+            "What was your childhood dream?",
+            "What is your biggest achievement?",
+            "What is your parents’ view of you?",
+            "What was your hardest experience in the war?"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "64–67",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "It is hardly surprising that clothing manufacturers （生产商）follow certain uniform standards for various features（特征）of clothes. What seems strange , however, is that the standard adopted for women is the opposite of the one for men. Take a look at the way your clothes button. Men’s clothes tend to button from the right, and women’s from the left. Considering most of the world’s population-men and women-are right-handed, the men’s standard would appear to make more sense for women. So why do women’s clothes button from the left?\nHistory really seems to matter here. Buttons first appeared only on the clothes of the rich in the\n17th century, when rich women were dressed by servants. For the mostly right-handed servants, having women’s shirts button from the left would be easier. On the other hand, having men’s shirts button from the right made sense, too. Most men dressed themselves, and a sword drawn from the left with the right hand would be less likely to get caught in the shirt.\nToday women are seldom dressed by servants, but buttoning from the left is still the standard for them. Is it interesting? Actually, a standard , once set, resists change. At a time when all women’s shirts buttoned from the left, it would have been risky for any single manufacturer to offer women’s shirts that buttoned from the right. After all, women had grown so used to shirts which buttoned from the left and would have to develop new habits and skills to switch. Besides, some women might have found it socially awkward to appear in public wearing shirts that buttoned from the right, since anyone who noticed that would believe they were wearing men’s shirts.",
+      "parts": [
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "What is surprising about the standard of the clothing industry?",
+          "score": 2,
+          "choices": [
+            "It has been followed by the industry for over 400 years.",
+            "It is different for men’s clothing and women’s.",
+            "It works better with men than with women.",
+            "It fails to consider right-handed people."
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "What do we know about the rich men in the 17th century?",
+          "score": 2,
+          "choices": [
+            "They tended to wear clothes without buttons.",
+            "They were interested in the historical matters.",
+            "They were mostly dressed by servants.",
+            "They drew their swords from the left."
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "Women’s clothes still button from the left today because_____.",
+          "score": 2,
+          "choices": [
+            "adopting men’s style is improper for women",
+            "manufacturers should follow standards",
+            "modern women dress themselves",
+            "customs are hard to change"
+          ]
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "The passage is mainly developed by _____.",
+          "score": 2,
+          "choices": [
+            "analyzing causes",
+            "making comparisons",
+            "examining differences",
+            "following the time order"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "68–71",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Sitting on the peaceful coast of the Galapagos Islands, Ecuador, watching the sun move quietly into the sea, you shouldn’t forget that Charles Darwin (1809-1882) arrived here in 1835. He stayed on the islands for five weeks, observing various animals. This finally inspired (启发) his famous work, On the Origin of Species. You can certainly follow Darwin’s footsteps and enjoy a trip from four to seven days to the islands.\nThe islands are certainly a paradise (天堂) for wildlife, as there are no natural killers on the islands and the number of boats and visitors is under government control. Though you cannot walk freely as Darwin did about 200 years ago, each day is as impressive as it could be.\nThe most well-known animal of the Galapagos is the giant tortoise（巨型海龟），which can be seen moving slowly around the highlands of Santa Cruz, the second largest island in the archipelago （群岛）. Some of these creatures are so old that they might have been seen in their youth by Darwin himself.\nDespite strict control over activities and timing, your stay on the Galapagos will be remembered as a chain of incomparable pictures: diving with sea lions that swim and play within inches of you; feeling small sharks touch your feet as you swim; and most magically, seeing a whale and her baby surface with a great breath of air.\nTravelling between the islands and observing the wildlife that so inspired Darwin, you will feel as though you are getting a special view of an untouched world. At night you will sleep on board the ship, leaving the wildlife in complete occupation of the islands, which are as undisturbed now as they have been since the beginning of time.",
+      "parts": [
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "What do we know about Darwin’s visit to the islands?",
+          "score": 2,
+          "choices": [
+            "He studied different creatures on the islands",
+            "He completed his famous book on the islands",
+            "He was touched by the geography of the islands",
+            "He was attracted by well-known animals of the islands"
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "Which of the following plays a role in making the islands “a paradise for wildlife”?",
+          "score": 2,
+          "choices": [
+            "Animals on the islands feed on grass。",
+            "Local government forbids killing wildlife.",
+            "People cannot visit the islands as they wish.",
+            "Tourists are not allowed to touch the animals。"
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "Your stay on the islands will be most impressive mainly because of_____.",
+          "score": 2,
+          "choices": [
+            "the beautiful sea views",
+            "Darwin’s inspiring trip",
+            "a closer view of animals",
+            "various daring activities"
+          ]
+        },
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "Which of the following would be the best title for the passage ？",
+          "score": 2,
+          "choices": [
+            "A Unique Attraction for Wildlife Lovers",
+            "Galapagos as a Paradise for Adventurers",
+            "Charles Darwin as a Symbol of Galapagos",
+            "A Successful Example of Wildlife Protection"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "72–75",
+      "section": "阅读 E",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Humans are naturally drawn to other life forms and the worlds outside of our own. We take delight in the existence of creatures and even whole societies beyond our everyday lives.\nThis sense of wonder is universal. Look at the efforts that scientists have made to find out whether life of some kind exists on Mars, and the popularity of fantasy (幻想) literature or movies like The Lord of the Rings. This sense of wonder draws us to each other，to the world around us ,and to the world of make-believe. But have we gone so far in creating worlds of fantasy that we are missing the pleasure of other worlds that already exist all around us?\nHuman beings，as biologists have suggested，possess an inborn desire to connect with and understand other life forms. However, people，especially in big cities，often lead rather isolated lives. In a study of British schoolchildren，it was found that children by age eight were much more familiar with characters from television shows and video games than common wildlife. Without modern technology，a small pond could be an amazing world filled with strange and beautiful plants，insects，birds，and animals. When we lack meaningful interaction (交互) with the world around us, and sometimes even with our families and friends，we seek to understand and communicate with things that exist only in our imaginations or on a computer screen。\nThe world of make-believe is not necessarily bad, but when the world of fantasy becomes the only outlet（出路）for our sense of wonder，then we are really missing something. We are missing a connection with the living world. Other wonderful worlds exist all around us. But even more interesting is that if we look closely enough，we can see that these worlds, in a broad sense, are really part of our own.",
+      "parts": [
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "The popularity of The Lord of the Rings proves_____.",
+          "score": 2,
+          "choices": [
+            "the close connection between man and the fantasy world",
+            "the wonderful achievements of fantasy literature",
+            "the fine taste of moviegoers around the world",
+            "the general existence of the sense of curiosity"
+          ]
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "What can we infer from the underlined sentence in Paragraph 3? (“Without modern technology, a small pond could be an amazing world filled with strange and beautiful plants, insects, birds, and animals.”)",
+          "score": 2,
+          "choices": [
+            "People are far less familiar with the world of fantasy",
+            "The world around us could serve as a source of wonder",
+            "The world of fantasy can be mirrored by a small and lively pond.",
+            "Modern technology prevents us from developing our sense of wonder"
+          ]
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "If our sense of wonder relies totally on the world of make-believe, we will_____",
+          "score": 2,
+          "choices": [
+            "fail to appreciate the joy in our lives",
+            "be confused by the world of make-believe",
+            "miss the chance to recognize the fantasy world",
+            "be trapped by other worlds existing all around us"
+          ]
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "What is the main purpose of the passage?",
+          "score": 2,
+          "choices": [
+            "To show us the hidden beauty in our world.",
+            "To warn us not to get lost in the fantasy world.",
+            "To argue against the misuse of the sense of wonder.",
+            "To discuss the influence of the world of make-believe."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "76–85",
+      "section": "短文改错",
+      "task": "综合运用",
+      "stem": "以下标有行号的每一行均有一个错误，请找出并按下列情况改正。\n此行多一个词：把多余的词用斜线（＼）划掉，写出该词并也用斜线划掉。\n此行缺一个词：在缺词处加一个漏字符号（^），写出该加的词。\n此行错一个词：在错的词下划一横线，写出改正后的词。",
+      "score": 10,
+      "passage": "L1  Here is my idea about how a friend is like. Firstly,\nL2  a friend is someone you can share your secrets. If you\nL3  tell him a secret, never will he talks about it with anybody\nL4  else. Besides, a friend is always good listener when you\nL5  need one. After hear your sad stories, he will say some\nL6  words that is nice and warm. Still, your happiness makes\nL7  him happily too. What’s more, a good friend is willing to\nL8  offer the help to which you need, or can at least give you\nL9  some advices. In a word, friends are those you like and\nL10  trust, and you will enjoy every minute that you spent with\nthem.",
+      "parts": [
+        {
+          "key": "Q76",
+          "number": "76",
+          "stem": "第 1 行",
+          "score": 1
+        },
+        {
+          "key": "Q77",
+          "number": "77",
+          "stem": "第 2 行",
+          "score": 1
+        },
+        {
+          "key": "Q78",
+          "number": "78",
+          "stem": "第 3 行",
+          "score": 1
+        },
+        {
+          "key": "Q79",
+          "number": "79",
+          "stem": "第 4 行",
+          "score": 1
+        },
+        {
+          "key": "Q80",
+          "number": "80",
+          "stem": "第 5 行",
+          "score": 1
+        },
+        {
+          "key": "Q81",
+          "number": "81",
+          "stem": "第 6 行",
+          "score": 1
+        },
+        {
+          "key": "Q82",
+          "number": "82",
+          "stem": "第 7 行",
+          "score": 1
+        },
+        {
+          "key": "Q83",
+          "number": "83",
+          "stem": "第 8 行",
+          "score": 1
+        },
+        {
+          "key": "Q84",
+          "number": "84",
+          "stem": "第 9 行",
+          "score": 1
+        },
+        {
+          "key": "Q85",
+          "number": "85",
+          "stem": "第 10 行",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "第四部分第二节",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "假设你是李华，于2010年6月3日搭乘国外某航空公司航班（flight number BA793）回国后，发现遗失了一个行李箱（suitcase）。现请用英文给该航空公司写一封信，请他们帮你寻找。\n信件要点包括：\n•陈述写信原因\n•简要描述该行李\n•说明其重要性\n•期待回复并表示感谢\n注意：\n1. 词数100左右。\n2. 信件格式已为你给出。\n3. 请在答题卡上作答。",
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

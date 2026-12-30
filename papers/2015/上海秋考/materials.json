@@ -1,0 +1,1340 @@
+{
+  "year": 2015,
+  "paper": "上海秋考",
+  "category": "主目录",
+  "status": "部分题组",
+  "missing": "阅读 C（73–77）",
+  "evidence": "上海市教育考试院卷面，新浪教育同期发布 13 页题图。",
+  "items": 82,
+  "listeningStatus": "可读 14 组听力原文，以本页已列材料为准",
+  "listeningGroups": 14,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · Section A · 第1段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Sorry sir, your room will be ready soon."
+        },
+        {
+          "speaker": "A",
+          "text": "Don't you understand? I want to have a rest immediately."
+        },
+        {
+          "speaker": "N",
+          "text": "How does the man feel?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Impatient.",
+            "Confused.",
+            "Pleased.",
+            "Regretful."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · Section A · 第2段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do I have to come back for further treatment?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, but you need to come and have your teeth cleaned regularly."
+        },
+        {
+          "speaker": "N",
+          "text": "Where does the conversation most probably take place?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "Listen and choose.",
+          "choices": [
+            "At a bus stop.",
+            "At a laundry.",
+            "At the dentist's.",
+            "At the chemist's."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · Section A · 第3段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I have read all your books. You've just written a new one, haven't you?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, it's about a film star and will be translated into several languages."
+        },
+        {
+          "speaker": "N",
+          "text": "What is most probable about the man?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "Listen and choose.",
+          "choices": [
+            "An actor.",
+            "A salesman.",
+            "A translator.",
+            "A writer."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · Section A · 第4段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Could you bring my calculator back? I need it for my math homework."
+        },
+        {
+          "speaker": "A",
+          "text": "Sorry, I dropped it and now the ON button doesn't light up."
+        },
+        {
+          "speaker": "N",
+          "text": "What is the man's problem?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "Listen and choose.",
+          "choices": [
+            "He lost his classmate's homework.",
+            "He can't help the woman with her math.",
+            "He broke the woman's calculator.",
+            "He doesn't know where the “on” button is."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · Section A · 第5段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Andy, you've been standing in front of that sandwich counter forever."
+        },
+        {
+          "speaker": "A",
+          "text": "Sorry, I just wish they didn't give me so many choices."
+        },
+        {
+          "speaker": "N",
+          "text": "What can we learn from the conversation?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "Listen and choose.",
+          "choices": [
+            "The woman should go to another counter.",
+            "The woman gives the man so many choices.",
+            "The man dislikes the sandwiches offered there.",
+            "The man is having trouble deciding what to eat."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6",
+      "section": "听力 · Section A · 第6段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Ms. Chan, I was wondering if you could find out how I did on the mid-term exam."
+        },
+        {
+          "speaker": "B",
+          "text": "Sorry, Dr. White's out of town and I'm not in the position to give out that kind of information."
+        },
+        {
+          "speaker": "N",
+          "text": "What does the woman mean?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Listen and choose.",
+          "choices": [
+            "She has no idea where to find the man's exam result.",
+            "She isn't allowed to tell students their grades.",
+            "Dr. White hasn't finished grading the papers.",
+            "Dr. White doesn't want to be contacted while he's away."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "7",
+      "section": "听力 · Section A · 第7段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "What we need is a roommate who is neat and clean."
+        },
+        {
+          "speaker": "A",
+          "text": "Let's write that in the advertisement—Neatness, a must."
+        },
+        {
+          "speaker": "N",
+          "text": "What are the two speakers most probably going to do?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Move to a neat dormitory.",
+            "Find a person to share their apartment.",
+            "Clean the room with the roommate.",
+            "Write an article about their roommate."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "8",
+      "section": "听力 · Section A · 第8段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I hear that Bob is planning to study abroad."
+        },
+        {
+          "speaker": "B",
+          "text": "Not if I can talk him out of it. Believe me, I'm trying."
+        },
+        {
+          "speaker": "N",
+          "text": "What does the woman imply?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Bob won't take her advice.",
+            "Bob doesn't want to go abroad.",
+            "She doesn't think Bob should study overseas.",
+            "She hasn't talked to Bob since he went abroad."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "9",
+      "section": "听力 · Section A · 第9段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Is the snack bar always this deserted?"
+        },
+        {
+          "speaker": "A",
+          "text": "It's the end of the semester. Everyone's in the library."
+        },
+        {
+          "speaker": "N",
+          "text": "What does the man imply?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "Listen and choose.",
+          "choices": [
+            "The snack bar isn't usually so empty.",
+            "Dessert is served in the snack bar.",
+            "The snack bar is near the library.",
+            "Snacks aren't allowed in the library."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "10",
+      "section": "听力 · Section A · 第10段",
+      "task": "听力",
+      "stem": "Listen to the conversation and the question once. Choose the best answer to the question you hear.",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Look! It's going to pour. You'd better put your bike in the garage."
+        },
+        {
+          "speaker": "B",
+          "text": "Why bother? It's been through a lot worse and it still works fine."
+        },
+        {
+          "speaker": "N",
+          "text": "What will the woman most probably do?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "Listen and choose.",
+          "choices": [
+            "Take her bicycle to the repair shop.",
+            "Leave her bicycle outside.",
+            "Clean the garage after the rain stops.",
+            "Check if the garage is dry."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "11–13",
+      "section": "听力 · Section B · 第11段",
+      "task": "听力",
+      "stem": "Listen to the passage twice and the questions once. Choose the best answer to each question you hear.",
+      "score": 6,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "In cities all over the world, people go to cafés to relax alone or with friends. But in many cafes in Korea, you can do more than that. You can relax, and play with dogs at new dog cafes. The Snoopy Café is one of them. The dogs there are in cages around the room. First, you choose a dog. Then it comes out of its cage. You can buy food for it. The Bau House is different from the Snoopy Café. You don't have to choose a dog at the Bau House. All the dogs sit, play, or run around while people drink coffee and eat sandwiches. You can play with all the dogs at the Bau House. Lori Cheong goes to the Snoopy Café about once a week. She likes to play with Princess, her favorite dog. She often buys food for Princess, too. Lori likes to go to the Snoopy Café for many reasons. “I love dogs” she says, “but my apartment is too small for a dog. Also, dogs don't like to be alone, and I work all day”. So when Lori needs to have some fun with a pet, she goes to the dog café to see Princess. Dog cafes are very popular in Korea, but they are not cheap. A cup of coffee costs about three dollars and fifty cents, but the fun is free."
+        },
+        {
+          "speaker": "N",
+          "text": "How is the Bau House different from the Snoopy Café?"
+        },
+        {
+          "speaker": "N",
+          "text": "Why does Lori like going to the Snoopy Café?"
+        },
+        {
+          "speaker": "N",
+          "text": "What is the passage mainly about?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "Listen and choose.",
+          "choices": [
+            "It helps care for customers' dogs.",
+            "You have to buy food for dogs.",
+            "None of the dogs are caged.",
+            "There is a dog named Princess."
+          ],
+          "score": 2
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "Listen and choose.",
+          "choices": [
+            "She likes the food there.",
+            "She enjoys the fun with a pet.",
+            "She can have free coffee.",
+            "She doesn't like to be alone."
+          ],
+          "score": 2
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "Listen and choose.",
+          "choices": [
+            "A new kind of café.",
+            "A new brand of coffee.",
+            "A new home for pets.",
+            "A new way to raise pets."
+          ],
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "no": "14–16",
+      "section": "听力 · Section B · 第12段",
+      "task": "听力",
+      "stem": "Listen to the passage twice and the questions once. Choose the best answer to each question you hear.",
+      "score": 6,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "We are hearing a lot these days about downshifting, so what is it? The term downshifting first appeared in 1994. It was coined by the Trends Research Institute to describe a new philosophy by which high achievers at work choose a lower salary in exchange for a better quality of life. According to a recent study, 4 out of 10 people under 35 years old are planning to downshift from stressful jobs to a slower pace of life. It's not just the dream of the young. It is also popular with 35- to 54-year-olds, 12% of whom are making plans to downshift, 6% hoping to have done so in the next two years. The study found that, 7% of workers had already downshifted. Dr. Lucy Grant, a psychologist looking at the phenomenon, believes that downshifting is a dream that more and more people want to turn into a reality. People are not satisfied with their lives, and they want to make changes. However, Dr. Grant adds that some people will hesitate, because they don't actually believe they can make it happen, while others will rush into downshifting to discover that their dreams end up with a financial crisis. So it's something that requires a lot of thought and planning to get right."
+        },
+        {
+          "speaker": "N",
+          "text": "According to the passage, what is downshifting?"
+        },
+        {
+          "speaker": "N",
+          "text": "According to a recent study, what is the percentage of workers who have already downshifted?"
+        },
+        {
+          "speaker": "N",
+          "text": "In Lucy Grant's opinion, why does downshifting require a lot of thought and planning?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "Listen and choose.",
+          "choices": [
+            "A trend that high achievers are given a lower salary.",
+            "A view that life quality is more important than pay.",
+            "A dream of the young for fast-paced jobs.",
+            "A new term created by high achievers."
+          ],
+          "score": 2
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "Listen and choose.",
+          "choices": [
+            "10%.",
+            "12%.",
+            "6%.",
+            "7%."
+          ],
+          "score": 2
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "Listen and choose.",
+          "choices": [
+            "People are less satisfied with their lives.",
+            "The financial investment may increase.",
+            "Well-paid jobs are not easy to find.",
+            "Unexpected problems may arise."
+          ],
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "no": "17–20",
+      "section": "听力 · Section C · 第13段",
+      "task": "听力",
+      "stem": "Listen to the conversation twice. Complete the form with ONE WORD for each blank.\n{{table}}",
+      "table": [
+        [
+          {
+            "text": "SRT Service Notes",
+            "colspan": 2
+          }
+        ],
+        [
+          "Account No.:",
+          "(a) ______"
+        ],
+        [
+          "Service Request:",
+          "Check the (b) ______"
+        ],
+        [
+          "Solution:",
+          "Send another (c) ______ (2 p.m. on (d) ______)"
+        ]
+      ],
+      "score": 4,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "SRT Electricity, can I help you?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, I have a problem with my electricity."
+        },
+        {
+          "speaker": "B",
+          "text": "Sorry to hear that. Your account number, please."
+        },
+        {
+          "speaker": "A",
+          "text": "It's XW94702."
+        },
+        {
+          "speaker": "B",
+          "text": "OK. Um... Our notes say that we arranged for an engineer to visit your house yesterday. Did he check the electricity?"
+        },
+        {
+          "speaker": "A",
+          "text": "No, he didn't. Five minutes after he arrived, he had an emergency call and left."
+        },
+        {
+          "speaker": "B",
+          "text": "I'm very sorry. I can arrange for another engineer to visit you on Wednesday."
+        },
+        {
+          "speaker": "A",
+          "text": "Ok, but I have a meeting that morning. Do you have an exact time for his visit?"
+        },
+        {
+          "speaker": "B",
+          "text": "Is two o'clock OK for you?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, that's fine. Thank you."
+        },
+        {
+          "speaker": "B",
+          "text": "No problem."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "(a) Account No.",
+          "score": 1
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "(b) Service Request",
+          "score": 1
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "(c) Solution",
+          "score": 1
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "(d) Time",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "no": "21–24",
+      "section": "听力 · Section C · 第14段",
+      "task": "听力",
+      "stem": "Listen to the conversation twice. Complete the form with NO MORE THAN THREE WORDS for each blank.\n{{table}}",
+      "table": [
+        [
+          "In what way are these climbers special?",
+          "They are all (a) ______."
+        ],
+        [
+          "Why did they choose to conquer Mount Kilimanjaro?",
+          "To prove (b) ______."
+        ],
+        [
+          "What did they do in time of difficulty?",
+          "They persevered, (c) ______ each other."
+        ],
+        [
+          "How did they record their adventure?",
+          "By keeping (d) ______."
+        ]
+      ],
+      "score": 4,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Mount Kilimanjaro is the tallest mountain in Africa. Climbing it is no small task, especially for a group of seven who are all disabled in some way. Here we have one of the climbers Mike to share his experience. How do you feel about the climb, Mike?"
+        },
+        {
+          "speaker": "A",
+          "text": "It was a lot more difficult than we had expected, but we persevered and made it."
+        },
+        {
+          "speaker": "B",
+          "text": "Why did you choose to conquer such a height?"
+        },
+        {
+          "speaker": "A",
+          "text": "We regarded this as a chance to prove the human spirit."
+        },
+        {
+          "speaker": "B",
+          "text": "Really a tough journey. What did you do in time of difficulty?"
+        },
+        {
+          "speaker": "A",
+          "text": "We turned to each other for inspiration as we continued on the way to the peak."
+        },
+        {
+          "speaker": "B",
+          "text": "So did you keep a record of the adventure?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, we kept a diary of our travels online."
+        },
+        {
+          "speaker": "B",
+          "text": "How long did the adventure last?"
+        },
+        {
+          "speaker": "A",
+          "text": "30 days and we reached the top on June 5th."
+        },
+        {
+          "speaker": "B",
+          "text": "Getting to the top was definitely the high point. Thank you, Mike."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q21",
+          "number": "21",
+          "stem": "(a) Climbers",
+          "score": 1
+        },
+        {
+          "key": "Q22",
+          "number": "22",
+          "stem": "(b) Reason",
+          "score": 1
+        },
+        {
+          "key": "Q23",
+          "number": "23",
+          "stem": "(c) Difficulty",
+          "score": 1
+        },
+        {
+          "key": "Q24",
+          "number": "24",
+          "stem": "(d) Record",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25–32",
+      "section": "语法填空 A",
+      "task": "语法填空",
+      "stem": "Directions: After reading the passages below, fill in the blanks to make the passages coherent and grammatically correct. For the blanks with a given word, fill in each blank with the proper form of the given word; for the other blanks, use one word that best fits each blank.",
+      "score": 8,
+      "passage": "Gift from a stranger\nMy local supermarket is always busy. The first parking space I found was convenient, but I’d noticed a woman in a blue car circling for a while. [[Q25]] I was in a good mood, I let her have it. On the edge of the car park I backed into the next available spot—it was a tight fit.\nPretty soon I’d made my way through the supermarket and was back in the fresh air. Feeling good, I [[Q26]] my purse change into the hands of a homeless man and helped a struggling woman reverse park (倒车).\nJust as I approached my car, I saw the woman I’d let have my car spot earlier. She was giving me [[Q27]] odd look—half puzzled, half intent (热切的). I smiled and wished her a pleasant day. As I squeezed back into my car, I saw the same lady [[Q28]] in at me. “Hello,” she said, hesitantly. “This [[Q29]] sound crazy but I was on my way to drop some of my mother’s things off at the charity bins. You are just so much [[Q30]] her. You helped those people, I noticed, and you seemed so happy.” She looked at me meaningfully and passed a box in through the window. “I think she would like you to have it.” [[Q31]], I took it from her automatically. She smiled and walked away.\nAfter a pause, I opened the box. Inside was a beautiful gold necklace with a large grey pearl. It was [[Q32]] gift I’d ever received, and it was from a complete stranger. The necklace was around my neck, a warm reminder of human kindness.",
+      "parts": [
+        {
+          "key": "Q25",
+          "number": "25",
+          "stem": "无提示词",
+          "score": 1
+        },
+        {
+          "key": "Q26",
+          "number": "26",
+          "stem": "empty",
+          "score": 1
+        },
+        {
+          "key": "Q27",
+          "number": "27",
+          "stem": "无提示词",
+          "score": 1
+        },
+        {
+          "key": "Q28",
+          "number": "28",
+          "stem": "look",
+          "score": 1
+        },
+        {
+          "key": "Q29",
+          "number": "29",
+          "stem": "无提示词",
+          "score": 1
+        },
+        {
+          "key": "Q30",
+          "number": "30",
+          "stem": "无提示词",
+          "score": 1
+        },
+        {
+          "key": "Q31",
+          "number": "31",
+          "stem": "shock",
+          "score": 1
+        },
+        {
+          "key": "Q32",
+          "number": "32",
+          "stem": "nice",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "no": "33–40",
+      "section": "语法填空 B",
+      "task": "语法填空",
+      "stem": "Directions: After reading the passages below, fill in the blanks to make the passages coherent and grammatically correct. For the blanks with a given word, fill in each blank with the proper form of the given word; for the other blanks, use one word that best fits each blank.",
+      "score": 8,
+      "passage": "Ask Helpful Hannah\nDear Helpful Hannah,\nI’ve got a problem with my husband, Sam. He bought a smartphone a couple of months ago and he took it on our recent ski vacation to Colorado. It was a great trip except for one problem. He has a constant urge [[Q33]] for text messages; he checks his phone every five minutes! He’s so addicted to it that he just can’t stand the idea [[Q34]] there may be an important text. He can’t help checking even at inappropriate times like when we are eating in a restaurant and I am talking to him! He behaves [[Q35]] any small amount of boredom can make him feel the need to check his phone even when he knows he shouldn’t. The temptation to see [[Q36]] is contacting him is just too great. When I ask him to please put down the phone and stop [[Q37]] me, he says, “In a minute,” but still checks to see if [[Q38]] has posted something new on the internet. Our life [[Q39]]. If we go somewhere and I ask him to leave the phone at home, he suffers from withdrawal symptoms. Maybe this dependency on his smartphone has become more than an everyday problem.\nI recently read an article about “nomophobia,” [[Q40]] is a real illness people can suffer from: the fear of being without your phone! I am worried that Sam may be suffering from this illness because he feels anxious if he doesn’t have his phone with him, even for a short time.\nWho would have thought that little devices like these could have brought so much trouble?\nSick and Tired Sadie",
+      "parts": [
+        {
+          "key": "Q33",
+          "number": "33",
+          "stem": "check",
+          "score": 1
+        },
+        {
+          "key": "Q34",
+          "number": "34",
+          "stem": "无提示词",
+          "score": 1
+        },
+        {
+          "key": "Q35",
+          "number": "35",
+          "stem": "无提示词（原卷两空，共填两个词）",
+          "score": 1
+        },
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "无提示词",
+          "score": 1
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "ignore",
+          "score": 1
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "无提示词",
+          "score": 1
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "interrupt",
+          "score": 1
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "无提示词",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "no": "41–50",
+      "section": "选词填空",
+      "task": "匹配",
+      "stem": "Directions: Complete the following passage by using the words in the box. Each word can only be used once. Note that there is one word more than you need.\nA. access   B. alternatives   C. assigned   D. confirmed\nE. conflicting   F. elements   G. function   H. innovative\nI. prospective   J. separate   K. supporting",
+      "score": 10,
+      "passage": "Considering how much time people spend in offices, it is important that work spaces be well designed. Well-designed office spaces help create a corporation’s image. They motivate workers, and they make an impression on people who visit and might be potential, or (a) ________, customers. They make businesses work better, and they are a part of the corporate culture we live in.\nAs we move away from an industrial-based economy to a knowledge-based one, office designers have come up with (b) ________ to the traditional work environments of the past. The design industry has moved away from a fixed office setup and created more flexible “strategic management environments.” These (c) ________ solutions are meant to support better organizational performance.\nAs employee hierarchies (等级制度) have flattened, or decreased, office designers’ response to this change has been to move open-plan areas to more desirable locations within the office and create fewer formal private offices. The need for increased flexibility has also been (d) ________ by changes in workstation design. Offices and work spaces often are not (e) ________ to a given person on a permanent basis. Because of changes to methods of working, new designs allow for expansion or movement of desks, storage, and equipment within the workstation. Another important design goal is communication, which designers have improved by lowering the walls that (f) ________ workstations. Designers have also created informal gathering places, and upgraded employees’ (g) ________ to heavily trafficked areas such as copy and coffee rooms.\nCorporate and institutional office designers often struggle to resolve a number of competing and often (h) ________ demands, including budgetary limits, employee hierarchies, and technological innovation (especially in relation to computerization). These demands must also be balanced with the need to create interiors (内饰) that in some way enhance, establish, or promote a company’s image and will enable employees to (i) ________ at their best.\nAll these (j) ________ of office design are related. The most successful office designs are like a good marriage— the well-designed office and the employees that occupy it are seemingly made for each other.",
+      "parts": [
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "(a) 空",
+          "score": 1
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "(b) 空",
+          "score": 1
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "(c) 空",
+          "score": 1
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "(d) 空",
+          "score": 1
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "(e) 空",
+          "score": 1
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "(f) 空",
+          "score": 1
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "(g) 空",
+          "score": 1
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "(h) 空",
+          "score": 1
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "(i) 空",
+          "score": 1
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "(j) 空",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "no": "51–65",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "Directions: For each blank in the following passage there are four words or phrases marked A, B, C and D. Fill in each blank with the word or phrase that best fits the context.",
+      "score": 15,
+      "passage": "If you studied pictures that ancient people left on rock walls and you tried to determine their meaning, you would not detect a deep interest in romance among the artists. [[Q51]], you would see plenty of animals with people running after them. Life for ancient people seemed to center on hunting and gathering wild foods for meals.\nIn modern times, when food is available in grocery stores, finding love is more [[Q52]] in people’s lives. The [[Q53]] is all around us. It is easy to prepare a list of modern stories having to do with love. An endless number of books and movies qualify as love stories in popular culture.\nResearchers are studying whether love, a highly valued emotional state, can be [[Q54]]. They ask, what is love? Toothpaste companies want us to think attraction is all about clean teeth, but clean teeth go only so far. Scientists wonder how much the brain gets involved. You have probably heard that opposites attract but that [[Q55]] attract, too. One thing is certain: The truth about love is not yet set in stone.\nFirst Impression\nTo help determine the [[Q56]] of attraction, researchers paired 164 college classmates and had them talk for 3, 6 or 10 minutes so they could get a sense of each other’s individuality. Then students were asked to [[Q57]] what kind of relationship they were likely to build with their partners. After nine weeks, they reported what happened.\nAs it turned out, their [[Q58]] judgments often held true. Students seemed to [[Q59]] at an early stage who would best fit into their lives.\nThe [[Q60]] Knows\nScientists have also turned to nonhumans to increase understanding of attraction. Many animals give off pheromones—natural chemicals that can be detected by, and then can produce a response in, other animals of the same species. Pheromones can signal that an animal is either ready to fight or is feeling [[Q61]] to partnerships. In contrast, humans do not seem to be as [[Q62]] as other animals at detecting such chemicals. Smell, however, does seem to play a part in human attraction. Although we may not be aware of chemicals like pheromones consciously, we give and receive loads of information through smell in every interaction with other people.\nFace Value\nBeing fond of someone seems to have a number of factors, including seeing something we find attractive. Researchers had people judge faces for [[Q63]]. The participants had 0.013 seconds to view each face, yet somehow they generally considered the images the same as people who had more time to study the same faces. The way we [[Q64]] attractiveness seems to be somewhat automatic.\nWhen shown an attractive face and then words with good or bad associations, people responded to [[Q65]] words faster after viewing an attractive face. Seeing something attractive seems to cause happy thinking.",
+      "parts": [
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "Instead",
+            "Therefore",
+            "Moreover",
+            "Otherwise"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "romantic",
+            "stressful",
+            "central",
+            "artificial"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "priority",
+            "proof",
+            "possibility",
+            "principle"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "tested",
+            "imposed",
+            "changed",
+            "created"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "appearances",
+            "virtues",
+            "similarities",
+            "passions"
+          ]
+        },
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "illustrations",
+            "implications",
+            "ingredients",
+            "intentions"
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "predict",
+            "investigate",
+            "diagnose",
+            "recall"
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "critical",
+            "initial",
+            "random",
+            "mature"
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "memorize",
+            "distinguish",
+            "negotiate",
+            "question"
+          ]
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "Nose",
+            "Eye",
+            "Heart",
+            "Hand"
+          ]
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "open",
+            "alert",
+            "resistant",
+            "superior"
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "disappointed",
+            "amazed",
+            "confused",
+            "gifted"
+          ]
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "emotion",
+            "attractiveness",
+            "individuality",
+            "signals"
+          ]
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "enhance",
+            "possess",
+            "maintain",
+            "assess"
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "familiar",
+            "plain",
+            "positive",
+            "irritating"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "no": "66–69",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "Directions:  Read the following three passages. Each passage is followed by several questions or unfinished statements. For each of them there are four choices marked A, B, C and D. Choose the one that fits best according to the information given in the passage you have just read.",
+      "score": 8,
+      "passage": "Look to many of history’s cultural symbols, and there you’ll find an ancestor of Frosty, the snowman in the movie Frozen. It appeared on some of the first postcards, starred in some of the earliest silent movies, and was the subject of a couple of the earliest photos, dating all the way back to the 1800s. I discovered even more about one of humanity’s earliest forms of life art during several years of research around the world.\nFor example, snowmen were a phenomenon in the Middle Ages, built with great skill and thought. At a time of limited means of expression, snow was like free art supplies dropped from the sky. It was a popular activity for couples to leisurely walk through town to view the temporary works of chilly art. Some were created by famous artists, including a 19-year-old Michelangelo, who in 1494 was appointed by the ruler of Florence, Italy, to build a snowman in his mansion’s courtyard.\nThe Miracle of 1511 took place during six freezing weeks called the Winter of Death. The city of Brussels was covered in snowmen—an impressive scene that told stories on every street corner. Some were political in nature, criticizing the church and government. Some were a reflection of people’s imagination. For the people of Brussels, this was a defining moment of artistic freedom. At least until spring arrived, by which time they were dealing with damaging floods.\nIf you fear the heyday of the snowman has passed, don’t worry: I’ve learned that some explosive snowman history is still being made today. Every year since 1818, the people of Zurich, Switzerland, celebrate the beginning of spring by blowing up a snowman. On the third Monday of April, the holiday Sechseläuten is kicked off when a cotton snowman called the Böögg is stuffed with explosive and paraded through town by bakers and other tradesmen who throw bread to the crowds. The parade ends with the Böögg being placed on a 40-foot pile of firewood. After the bells of the Church of St. Peter have rung six times, representing the passing of winter, the pile is lit. When the snowman explodes, winter is considered officially over—the quicker it is burnt down, the longer summer is said to be.",
+      "parts": [
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "According to the passage, why did snowmen become a phenomenon in the Middle Ages?",
+          "score": 2,
+          "choices": [
+            "People thought of snow as holy art supplies.",
+            "People longed to see masterpieces of snow.",
+            "Building snowmen was a way for people to express themselves.",
+            "Building snowmen helped people develop their skill and thought."
+          ]
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "“The heyday of the snowman” (paragraph 4) means the time when ___________.",
+          "score": 2,
+          "choices": [
+            "snowmen were made mainly by artists",
+            "snowmen enjoyed great popularity",
+            "snowmen were politically criticized",
+            "snowmen caused damaging floods"
+          ]
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "In Zurich, the blowing up of the Böögg symbolizes __________________.",
+          "score": 2,
+          "choices": [
+            "the start of the parade",
+            "the coming of a longer summer",
+            "the passing of winter",
+            "the success of tradesmen"
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "What can be concluded about snowmen from the passage?",
+          "score": 2,
+          "choices": [
+            "They were appreciated in history.",
+            "They have lost their value",
+            "They were related to movies.",
+            "They vary in shape and size"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 20,
+      "no": "70–72",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "Directions:  Read the following three passages. Each passage is followed by several questions or unfinished statements. For each of them there are four choices marked A, B, C and D. Choose the one that fits best according to the information given in the passage you have just read.\nWhat’s New\nfilm review\n{{media:001}}",
+      "score": 6,
+      "passage": "Scary Bunny\n(A) The Curse of the Were-Rabbit (2005) is the first full-length feature film made by directors Nick Park and Steve Box with their amazing plasticine (粘土) characters Wallace and Gromit. It won an Oscar in 2006, and if you watch it, you’ll understand why. It’s an absolutely brilliant cartoon comedy.\n(B) Cheese-loving inventor Wallace and his brainy dog Gromit have started a company to protect the town’s vegetables from hungry rabbits. However, just before the annual Giant Vegetable Competition, an enormous rabbit begins terrorising the town. It is attacking all the vegetables and destroying everything in its path. The competition organiser, Lady Tottington, hires Wallace and Gromit to catch the monster alive. But they will have to find the were-rabbit before gun-crazy hunter Victor Quartermaine who is desperate to kill it.\n(C) The screenplay is witty and full of amusing visual jokes. As usual, the voice of Peter Sallis is absolutely perfect for the role of Wallace, and Gromit is so beautifully brought to life, he can express a huge range of emotions without saying a word. And both Helena Bonham-Carter, who plays the part of Lady Tottington, and Ralph Fiennes as Victor are really funny.\n(D) To sum up, The Curse of the Were-Rabbit is an amazing film which is suitable for both children and adults. If you liked Wallace and Gromit’s previous adventures and you appreciate the British sense of humour, you’ll love this film. Don’t miss it!",
+      "parts": [
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "In the film review, what is paragraph A mainly about?",
+          "score": 2,
+          "choices": [
+            "The introduction to the leading roles",
+            "The writer’s opinion of acting",
+            "The writer’s comments on the story",
+            "The background information"
+          ]
+        },
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "According to the film review, “the monster” (paragraph B) refers to ______.",
+          "score": 2,
+          "choices": [
+            "a gun-crazy hunter",
+            "a brainy dog",
+            "a scary rabbit",
+            "a giant vegetable"
+          ]
+        },
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "Which of the following is a reason why the writer recommends the film?",
+          "score": 2,
+          "choices": [
+            "It’s full of wit and humour.",
+            "Its characters show feelings without words.",
+            "It is an adventure film directed by Peter Sallis.",
+            "It is about the harmony between man and animals."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 22,
+      "no": "78–81",
+      "section": "阅读表达",
+      "task": "阅读理解",
+      "stem": "Directions: Read the passage carefully. Then answer the questions or complete the statements in the fewest possible words.\n(Note: Answer the questions or complete the statements in NO MORE THAN TEN WORDS)",
+      "score": 8,
+      "passage": "Youth sport has the potential to accomplish three important objectives in children’s development. First, sport programs provide youth with opportunities to be physically active, which can lead to improved physical health. Second, youth sport programs have long been considered important to youth’s psychosocial development, providing opportunities to learn important life skills such as cooperation, discipline, leadership, and self-control. Third, youth sport programs are critical for the learning of motor skills (运动技能); these motor skills serve as a foundation for future national sport stars and recreational adult sport participants. When coaches develop activities for youth practices and when sport organizations design youth-sport programs, they must consider the implications of deliberate play and deliberate practice.\nResearch from Telama (2006) states that regular participation in deliberate play or deliberate practice activities during childhood and youth (ages nine to eighteen) increases the likelihood of participation in sports during adulthood by six times for both males and females. Côté (2002) defines deliberate play activities in sport as those designed to maximize enjoyment. These activities are regulated by flexible rules adapted from standardized sport rules and are set up by the children or by an involved adult. Children typically change rules to find a point where their game is similar to the actual sport but still allows for play at their level. For example, children may change soccer and basketball rules to suit their needs and environment (e.g. in the street, on a playing field or in someone’s backyard). When involved in deliberate play activities, children are less concerned with the outcome of their behaviour (whether they win or lose) than with the behaviour (having fun).\nOn the other hand, Ericsson (1993) suggests that the most effective learning occurs through involvement in highly structured activities defined as deliberate practice. Deliberate practice activities require effort, produce no immediate rewards, and are motivated by the goal of improving performance rather than the goal of enjoyment. When individuals are involved in deliberate play, they experiment with different combinations of behaviours, but not necessarily in the most effective way to improve performance. In contrast, when individuals are involved in deliberate practice, they exhibit behaviour focused on improving performance by the most effective means available. For example, the backhand skill in tennis could be learned and improved over time by playing matches or by creating fun practice situations. However, players could more effectively improve their backhand performance by practising drills that might be considered less enjoyable. Although the drills used in deliberate practice might not be the most enjoyable, they might be the most relevant to improving performance.",
+      "parts": [
+        {
+          "key": "Q78",
+          "number": "78",
+          "stem": "Besides the learning of motor skills, what are the other two important objectives of youth sport?",
+          "score": 2
+        },
+        {
+          "key": "Q79",
+          "number": "79",
+          "stem": "If children often participate in deliberate play or deliberate practice activities, they are more likely to ________.",
+          "score": 2
+        },
+        {
+          "key": "Q80",
+          "number": "80",
+          "stem": "In deliberate play activities, what do children do to maximize enjoyment?",
+          "score": 2
+        },
+        {
+          "key": "Q81",
+          "number": "81",
+          "stem": "In contrast to deliberate play, deliberate practice is aimed at ________.",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 23,
+      "no": "第II卷 I 1",
+      "section": "翻译",
+      "task": "翻译",
+      "stem": "Directions: Translate the following sentences into English, using the words given in the brackets.",
+      "score": 4,
+      "passage": "美食是人们造访上海的乐趣之一。(visit)",
+      "parts": [
+        {
+          "key": "Tr1",
+          "number": "Tr1",
+          "stem": "请用所给词完成翻译。",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "no": "第II卷 I 2",
+      "section": "翻译",
+      "task": "翻译",
+      "stem": "Directions: Translate the following sentences into English, using the words given in the brackets.",
+      "score": 4,
+      "passage": "街头艺术家运用创意将鲜艳明亮的色彩带进了老社区。(bring)",
+      "parts": [
+        {
+          "key": "Tr2",
+          "number": "Tr2",
+          "stem": "请用所给词完成翻译。",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "order": 25,
+      "no": "第II卷 I 3",
+      "section": "翻译",
+      "task": "翻译",
+      "stem": "Directions: Translate the following sentences into English, using the words given in the brackets.",
+      "score": 4,
+      "passage": "在你生命中，如果有一个人你需要对他说对不起，那么就去向他道歉吧。(apology)",
+      "parts": [
+        {
+          "key": "Tr3",
+          "number": "Tr3",
+          "stem": "请用所给词完成翻译。",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "no": "第II卷 I 4",
+      "section": "翻译",
+      "task": "翻译",
+      "stem": "Directions: Translate the following sentences into English, using the words given in the brackets.",
+      "score": 5,
+      "passage": "这个游戏的独特之处在于它让孩子学会如何应对现实生活中的问题。 (What)",
+      "parts": [
+        {
+          "key": "Tr4",
+          "number": "Tr4",
+          "stem": "请用所给词完成翻译。",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "第II卷 I 5",
+      "section": "翻译",
+      "task": "翻译",
+      "stem": "Directions: Translate the following sentences into English, using the words given in the brackets.",
+      "score": 5,
+      "passage": "申请材料需要精心准备，这样你心仪的学校才会对你的能力有全面、准确地了解。(in order that)",
+      "parts": [
+        {
+          "key": "Tr5",
+          "number": "Tr5",
+          "stem": "请用所给词完成翻译。",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "第II卷 II",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "Directions: Write an English composition in 120-150 words according to the instructions given below in Chinese.\n学校即将举办“读书节”，目前正广泛征集“读书节”宣传册图片。假设你是该校学生潘阳，你已找到以下三幅图片，决定给读书节组委会写一封信，推荐其中一幅，你的信须包括以下内容：\n1. 简单描述你想推荐的那幅图片；\n2. 阐述你用这幅图片宣传“读书节”的理由。\n{{table}}",
+      "table": [
+        [
+          "{{media:002}}"
+        ]
+      ],
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "001": {
+      "web": "figures/001.png",
+      "print": "figures/001.png"
+    },
+    "002": {
+      "web": "figures/002.png",
+      "print": "figures/002.png"
+    }
+  },
+  "figureHashes": {
+    "figures/001.png": "4dd426c6042d8eca62f4642f6f525d8f90635bffd2aec732b0d0d431a1d6a708",
+    "figures/002.png": "84274a3ad9403e33599c13cb437a5f2e2bd95aa88341d1535142dda259f6200e"
+  }
+}

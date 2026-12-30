@@ -1,0 +1,170 @@
+{
+  "year": 2022,
+  "paper": "广东 2022 C",
+  "category": "分场",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "按场次与适用地区对照，见分场及卷型另核表",
+  "items": 10,
+  "listeningStatus": "可读 2 组听力原文，朗读材料见题面",
+  "listeningGroups": 2,
+  "groups": [
+    {
+      "order": 1,
+      "no": "Part A",
+      "section": "英语听说 · 模仿朗读",
+      "task": "口语",
+      "stem": "Watch the video clip and read after the speaker in the video.",
+      "score": 20,
+      "passage": "Dickens was born into a comfortable middle class family and as a child he loved books and reading. But in 1823, his father got into debt. The family were locked up in Marshalsea prison, and 12-year-old Charles was sent out to work. He found himself in a blacking factory by the river Thames, putting labels on bottles of shoe polish. Dickens never forgot these experiences and through his novels he showed the dark side of 19th century society. He wrote about what he saw: the huge houses of the rich and the terrible conditions that the poor lived in.",
+      "parts": [
+        {
+          "key": "A1",
+          "number": "A1",
+          "stem": "模仿朗读所给短文。",
+          "score": 20
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "Part B",
+      "section": "英语听说 · 角色扮演",
+      "task": "听力",
+      "stem": "Listen to the conversation. Ask the speaker three questions in English, then answer five questions in English.\n角色：你是 Tom。\n任务：（1） 与朋友 Mary 谈论简单生活方式的话题；（2） 根据谈话内容回答另一朋友的提问。\n生词：wardrobe 衣橱；yoga 瑜伽",
+      "score": 16,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hey, Mary, do you know the spring sale is now on?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, yes, my mom told me about it last night."
+        },
+        {
+          "speaker": "A",
+          "text": "Most items in the nearby department store are up to 75% off. Would you like to shop around there?"
+        },
+        {
+          "speaker": "B",
+          "text": "I am afraid not."
+        },
+        {
+          "speaker": "A",
+          "text": "But you used to do a lot of shopping at this time of the year."
+        },
+        {
+          "speaker": "B",
+          "text": "Things changed. Now I don't want to buy anything that I don't actually need. I've been practising a simple lifestyle for almost eight months."
+        },
+        {
+          "speaker": "B",
+          "text": "It means reducing life to its basic needs. The idea is not foreign to us. In fact, more than 2,000 years ago, a Chinese philosopher spread the idea among his followers. I think he could be regarded as the first person to practise this lifestyle. However, keeping such a single lifestyle isn't always that easy. And some people even struggle to get started."
+        },
+        {
+          "speaker": "B",
+          "text": "I started with my clothes. That was really a painful process as I used to be such a big fan of fashion. I carefully sorted out my clothes, kept necessary ones, and put the rest in five big boxes. But I really loved some clothes in the boxes. I even put some of them back to the wardrobe again and again. Several weeks later, I've finally made a firm decision to donate the five boxes of clothes."
+        },
+        {
+          "speaker": "B",
+          "text": "A few times, yes. But I know I've made the right decision. Now my life has been totally changed. I have only a few clothes to choose from. So I spend less time deciding on what to wear before I leave home every day. As I removed all those unnecessary items, my apartment seems to have more space. Now I have set up a sports corner for yoga. I'm living a much happier and healthier life."
+        },
+        {
+          "speaker": "N",
+          "text": "Who told Mary about the spring sale last night?"
+        },
+        {
+          "speaker": "N",
+          "text": "How long has Mary been practising a simple lifestyle?"
+        },
+        {
+          "speaker": "N",
+          "text": "Who could be regarded as the first person to practise this lifestyle?"
+        },
+        {
+          "speaker": "N",
+          "text": "What did Mary finally do with the five boxes of clothes?"
+        },
+        {
+          "speaker": "N",
+          "text": "Why does Mary's apartment seem to have more space?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "BQ1",
+          "number": "BQ1",
+          "stem": "提问　这种简单生活方式是什么意思？",
+          "score": 2
+        },
+        {
+          "key": "BQ2",
+          "number": "BQ2",
+          "stem": "提问　你是怎样开始的呢？",
+          "score": 2
+        },
+        {
+          "key": "BQ3",
+          "number": "BQ3",
+          "stem": "提问　你后悔过这个决定吗？",
+          "score": 2
+        },
+        {
+          "key": "BA1",
+          "number": "BA1",
+          "stem": "听第一个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA2",
+          "number": "BA2",
+          "stem": "听第二个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA3",
+          "number": "BA3",
+          "stem": "听第三个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA4",
+          "number": "BA4",
+          "stem": "听第四个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA5",
+          "number": "BA5",
+          "stem": "听第五个口播问题，用英语作答。",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "Part C",
+      "section": "英语听说 · 故事复述",
+      "task": "听力",
+      "stem": "Listen to the monologue twice, then retell the story in your own words.\n梗概：Tom 过生日想要玩具飞船，爸爸用纸盒做了一个，父子“探索太空”。\n关键词：spaceship（宇宙飞船） birthday（生日） promised（承诺） box（盒子） explored（探索）",
+      "score": 24,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Tom's Spaceship. Tom loved space and everything about it. One day, Tom saw a spaceship in the window of a toy store and loved it very much. So when his parents asked him what he wanted for his birthday, he said he wanted the spaceship. Tom's father knew how expensive that spaceship was. He wanted to tell Tom that their family couldn't afford it. But seeing Tom's excitement, he promised that Tom would have his spaceship on his birthday. Tom jumped with joy. On the day of his birthday, Tom got up early and ran to the living room to see his gift. But he didn't see the spaceship. His heart was down. Dad must have forgotten his birthday gift. Just then a voice came, “Astronaut Tom, are you ready to take off?” Curiously, Tom turned around and saw dad riding on a spaceship. The spaceship was made out of big box and it had wings and big room to ride on. It's not what he wanted, but it's better. Tom jumped into spaceship excitedly and started a space exploration with his father. On that day, father and son happily explored the space of their living room, kitchen and backyard."
+        }
+      ],
+      "parts": [
+        {
+          "key": "C1",
+          "number": "C1",
+          "stem": "用自己的话以英语口头复述故事。",
+          "score": 24
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

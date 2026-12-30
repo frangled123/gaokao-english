@@ -1,0 +1,170 @@
+{
+  "year": 2015,
+  "paper": "广东 2015 A",
+  "category": "分场",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "按场次与适用地区对照，见分场及卷型另核表",
+  "items": 10,
+  "listeningStatus": "可读 2 组听力原文，朗读材料见题面",
+  "listeningGroups": 2,
+  "groups": [
+    {
+      "order": 1,
+      "no": "Part A",
+      "section": "英语听说 · 模仿朗读",
+      "task": "口语",
+      "stem": "Watch the video clip and read after the speaker in the video.",
+      "score": 20,
+      "passage": "Today, Mars is a frozen world. The average temperature here is lower than at the Earth's South Pole. But long ago, when water may have flowed here, it must have been warmer. We don't know why Mars turned so cold, but perhaps it could be made to change once again. Could future generations somehow transform Mars, into an Earth-like world where people could live? What would life be like on Mars? Perhaps we could build farms and cities. Or perhaps we will leave Mars as we found it. Those decisions will be made by our descendants.",
+      "parts": [
+        {
+          "key": "A1",
+          "number": "A1",
+          "stem": "模仿朗读所给短文。",
+          "score": 20
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "Part B",
+      "section": "英语听说 · 角色扮演",
+      "task": "听力",
+      "stem": "Listen to the conversation. Ask the speaker three questions in English, then answer five questions in English.\n角色：你是 Mary。\n任务：（1）和同学 Tom 讨论如何应对心理压力；（2）根据谈话内容回答另一同学的提问。\n生词：survey 调查",
+      "score": 16,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hi, Tom. You look tired. What's going on?"
+        },
+        {
+          "speaker": "A",
+          "text": "It's the exam week, and I have been staying up all night studying. I'm worn out, and I'm very worried."
+        },
+        {
+          "speaker": "B",
+          "text": "Take it easy. You'll definitely pass."
+        },
+        {
+          "speaker": "A",
+          "text": "It's hard to say. You know, I haven't been keeping up with my study for a while. And there is so much material to be reviewed."
+        },
+        {
+          "speaker": "B",
+          "text": "Looks like you are having a tough week."
+        },
+        {
+          "speaker": "A",
+          "text": "You bet. I have one more report that is due this Friday. Isn't it interesting? It's a ten-page paper on how to deal with stress."
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, I have been reading some books and articles, looking for the academic support for this topic. At the same time, I've also done some surveys, asking people for their own ways of dealing with stress."
+        },
+        {
+          "speaker": "A",
+          "text": "According to my research, people prefer to relax on weekends, do something fun, forget about their problems and worries for a moment to refresh their minds. Actually, the simplest way is to think positively. What surprises me is that stress can give us positive energy if we deal with it wisely."
+        },
+        {
+          "speaker": "A",
+          "text": "That's because stress makes you take action. Take myself for example. I am now under great pressure because of the exams. So I need to work extremely hard to pass. If the exam week was not approaching, I would not make efforts to learn what needs to be learnt."
+        },
+        {
+          "speaker": "N",
+          "text": "Why does Tom look tired?"
+        },
+        {
+          "speaker": "N",
+          "text": "How many pages should Tom write for the report?"
+        },
+        {
+          "speaker": "N",
+          "text": "What are Tom's surveys about?"
+        },
+        {
+          "speaker": "N",
+          "text": "What is the simplest way to reduce stress?"
+        },
+        {
+          "speaker": "N",
+          "text": "How does Tom prove that stress can give positive energy?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "BQ1",
+          "number": "BQ1",
+          "stem": "提问　你做过这个话题的研究吗？",
+          "score": 2
+        },
+        {
+          "key": "BQ2",
+          "number": "BQ2",
+          "stem": "提问　人们一般做些什么来减少压力呢？",
+          "score": 2
+        },
+        {
+          "key": "BQ3",
+          "number": "BQ3",
+          "stem": "提问　为什么压力可以是正能量呢？",
+          "score": 2
+        },
+        {
+          "key": "BA1",
+          "number": "BA1",
+          "stem": "听第一个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA2",
+          "number": "BA2",
+          "stem": "听第二个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA3",
+          "number": "BA3",
+          "stem": "听第三个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA4",
+          "number": "BA4",
+          "stem": "听第四个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA5",
+          "number": "BA5",
+          "stem": "听第五个口播问题，用英语作答。",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "Part C",
+      "section": "英语听说 · 故事复述",
+      "task": "听力",
+      "stem": "Listen to the monologue twice, then retell the story in your own words.\n梗概：Tom 的乐队以街头演奏为生，尽管观众较少，他们依然坚持，最终收获了惊喜。\n关键词：band（乐队） insist（坚持） cold（寒冷的） note（字条） change（改变）",
+      "score": 24,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "A Night That Changed Life. Tom and his band made their living by playing music on the street, travelling from town to town. The band was not able to make much money, so some wanted to give up. However, Tom insisted that they should continue their performance for those people who enjoyed their music. The whole band was persuaded, and they decided to perform at their best. But the winter came with strong wind and heavy snow. People on the street seemed to be in a rush and few stayed for their show. One cold night, very few people came as they expected, but they were happy that some people did enjoy the show. When everybody left, a boy came and gave them a note with a business card, saying “A man left this for you.” The band was surprised to see the note, because nobody had ever left any note for their performance before. They immediately read it. “You have performed beautifully tonight. Thanks a lot. Would you please come to my office tomorrow morning?” The note was from a manager of a famous music company. Their life was changed from that night on."
+        }
+      ],
+      "parts": [
+        {
+          "key": "C1",
+          "number": "C1",
+          "stem": "用自己的话以英语口头复述故事。",
+          "score": 24
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

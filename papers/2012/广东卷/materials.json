@@ -1,0 +1,647 @@
+{
+  "year": 2012,
+  "paper": "广东卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "同期媒体分题原图，1–52 题",
+  "items": 52,
+  "listeningStatus": "不要求随卷听力",
+  "listeningGroups": 0,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1–15",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 30,
+      "passage": "We all know that some things are obviously right. For example, it is right to be [[Q01]] to other people. It is also right to look after the environment. Some things are [[Q02]] wrong, too. For instance, we should not hurt or bully (欺负) others, nor should we litter. Rules often tell us what is right or wrong.\nRules can help the public make the right [[Q03]], and remain safe. Car drivers have to obey traffic regulations that tell them the right things to do on the road to avoid crashes. Cyclists who give signals before turning or stopping help prevent [[Q04]].\nIf people follow rules without taking other matters into consideration, it will be [[Q05]] for them to form what is sometimes called a “black and white” view. For example, they may believe that people should always tell the truth, and that lying is [[Q06]] acceptable. Such people always stick to their views, even if it means that they may get into [[Q07]].\nSometimes it may not be so easy to know [[Q08]] what is right or wrong. Some people choose not to eat meat because they believe that it is [[Q09]] to eat animals, but others argue that they can eat meat and [[Q10]] be kind to animals; some insist that stealing is always wrong, but others think that one does not need to feel so [[Q11]] when stealing some food to eat, if he lives in a really poor area and he is [[Q12]].\nRules help us live together in harmony, because they show us the right way to [[Q13]] others. However, some people argue that rules may be [[Q14]], having observed that rules change all the time, and that some schools have some regulations and others have different ones—so who is to [[Q15]] what is right?",
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "kind",
+            "sensitive",
+            "fair",
+            "generous"
+          ]
+        },
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "equally",
+            "slightly",
+            "clearly",
+            "increasingly"
+          ]
+        },
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "suggestions",
+            "conclusions",
+            "turns",
+            "choices"
+          ]
+        },
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "accidents",
+            "mistakes",
+            "falls",
+            "deaths"
+          ]
+        },
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "interesting",
+            "vital",
+            "easy",
+            "valuable"
+          ]
+        },
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "seldom",
+            "rarely",
+            "merely",
+            "never"
+          ]
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "trouble",
+            "power",
+            "prison",
+            "control"
+          ]
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "roughly",
+            "eventually",
+            "deliberately",
+            "exactly"
+          ]
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "awful",
+            "cruel",
+            "unhealthy",
+            "unnecessary"
+          ]
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "still",
+            "even",
+            "later",
+            "somehow"
+          ]
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "nervous",
+            "anxious",
+            "afraid",
+            "guilty"
+          ]
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "begging",
+            "starving",
+            "growing",
+            "wandering"
+          ]
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "follow",
+            "instruct",
+            "treat",
+            "protect"
+          ]
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "disgusting",
+            "confusing",
+            "unsafe",
+            "unimportant"
+          ]
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "空位",
+          "score": 2,
+          "choices": [
+            "predict",
+            "explain",
+            "decide",
+            "consider"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "16–25",
+      "section": "语法填空",
+      "task": "语法填空",
+      "stem": "阅读下面短文，在空白处填入 1 个适当的单词或括号内单词的正确形式。",
+      "score": 15.0,
+      "passage": "Mary will never forget the first time she saw him. He suddenly appeared in class one day, [[Q16]] sun glasses. He walked in as if he [[Q17]] the school. And the word quickly got around that he was from New York City.\nFor some reason he sat beside Mary. Mary felt [[Q18]], because there were many empty seats in the room. But she quickly realized that it wasn’t her, it was probably the fact that she sat in [[Q19]] last row.\n[[Q20]] he thought he could escape attention by sitting at the back, he was wrong. It might have made it a little [[Q21]] for everybody because it meant they had to turn around, but that didn’t stop the kids in the class. Of course whenever they turned to look at him, they had to look at Mary, [[Q22]] made her feel like a star.\n“Do you need those glasses for medical reasons?” the teacher asked. The new boy shook his head. “Then I’d appreciate it if you didn’t wear them in class. I like to look at your eyes when I’m speaking to you.” The new boy looked at the teacher [[Q23]] a few seconds and all the other students wondered [[Q24]] the boy would do. Then he took [[Q25]] off, gave a big smile and said, “That’s cool.”",
+      "parts": [
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "wear",
+          "score": 1.5
+        },
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "buy",
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "please",
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q21",
+          "number": "21",
+          "stem": "hard",
+          "score": 1.5
+        },
+        {
+          "key": "Q22",
+          "number": "22",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q23",
+          "number": "23",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q24",
+          "number": "24",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q25",
+          "number": "25",
+          "stem": "无提示词",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "26–30",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 10,
+      "passage": "“Have a nice day!” may be a pleasant gesture or a meaningless expression. When my friend Maxie says “Have a nice day” with a smile, I know she sincerely cares about what happens to me. I feel loved and secure since another person cares about me and wishes me well.\n“Have a nice day. Next!” This version of the expression is spoken by a salesgirl at the supermarket who is rushing me and my groceries out the door. The words come out in the same tone (腔调) with a fixed procedure. They are spoken at me, not to me. Obviously, the concern for my day and everyone else’s is the management’s attempt to increase business.\nThe expression is one of those behaviors that help people get along with each other. Sometimes it indicates the end of a meeting. As soon as you hear it, you know the meeting is at an end. Sometimes the expression saves us when we don’t know what to say. “Oh, you just had a tooth out? I’m terribly sorry, but have a nice day.”\nThe expression can be pleasant. If a stranger says “Have a nice day” to you, you may find it heart-warming because someone you don’t know has tried to be nice to you.\nAlthough the use of the expression is an insincere, meaningless social custom at times, there is nothing wrong with the sentence except that it is a little uninteresting. The salesgirl, the waitress, the teacher, and all the countless others who speak it without thinking may not really care about my day. But in a strange and comfortable way, it’s nice to know they care enough to pretend they care when they really don’t care all that much. While the expression may not often be sincere, it is always spoken. The point is that people say it all the time when they like.",
+      "parts": [
+        {
+          "key": "Q26",
+          "number": "26",
+          "stem": "How does the author understand Maxie’s words?",
+          "score": 2,
+          "choices": [
+            "Maxie shows her anxiety to the author.",
+            "Maxie really wishes the author a good day.",
+            "Maxie encourages the author to stay happy.",
+            "Maxie really worries about the author’s security."
+          ]
+        },
+        {
+          "key": "Q27",
+          "number": "27",
+          "stem": "What does the underlined sentence in Paragraph 2 “They are spoken at me, not to me.” mean?",
+          "score": 2,
+          "choices": [
+            "The salesgirl is rude.",
+            "The salesgirl is bored.",
+            "The salesgirl cares about me.",
+            "The salesgirl says the words as a routine."
+          ]
+        },
+        {
+          "key": "Q28",
+          "number": "28",
+          "stem": "By saying “Have a nice day,” a stranger may ________.",
+          "score": 2,
+          "choices": [
+            "try to be polite to you",
+            "express respect to you",
+            "give his blessing to you",
+            "share his pleasure with you"
+          ]
+        },
+        {
+          "key": "Q29",
+          "number": "29",
+          "stem": "According to the last paragraph, people say “Have a nice day” ________.",
+          "score": 2,
+          "choices": [
+            "sincerely",
+            "as thanks",
+            "as a habit",
+            "encouragingly"
+          ]
+        },
+        {
+          "key": "Q30",
+          "number": "30",
+          "stem": "What is the best title of the passage?",
+          "score": 2,
+          "choices": [
+            "Have a Nice Day—a Social Custom",
+            "Have a Nice Day—a Pleasant Gesture",
+            "Have a Nice Day—a Heart-warming Greeting",
+            "Have a Nice Day—a Polite Ending of a Conversation"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "31–35",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 10,
+      "passage": "I have been consistently opposed to feeding a baby regularly. As a doctor, mother and scientist in child development I believe there is nothing to recommend it, from the baby’s point of view.\nMothers, doctors and nurses alike have no idea of where a baby’s blood sugar level lies. All we know is that a low level is harmful to brain development and makes a baby easily annoyed. In this state, the baby is difficult to calm down and sleep is impossible. The baby asks for attention by crying and searching for food with its mouth.\nIt is not just unkind but also dangerous to say a four-hourly feeding schedule will make a baby satisfied. The first of the experts to advocate a strict clock-watching schedule was Dr Frederic Truby King who was against feeding in the night. I’ve never heard anything so ridiculous. Baby feeding shouldn’t follow a timetable set by the mum. What is important is feeding a baby in the best way, though it may cause some inconvenience in the first few weeks.\nWell, at last we have copper-bottomed research that supports demand feeding and points out the weaknesses of strictly timed feeding. The research finds out that babies who are fed on demand do better at school at age 5, 7, 11 and 14, than babies fed according to the clock. By the age of 8, their IQ (智商) scores are four to five percent higher than babies fed by a rigid timetable. This research comes from Oxford and Essex University using a sample (样本) of 10,419 children born in the early 1990s, taking account of parental education, family income, a child’s sex and age, the mother’s health and feeding style. These results don’t surprise me. Feeding according to schedule runs the risk of harming the rapidly growing brain by taking no account of sinking blood sugar levels.\nI hope this research will put an end to advocating strictly timed baby feeding practices.",
+      "parts": [
+        {
+          "key": "Q31",
+          "number": "31",
+          "stem": "According to Paragraph 2, one reason why a baby cries is that it feels ________.",
+          "score": 2,
+          "choices": [
+            "sick",
+            "upset",
+            "sleepy",
+            "hungry"
+          ]
+        },
+        {
+          "key": "Q32",
+          "number": "32",
+          "stem": "What does the author think about Dr King?",
+          "score": 2,
+          "choices": [
+            "He is strict.",
+            "He is unkind.",
+            "He has the wrong idea.",
+            "He sets a timetable for mothers."
+          ]
+        },
+        {
+          "key": "Q33",
+          "number": "33",
+          "stem": "The word copper-bottomed in Paragraph 4 is closest in meaning to ________.",
+          "score": 2,
+          "choices": [
+            "basic",
+            "reliable",
+            "surprising",
+            "interesting"
+          ]
+        },
+        {
+          "key": "Q34",
+          "number": "34",
+          "stem": "What does the research tell us about feeding a baby on demand?",
+          "score": 2,
+          "choices": [
+            "The baby will sleep well.",
+            "The baby will have its brain harmed.",
+            "The baby will have a low blood sugar level.",
+            "The baby will grow to be wiser by the age of 8."
+          ]
+        },
+        {
+          "key": "Q35",
+          "number": "35",
+          "stem": "The author supports feeding the baby ________.",
+          "score": 2,
+          "choices": [
+            "in the night",
+            "every four hours",
+            "whenever it wants food",
+            "according to its blood sugar level"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "36–40",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 10,
+      "passage": "I was blind, but I was ashamed of it if it was known. I refused to use a white stick and hated asking for help. After all, I was a teenage girl, and I couldn’t bear people to look at me and think I was not like them. I must have been a terrible danger on the roads. Coming across me wandering through the traffic, motorists probably would have to step rapidly on their brakes. Apart from that, there were all sorts of disasters that used to occur on the way to and from work.\nOne evening, I got off the bus about halfway home where I had to change buses, and as usual I ran into something. “I’m awfully sorry,” I said and stepped forward only to run into it again. When it happened a third time, I realized I had been apologizing to a lamppost. This was just one of the stupid things that constantly happened to me. So I carried on and found the bus stop, which was a request stop, where the bus wouldn’t stop unless passengers wanted to get on or off. No one else was there and I had to try to guess if the bus had arrived.\nGenerally in this situation, because I hated showing I was blind by asking for help, I tried to guess at the sound. Sometimes I would stop a big lorry and stand there feeling stupid as it drew away. In the end, I usually managed to swallow my pride and ask someone at the stop for help.\nBut on this particular evening no one joined me at the stop; it seemed that everyone had suddenly decided not to travel by bus. Of course I heard plenty of buses pass, or I thought I did. But because I had given up stopping them for fear of making a fool of myself, I let them all go by. I stood there alone for half an hour without stopping one. Then I gave up. I decided to walk on to the next stop.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "The girl refused to ask for help because she thought ________.",
+          "score": 2,
+          "choices": [
+            "she might be recognized",
+            "asking for help looked silly",
+            "she was normal and independent",
+            "being found blind was embarrassing"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "After the girl got off the bus that evening, she ________.",
+          "score": 2,
+          "choices": [
+            "began to run",
+            "hit a person as usual",
+            "hit a lamppost by accident",
+            "was caught by something"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "At the request stop that evening, the girl ________.",
+          "score": 2,
+          "choices": [
+            "stopped a big lorry",
+            "stopped the wrong bus",
+            "made no attempt to stop the bus",
+            "was not noticed by other people"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "What was the problem with guessing at the sound to stop a bus?",
+          "score": 2,
+          "choices": [
+            "Other vehicles also stopped there.",
+            "It was unreliable for making judgments.",
+            "More lorries than buses responded to the girl.",
+            "It took too much time for the girl to catch the bus."
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "Finally the girl decided to walk to the next stop, hoping ________.",
+          "score": 2,
+          "choices": [
+            "to find people there",
+            "to find more buses there",
+            "to find the bus by herself there",
+            "to find people more helpful there"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "41–45",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 10,
+      "passage": "Sports account for a growing amount of income made on the sales of commercial time by television companies. Many television companies have used sports to attract viewers from particular sections of the general public, and then they have sold audiences to advertisers.\nAn attraction of sport programs for the major U.S. media companies is that events are often held on Saturday and Sunday afternoons—the slowest time periods of the week for general television viewing. Sport events are the most popular weekend programs, especially among male viewers who may not watch much television at other times during the week. This means the television networks are able to sell advertising time at relatively high prices during what normally would be dead time for programming.\nMedia corporations also use sports to attract commercial sponsors that might take their advertising dollars elsewhere if television stations did not report certain sports. The people in the advertising departments of major corporations realize that sports attract male viewers. They also realize that most business travelers are men and that many men make family decisions on the purchases of computers, cars and life insurance.\nGolf and tennis are special cases for television programming. These sports attract few viewers, and the ratings (收视率) are unusually low. However, the audience for these sports is attractive to certain advertisers. It is made up of people from the highest income groups in the United States, including many lawyers and business managers. This is why television reporting of golf and tennis is sponsored by companies selling high-priced cars, business and personal computers, and holiday trips. This is also why the networks continue to carry these programs regardless of low ratings. Advertisers are willing to pay high fees to reach high-income consumers and those managers who make decisions to buy thousands of “company cars” and computers. With such viewers, these programs don’t need high ratings to stay on the air.",
+      "parts": [
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "Television sport programs on weekend afternoons ________.",
+          "score": 2,
+          "choices": [
+            "result in more sport events",
+            "get more viewers to play sports",
+            "make more people interested in television",
+            "bring more money to the television networks"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "Why would weekend afternoons become dead time without sport programs?",
+          "score": 2,
+          "choices": [
+            "Because there would be few viewers.",
+            "Because the advertisers would be off work.",
+            "Because television programs would go slowly.",
+            "Because viewers would pay less for watching television."
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "In many families, men make decisions on ________.",
+          "score": 2,
+          "choices": [
+            "holiday trips",
+            "sports viewing",
+            "television shopping",
+            "expensive purchases"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "The ratings are not important for golf and tennis programs because ________.",
+          "score": 2,
+          "choices": [
+            "their advertisers are carmakers",
+            "their viewers are attracted by sports",
+            "their advertisers target at rich people",
+            "their viewers can afford expensive cars"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "What is the passage mainly about?",
+          "score": 2,
+          "choices": [
+            "Television ratings are determined by male viewers.",
+            "Rich viewers contribute most to television companies.",
+            "Sports are gaining importance in advertising on television.",
+            "Commercial advertisers are the major sponsors of sport events."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "46–50",
+      "section": "信息匹配",
+      "task": "匹配",
+      "stem": "请阅读某实习编辑从一组读者来信中整理出来的关键备忘信息，将这些信息与信函原件匹配起来，按 A 至 F 的字母作答。",
+      "score": 10,
+      "passage": "A. Hobbies: reading, listening to music and watching birds\nPurpose: asking for spare copies of textbooks, teaching materials or journals\nB. Hobbies: reading, singing and traveling\nPurpose: learning about ideas of teaching professionals in the world\nC. Hobbies: role-playing, listening to music and collecting nice things\nPurpose: communicating with new friends among English teachers from the UK and the USA\nD. Hobbies: reading and exchanging fancy gifts and ideas about local customs and conventions\nPurpose: exchanging ideas on teaching methods\nE. Hobbies: listening to western pop music, exchanging gifts and collecting things\nPurpose: making friends with both fellow teachers and students of English around the world\nF. Hobbies: swimming, cycling and raising cats and dogs\nPurpose: finding pen friends all over the world and communicating in English",
+      "parts": [
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "Dear Editor,\nI am a secondary school teacher of English. I would like to have pen friends all over the world for my students. They are aged 15-19 and good at swimming, cycling and raising cats and dogs. If students in your country are interested in corresponding with Turkish students in English, please tell them to write to my address, so that I can distribute their letters to my students who are willing to have friends and are in need of practice.\nMs. Imbat 81030, Istanbul Turkey",
+          "score": 2
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "Dear Editor,\nI am interested in corresponding with other TEFL teachers and researchers about issues of professional development. I would like to share ideas with fellow teachers from English-speaking countries throughout the world. My hobbies are reading, listening to music and watching birds. Since I live in a rather isolated area, I would appreciate any spare copies of textbooks, teaching materials or journals that other teachers would be able to send me.\nMs. Juliana Sirait 21214, Kisaran Indonesia",
+          "score": 2
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "Dear Editor,\nI am a 33-year-old secondary school teacher of English in Hungary. I would like to make new friends among English teachers mainly from England, the USA, Switzerland, and Scandinavia. I am interested in role-playing and team work. I would also like to correspond with colleagues all over the world with the same hobbies as mine: collecting nice things, listening to music, reading and traveling.\nMariann Nyari 6724, Szeged, Tavasz 1/B Hungary",
+          "score": 2
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "Dear Editor,\nI am a 23-year-old Peace Corps Volunteer teaching secondary English in Equatorial Guinea. This is my first experience teaching formally, so I would like to know some of the ideas of all you professionals out there in the world. Letters do not have to be all business. When the school day ends, I would enjoy hearing from you. I enjoy reading, singing, traveling and so on.\nKury W. Cobham AP Box 456 Equatorial Guinea",
+          "score": 2
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "Dear Editor,\nI’m a 30-year-old teacher of English at a middle school. I’d be happy to make friends with both fellow teachers and students of English around the world. I also wish to find pen friends for my students between 13 and 20 years old. My interests are letter writing, listening to western pop music, exchanging gifts, and collecting stamps, maps, picture postcards and coins.\nMr. S. Thevachandra 47/1, Kalm Unai Sri Lanka",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "第三部分第一节",
+      "section": "基础写作",
+      "task": "书面表达",
+      "stem": "你接受了一项写作任务，要为英语校报写一篇人物介绍。\n[写作内容]\n请根据以下信息，介绍一位传奇人物。\n姓名：Allan Stewart\n国籍：澳大利亚\n出生日期：1915 年 3 月 7 日\n世界纪录：2006 年获硕士学位*时年龄最大\n学习态度：挑战自我，永远为时不晚。\n第一个学位：1936 年获得\n第二个学位：医学博士**\n第三个学位：80 多岁时决定学习法律，2006 年获得硕士学位。\n第四个学位：2012 年通过网络学习获得，善于合理安排学习时间，受到老师表扬。\n{{table}}\n* 硕士学位：master’s degree　** 博士：doctor\n[写作要求]\n只能用 5 个句子表达全部内容。\n[评分标准]\n句子结构准确，信息内容完整，篇章结构连贯。",
+      "table": [
+        [
+          "{{media:001}}"
+        ]
+      ],
+      "score": 15,
+      "parts": [
+        {
+          "key": "Write1",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 15
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "第三部分第二节",
+      "section": "读写任务",
+      "task": "综合读写",
+      "stem": "阅读下面短文，然后按要求写一篇150 词左右的英语短文。\n【写作内容】\n1．以约30 个词概括上文的主要内容。\n2．以约120 个词就老师影响学生的话题谈谈你的想法，内容包括：\n(1)上文使你想起哪位对你帮助最大的老师；\n(2)举例说明该老师对你学习或成长的影响；\n(3)你怎样看待老师对学生的影响。\n【写作要求】\n1．作文中可以使用亲身经历或虚构的故事，也可以参照阅读材料的内容，但不得直接引用原文中的句子。\n2．作文中不能出现真实姓名和学校名称。\n【评分标准】\n概括准确，语言规范，内容合适，语篇连贯。",
+      "score": 25,
+      "passage": "My husband received a letter a month ago from a young woman who had been his student when she was in middle school. She was writing because she wanted to thank him for having a great influence on her life.\nIn the letter she wrote, “You were the teacher who helped me discover my talent for math. Before you came to teach us, I had been terribly poor at math, and had never thought that I would be interested in it. To my surprise, you magically showed me the beauty of math. I guess that was the turning point of my attitude towards it. Gradually my interest in it began to grow. Thanks to your encouragement, I made continuous progress in math, and finally made up my mind to study it in the university. Today I am working as an accountant at Valley Medical Center in California. You played an important part. Thank you!”\nWhat a wonderful gift to a retired teacher! My husband has received many letters from students over the years. This one was special, for it arrived at this time in his life when he is in very poor health.",
+      "parts": [
+        {
+          "key": "Write2",
+          "number": "1",
+          "stem": "按要求概括并谈谈教师对学生的影响。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "001": {
+      "web": "figures/001.png",
+      "print": "figures/001.png"
+    }
+  },
+  "figureHashes": {
+    "figures/001.png": "ad4ce578543fd31f6264cf9332475ba56e793285f7eba36f2647538dc13b4677"
+  }
+}

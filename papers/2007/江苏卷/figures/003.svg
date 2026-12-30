@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="30mm" height="17.571mm" viewBox="0 0 420 246" stroke="#161616" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+<g id="plane">
+<path d="M15 94L27 94L51 115L106 115L80 42L98 41L151 112Q204 112 205 125Q202 135 151 136L98 212L80 212L108 137H52L27 158L15 157L34 125Z" stroke-width="3" fill="#121212"/>
+</g>
+<g id="bus">
+<path d="M246 173V69Q247 27 326 27Q402 27 405 68V175H396V206H376V179H278V206H255V175Z" stroke-width="3" fill="#151515"/>
+</g>
+<g id="windscreen">
+<path d="M258 61L319 58V116H258ZM332 58L393 61V116H332Z" stroke-width="1" fill="white"/>
+</g>
+<g id="headlamps">
+<ellipse cx="270" cy="147" rx="10" ry="10" fill="white"/>
+<ellipse cx="380" cy="147" rx="10" ry="10" fill="white"/>
+<path d="M291 157H359" stroke-width="3" stroke="#bbb"/>
+</g>
+</svg>

@@ -1,0 +1,531 @@
+{
+  "year": 2021,
+  "paper": "山东 2021 第1次",
+  "category": "分场",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "按场次与适用地区对照，见分场及卷型另核表",
+  "items": 20,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hi Sally! This is Joe."
+        },
+        {
+          "speaker": "B",
+          "text": "Hi Joe!"
+        },
+        {
+          "speaker": "A",
+          "text": "We're planning a surprise party for Susanna this Friday. She is retiring this month. Would you like to come?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure, count me in."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What are the speakers talking about?",
+          "choices": [
+            "A party.",
+            "A gift.",
+            "A trip."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I think you should try hard to get that job. You should do careful research to prepare for the interview."
+        },
+        {
+          "speaker": "A",
+          "text": "Thanks. But I've changed my mind. Why should I go to these job interviews? I'd like to be my own boss."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What is the man considering doing?",
+          "choices": [
+            "Joining a research team.",
+            "Starting his own business.",
+            "Attending more interviews."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Excuse me. I'm sorry that these books were due yesterday."
+        },
+        {
+          "speaker": "B",
+          "text": "That's okay. You know you need to pay a fine for that, right? That's one dollar and fifty cents total."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "Where are the speakers?",
+          "choices": [
+            "In a library.",
+            "In a store.",
+            "In a bank."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hello!"
+        },
+        {
+          "speaker": "B",
+          "text": "Can I help you with anything?"
+        },
+        {
+          "speaker": "A",
+          "text": "Er... Yes. I'm here to see the flat. I saw your ad about a room for rent."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, you've come to the wrong door. The flat for rent is one floor up."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "Why is the man talking to the woman?",
+          "choices": [
+            "To fix the door.",
+            "To place an ad.",
+            "To see a flat."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Does your Grandma still live in your hometown?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. She says she can take care of herself though her hearing is going. She loved to have her children go back and stay with her. But she wouldn't come to live with us."
+        },
+        {
+          "speaker": "A",
+          "text": "That's typical of people of her age."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What would the woman's grandma like to do?",
+          "choices": [
+            "Leave her hometown.",
+            "Visit her children often.",
+            "Live in her own home."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Come on. It's time to go. We promised Mom not to be late."
+        },
+        {
+          "speaker": "B",
+          "text": "Just hold your horses. What's the hurry anyway?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I've got to stop and put gas in the car first."
+        },
+        {
+          "speaker": "B",
+          "text": "That won't take long."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, it won't if there is no line there."
+        },
+        {
+          "speaker": "B",
+          "text": "But I'm not quite ready."
+        },
+        {
+          "speaker": "A",
+          "text": "I'll give you five more minutes. Then I'm going on without you."
+        },
+        {
+          "speaker": "B",
+          "text": "You wouldn't do that to me."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, yes, I would."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Where does the conversation probably take place?",
+          "choices": [
+            "In an office.",
+            "At home.",
+            "At a gas station."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "How does the man sound?",
+          "choices": [
+            "Impatient.",
+            "Confused.",
+            "Humorous."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hello, Sophia!"
+        },
+        {
+          "speaker": "B",
+          "text": "Simon, I owe you an apology. I shouldn't have said nothing and left the party suddenly. You know, I was in such a hurry that I nearly knocked over a table with glasses of wine."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, forget it. Joshua told me your dad had an accident. How is he now?"
+        },
+        {
+          "speaker": "B",
+          "text": "Much better. He hurt his knee in his office and he's now at home. He will have his last appointment with the doctor next Monday. I guess he'll be able to get back to work soon."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "Why does Sophia apologize to Simon?",
+          "choices": [
+            "For leaving without saying goodbye.",
+            "For breaking the wine glasses.",
+            "For being late for the party."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What happened to Sophia's father?",
+          "choices": [
+            "He lost his job.",
+            "He had an accident.",
+            "He missed a meeting."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–12",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hi Jim. How are you?"
+        },
+        {
+          "speaker": "A",
+          "text": "Hi Tracy. Why are you carrying so many books? Do you need any help?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, thanks. I'm going to the library to return them. It's not far away. I've just finished my term paper for my world history class. How are you doing?"
+        },
+        {
+          "speaker": "A",
+          "text": "Not bad. Very busy, though. I just got off work. I'm about to get something to eat."
+        },
+        {
+          "speaker": "B",
+          "text": "I hear you've changed your job. Where are you working now?"
+        },
+        {
+          "speaker": "A",
+          "text": "ABC Company as a computer programmer. It's a good job but a bit difficult for me now. It requires a lot of work."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I'm sure you can manage. Now I'd better let you go get some food."
+        },
+        {
+          "speaker": "A",
+          "text": "Yeah. It's great seeing you again."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What is Tracy?",
+          "choices": [
+            "A student.",
+            "A librarian.",
+            "A programmer."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What does Jim think of his job?",
+          "choices": [
+            "Enjoyable.",
+            "Demanding.",
+            "Boring."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What is Jim probably going to do?",
+          "choices": [
+            "Meet a friend.",
+            "Eat something.",
+            "See his boss."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13–16",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Good evening. This is Meeting Artists. Our guest today is James Patrick Kuhn, the happy artist. Mr. Kuhn is famous for his colorful murals, that is, pictures painted on a wall. Welcome, Happy. Our audience is curious about how you got your name."
+        },
+        {
+          "speaker": "A",
+          "text": "My initials are JP. In Spanish, they're pronounced “ha-pe”. And my Mexican friends called me so when we were in Mexico."
+        },
+        {
+          "speaker": "B",
+          "text": "What inspired you to become an artist?"
+        },
+        {
+          "speaker": "A",
+          "text": "My father was an oil painting artist. He used to work in the living room. One day when I was six, I put some paint on one of his paintings when he was out. First, he was mad. Then he laughed. That was all it took to make me an artist."
+        },
+        {
+          "speaker": "B",
+          "text": "How do you describe your work?"
+        },
+        {
+          "speaker": "A",
+          "text": "My work speaks to the five-year-olds in all of us. Though we become experienced when we grow up, We're always five years old at heart. We all want to have fun."
+        },
+        {
+          "speaker": "B",
+          "text": "That's a unique idea, which is why your art is so special. Thank you very much for coming Happy and for bringing us so much happiness."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What is the woman doing?",
+          "choices": [
+            "She's interpreting a painting.",
+            "She's chairing a meeting.",
+            "She's hosting a program."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "How did Kuhn get the name “Happy”?",
+          "choices": [
+            "From an oil painting.",
+            "From a city in Mexico.",
+            "From his initials in Spanish."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "Who discovered Kuhn's artistic talent?",
+          "choices": [
+            "His childhood friend.",
+            "His father.",
+            "A woman artist."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What makes Kuhn's art special?",
+          "choices": [
+            "His focus on life of the aged.",
+            "His unique use of bright colors.",
+            "His expression of childlike innocence."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "17–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Good morning, welcome to the language center of our university. We aim at helping people improve their language ability in several languages. Now I'll focus on one of our programs — the English training program, which I think you might be interested in. The program offers year-round English courses in eight levels from beginning to advanced. It offers a wide variety of courses for students, scholars, and professionals. Participants can prepare for study at an American university, improve their language skills and knowledge of U.S. culture needed for their jobs. The strength of the program is its ability to offer courses that are specially designed to meet any student's specific needs and goals. Most students in this program study full-time which consists of twenty hours a week. On the first day of the program, you'll take a test to determine your level. At the end of each seven-week session, your language skills are evaluated. And if you've made enough progress, you're promoted to the next level. In addition, you can enter the language center bonus project, which will allow you to have extra English hours with a native speaker. For more practice chances, there are also several social activities and field trips organized by the Student Center."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "How many levels of courses does the program offer?",
+          "choices": [
+            "Seven.",
+            "Eight.",
+            "Twelve."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "What is the strength of the program?",
+          "choices": [
+            "It can meet personal needs.",
+            "It is available throughout the year",
+            "It provides courses on U.S. culture."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "What can students get if they perform well in an end-of-session test?",
+          "choices": [
+            "A course for free.",
+            "A chance to work part-time.",
+            "A promotion to a higher level"
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "What does the Language Center Bonus Project offer?",
+          "choices": [
+            "Extra practice hours.",
+            "Social activities.",
+            "Field trips."
+          ],
+          "score": 1.5
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

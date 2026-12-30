@@ -1,0 +1,388 @@
+{
+  "year": 2012,
+  "paper": "天津 2012 A",
+  "category": "分场",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "按场次与适用地区对照，见分场及卷型另核表",
+  "items": 15,
+  "listeningStatus": "可读 8 组听力原文",
+  "listeningGroups": 8,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I saw George at the hospital today. I wonder if his wife is ill."
+        },
+        {
+          "speaker": "A",
+          "text": "No, his wife is fine. His daughter just had a baby and he was visiting her."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "Why was George at the hospital?",
+          "choices": [
+            "His wife was sick.",
+            "His wife just had a baby.",
+            "He was visiting his daughter."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Robert worked as a secretary for three years. Then he became a reporter. After that, he started writing novels full time."
+        },
+        {
+          "speaker": "A",
+          "text": "I know. And he has been doing nothing else ever since."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What is Robert's occupation now?",
+          "choices": [
+            "Novelist.",
+            "Reporter.",
+            "Secretary."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "So, Mr. Smith, where do you see yourself in five years?"
+        },
+        {
+          "speaker": "A",
+          "text": "To tell you the truth, I see myself running this company."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What does the man plan to do in five years?",
+          "choices": [
+            "To leave the company.",
+            "To manage the company.",
+            "To start his own company."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "John is certainly the funniest person in class. He can always make us laugh."
+        },
+        {
+          "speaker": "B",
+          "text": "Really? I think I still have to get used to his sense of humor."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What does the woman imply?",
+          "choices": [
+            "She doesn't appreciate John's humor.",
+            "She used to understand John's humor.",
+            "She doesn't have any sense of humor."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Can you believe Tom from our class acted in the movie I watched last night?"
+        },
+        {
+          "speaker": "A",
+          "text": "Are you kidding? You mean Tom? The Tom who couldn't even remember a line in the play we put on at the arts festival?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What is the man's reaction to the woman's words?",
+          "choices": [
+            "Anger.",
+            "Impatience.",
+            "Surprise."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–8",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Maybe it was the fish or meat we ate."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, it might have been."
+        },
+        {
+          "speaker": "A",
+          "text": "Or the soup."
+        },
+        {
+          "speaker": "B",
+          "text": "No, it couldn't have been the soup because I didn't have any."
+        },
+        {
+          "speaker": "A",
+          "text": "Of course. We sat in the sun for a long time, I suppose it could have been the sun."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, it might have been. But we've got used to sitting in the sun."
+        },
+        {
+          "speaker": "A",
+          "text": "That's true. Now what else did we both eat? Only those lovely pears I bought. It couldn't have been them. We are used to eating pears, and you washed them."
+        },
+        {
+          "speaker": "B",
+          "text": "No, I didn't. I thought you had!"
+        },
+        {
+          "speaker": "A",
+          "text": "I didn't wash them, I was sure you did. It must have been the pears then!"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "What are the speakers talking about?",
+          "choices": [
+            "The cause of their discomfort.",
+            "The taste of the food.",
+            "The division of housework."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What did they both eat?",
+          "choices": [
+            "Meat, fish and soup.",
+            "Fish, meat and pears.",
+            "Soup, pears and meat."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What did they finally find out?",
+          "choices": [
+            "They bought the wrong fruit.",
+            "They lost a pair of sunglasses.",
+            "Neither of them washed the pears."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "9–11",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hello, Mr. Johnson. You wanted to talk to me?"
+        },
+        {
+          "speaker": "A",
+          "text": "Eh, yeah, come on in. I'm glad you were able to make it in such a short time. I was worried I wouldn't get a chance to talk with you before the weekend."
+        },
+        {
+          "speaker": "B",
+          "text": "Luckily I checked my email and got your message before leaving campus for the evening. I thought it would be good to drop by and I am surprised you are here at such a late hour."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, I usually am on Fridays. I like to review the weekly writings my students turn in before I leave for the seaside on weekends."
+        },
+        {
+          "speaker": "B",
+          "text": "To be frank, I am a little bit nervous."
+        },
+        {
+          "speaker": "A",
+          "text": "Don't be nervous. Actually, it's very good news."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, what is it?"
+        },
+        {
+          "speaker": "A",
+          "text": "I received a letter from the National Youth Fund. It says you have won a scholarship for your further studies."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "When would Mr. Johnson like to talk to the woman?",
+          "choices": [
+            "Before the weekend.",
+            "During the weekend.",
+            "After the weekend."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What is Mr. Johnson doing when the woman comes to see him?",
+          "choices": [
+            "Writing a letter.",
+            "Checking his emails.",
+            "Reading students' writings."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What does Mr. Johnson want to tell the woman?",
+          "choices": [
+            "She needs to pass on a message.",
+            "She has got some financial aid.",
+            "She has been offered a job by a fund."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "12–15",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Good evening, ladies and gentlemen. My name is Michael Brown. As you know, we hold a series of events during the school year on various cultural topics. Tonight, we are lucky to have, as our guest, a man of considerable fame in the world of music. He began to play the piano at 5. By the time he was 10, he was composing and playing his own pieces. He's a graduate of the famous Juilliard School and has spent the last 40 years of his very successful career touring the world playing in concerts. We are fortunate that he's come to share some of his experiences with us. He's had many adventures along the way, missed connections, no hotel rooms, and locked concert halls. Most unbelievably, he even lost his instruments. He's played for all of the most well-known conductors all over the world. The title of his talk is “The Concert Tour — 40 Years on 4 Continents”. Please join me in welcoming Mr. Daniel Robertson, one of the most famous pianists..."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What is the main purpose of Mr. Brown's remarks?",
+          "choices": [
+            "To introduce a well-known conductor.",
+            "To introduce a visiting professor.",
+            "To introduce a famous pianist."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "When did Mr. Roberson begin to play his own composition?",
+          "choices": [
+            "At the age of 5.",
+            "At the age of 10.",
+            "At the age of 40."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What is the most unbelievable adventure for Mr. Roberson?",
+          "choices": [
+            "No hotel rooms.",
+            "Losing his instruments.",
+            "Locked concert halls."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What will Mr. Roberson mainly do tonight?",
+          "choices": [
+            "To deliver a speech.",
+            "To give a concert.",
+            "To promote his new book."
+          ],
+          "score": 1.5
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

@@ -1,0 +1,50 @@
+{
+  "year": 2022,
+  "paper": "北京 2022 届第 1 次英语听说 第 1、2 场（2021-12-11，考后整理）",
+  "category": "北京听说附卷",
+  "status": "部分题组",
+  "missing": "听后选择 1–14、听后记录并转述 15–18及转述、未核实考场录音",
+  "evidence": "按场次核对的考后书面材料。没有可确认的考场原声，未采用教学录音转写。",
+  "items": 4,
+  "listeningStatus": "听力原文待补，朗读材料见题面",
+  "listeningGroups": 0,
+  "groups": [
+    {
+      "order": 11,
+      "no": "短文朗读及回答1–3",
+      "section": "第三大题 · 短文朗读和回答问题",
+      "task": "口语",
+      "stem": "准备时阅读短文和三个问题。先朗读短文，再根据短文内容依次用英语口头回答问题。",
+      "score": 14,
+      "passage": "A food drive is an event held to collect canned and boxed foods to feed the hungry. It lasts from one day to three weeks.\n\nThe event is simple to organize. The first to do is to gather a group of volunteers. You can invite your family members, people from your place of business or the members of communities. Then assemble them to make the containers to collect foods.\n\nIf you wish to make the food drive a success, containers used to collect foods during the food drive should be attractive to people. Make sure they are large enough to collect a large quantity of foods. In addition, you have to advertise the food drive well ahead of time, people need notice of the place and time to drop off food.",
+      "parts": [
+        {
+          "key": "RD",
+          "number": "1",
+          "stem": "朗读短文。",
+          "score": 8
+        },
+        {
+          "key": "OR1",
+          "number": "OR1",
+          "stem": "What is the food drive?",
+          "score": 2
+        },
+        {
+          "key": "OR2",
+          "number": "OR2",
+          "stem": "What should be done first?",
+          "score": 2
+        },
+        {
+          "key": "OR3",
+          "number": "OR3",
+          "stem": "Please list two ways to make the food drive a success.",
+          "score": 2
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

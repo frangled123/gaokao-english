@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="99mm" height="21.827mm" viewBox="0 0 1270 280" stroke="#161616" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="5">
+<g id="passport-desk">
+<path d="M36 243V32H234V244M36 244H362" stroke-width="9"/>
+<ellipse cx="137" cy="85" rx="27" ry="27" stroke="none" fill="#161616"/>
+<path d="M84 119L177 119 201 184 154 207 150 189 173 176 169 151 169 177 117 177 114 155 112 176 136 191 126 207 72 183Z" stroke-width="2" fill="#101010" stroke="#101010"/>
+<path d="M115 158H169V214L141 224 115 214Z M141 165V222" stroke-width="4.5" fill="#fff"/>
+<path d="M114 182L133 194 129 206 109 200Z M169 183L151 195 157 207 171 200Z" stroke-width="2" fill="#101010" stroke="#101010"/>
+</g>
+<g id="passport-passenger">
+<ellipse cx="308" cy="105" rx="26" ry="26" stroke="none" fill="#161616"/>
+<path d="M291 137L334 138 334 229 274 229 274 180 238 213 227 203Z" stroke-width="2" fill="#101010" stroke="#101010"/>
+</g>
+<g id="carousel">
+<path d="M492 40H713Q720 96 765 125V249H552Q494 192 492 40Z" stroke-width="2" fill="#101010" stroke="#101010"/>
+<path d="M500 136L716 69 M566 247L645 111 M674 247L733 104" stroke-width="4" fill="#fff" stroke="#fff"/>
+</g>
+<g id="case-on-carousel">
+<path d="M552 124H735V217H552Z M607 123L615 102H671L679 124Z" stroke-width="5" fill="#101010" stroke="#fff"/>
+<path d="M552 215V124H612L616 100H667L675 124H735V215H552" stroke-width="4" fill="#101010" stroke="#fff"/>
+<path d="M583 122H596V216H583Z M690 122H703V216H690Z M621 121L625 109H660L663 121Z" stroke-width="3.2" fill="#101010" stroke="#fff"/>
+</g>
+<g id="customs-officer">
+<path d="M862 224V183H1243V224" stroke-width="7"/>
+<ellipse cx="943" cy="76" rx="22" ry="22" stroke="none" fill="#161616"/>
+<path d="M901 169L903 97H925L943 104 962 97H981V169Z" stroke-width="2" fill="#101010" stroke="#101010"/>
+</g>
+<g id="customs-suitcase">
+<path d="M985 134H1073V174H985Z M1012 134V122H1046V134" stroke-width="4.5" fill="#101010" stroke="#101010"/>
+<path d="M1000 136V172 M1059 136V172" stroke-width="3.5" fill="#fff" stroke="#fff"/>
+</g>
+<g id="customs-passenger">
+<ellipse cx="1117" cy="78" rx="21" ry="21" stroke="none" fill="#161616"/>
+<path d="M1078 105L1100 101 1118 108 1137 101 1158 104V230H1080Z" stroke-width="2" fill="#101010" stroke="#101010"/>
+</g>
+</svg>

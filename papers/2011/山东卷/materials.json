@@ -1,0 +1,1309 @@
+{
+  "year": 2011,
+  "paper": "山东卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "大众网同期公开卷面，13 页",
+  "items": 81,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Jack, how do you like the play?"
+        },
+        {
+          "speaker": "A",
+          "text": "It's a simple story with a happy ending, but luckily they had a very strong actor and he managed to carry the whole play."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What does the man like about the play?",
+          "choices": [
+            "The story.",
+            "The ending.",
+            "The actor."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Have we missed it? The man said it's only 5 blocks away, opposite the bank."
+        },
+        {
+          "speaker": "B",
+          "text": "Wait a minute. The Chinese restaurant, the national bank... There it is, the Radisson Hotel."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "Which place are the speakers trying to find?",
+          "choices": [
+            "A hotel.",
+            "A bank.",
+            "A restaurant."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Let's meet at twenty to five."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, could we make it twenty past five?"
+        },
+        {
+          "speaker": "A",
+          "text": "That's a bit late for me. I could manage ten past."
+        },
+        {
+          "speaker": "B",
+          "text": "OK. See you then."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "At what time will the two speakers meet?",
+          "choices": [
+            "5:20.",
+            "5:10.",
+            "4:40."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What time are we leaving for the outing?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'll phone you tomorrow—I should have everything sorted out by then."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What will the man do?",
+          "choices": [
+            "Change the plan.",
+            "Wait for a phone call.",
+            "Sort things out."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Thanks for all you've done for me. Hey, listen, would you like to go to see a film sometime?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yeah, that'd be great. I'd love it."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What does the woman want to do?",
+          "choices": [
+            "See a film with the man.",
+            "Offer the man some help.",
+            "Listen to some great music."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hey, where is everybody?"
+        },
+        {
+          "speaker": "A",
+          "text": "They took Ben to the park. Where have you been?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sorry I'm late. I picked up the cake and it took me longer than I expected. When will the party start?"
+        },
+        {
+          "speaker": "A",
+          "text": "Ben invited 8 children from school and they'll arrive at about two in the afternoon."
+        },
+        {
+          "speaker": "B",
+          "text": "Okay then, I'll put the candles on the cake and leave it in the kitchen, and then I'll come and help set the table."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Where is Ben?",
+          "choices": [
+            "In the kitchen.",
+            "At school.",
+            "In the park."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What will the children do in the afternoon?",
+          "choices": [
+            "Help set the table.",
+            "Have a party.",
+            "Do their homework."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "So Macy, how was your holiday?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, we loved it. Tom liked Germany best, but France was my favorite."
+        },
+        {
+          "speaker": "A",
+          "text": "So did Rachel finally go with you?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, she wasn't able to. She was called away for a business trip to China."
+        },
+        {
+          "speaker": "A",
+          "text": "That's a pity. So where exactly did you go and visit?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, we traveled all over, Italy, Spain and Holland. We even bathed in a Swiss lake."
+        },
+        {
+          "speaker": "A",
+          "text": "You did? Really?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What are the two speakers talking about?",
+          "choices": [
+            "A family holiday.",
+            "A business trip.",
+            "A travel plan."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "Where did Rachel go?",
+          "choices": [
+            "Spain.",
+            "Italy.",
+            "China."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–12",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Bob, I'm sure you know about second-hand smoke."
+        },
+        {
+          "speaker": "A",
+          "text": "Of course, I do."
+        },
+        {
+          "speaker": "B",
+          "text": "But have you heard about third-hand smoke?"
+        },
+        {
+          "speaker": "A",
+          "text": "Third-hand smoke? I'm afraid not. What is it then?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, it's here in today's paper. “Parents may think they are protecting children from second-hand smoke when they smoke outside their home or only when the children are not there. But now researchers are warning about what they call'third-hand smoke.' When you smoke, dangerous matter from cigarettes gets into your hair and clothing. As babies are the weakest, when you come to a baby, you pass it to the baby and increase the chances of disease in the baby.”"
+        },
+        {
+          "speaker": "A",
+          "text": "Is that so? In that case I have to say that I should never get close to a baby."
+        },
+        {
+          "speaker": "B",
+          "text": "That's right. Actually all smoking parents should do the same. Or, better give it up completely."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "How did the woman get to know about third-hand smoke?",
+          "choices": [
+            "From young smokers.",
+            "From a newspaper article.",
+            "From some smoking parents."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "Why does the man say that he should keep away from babies?",
+          "choices": [
+            "He has just become a father.",
+            "He wears dirty clothes.",
+            "He is a smoker."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What does the woman suggest smoking parents should do?",
+          "choices": [
+            "Stop smoking altogether.",
+            "Smoke only outside their houses.",
+            "Reduce dangerous matter in cigarettes."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13–16",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hello, welcome to our program Today's City. I'm Larry. We're going to Louisville, Kentucky, where our guest Michelle Ray comes from. She is proud of her “middle-sized city with a small-town feel and big-city dreams.” Now Michelle, tell us about your city."
+        },
+        {
+          "speaker": "B",
+          "text": "Thank you Larry. Here's my city. Louisville is my city. The first place I take a visitor from out of town is to the Highlands for shopping and nightlife. When I have delicious Asian food, I always go to the Zen Garden, which provides wonderful, all vegetable dishes."
+        },
+        {
+          "speaker": "A",
+          "text": "Wow, that's interesting. Many people go for healthy food now."
+        },
+        {
+          "speaker": "B",
+          "text": "You can say that again! If I want to go camping and fishing, I go to the Red River area. For complete quiet, I can hide away in my house with a good book from one of our public libraries."
+        },
+        {
+          "speaker": "A",
+          "text": "That all sounds very exciting! I'm sure some of our listeners will include Louisville in their travel plan for their next holiday. Thank you, Michelle."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "Where does Michelle Ray come from?",
+          "choices": [
+            "A middle-sized city.",
+            "A small town.",
+            "A big city."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "Which place would Michelle Ray take her visitors to for shopping?",
+          "choices": [
+            "The Zen Garden.",
+            "The Highlands.",
+            "The Red River area."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What does Michelle Ray do for complete quiet?",
+          "choices": [
+            "Go camping.",
+            "Study in a library.",
+            "Read at home."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What are the speakers talking about in general?",
+          "choices": [
+            "Late-night shopping.",
+            "Asian food.",
+            "Louisville."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "17–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "We are glad to have Dr. Garfield to talk to us today about dreams. Let me start by asking the first question: Does everyone dream?"
+        },
+        {
+          "speaker": "B",
+          "text": "It appears that everyone does. Mostly when people say that they never dream, what they really mean is that they don't remember their dreams or they don't think their dreams are important. The reason behind is that they might have been made fun of as a child when they first reported their dreams or it was so frightening that they just turned off dreaming completely. The other day, someone named Davis came to me and said that he used to be a great dreamer but suddenly he stopped having dreams. I asked him what had happened. It turned out that his brother died of a heart attack and he never expected that such a terrible thing would happen to a young person. Generally, when there was some frightening event, and to dream about it was too terrible, people prefer not to dream about it. Actually, the worst thing you can do is stop dreaming, because it means that the bad experience was too painful to even appear in dreams. As long as you're dreaming about it and even if the dreams are frightening, your mind is working on it. My personal opinion about what dreams do is that they help us deal with our problems. We see certain patterns take place in dreams when a person is hurt deep inside, when a person is seriously ill, or when a person has been really sad. If people turn off their dreams totally, it means they don't allow themselves to even think about it."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "Why do some people say they never have dreams according to Dr. Garfield?",
+          "choices": [
+            "They forget about their dreams.",
+            "They don't want to tell the truth.",
+            "They have no bad experiences."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "Why did Davis stop having dreams?",
+          "choices": [
+            "He got a serious heart attack.",
+            "He was too sad about his brother's death.",
+            "He was frightened by a terrible dream."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "What is Dr. Garfield's opinion about dreaming?",
+          "choices": [
+            "It is very useful.",
+            "It makes things worse.",
+            "It prevents the mind from working."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "Why do some people turn off their dreams completely?",
+          "choices": [
+            "To sleep better.",
+            "To recover from illnesses.",
+            "To stay away from their problems."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Take your time — it’s just ________ short distance from here to ________ restaurant.",
+      "score": 1,
+      "choices": [
+        "不填; the",
+        "a; the",
+        "the; a",
+        "不填; a"
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— I’m sorry I broke the vase.\n— Oh, ________. It wasn’t very expensive.",
+      "score": 1,
+      "choices": [
+        "you’d better not",
+        "I’m afraid not",
+        "as you wish",
+        "that’s all right"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Find ways to praise your children often, ________ you’ll find they will open their hearts to you.",
+      "score": 1,
+      "choices": [
+        "till",
+        "or",
+        "and",
+        "but"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The two girls are so alike that strangers find ________ difficult to tell one from the other.",
+      "score": 1,
+      "choices": [
+        "it",
+        "them",
+        "her",
+        "that"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "They are broadening the bridge to ________ the flow of traffic.",
+      "score": 1,
+      "choices": [
+        "put off",
+        "speed up",
+        "turn on",
+        "work out"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "I’m afraid he’s more of a talker than a doer, which is ________ he never finishes anything.",
+      "score": 1,
+      "choices": [
+        "that",
+        "when",
+        "where",
+        "why"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Look over there — there’s a very long, winding path ________ up to the house.",
+      "score": 1,
+      "choices": [
+        "leading",
+        "leads",
+        "led",
+        "to lead"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "He had his camera ready ________ he saw something that would make a good picture.",
+      "score": 1,
+      "choices": [
+        "even if",
+        "if only",
+        "in case",
+        "so that"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Are you going to Tom’s birthday party?\n— ________. I might have to work.",
+      "score": 1,
+      "choices": [
+        "It depends",
+        "Thank you",
+        "Sounds great",
+        "Don’t mention it"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "I’m sorry I didn’t phone you, but I’ve been very busy ________ the past couple of weeks.",
+      "score": 1,
+      "choices": [
+        "beyond",
+        "with",
+        "among",
+        "over"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "When I got on the bus, I ________ I had left my wallet at home.",
+      "score": 1,
+      "choices": [
+        "was realizing",
+        "realized",
+        "have realized",
+        "would realize"
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The old town has narrow streets and small houses ________ are built close to each other.",
+      "score": 1,
+      "choices": [
+        "they",
+        "where",
+        "what",
+        "that"
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "We’ve offered her the job, but I don’t know ________ she’ll accept it.",
+      "score": 1,
+      "choices": [
+        "where",
+        "what",
+        "whether",
+        "which"
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "There’s a ________ in our office that when it’s somebody’s birthday, they bring in a cake for us all to share.",
+      "score": 1,
+      "choices": [
+        "tradition",
+        "balance",
+        "concern",
+        "relationship"
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "She was surprised to find the fridge empty; the children ________ everything!",
+      "score": 1,
+      "choices": [
+        "had been eating",
+        "had eaten",
+        "have eaten",
+        "have been eating"
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 20,
+      "passage": "I first went to hear a live rock concert when I was eight years old. My brother and his friends were all [[Q36]] of a heavy metal group called Black Wednesday. When they [[Q37]] that Black Wednesday were going to perform at our local theatre, they all bought [[Q38]] for the performance. However, at the last minute, one of the friends couldn’t go, so my brother [[Q39]] me the ticket. I was really [[Q40]]!\nI remember the buzz (嘈杂声) of excitement inside the theatre as we all found our [[Q41]]. After a few minutes, the lights went down and everybody became [[Q42]]. I could barely make out the stage in the [[Q43]]. We waited. Then there was a roar from the crowd, like an explosion, as the first members of the band [[Q44]] the stage. My brother leaned over and shouted something in my ear, but I couldn’t [[Q45]] what he was saying. The first song was already starting and the music was as [[Q46]] as a jet engine. I could [[Q47]] the drum beats and the bass notes in my stomach.\nI can’t recall any of the songs that the band played. I just [[Q48]] that I really enjoyed the show and didn’t want it to [[Q49]]. But in the end, after three encores (加演), the show finished. We left the [[Q50]] and walked unsteadily out onto the pavement. I felt a little dizzy, as if I had just [[Q51]] from a long sleep. My ears were still [[Q52]] with the beat of the last song.\nAfter the [[Q53]], I became a Black Wednesday fan too for a few years before getting into other kinds of music. Once in a while, [[Q54]], I listen to one of their songs and [[Q55]] I’m back at that first show.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "members",
+            "friends",
+            "fans",
+            "volunteers"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "guessed",
+            "discovered",
+            "thought",
+            "predicted"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "flowers",
+            "drinks",
+            "clothes",
+            "tickets"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "booked",
+            "offered",
+            "returned",
+            "found"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "relaxed",
+            "embarrassed",
+            "excited",
+            "encouraged"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "seats",
+            "entrance",
+            "spots",
+            "space"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "comfortable",
+            "quiet",
+            "serious",
+            "nervous"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "silence",
+            "noise",
+            "darkness",
+            "smoke"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "fell upon",
+            "got through",
+            "broke into",
+            "stepped onto"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "forget",
+            "hear",
+            "repeat",
+            "bear"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "loud",
+            "hard",
+            "sweet",
+            "fast"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "feel",
+            "touch",
+            "enjoy",
+            "digest"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "realize",
+            "understand",
+            "believe",
+            "remember"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "continue",
+            "delay",
+            "finish",
+            "change"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "party",
+            "theatre",
+            "opera",
+            "stage"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "escaped",
+            "traveled",
+            "benefited",
+            "woken"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "aching",
+            "burning",
+            "ringing",
+            "rolling"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "competition",
+            "performance",
+            "interview",
+            "celebration"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "though",
+            "otherwise",
+            "instead",
+            "besides"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "decide",
+            "regret",
+            "conclude",
+            "imagine"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "56–60",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 10,
+      "passage": "Arthur Miller (1915-2005) is universally recognized as one of the greatest dramatists of the 20th century. Miller’s father had moved to the USA from Austria-Hungary, drawn like so many others by the “Great American Dream”. However, he experienced severe financial hardship when his family business was ruined in the Great Depression of the early 1930s.\nMiller’s most famous play, Death of a Salesman, is a powerful attack on the American system, with its aggressive way of doing business and its insistence on money and social status as indicators of worth. In Willy Loman, the hero of the play, we see a man who has got into trouble with this system. Willy is “burnt out” and in the cruel world of business there is no room for sentiment: if he can’t do the work, then he is no good to his employer, the Wagner Company, and he must go. Willy is painfully aware of this, and at a loss as to what to do with his lack of success. He refuses to face the fact that he has failed and kills himself in the end.\nWhen it was first staged in 1949, the play was greeted with enthusiastic reviews, and it won the Tony Award for Best Play, the New York Drama Critics’ Circle Award, and the Pulitzer Prize for Drama. It was the first play to win all three of these major awards.\nMiller died of heart failure at his home in Roxbury, Connecticut, on the evening of February 10, 2005, the 56th anniversary of the first performance of Death of a Salesman on Broadway.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "Why did Arthur Miller’s father move to the USA?",
+          "score": 2,
+          "choices": [
+            "He suffered from severe hunger in his home country.",
+            "He was attracted by the “Great American Dream”.",
+            "He hoped to make his son a dramatist.",
+            "His family business failed."
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "The play Death of a Salesman ________.",
+          "score": 2,
+          "choices": [
+            "exposes the cruelty of the American business world",
+            "discusses the ways to get promoted in a company",
+            "talks about the business career of Arthur Miller",
+            "focuses on the skills in doing business"
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "What can we learn about Willy Loman?",
+          "score": 2,
+          "choices": [
+            "He treats his employer badly.",
+            "He runs the Wagner Company.",
+            "He is a victim of the American system.",
+            "He is regarded as a hero by his colleagues."
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "After it was first staged, Death of a Salesman ________.",
+          "score": 2,
+          "choices": [
+            "achieved huge success",
+            "won the first Tony Award",
+            "was warmly welcomed by salesmen",
+            "was severely attacked by dramatists"
+          ]
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "What is the text mainly about?",
+          "score": 2,
+          "choices": [
+            "Arthur Miller and his family.",
+            "The awards Arthur Miller won.",
+            "The hardship Arthur Miller experienced.",
+            "Arthur Miller and his best-known play."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "61–65",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 10,
+      "passage": "Tim Richter and his wife, Linda, had taught for over 30 years near Buffalo, New York—he in computers, she in special education. “Teaching means everything to us,” Tim would say. In April 1998, he learned he would need a heart operation. It was the kind of news that leads to some serious thinking about life’s purpose.\nNot long after the surgery, Tim saw a brochure describing Imagination Library, a program started by Dolly Parton’s foundation (基金会) that mailed a book every month to children from birth to age five in the singer’s home town of Sevier, Tennessee. “I thought, maybe Linda and I could do something like this when we retire,” Tim recalls. He placed the brochure on his desk, “as a reminder”.\nFive years later, now retired and with that brochure still on the desk, Tim clicked on imaginationlibrary.com. The program had been opened up to partners who could take advantage of book and postage discounts.\nThe quality of the books was of great concern to the Richters. Rather than sign up online, they went to Dollywood for a look-see. “We didn’t want to give the children rubbish,” says Linda. The books—reviewed each year by teachers, literacy specialists, and Dollywood board members—included classics such as Ezra Jack Keats’s The Snowy Day and newer books like Anna Dewdney’s Llama Llama series.\nSatisfied, the couple set up the Richter Family Foundation and got to work. Since 2004, they have shipped more than 12,200 books to preschoolers in their area. Megan Williams, a mother of four, is more than appreciative: “This program introduces us to books I’ve never heard of.”\nThe Richters spend about $400 a month sending books to 200 children. “Some people sit there and wait to die,” says Tim. “Others get as busy as they can in the time they have left.”",
+      "parts": [
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "What led Tim to think seriously about the meaning of life?",
+          "score": 2,
+          "choices": [
+            "His health problem.",
+            "His love for teaching.",
+            "The influence of his wife.",
+            "The news from the Web."
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "What did Tim want to do after learning about Imagination Library?",
+          "score": 2,
+          "choices": [
+            "Give out brochures.",
+            "Do something similar.",
+            "Write books for children.",
+            "Retire from being a teacher."
+          ]
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "According to the text, Dolly Parton is ________.",
+          "score": 2,
+          "choices": [
+            "a well-known surgeon",
+            "a mother of a four-year-old",
+            "a singer born in Tennessee",
+            "a computer programmer"
+          ]
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "Why did the Richters go to Dollywood?",
+          "score": 2,
+          "choices": [
+            "To avoid signing up online.",
+            "To meet Dollywood board members.",
+            "To make sure the books were the newest.",
+            "To see if the books were of good quality."
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "What can we learn from Tim’s words in the last paragraph?",
+          "score": 2,
+          "choices": [
+            "He needs more money to help the children.",
+            "He wonders why some people are so busy.",
+            "He tries to save those waiting to die.",
+            "He considers his efforts worthwhile."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "66–70",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 10,
+      "passage": "Diana Jacobs thought her family had a workable plan to pay for college for her 21-year-old twin sons: a combination of savings, income, scholarships, and a modest amount of borrowing. Then her husband lost his job, and the plan fell apart.\n“I have two kids in college, and I want to say ‘come home’, but at the same time I want to provide them with a good education,” says Jacobs.\nThe Jacobs family did work out a solution: They asked and received more aid from the schools, and each son increased his borrowing to the maximum amount through the federal loan (贷款) program. They will each graduate with $20,000 of debt, but at least they will be able to finish school.\nWith unemployment rising, financial aid administrators expect to hear from more families like the Jacobses. More students are applying for aid, and more families expect to need student loans. College administrators are concerned that they will not have enough aid money to go around.\nAt the same time, tuition (学费) continues to rise. A report from the National Center for Public Policy and Higher Education found that college tuition and fees increased 439% from 1982 to 2007, while average family income rose just 147%. Student borrowing has more than doubled in the last decade.\n“If we go on this way for another 25 years, we won’t have an affordable system of higher education,” says Patrick M. Callan, president of the center. “The middle class families have been financing it through debt. They will send kids to college whatever it takes, even if that means a huge amount of debt.”\nFinancial aid administrators have been having a hard time as many companies decide that student loans are not profitable enough and have stopped making them. The good news, however, is that federal loans account for about three quarters of student borrowing, and the government says that money will flow uninterrupted.",
+      "parts": [
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "According to Paragraph 1, why did the plan of the Jacobs family fail?",
+          "score": 2,
+          "choices": [
+            "The twins wasted too much money.",
+            "The father was out of work.",
+            "Their savings ran out.",
+            "The family fell apart."
+          ]
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "How did the Jacobses manage to solve their problem?",
+          "score": 2,
+          "choices": [
+            "They asked their kids to come home.",
+            "They borrowed ＄20,000 from the schools.",
+            "They encouraged their twin sons to do part-time jobs.",
+            "They got help from the schools and the federal government."
+          ]
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "Financial aid administrators believe that ________.",
+          "score": 2,
+          "choices": [
+            "more families will face the same problem as the Jacobses",
+            "the government will receive more letters of complaint",
+            "college tuition fees will double soon",
+            "America’s unemployment will fall"
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "What can we learn about the middle class families from the text?",
+          "score": 2,
+          "choices": [
+            "They blamed the government for the tuition increase.",
+            "Their income remained steady in the last decade.",
+            "They will try their best to send kids to college.",
+            "Their debts will be paid off within 25 years."
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "According to the last paragraph, the government will ________.",
+          "score": 2,
+          "choices": [
+            "provide most students with scholarships",
+            "dismiss some financial aid administrators",
+            "stop the companies from making student loans",
+            "go on providing financial support for college students"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "71–75",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 10,
+      "passage": "Since the 1970s, scientists have been searching for ways to link the brain with computers. Brain-computer interface (BCI) technology could help people with disabilities send commands to machines.\nRecently, two researchers, Jose Millan and Michele Tavella from the Federal Polytechnic School in Lausanne, Switzerland, demonstrated (展示) a small robotic wheelchair directed by a person’s thoughts.\nIn the laboratory, Tavella operated the wheelchair just by thinking about moving his left or right hand. He could even talk as he watched the vehicle and guided it with his thoughts.\n“Our brain has billions of nerve cells. These send signals through the spinal cord (脊髓) to the muscles to give us the ability to move. But spinal cord injuries or other conditions can prevent these weak electrical signals from reaching the muscles,” Tavella says. “Our system allows disabled people to communicate with external world and also to control devices.”\nThe researchers designed a special cap for the user. This head cover picks up the signals from the scalp (头皮) and sends them to a computer. The computer interprets the signals and commands the motorized wheelchair. The wheelchair also has two cameras that identify objects in its path. They help the computer react to commands from the brain.\nProf. Millan, the team leader, says scientists keep improving the computer software that interprets brain signals and turns them into simple commands. “The practical possibilities that BCI technology offers to disabled people can be grouped in two categories: communication, and controlling devices. One example is this wheelchair.”\nHe says his team has set two goals. One is testing with real patients, so as to prove that this is a technology they can benefit from. And the other is to guarantee that they can use the technology over long periods of time.",
+      "parts": [
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "BCI is a technology that can ________.",
+          "score": 2,
+          "choices": [
+            "help to update computer systems",
+            "link the human brain with computers",
+            "help the disabled to recover",
+            "control a person’s thoughts"
+          ]
+        },
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "How did Tavella operate the wheelchair in the laboratory?",
+          "score": 2,
+          "choices": [
+            "By controlling his muscles.",
+            "By talking to the machine.",
+            "By moving his hand.",
+            "By using his mind."
+          ]
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "Which of the following shows the path of the signals described in Paragraph 5?",
+          "score": 2,
+          "choices": [
+            "scalp→computer→cap→wheelchair",
+            "computer→cap→scalp→wheelchair",
+            "scalp→cap→computer→wheelchair",
+            "cap→computer→scalp→wheelchair"
+          ]
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "The team will test with real patients to ________.",
+          "score": 2,
+          "choices": [
+            "make profits from them",
+            "prove the technology useful to them",
+            "make them live longer",
+            "learn about their physical condition"
+          ]
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "Which of the following would be the best title for the text?",
+          "score": 2,
+          "choices": [
+            "Switzerland, the BCI Research Center",
+            "New Findings About How the Human Brain Works",
+            "BCI Could Mean More Freedom for the Disabled",
+            "Robotic Vehicles Could Help to Cure Brain Injuries"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "76–80",
+      "section": "阅读表达",
+      "task": "阅读理解",
+      "stem": "阅读下面的短文并用英语回答问题。请注意问题后的词数要求。",
+      "score": 15,
+      "passage": "[1] Do you spend over an hour each day texting messages to your friends? Do you frequently ignore work, study, and other activities to check your phone for messages? Are you anxious and restless if you are separated from your mobile phone? Do you hardly ever use your phone to talk any more, and do your thumbs hurt from texting too much?\n[2] If ________, then it is very possible that you are a textaholic. A textaholic can be defined as someone who is addicted to sending and receiving messages. The main symptoms are a strong desire to text messages, which takes precedence (优先) over everything else, and bad moods, low spirits and a lack of self-confidence if messages fail to come in. The root of the problem, as with many addictions, is the desire to escape from emotional difficulties such as stress, anxiety and relationship problems. Experts warn that text addiction is likely to become the most common form of addiction in the future, especially among the young.\n[3] So what can you do if you think you may be a textaholic? The key is to get your life back in balance. Make sure you resist the urge to answer every message you receive, and consider leaving your mobile phone behind occasionally when you go out. Most importantly, make a point of spending quality time with friends and family, and make time to re-learn the art of face-to-face conversation instead of conducting your relationships by means of text messages. Not only will you save time and money, but you may also rediscover the pleasure of true communication.",
+      "parts": [
+        {
+          "key": "Q76",
+          "number": "76",
+          "stem": "How does the author introduce the topic of the text? (no more than 5 words)",
+          "score": 2
+        },
+        {
+          "key": "Q77",
+          "number": "77",
+          "stem": "Fill in the blank in Paragraph 2 with proper words. (no more than 8 words)",
+          "score": 3
+        },
+        {
+          "key": "Q78",
+          "number": "78",
+          "stem": "What emotional difficulties may be the causes of text addiction? (no more than 5 words) (a) ________ (b) ________ (c) ________",
+          "score": 3
+        },
+        {
+          "key": "Q79",
+          "number": "79",
+          "stem": "What do experts say about text addiction? (no more than 14 words)",
+          "score": 4
+        },
+        {
+          "key": "Q80",
+          "number": "80",
+          "stem": "What is the main idea of Paragraph 3? (no more than 8 words)",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "第四部分第二节",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "假设你是李华，你的美国朋友 Tom 上个月来到北京学习。七月份你将去北京参加暑期中学生英语演讲比赛（speech contest），你在资料搜集、语言运用等方面遇到了困难。请根据以下要点给 Tom 写一封电子邮件：\n1. 询问 Tom 的生活和学习情况；\n2. 谈谈你的困难并请 Tom 帮忙；\n3. 告诉 Tom 你打算赛后去看他。\n注意：\n1. 词数 120-150；\n2. 可适当增加细节，以使行文连贯。",
+      "score": 30,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 30
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

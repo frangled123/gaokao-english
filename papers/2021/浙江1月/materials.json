@@ -1,0 +1,1124 @@
+{
+  "year": 2021,
+  "paper": "浙江1月",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "《金考卷》10 真，第 22 套",
+  "items": 67,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you go to the football game yesterday?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, I couldn't make it. I was stuck in the lab."
+        },
+        {
+          "speaker": "A",
+          "text": "You missed a really good game. Our school team played very well."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What did the woman do yesterday?",
+          "choices": [
+            "She played football.",
+            "She watched a game.",
+            "She worked in the lab."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Did you hear the weather forecast for tomorrow? Is it going to be windy?"
+        },
+        {
+          "speaker": "A",
+          "text": "No, there will be high clouds in the morning, and heavy showers in the afternoon and the evening."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What will the weather be like tomorrow evening?",
+          "choices": [
+            "Cloudy.",
+            "Rainy.",
+            "Windy."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hey, let's go for a picnic somewhere this weekend."
+        },
+        {
+          "speaker": "B",
+          "text": "Good idea. Can Jack go with us? He's studied hard for his exam in the past two weeks."
+        },
+        {
+          "speaker": "A",
+          "text": "I don't think so. He's going on a trip this weekend with his school."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What will Jack do this weekend?",
+          "choices": [
+            "Go on a school trip.",
+            "Have a family picnic.",
+            "Prepare for an exam."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hello, is that Emma? This is Robert Allen from Johnson's Electronics."
+        },
+        {
+          "speaker": "B",
+          "text": "Hello, Robert, what can I do for you?"
+        },
+        {
+          "speaker": "A",
+          "text": "It's this visit by Mr. Johnson. I'm afraid he's had an emergency and won't be able to make it this time."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "Why does the man make the call?",
+          "choices": [
+            "To arrange a meeting.",
+            "To cancel a visit.",
+            "To ask for assistance."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You've been waiting long?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, just a few minutes. How was the flight?"
+        },
+        {
+          "speaker": "A",
+          "text": "It was fine, thanks. I slept through the whole flight actually and I feel much better."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "How does the man feel now?",
+          "choices": [
+            "Refreshed.",
+            "Anxious.",
+            "Sleepy."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I'm starving. What are we having for dinner tonight, Jane?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm not sure. Something will come to mind once I start."
+        },
+        {
+          "speaker": "A",
+          "text": "I feel like eating French fries or maybe a ham sandwich. How about you?"
+        },
+        {
+          "speaker": "B",
+          "text": "Actually, I was thinking of making something healthy, say...fish and vegetables."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, in that case, I'll have whatever you make."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "What is the probable relationship between the speakers?",
+          "choices": [
+            "Husband and wife.",
+            "Hostess and guest.",
+            "Chef and customer."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What is the man most likely to have for dinner?",
+          "choices": [
+            "French fries.",
+            "Ham sandwiches.",
+            "Fish and vegetables."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–10",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hello, George, I heard you're going to Milan for a business trip next week."
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, Susan. I'm also planning a trip to Rome for sightseeing after that."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, I'm just back from Rome. The city has made some new rules."
+        },
+        {
+          "speaker": "A",
+          "text": "Really? What rules?"
+        },
+        {
+          "speaker": "B",
+          "text": "For example, people who dress up as Roman soldiers and charge for photos won't be allowed near hot tourist spots, and street performers can't sing or play loud music on public transport. Another rule bans tourists from eating in public places."
+        },
+        {
+          "speaker": "A",
+          "text": "That's good. Eating in public is inappropriate and could lead to littering."
+        },
+        {
+          "speaker": "B",
+          "text": "Rome isn't the only city to do that. Last year, Florence made a rule saying that tourists could face fines of up to 500 euros if caught eating in the street."
+        },
+        {
+          "speaker": "A",
+          "text": "Wow, that's big money, but it's understandable."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "Where will George go after the business trip?",
+          "choices": [
+            "Milan.",
+            "Rome.",
+            "Florence."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What is banned in Florence?",
+          "choices": [
+            "Eating in the street.",
+            "Dressing up as soldiers.",
+            "Singing on public transport."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What does George think of the new rules?",
+          "choices": [
+            "They're effective.",
+            "They're timely.",
+            "They're reasonable."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "11–13",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hi, Frank. I heard you are going to withdraw from the speech class. Can you tell me why?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, Ms. McDaniel, I don't think I can make it. Public speaking scares me. I just can't get in front of a group and talk."
+        },
+        {
+          "speaker": "B",
+          "text": "What is your fear about speaking in front of a group?"
+        },
+        {
+          "speaker": "A",
+          "text": "I am afraid I would look silly if I forget a word or say something stupid or if I shake or turn red."
+        },
+        {
+          "speaker": "B",
+          "text": "What would happen if you did one of these things?"
+        },
+        {
+          "speaker": "A",
+          "text": "People would laugh at me."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, Frank, your fear is really not based on facts. I once asked my students what they would do if someone in class forgot a word or made a mistake. They said they would feel bad for the speaker for they knew they would be in the speaker's shoes some day. Does that make you feel better?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yeah, I guess."
+        },
+        {
+          "speaker": "B",
+          "text": "I hope you'll stay in the class, and try a bit more."
+        },
+        {
+          "speaker": "A",
+          "text": "Okay. Thanks, Ms. McDaniel."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "Why does Ms. McDaniel talk to Frank?",
+          "choices": [
+            "He missed a speech.",
+            "He failed to pass a test.",
+            "He wanted to drop a class."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "How would Ms. McDaniel's students react if a speaker made a mistake?",
+          "choices": [
+            "Laugh at the speaker.",
+            "Sympathize with the speaker.",
+            "Persuade the speaker to try again."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "How does Ms. McDaniel sound?",
+          "choices": [
+            "Optimistic.",
+            "Humorous.",
+            "Encouraging."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "14–16",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How many applications did we get, Mary?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, overall we've got over 200."
+        },
+        {
+          "speaker": "A",
+          "text": "Wow, that many!"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, but most of which we can reject right away. People who don't have the right experience, qualifications, that kind of thing."
+        },
+        {
+          "speaker": "A",
+          "text": "Of course."
+        },
+        {
+          "speaker": "B",
+          "text": "And so, I drew up a short list of 12 candidates."
+        },
+        {
+          "speaker": "A",
+          "text": "Are we going to interview all of them?"
+        },
+        {
+          "speaker": "B",
+          "text": "I think we should. But certainly, I'll let you have a look first."
+        },
+        {
+          "speaker": "A",
+          "text": "Great. So, who have we got then?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I think we have got some pretty strong candidates. Two in particular."
+        },
+        {
+          "speaker": "A",
+          "text": "They have the right kind of qualification?"
+        },
+        {
+          "speaker": "B",
+          "text": "I certainly say so. A strong educational background, experience in sales, language skills..."
+        },
+        {
+          "speaker": "A",
+          "text": "Good. I look forward to meeting all of them."
+        },
+        {
+          "speaker": "B",
+          "text": "So, I'd say we do the standard interview format."
+        },
+        {
+          "speaker": "A",
+          "text": "Sure."
+        },
+        {
+          "speaker": "B",
+          "text": "A few general questions, then onto specifics. We could also ask them to give a short presentation."
+        },
+        {
+          "speaker": "A",
+          "text": "Great. I'm really looking forward to this."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What makes the man surprised?",
+          "choices": [
+            "The number of job applicants.",
+            "The experience of employees.",
+            "The candidates' language skills."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "How many candidates are the speakers going to meet?",
+          "choices": [
+            "2.",
+            "12.",
+            "20."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What do the speakers talk about at the end of the conversation?",
+          "choices": [
+            "Job description.",
+            "Interview procedure.",
+            "Candidates' background."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "17–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Welcome back, everyone. This is CBA News Radio. Here comes something interesting. Yesterday, a teenage girl named Terra Gallo, from Cumberland, got some unexpected news when she received a handwritten letter from a fisherman saying that her message in a bottle had been found in Spain. Gallo and her sister put messages into bottles and threw them into the ocean while visiting their aunt on Monhegan Island three years ago. The girls had forgotten about the bottles until they were surprised by the fisherman's letter. Gallo, now 14, studied the maps and discovered her message traveled about 3,000 miles. Gallo's message asked that whoever found her bottle should put their own message inside with hers and send it back out to sea. The fisherman said in his letter that he had carried out her wishes."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "What did Gallo receive yesterday?",
+          "choices": [
+            "A call from her sister.",
+            "A bottle from her aunt.",
+            "A letter from a stranger."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "Where did the fisherman find the bottle?",
+          "choices": [
+            "On Monhegan Island.",
+            "At Cumberland.",
+            "In Spain."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "How old was Gallo when she threw out the bottle?",
+          "choices": [
+            "Eight.",
+            "Eleven.",
+            "Fourteen."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "Where is the bottle now?",
+          "choices": [
+            "In the ocean.",
+            "At Gallo's home.",
+            "With the fisherman."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21–23",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+      "score": 7.5,
+      "passage": "More than 25 years ago, Saroo Brierley lived in rural （农村） India. One day, he played with his brother along the rail line and fell asleep. When he woke up and found himself alone, the 4-year-old decided his brother might be on the train he saw in front of him—so he got on.\n\nThat train took him a thousand miles across the country to a totally strange city. He lived on the streets, and then in an orphanage （孤儿院）. There, he was adopted by an Australian family and flown to Tasmania.\n\nAs he writes in his new book, A Long Way Home, Brierley couldn't help but wonder about his hometown back in India. He remembered landmarks, but since he didn't know his town's name, finding a small neighborhood in a vast country proved to be impossible.\n\nThen he found a digital mapping program. He spent years searching for his hometown in the program's satellite pictures. In 2011, he came across something familiar. He studied it and realized he was looking at a town's central business district from a bird's-eye view. He thought, “On the right-hand side you should see the three-platform train station”—and there it was. \"And on the left-hand side you should see a big fountain\"-and there it was. Everything just started to match.\n\nWhen he stood in front of the house where he grew up as a child, he saw a lady standing in the entrance. \"There's something about me,\" he thought—and it took him a few seconds but he finally remembered what she used to look like.\n\nIn an interview Brierley says, \"My mother looked so much shorter than I remembered. But she came forth and walked forward, and I walked forward, and my feelings and tears and the chemical in my brain, you know, it was like a nuclear fusion （核聚变）. I just didn't know what to say, because I never thought seeing my mother would ever come true. And here I am, standing in front of her.”",
+      "parts": [
+        {
+          "key": "Q21",
+          "number": "21",
+          "stem": "Why was Brierley separated from his family about 25 years ago?（ ）",
+          "score": 2.5,
+          "choices": [
+            "He got on a train by mistake.",
+            "He got lost while playing in the street.",
+            "He was taken away by a foreigner.",
+            "He was adopted by an Australian family."
+          ]
+        },
+        {
+          "key": "Q22",
+          "number": "22",
+          "stem": "How did Brierley find his hometown? （ ）",
+          "score": 2.5,
+          "choices": [
+            "By analyzing old pictures.",
+            "By travelling all around India.",
+            "By studying digital maps.",
+            "By spreading his story via his book."
+          ]
+        },
+        {
+          "key": "Q23",
+          "number": "23",
+          "stem": "What does Brierley mainly talk about in the interview? （ ）",
+          "score": 2.5,
+          "choices": [
+            "His love for his mother.",
+            "His reunion with his mother.",
+            "His long way back home.",
+            "His memory of his hometown."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "no": "24–26",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
+      "score": 7.5,
+      "passage": "At the start of the 20th century, an American engineer named John Elfreth Watkins made predictions about life today. His predictions about slowing population growth, mobile phones and increasing height were close to the mark. But he was wrong in one prediction: that everybody would walk 10 miles a day.\n\nToday, in Australia, most children on average fall 2,000 steps short of the physical activity they need to avoid being overweight. In the early 1970s, 40 per cent of children walked to school, while in 2010, it was as low as 15 per cent.\n\nThe decline is not because we have all become lazy. Families are pressed for time, many with both parents working to pay for their house, often working hours not of their choosing, living in car-dependent neighborhoods with limited public transport.\n\nThe other side of the coin is equally a deprivation: for health and well-being, as well as lost opportunities （机会） for children to get to know their local surroundings. And for parents there are lost opportunities to walk and talk with their young scholar about their day.\n\nMost parents will have eagerly asked their child about their day, only to meet with a “good”, quickly followed by \"I'm hungry\". This is also my experience as a mother. But somewhere over the daily walk more about my son's day comes out. I hear him making sense of friendship and its limits. This is the unexpected and rare parental opportunity to hear more.\n\nMany primary schools support walking school-bus routes （路线）, with days of regular, parent-accompanied walks. Doing just one of these a few times a week is better than nothing. It can be tough to begin and takes a little planning—running shoes by the front door, lunches made the night before, umbrellas on rainy days and hats on hot ones—but it's certainly worth trying.",
+      "parts": [
+        {
+          "key": "Q24",
+          "number": "24",
+          "stem": "Why does the author mention Watkins' predictions in the first paragraph? （ ）",
+          "score": 2.5,
+          "choices": [
+            "To make comparisons.",
+            "To introduce the topic.",
+            "To support her argument.",
+            "To provide examples."
+          ]
+        },
+        {
+          "key": "Q25",
+          "number": "25",
+          "stem": "What has caused the decrease in Australian children's physical activity? （ ）",
+          "score": 2.5,
+          "choices": [
+            "Plain laziness.",
+            "Health problems.",
+            "Lack of time.",
+            "Security concerns."
+          ]
+        },
+        {
+          "key": "Q26",
+          "number": "26",
+          "stem": "Why does the author find walking with her son worthwhile? （ ）",
+          "score": 2.5,
+          "choices": [
+            "She can get relaxed after work.",
+            "She can keep physically fit.",
+            "She can help with her son's study.",
+            "She can know her son better."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "no": "27–30",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C、D 四个选项中选出最佳选项。第 7 段画线词为 gulf。",
+      "score": 10.0,
+      "passage": "Researchers say they have translated the meaning of gestures that wild chimpanzees (黑猩猩) use to communicate. They say wild chimps communicate 19 specific messages to one another with a \"vocabulary\" of 66 gestures. The scientists discovered this by following and filming groups of chimps in Uganda, and examining more than 5,000 incidents of these meaningful exchanges.\n\nDr Catherine Hobaiter, who led the research, said that this was the only form of intentional communication to be recorded in the animal kingdom. Only humans and chimps, she said, had a system of communication where they deliberately sent a message to another group member.\n\n\"That's what's so amazing about chimp gestures,\" she said. \"They're the only thing that looks like human language in that respect. ”\n\nAlthough previous research has shown that apes and monkeys can understand complex information from another animal's call, the animals do not appear to use their voices intentionally to communicate messages. This was a significant difference between calls and gestures, Dr Hobaiter said.\n\nChimps will check to see if they have the attention of the animal with which they wish to communicate. In one case, a mother presents her foot to her crying baby, signaling:\" Climb on me. \" The youngster immediately jumps on to its mothers back and they travel off together. \"The big message from this study is that there is another species (物种) out there that is meaningful in its communication, so that's not unique to humans,\" said Dr Hobaiter.\n\nDr Susanne Shultz, an evolutionary biologist from the University of Manchester, said the study was praiseworthy in seeking to enrich our knowledge of the evolution of human language. But, she added, the results were \"a little disappointing\".\n\n\"The vagueness of the gesture meanings suggests either that the chimps have little to communicate, or we are still missing a lot of the information contained in their gestures and actions,\" she said. \"Moreover, the meanings seem to not go beyond what other animals convey with non-verbal communication. So, it seems the gulf remains. \"",
+      "parts": [
+        {
+          "key": "Q27",
+          "number": "27",
+          "stem": "What do chimps and humans have in common according to Dr Hobaiter?",
+          "score": 2.5,
+          "choices": [
+            "Memorizing specific words.",
+            "Understanding complex information.",
+            "Using voices to communicate.",
+            "Communicating messages on purpose."
+          ]
+        },
+        {
+          "key": "Q28",
+          "number": "28",
+          "stem": "What did Dr Shultz think of the study?",
+          "score": 2.5,
+          "choices": [
+            "It was well designed but poorly conducted.",
+            "It was a good try but the findings were limited.",
+            "It was inspiring but the evidence was unreliable.",
+            "It was a failure but the methods deserved praise."
+          ]
+        },
+        {
+          "key": "Q29",
+          "number": "29",
+          "stem": "What does the underlined word \"gulf\" in the last paragraph mean?",
+          "score": 2.5,
+          "choices": [
+            "Difference.",
+            "Conflict.",
+            "Balance.",
+            "Connection."
+          ]
+        },
+        {
+          "key": "Q30",
+          "number": "30",
+          "stem": "Which of the following is the best title for the text?",
+          "score": 2.5,
+          "choices": [
+            "Chimpanzee behaviour study achieved a breakthrough",
+            "Chimpanzees developed specific communication skills",
+            "Chimpanzees: the smartest species in the animal kingdom",
+            "Chimpanzee language: communication gestures translated"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "no": "31–35",
+      "section": "阅读第二节",
+      "task": "七选五",
+      "stem": "阅读下面短文，从短文后的选项中选出可以填入空白处的最佳选项。选项中有两项为多余选项。\nA. Why does this always seem to happen to you?\nB. So why don't most places encourage serpentine lines?\nC. Some of them may have stood in a queue for almost an hour.\nD. The chances of your line being the fastest are only one in three.\nE. How high is the probability that you are in the fastest waiting line?\nF. With three registers, this method is much faster than the traditional approach.\nG. But sometimes, as on a Sunday afternoon, the system gets particularly busy.",
+      "score": 10,
+      "passage": "You run into the grocery store to pick up one bottle of water. You get what you need, head to the front, and choose the line that looks fastest.\n\nYou chose wrong. People who you swear got in other lines long after you are already checked out and off to the parking lot. [[Q31]]\n\nIt turns out, it's just math working against you; chances are, the other line really is faster.\n\nGrocery stores try to have enough employees at checkout to get all their customers through with minimum delay. [[Q32]] Any small interruption - a price check, a chatty customer-can have downstream effects, holding up an entire line.\n\nIf there are three lines in the store, delays will happen randomly at different registers. Think about the probability: [[Q33]] So it's not just in your mind: Another line probably is moving faster.\n\nResearchers have a good way to deal with this problem. Make all customers stand in one long, snaking line- called a serpentine line - and serve each person at the front with the next available register. [[Q34]] This is what they do at most banks and fast-food restaurants. With a serpentine line, a long delay at one register won't unfairly punish the people who lined up behind it. Instead, it will slow down everyone a little bit but speed up checkout overall.\n\n[[Q35]] It takes many registers to keep one line moving quickly, and some stores can't afford the space or manpower. So wherever your next wait may be: Good luck.",
+      "parts": [
+        {
+          "key": "Q31",
+          "number": "31",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q32",
+          "number": "32",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q33",
+          "number": "33",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q34",
+          "number": "34",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q35",
+          "number": "35",
+          "stem": "空位",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "no": "36–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从每题所给的 A、B、C、D 四个选项中选出可以填入空白处的最佳选项。",
+      "score": 30.0,
+      "passage": "Last year I decided to do some volunteer work. I began to [[Q36]] on the Internet and discovered Volunteer USA. Three months later I [[Q37]] myself on a plane to Phoenix, Arizona. I was [[Q38]] at the thought of living with loads of new people for three months. However, within fifteen minutes of [[Q39]], my worries had gone. Everyone was so [[Q40]] and like-minded that it was very [[Q41]] to feel at home.\n\nI was sent to the Coronado National Forest for my first 8-day [[Q42]]. We had to [[Q43]] everything we needed and walk three miles to where we worked. It may not seem like a [[Q44]] way but in 35℃ heat and with a heavy pack, my legs were on fire.\n\nMy job was to [[Q45]] a stairway out of rock. This [[Q46]] climbing up and down the side of a mountain inhabited (栖息) by mountain lions, although I should say they were only heard, never [[Q47]].\n\nThree days later, a beautiful stairway came into being. The [[Q48]] of knowing that my [[Q49]] will be on that mountainside for years to come is massive.\n\nBut on the last night we were [[Q50]] in a thunderstorm. I woke up at midnight to find a swimming pool in my tent. The temperature was close to [[Q51]]. I had to spend the rest of the night trembling in the only [[Q52]] part of my tent.\n\n[[Q53]], I suffered a lot. But I know whatever I have to face in my life I was there and I [[Q54]]. I think I am much [[Q55]] for having taken part in the project.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "calculate",
+            "negotiate",
+            "advertise",
+            "research"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "imagined",
+            "introduced",
+            "enjoyed",
+            "found"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "annoyed",
+            "surprised",
+            "scared",
+            "excited"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "arriving",
+            "sleeping",
+            "thinking",
+            "walking"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "confident",
+            "friendly",
+            "energetic",
+            "curious"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "funny",
+            "good",
+            "lucky",
+            "easy"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "tour",
+            "project",
+            "campaign",
+            "course"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "drop",
+            "make",
+            "carry",
+            "buy"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "nice",
+            "safe",
+            "long",
+            "quick"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "build",
+            "test",
+            "clean",
+            "guard"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "helped",
+            "ended",
+            "allowed",
+            "meant"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "hunted",
+            "trained",
+            "seen",
+            "fed"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "satisfaction",
+            "ambition",
+            "expectation",
+            "intention"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "work",
+            "memory",
+            "record",
+            "story"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "left",
+            "caught",
+            "attacked",
+            "separated"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "boiling",
+            "average",
+            "normal",
+            "freezing"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "tidy",
+            "dry",
+            "new",
+            "soft"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "By the way",
+            "Regardless of that",
+            "Needless to say",
+            "In either case"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "survived",
+            "resisted",
+            "escaped",
+            "recovered"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "smarter",
+            "stronger",
+            "happier",
+            "busier"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "no": "56–65",
+      "section": "语法填空",
+      "task": "语法填空",
+      "stem": "阅读下面短文，在空白处填入 1 个适当的单词或括号内单词的正确形式。",
+      "score": 15.0,
+      "passage": "In a study of 33 years of trends in Body Mass Index (体重指数) across 200 countries, the scientists found that people worldwide are getting heavier [[Q56]] that most of the rise is due to gains in BMI in rural areas.\n\nBMI is an internationally recognized measurement tool [[Q57]] gives an indication of whether someone is a healthy weight. It is calculated by dividing a [[Q58]] weight in kg by their height in meters squared, and a BMI of between 19 and 25 [[Q59]] healthy.\n\nThe study found that between 1985 and 2017, average rural BMI increased [[Q60]] 2.1 in women and men. In cities, however, the gain [[Q61]] 1.3 in women and 1.6 in men. The researchers described “striking changes” in the geography of BMI. In 1985, urban men and women in more than three quarters of the countries [[Q62]] had higher BMIs than men and women in rural areas. But 30 years later, the BMI difference between urban and rural people in many countries had narrowed [[Q63]].\n\nThis may be due to some disadvantages for people [[Q64]] in the countryside, including [[Q65]] levels of income and education, higher costs of healthy foods, and fewer sports facilities.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "person",
+          "score": 1.5
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "consider",
+          "score": 1.5
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "be",
+          "score": 1.5
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "study",
+          "score": 1.5
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "sharp",
+          "score": 1.5
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "live",
+          "score": 1.5
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "low",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "no": "第四部分第一节",
+      "section": "应用文写作",
+      "task": "书面表达",
+      "stem": "假定你是李华，下周有新西兰学生访问你校，你将作为学生代表致欢迎辞。请为此写一篇发言稿，内容包括：\n1. 表示欢迎；\n2. 介绍活动安排；\n3. 表达祝愿。\n注意：\n1. 词数 80 左右；\n2. 可适当增加细节，以使行文连贯。",
+      "score": 15,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 15
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "no": "第四部分第二节",
+      "section": "读后续写",
+      "task": "读后续写",
+      "stem": "阅读下面短文，根据所给情节进行续写，使之构成一个完整的故事。\n注意：\n1. 所续写短文的词数应为 150 左右；\n2. 至少使用 5 个短文中标有下划线的关键词语（下文用〔 〕示出）；\n3. 续写部分分为两段，每段的开头语已为你写好；\n4. 续写完成后，请用下划线标出你所使用的关键词语。\n\nParagraph 1:\nI was stuck for five or six minutes though it felt much longer. ______\nParagraph 2:\nThat video was posted the day before Halloween. ______",
+      "score": 25,
+      "passage": "〔Pumpkin〕 (南瓜) carving at Halloween is a family tradition. We visit a local farm every October. In the pumpkin field, I compete with my three brothers and sister to seek out the biggest pumpkin. My 〔dad〕 has a rule that we have to carry our pumpkins back home, and as the eldest child I have an advantage—I carried an 85-pounder back last year.\n\nThis year, it was hard to tell whether my prize or the one chosen by my 14-year-old brother, 〔Jason〕, was the winner. Unfortunately we forgot to weigh them before taking out their insides, but I was determined to prove my point. All of us were hard at work at the kitchen table, with my 〔mom〕 filming the annual event. I’m unsure now why I thought forcing my 〔head〕 inside the pumpkin would settle the matter, but it seemed to make perfect sense at the time.\n\nWith the pumpkin resting on the table, hole uppermost, I bent over and pressed my head against the opening. At first I got jammed just above my eyes and then, as I went on with my task, unwilling to quit, my 〔nose〕 briefly prevented entry. Finally I 〔managed〕 to put my whole head into it, like a cork (软木塞) forced into a bottle. I was able to straighten up with the huge pumpkin resting on my shoulders.\n\nMy excitement was short-lived. The pumpkin was heavy. “I’m going to set it down, now,” I said, and with Jason helping to 〔support〕 its weight, I bent back over the table to give it somewhere to 〔rest〕. It was only when I tried to remove my head that I realized getting out was going to be less straightforward than getting in. When I 〔pulled〕 hard, my nose got in the way. I got into a panic as I pressed firmly against the table and moved my head around trying to find the right angle, but it was no use. “I can’t get it out!” I shouted, my voice sounding unnaturally loud in the enclosed space.",
+      "parts": [
+        {
+          "key": "Continue",
+          "number": "1",
+          "stem": "根据所给的开头语完成续写。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

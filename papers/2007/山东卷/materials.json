@@ -1,0 +1,1088 @@
+{
+  "year": 2007,
+  "paper": "山东卷",
+  "category": "主目录",
+  "status": "部分题组",
+  "missing": "第二部分 英语知识运用 第二节 完形填空（36–55）、第三部分 阅读理解 A（56–59）、第三部分 阅读理解 C（65–70）",
+  "evidence": "新浪同期重排页、沪江和考试酷 107194 存在同源错漏；另核期刊题例与题目所用文章。",
+  "items": 51,
+  "listeningStatus": "可读 10 组听力原文，以本页已列材料为准",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "John, is Mark coming for tea tomorrow?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, I told you yesterday, Tracy."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, did you? Sorry, I must have forgotten."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "Who is coming for tea?",
+          "choices": [
+            "John.",
+            "Mark.",
+            "Tracy."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "What's the hurry? We'd like you to stay for dinner."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, thank you, but Helen and I have to meet my parents at the railway station."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What will the man do next?",
+          "choices": [
+            "Leave right away.",
+            "Stay for dinner.",
+            "Catch a train."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hi, Tom. We had to start the meeting without you."
+        },
+        {
+          "speaker": "A",
+          "text": "I know. My flight was delayed because of the heavy rain."
+        },
+        {
+          "speaker": "B",
+          "text": "But you are just in time for the discussion."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What does the man come for?",
+          "choices": [
+            "A lecture.",
+            "A meeting.",
+            "A party."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How much are these shoes?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, they are 35 dollars a pair."
+        },
+        {
+          "speaker": "A",
+          "text": "Do you have Size 9?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm afraid they are sold out."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What size does the man want?",
+          "choices": [
+            "9.",
+            "35.",
+            "39."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hi, I'm thinking of taking a trip during the Christmas holidays."
+        },
+        {
+          "speaker": "B",
+          "text": "Where would you like to go?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, maybe somewhere warm and sunny."
+        },
+        {
+          "speaker": "B",
+          "text": "How about a tour to Southeast Asia?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What are the speakers talking about?",
+          "choices": [
+            "Life in Southeast Asia.",
+            "Weather conditions.",
+            "A holiday tour."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Ladies and Gentlemen, let's welcome Jane Carter. Jane, you are so young. How can you sing so well?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, Mr. Green. I like singing very much. And I've been doing this for a while, above all I have Mr. James as my teacher."
+        },
+        {
+          "speaker": "A",
+          "text": "No wonder. I believe you'll do a wonderful job tonight. Now ladies and gentlemen, Jane Carter."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "What is the man doing?",
+          "choices": [
+            "Giving a speech.",
+            "Chairing a meeting.",
+            "Introducing a person."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "Why does the woman sing so well?",
+          "choices": [
+            "She has a great teacher.",
+            "She teaches singing.",
+            "She is young."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Happy birthday, Jimmy. Are you ready for the next present?"
+        },
+        {
+          "speaker": "A",
+          "text": "You mean there's more besides the watch?"
+        },
+        {
+          "speaker": "B",
+          "text": "Come with us. It's in the car. Now, here we are. You've been talking about this for months."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, it's a new computer. It's just what I want. I'm so happy about it. Thank you so much, Mum and Dad."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What is the second gift for Jimmy?",
+          "choices": [
+            "A car.",
+            "A watch.",
+            "A computer."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "Why does Jimmy feel happy?",
+          "choices": [
+            "He lives with his parents.",
+            "He's got what he dreamt of.",
+            "He's received lots of presents."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–12",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Excuse me, sir?"
+        },
+        {
+          "speaker": "A",
+          "text": "Can I help you?"
+        },
+        {
+          "speaker": "B",
+          "text": "My name is Jane Smith. I'm a designer, looking for a job."
+        },
+        {
+          "speaker": "A",
+          "text": "See my secretary. She'll set you up with a test."
+        },
+        {
+          "speaker": "B",
+          "text": "When?"
+        },
+        {
+          "speaker": "A",
+          "text": "Next month."
+        },
+        {
+          "speaker": "B",
+          "text": "I can't wait that long."
+        },
+        {
+          "speaker": "A",
+          "text": "Excuse me?"
+        },
+        {
+          "speaker": "B",
+          "text": "I can't wait a month. I need something sooner."
+        },
+        {
+          "speaker": "A",
+          "text": "I'm sorry."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What is the relationship between the speakers?",
+          "choices": [
+            "They are friends.",
+            "They are strangers to each other.",
+            "They are husband and wife."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "Why does the woman come to talk with the man?",
+          "choices": [
+            "To get a job.",
+            "To take a test.",
+            "To see the secretary."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What does the man mean by saying sorry?",
+          "choices": [
+            "He can't hear the woman clearly.",
+            "He doesn't need a designer.",
+            "He can't help the woman."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13–16",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hi, Lily, how's your new flat?"
+        },
+        {
+          "speaker": "B",
+          "text": "It's great. I really like it."
+        },
+        {
+          "speaker": "A",
+          "text": "How big is it?"
+        },
+        {
+          "speaker": "B",
+          "text": "It's one big room, but it has a bathroom and a small kitchen, too."
+        },
+        {
+          "speaker": "A",
+          "text": "How far is it from the office?"
+        },
+        {
+          "speaker": "B",
+          "text": "It's only about 10 minutes."
+        },
+        {
+          "speaker": "A",
+          "text": "10 minutes by bus or by car?"
+        },
+        {
+          "speaker": "B",
+          "text": "On foot. I walked to work this morning. I was 10 minutes early."
+        },
+        {
+          "speaker": "A",
+          "text": "You are lucky. I was 10 minutes late."
+        },
+        {
+          "speaker": "B",
+          "text": "What happened?"
+        },
+        {
+          "speaker": "A",
+          "text": "All the buses came late."
+        },
+        {
+          "speaker": "B",
+          "text": "What did Susan say?"
+        },
+        {
+          "speaker": "A",
+          "text": "She was late too."
+        },
+        {
+          "speaker": "B",
+          "text": "What happened to her?"
+        },
+        {
+          "speaker": "A",
+          "text": "She took the train, and it was late too."
+        },
+        {
+          "speaker": "B",
+          "text": "Well then you're really lucky after all. But what are you going to do tomorrow?"
+        },
+        {
+          "speaker": "A",
+          "text": "I'll start 15 minutes earlier."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What do we know about the woman?",
+          "choices": [
+            "She lives close to the office.",
+            "She is new to the company.",
+            "She likes the big kitchen."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "How does the man go to work?",
+          "choices": [
+            "On foot.",
+            "By bus.",
+            "By car."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "Why was Susan late for work?",
+          "choices": [
+            "She missed the bus.",
+            "Her train was late.",
+            "Her car broke down."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What will the man do the next day?",
+          "choices": [
+            "Go to work by train.",
+            "Visit Lily in her flat.",
+            "Leave home earlier."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "17–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Good afternoon, everybody and welcome to this class on English words. I hope that all of you can hear me. If not, please let me know. I am Prof. John Morris. I'll be your teacher for the next 13 weeks. As you can probably tell, this is one of the most popular and crowded classes. Indeed, every time this course is offered, this room is very full. Why is that? Well, in order to use the English language, it's very important to have at least a basic understanding of how words are formed. Just to mention one figure, and there are many. There are about one million words in English. If you are an English learner, you might wonder how you can possibly remember all of these words. Well, for one thing you don't have to. No native speaker exists who knows all of the words in the English language. Besides there are shortcuts. Shortcuts? Yes, for example, if you know how words are formed by using parts of words from other languages, such as Greek and French, you'll understand a good number of English words when you first come across them. Let me put it this way. Knowing the rules will help you to master a large number of words. This is probably the No. 1 reason why this class is so popular."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "Where can you most probably hear this talk?",
+          "choices": [
+            "In a class of the English language.",
+            "In a class of the Greek language.",
+            "In a class of the French language."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "How long does the class last?",
+          "choices": [
+            "11 weeks.",
+            "13 weeks.",
+            "15 weeks."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "What is “the short-cut” to learning words according to the speaker?",
+          "choices": [
+            "Taking more courses.",
+            "Reading basic words aloud.",
+            "Learning how words are formed."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "Why is the class popular?",
+          "choices": [
+            "It is not offered each term.",
+            "It's taught by Professor Morris.",
+            "It helps to master some useful rules."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "第二部分 英语知识运用 第一节 语法和词汇知识",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。\n例：Mr Smith owns ______ collection of coins than anyone else I have ever met.\nA. larger　B. a larger　C. the larger　D. large\n答案是 B。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q21",
+          "number": "21",
+          "stem": "______ walk is expected to last all day, so bring ______ packed lunch.",
+          "score": 1,
+          "choices": [
+            "A; a",
+            "The; 不填",
+            "The; a",
+            "A; 不填"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "第二部分 英语知识运用 第一节 语法和词汇知识",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q22",
+          "number": "22",
+          "stem": "Could I speak to ______ is in charge of International Sales, please?",
+          "score": 1,
+          "choices": [
+            "anyone",
+            "someone",
+            "whoever",
+            "no matter who"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "第二部分 英语知识运用 第一节 语法和词汇知识",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q23",
+          "number": "23",
+          "stem": "—Have you been wasting time on computer games again?\n—______. I’ve been studying a lot and I need a break.",
+          "score": 1,
+          "choices": [
+            "No way",
+            "Not really",
+            "I don’t agree",
+            "I couldn’t agree more"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "第二部分 英语知识运用 第一节 语法和词汇知识",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q24",
+          "number": "24",
+          "stem": "______ worries me the way he keeps changing his mind.",
+          "score": 1,
+          "choices": [
+            "This",
+            "That",
+            "What",
+            "It"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "第二部分 英语知识运用 第一节 语法和词汇知识",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q25",
+          "number": "25",
+          "stem": "It’s the sort of work that ______ a high level of concentration.",
+          "score": 1,
+          "choices": [
+            "calls for",
+            "makes up",
+            "lies in",
+            "stands for"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "第二部分 英语知识运用 第一节 语法和词汇知识",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q26",
+          "number": "26",
+          "stem": "Please remain ______ until the plane has come to a complete stop.",
+          "score": 1,
+          "choices": [
+            "to seat",
+            "to be seated",
+            "seating",
+            "seated"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "第二部分 英语知识运用 第一节 语法和词汇知识",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q27",
+          "number": "27",
+          "stem": "I can’t say which wine is best—it’s a(n) ______ of personal taste.",
+          "score": 1,
+          "choices": [
+            "affair",
+            "event",
+            "matter",
+            "variety"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "第二部分 英语知识运用 第一节 语法和词汇知识",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q28",
+          "number": "28",
+          "stem": "I have offered to paint the house ______ a week’s accommodation.",
+          "score": 1,
+          "choices": [
+            "in exchange for",
+            "with regard to",
+            "by means of",
+            "in place of"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "第二部分 英语知识运用 第一节 语法和词汇知识",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q29",
+          "number": "29",
+          "stem": "______ I really don’t like art, I find his work impressive.",
+          "score": 1,
+          "choices": [
+            "As",
+            "Since",
+            "If",
+            "While"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "第二部分 英语知识运用 第一节 语法和词汇知识",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q30",
+          "number": "30",
+          "stem": "—Where did you get to know her?\n—It was on the farm ______ we worked.",
+          "score": 1,
+          "choices": [
+            "that",
+            "there",
+            "which",
+            "where"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "第二部分 英语知识运用 第一节 语法和词汇知识",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q31",
+          "number": "31",
+          "stem": "It is not socially ______ for parents to leave children unattended at that age.",
+          "score": 1,
+          "choices": [
+            "accessible",
+            "adorable",
+            "adaptable",
+            "acceptable"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "第二部分 英语知识运用 第一节 语法和词汇知识",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q32",
+          "number": "32",
+          "stem": "They ______ two free tickets to Canada, otherwise they’d never have been able to afford to go.",
+          "score": 1,
+          "choices": [
+            "had got",
+            "got",
+            "have got",
+            "get"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "第二部分 英语知识运用 第一节 语法和词汇知识",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q33",
+          "number": "33",
+          "stem": "The country has already sent up three unmanned spacecraft, the most recent ______ at the end of last March.",
+          "score": 1,
+          "choices": [
+            "has been launched",
+            "having been launched",
+            "being launched",
+            "to be launched"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "第二部分 英语知识运用 第一节 语法和词汇知识",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q34",
+          "number": "34",
+          "stem": "In this seaside resort, you can ______ all the comfort and convenience of modern tourism.",
+          "score": 1,
+          "choices": [
+            "enjoy",
+            "apply",
+            "receive",
+            "achieve"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "第二部分 英语知识运用 第一节 语法和词汇知识",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q35",
+          "number": "35",
+          "stem": "The book was written in 1946, ______ the education system has witnessed great changes.",
+          "score": 1,
+          "choices": [
+            "when",
+            "during which",
+            "since then",
+            "since when"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "60–64",
+      "section": "第三部分 阅读理解 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 10,
+      "passage": "If you look for a book as a present for a child, you will be spoiled for choice even in a year there is no new Harry Potter. J. K. Rowling’s wizard is not alone. The past decade has been a harvest for good children’s books, which has set off a large quantity of films and increased sales of classics such as The Lord of the Rings.\nYet despite that, reading is increasingly unpopular among children. According to statistics in 1997 23% said they didn’t like reading at all. In 2003, 35% did. And around 6% of children leave primary school each year unable to read properly.\nMaybe the decline is caused by the increasing availability of computer games. Maybe the books boom has affected only the top of the educational pile. Either way, Chancellor Gordon Brown plans to change things for the bottom of the class. In his pre-budget report, he announced the national project of Reading Recovery to help the children struggling most.\nReading Recovery is aimed at six-year-olds, who receive four months of individual daily half-hour classes with a specially trained teacher. An evaluation earlier this year reported that children on the school made 20 months’ progress in just one year, whereas similarly weak readers without special help made just five months’ progress, and so ended the year even further below the level expected for their age.\nInternational research tends to find that when British children leave primary school they read well, but read less often for fun than those elsewhere. Reading for fun matters because children who are keen on reading can report lifelong pleasure and loving books is an excellent indicator of future educational success. According to the OECD, being a regular and enthusiastic reader is of great advantage.",
+      "parts": [
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "Which of the following is true of Paragraph 1?",
+          "score": 2,
+          "choices": [
+            "Many children’s books have been adapted from films.",
+            "Many high-quality children’s books have been published.",
+            "The sales of classics have led to the popularity of films.",
+            "The sales of presents for children have increased."
+          ]
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "Statistics suggested that ______.",
+          "score": 2,
+          "choices": [
+            "the number of top students increased with the use of computers",
+            "a decreasing number of children showed interest in reading",
+            "a minority of primary school children read properly",
+            "a huge percentage of children read regularly"
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "What do we know about Reading Recovery?",
+          "score": 2,
+          "choices": [
+            "An evaluation of it will be made sometime this year.",
+            "Weak readers on the project were the most hardworking.",
+            "It aims to train special teachers to help children with reading.",
+            "Children on the project showed noticeable progress in reading."
+          ]
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "Reading for fun is important because book-loving children ______.",
+          "score": 2,
+          "choices": [
+            "take greater advantage of the project",
+            "show the potential to enjoy a long life",
+            "are likely to succeed in their education.",
+            "would make excellent future researchers"
+          ]
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "The aim of this text would probably be ______.",
+          "score": 2,
+          "choices": [
+            "to overcome primary school pupils’ reading difficulty",
+            "to encourage the publication of more children’s books",
+            "to remind children of the importance of reading for fun",
+            "to introduce a way to improve early children reading"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "71–75",
+      "section": "第三部分 阅读理解 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 10,
+      "passage": "Sports shoes that work out whether their owner has done enough exercise to warrant time in front of the television have been devised in the UK.\nThe shoes — named Square Eyes — contain an electronic pressure sensor and a tiny computer chip to record how many steps the wearer has taken in a day. A wireless transmitter passes the information to a receiver connected to a television, and this decides how much evening viewing time the wearer deserves, based on the day’s efforts.\nThe design was inspired by a desire to fight against the rapidly ballooning waistlines among British teenagers, says Gillian Swan, who developed Square Eyes as a final year design project at Brunel University in London, UK. “We looked at current issues and childhood overweight really stood out,” she says. “And I wanted to tackle that with my design.”\nOnce a child has used up their daily allowance gained through exercise, the television automatically switches off. And further time in front of the TV can only be earned through more steps.\nSwan calculated how exercise should translate to television time using the recommended daily amounts of both. Health experts suggest that a child take 12,000 steps each day and watch no more than two hours of television. So, every 100 steps recorded by the Square Eyes shoes equals precisely one minute of TV time.\nExisting pedometers（计步器） normally clip onto a belt or slip into a pocket and keep count of steps by measuring sudden movement. Swan says these can be easily tricked into recording steps through shaking. But her shoe has been built to be harder for lazy teenagers to cheat. “It is possible, but it would be a lot of effort,” she says. “That was one of my main design considerations.”",
+      "parts": [
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "According to Swan, the purpose of her design project is to ______.",
+          "score": 2,
+          "choices": [
+            "keep a record of the steps of the wearer",
+            "deal with overweight among teenagers",
+            "enable children to resist the temptation of TV",
+            "prevent children from being tricked by TV programs"
+          ]
+        },
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "Which of the following is true of Square Eyes shoes?",
+          "score": 2,
+          "choices": [
+            "They regulate a child’s evening TV viewing time.",
+            "They determine a child’s daily pocket money.",
+            "They have raised the hot issue of overweight.",
+            "They contain information of the receiver."
+          ]
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "What is stressed by health experts in their suggestion?",
+          "score": 2,
+          "choices": [
+            "The exact number of steps to be taken.",
+            "The precise number of hours spent on TV.",
+            "The proper amount of daily exercise and TV time.",
+            "The way of changing steps into TV watching time."
+          ]
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "Compared with other similar products, the new design ______.",
+          "score": 2,
+          "choices": [
+            "makes it difficult for lazy teenagers to cheat",
+            "counts the wearer’s steps through shaking",
+            "records the sudden movement of the wearer",
+            "sends teenagers’ health data to the receiver"
+          ]
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "Which of the following would be the best title for the text?",
+          "score": 2,
+          "choices": [
+            "Smart Shoes Decide on Television Time",
+            "Smart Shoes Guarantee More Exercise",
+            "Smart Shoes Measure Time of Exercise",
+            "Smart Shoes Stop Childhood Overweight"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "76–80",
+      "section": "第四部分 书面表达 第一节 阅读表达",
+      "task": "阅读理解",
+      "stem": "阅读下面的短文，请根据短文后的要求答题（请注意问题后的字数要求）。〔〕表示划线范围。",
+      "score": 15,
+      "passage": "An American friend of mine who was high up in a big corporation had worked out a way of handling a flood of e-mails before most of us had even heard of the concept. If any information he was sent was vital enough, his lack of response would ensure the sender rang him up. If the sender wasn’t important enough to have his private number, the communication couldn’t be that important. My friend is now even more senior in the same company, so the strategy must work.\nAlmost every week now there seems to be a report suggesting that we are all being driven crazy by the bother of e-mail. If this is the case, it’s only because we haven’t developed an appropriate discrimination in dealing with it.\n______ Firstly, you junk anything with an exclamation mark or a string of capital letters, or from any address you don’t recognize or feel confident about.\nSecondly, e-mails don’t all have to be answered. Because e-mailing is so easy, there’s a tendency for correspondence to carry on for ever, but it is permissible to stop an endless discussion or to accept a point of information sent by a colleague without acknowledging it.\nThirdly, a reply e-mail doesn’t have to be the same length as the original. We all have e-mail pals who send long, chatty e-mails, which are nice to receive, but who then expect an equally long reply. The charm of e-mail can consist in the simple, incomplete sentence, totally regardless of the format of the letter sent by post. 〔You are perfectly within the bounds of politeness in responding to a marathon e-mail with a brief reply.〕",
+      "parts": [
+        {
+          "key": "Q76",
+          "number": "76",
+          "stem": "Which sentence in the passage is the closest in meaning to the following one?\nThe possible existence of annoyance results from our inability to sort out e-mails.",
+          "score": 3
+        },
+        {
+          "key": "Q77",
+          "number": "77",
+          "stem": "Fill in the blank in Paragraph 3 with a proper sentence. (within 10 words)",
+          "score": 3
+        },
+        {
+          "key": "Q78",
+          "number": "78",
+          "stem": "What advice is given in the last paragraph? (within 10 words)",
+          "score": 3
+        },
+        {
+          "key": "Q79",
+          "number": "79",
+          "stem": "For what purpose does the author mention his American friend in Paragraph 1? (within 10 words)",
+          "score": 3
+        },
+        {
+          "key": "Q80",
+          "number": "80",
+          "stem": "Translate the underlined sentence in the last paragraph into Chinese.",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "第四部分 第二节",
+      "section": "第四部分 书面表达 第二节 写作",
+      "task": "书面表达",
+      "stem": "阅读下面的文字，用英语写一篇120-150词的短文。\n今年，教育部直属师范大学将招收一批免费师范生，学生毕业后须回生源所在省份的中小学任教十年以上，你愿意成为一名免费师范生吗？请陈述理由。",
+      "score": 30,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "请按要求写作。",
+          "score": 30
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

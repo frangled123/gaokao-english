@@ -1,0 +1,1471 @@
+{
+  "year": 2016,
+  "paper": "北京卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "高考英语真题数据库、斐然英语地方合编稿",
+  "items": 77,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Oh, I forgot to bring a pencil again. Do you have an extra one?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sorry, I don't. I have a couple of pens though. Will that work?"
+        },
+        {
+          "speaker": "A",
+          "text": "Probably not. I need to be able to erase my work. Thanks anyway."
+        },
+        {
+          "speaker": "B",
+          "text": "Ask Steve. He might have a pencil."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What does the man want to borrow?",
+          "choices": [
+            "A pencil.",
+            "An eraser.",
+            "A pen."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Where are you heading in such a hurry?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm heading home."
+        },
+        {
+          "speaker": "A",
+          "text": "Are we still going to have group study tonight?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah. I'm just going home to have something to eat, and then I'll be back."
+        },
+        {
+          "speaker": "A",
+          "text": "OK. See you then."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What is the woman doing now?",
+          "choices": [
+            "Eating.",
+            "Going home.",
+            "Having group study."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Jim, did you feel the earthquake last night?"
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, yeah. Of course."
+        },
+        {
+          "speaker": "B",
+          "text": "Are you prepared for a bigger one?"
+        },
+        {
+          "speaker": "A",
+          "text": "No, not really."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, you should have something ready, just in case, like a portable radio, a flashlight, a rope, and some candles and matches."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, I just have a flashlight."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What does the man have for earthquake preparation?",
+          "choices": [
+            "A candle.",
+            "A radio.",
+            "A flashlight."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Good afternoon. Can I help you?"
+        },
+        {
+          "speaker": "A",
+          "text": "Good afternoon. I'd like a room with a double bed."
+        },
+        {
+          "speaker": "B",
+          "text": "Wait a minute. Sorry, we have no rooms like that now, but we have a room with a single bed. Is that OK?"
+        },
+        {
+          "speaker": "A",
+          "text": "I guess I'll have to take that room."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "Where does the conversation most probably take place?",
+          "choices": [
+            "In a bank.",
+            "In a hotel.",
+            "In a store."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Where are you going for your holiday? Will you go to Greece as usual?"
+        },
+        {
+          "speaker": "A",
+          "text": "My parents want to go somewhere different this time. So they've booked a holiday in Brazil."
+        },
+        {
+          "speaker": "B",
+          "text": "It sounds nice."
+        },
+        {
+          "speaker": "A",
+          "text": "Although I'd like to go to Denmark, I have to go with my parents."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "Where will the man go for his holiday?",
+          "choices": [
+            "Brazil.",
+            "Denmark.",
+            "Greece."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Jeff, I'm going to the supermarket. Do you want to come with me?"
+        },
+        {
+          "speaker": "A",
+          "text": "I think the supermarket is closed now."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, when does it close?"
+        },
+        {
+          "speaker": "A",
+          "text": "It closes at 5 p.m. on Sundays."
+        },
+        {
+          "speaker": "B",
+          "text": "That's too bad."
+        },
+        {
+          "speaker": "A",
+          "text": "Don't worry. We can go tomorrow morning. It opens at 8:00 am."
+        },
+        {
+          "speaker": "B",
+          "text": "All right. What shall we do now?"
+        },
+        {
+          "speaker": "A",
+          "text": "Let's take a walk first. My sister will get here at about 7:00 pm and then we can go out to dinner together."
+        },
+        {
+          "speaker": "B",
+          "text": "OK, let's go."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "When does the supermarket close on Sundays?",
+          "choices": [
+            "At 5:00 pm.",
+            "At 7:00 pm.",
+            "At 8:00 pm."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What have the two speakers decided to do now?",
+          "choices": [
+            "Go shopping.",
+            "Take a walk.",
+            "Have dinner."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Rosewood Ticket Office. Can I help you?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes. I'd like to reserve a round trip to London next week."
+        },
+        {
+          "speaker": "B",
+          "text": "When do you plan to leave?"
+        },
+        {
+          "speaker": "A",
+          "text": "On March the 12th."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, there are two flights to London that day. At ten am and nine pm. Which one do you prefer?"
+        },
+        {
+          "speaker": "A",
+          "text": "I'd like to leave at 9 pm. It's more convenient for me."
+        },
+        {
+          "speaker": "B",
+          "text": "That will be a BA flight."
+        },
+        {
+          "speaker": "A",
+          "text": "OK."
+        },
+        {
+          "speaker": "B",
+          "text": "When would you like to fly back?"
+        },
+        {
+          "speaker": "A",
+          "text": "On March the 22nd. Er... how much will it be?"
+        },
+        {
+          "speaker": "B",
+          "text": "600 dollars."
+        },
+        {
+          "speaker": "A",
+          "text": "That sounds good."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I'll book the seats for you right away. And if you want to make a change, please call me before March the 10th."
+        },
+        {
+          "speaker": "A",
+          "text": "OK."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "Why does the man make the call?",
+          "choices": [
+            "To make a booking.",
+            "To make a suggestion.",
+            "To make an appointment."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "When will the man return from London?",
+          "choices": [
+            "On March 10.",
+            "On March 12.",
+            "On March 22."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–12",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hello, Mary. We've decided to put you in the dress department."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, that's great."
+        },
+        {
+          "speaker": "A",
+          "text": "Now, you work five days a week. We're closed on Wednesday and Sunday."
+        },
+        {
+          "speaker": "B",
+          "text": "Do we get overtime for Saturday?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, actually, we offer an extra four dollars an hour."
+        },
+        {
+          "speaker": "B",
+          "text": "What are my duties?"
+        },
+        {
+          "speaker": "A",
+          "text": "Apart from serving the customers, you'll also do the window dressing."
+        },
+        {
+          "speaker": "B",
+          "text": "Great. I'll enjoy that. Em, what about vacation?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, it's two weeks in the first two years and rises to four weeks in your third year with us."
+        },
+        {
+          "speaker": "B",
+          "text": "Do I have on-the-job training?"
+        },
+        {
+          "speaker": "A",
+          "text": "We do give you on-the-job training, once every month during normal hours. So, you'll be paid for that."
+        },
+        {
+          "speaker": "B",
+          "text": "Will that be on a set date?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, the first Tuesday of every month."
+        },
+        {
+          "speaker": "B",
+          "text": "Great!"
+        },
+        {
+          "speaker": "A",
+          "text": "Anything else?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, thank you."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What is the possible relationship between the two speakers?",
+          "choices": [
+            "Headmaster and teacher.",
+            "Manager and customer.",
+            "Boss and clerk."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "On which of the following days will woman work?",
+          "choices": [
+            "Wednesday.",
+            "Saturday.",
+            "Sunday."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "How often will the woman have on-the-job training?",
+          "choices": [
+            "Once a week.",
+            "Once a month.",
+            "Once a year."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13–15",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Hello, everyone. I've got something to tell you, so please listen carefully. There are some changes in the timetable for today. You start with English as usual, then Business Studies and after the break, History and Art. Because of the changes in the timetable, your Business Studies lesson this morning won't be in Room 313. Instead, it'll be in Room 303. Now, the changes in after-school activities this week. The debating group will meet today. There's handball practice on Thursday, that's tomorrow, for those of you who want to get into the school team. And on Friday, the music group will meet to prepare for the school performance. Finally, let's see, who is on duty today. George, it's your turn, right?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What is the speaker mainly talking about?",
+          "choices": [
+            "Course materials.",
+            "After-school activities.",
+            "Changes in the timetable."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What will the first class be today?",
+          "choices": [
+            "English.",
+            "History.",
+            "Art."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "Which group will meet on Friday?",
+          "choices": [
+            "The debating group.",
+            "The handball group.",
+            "The music group."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "16–20",
+      "section": "听力 · 第三节",
+      "task": "听力",
+      "stem": "请听下面一段对话，补全表格，每空只填写一个词。\n{{table}}",
+      "table": [
+        [
+          {
+            "text": "Customer Service Form",
+            "colspan": 2
+          }
+        ],
+        [
+          "Room No.",
+          "(a) ______"
+        ],
+        [
+          "Name",
+          "George (b) ______"
+        ],
+        [
+          "Phone No.",
+          "61-293-312097"
+        ],
+        [
+          {
+            "text": "Event",
+            "rowspan": 3
+          },
+          "Booking a(n) (c) ______"
+        ],
+        [
+          "Leaving: 1:20 pm from the hotel to the MQ (d) ______"
+        ],
+        [
+          "Returning: 8:00 pm waiting (e) ______ the MQ and then back to hotel"
+        ]
+      ],
+      "score": 7.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Front Desk. Good evening. Can I help you?"
+        },
+        {
+          "speaker": "A",
+          "text": "Hello. This is Mr. Hogarth, in Room 1211. Would you arrange a taxi for me for tomorrow afternoon?"
+        },
+        {
+          "speaker": "B",
+          "text": "No problem. Where do you want the taxi to take you?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I have a business meeting at two o'clock at the MQ Tower."
+        },
+        {
+          "speaker": "B",
+          "text": "It's only a 20-minute drive and the traffic will be good at that time."
+        },
+        {
+          "speaker": "A",
+          "text": "Then 1:30 will be fine. No, make it 1:20, to be on the safe side."
+        },
+        {
+          "speaker": "B",
+          "text": "OK. Would you like to order a taxi for your return?"
+        },
+        {
+          "speaker": "A",
+          "text": "Good idea! Could you make sure the taxi will be waiting for me outside at 8:00 pm?"
+        },
+        {
+          "speaker": "B",
+          "text": "Don't worry. We'll take care of that. Your telephone number?"
+        },
+        {
+          "speaker": "A",
+          "text": "61 293 31 20 97."
+        },
+        {
+          "speaker": "B",
+          "text": "Your name again?"
+        },
+        {
+          "speaker": "A",
+          "text": "George Hogarth. H-O-G-A-R-T-H. Room 1211."
+        },
+        {
+          "speaker": "B",
+          "text": "OK. The taxi should arrive at the hotel at 1:20 pm and should be waiting for you outside the MQ Tower at 8:00 pm. Am I right?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, thank you."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "(a) Room No.",
+          "score": 1.5
+        },
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "(b) Name",
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "(c) Booking",
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "(d) Leaving",
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "(e) Returning",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Jack ________ in the lab when the power cut occurred.",
+      "score": 1,
+      "choices": [
+        "works",
+        "has worked",
+        "was working",
+        "would work"
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "I live next door to a couple ________ children often make a lot of noise.",
+      "score": 1,
+      "choices": [
+        "whose",
+        "why",
+        "where",
+        "which"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Excuse me, which movie are you waiting for?\n— The new Star Wars. We ________ here for more than two hours.",
+      "score": 1,
+      "choices": [
+        "waited",
+        "wait",
+        "would be waiting",
+        "have been waiting"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Your support is important to our work. ________ you can do helps.",
+      "score": 1,
+      "choices": [
+        "However",
+        "Whoever",
+        "Whatever",
+        "Wherever"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "I ________ half of the English novel, and I’ll try to finish it at the weekend.",
+      "score": 1,
+      "choices": [
+        "read",
+        "have read",
+        "am reading",
+        "will read"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "________ it easier to get in touch with us, you’d better keep this card at hand.",
+      "score": 1,
+      "choices": [
+        "Made",
+        "Make",
+        "Making",
+        "To make"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "My grandfather still plays tennis now and then, ________ he’s in his nineties.",
+      "score": 1,
+      "choices": [
+        "as long as",
+        "as if",
+        "even though",
+        "in case"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "________ over a week ago, the books are expected to arrive any time now.",
+      "score": 1,
+      "choices": [
+        "Ordering",
+        "To order",
+        "Having ordered",
+        "Ordered"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The most pleasant thing of the rainy season is ________ one can be entirely free from dust.",
+      "score": 1,
+      "choices": [
+        "what",
+        "that",
+        "whether",
+        "why"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The students have been working hard on their lessons and their efforts ________ with success in the end.",
+      "score": 1,
+      "choices": [
+        "rewarded",
+        "were rewarded",
+        "will reward",
+        "will be rewarded"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "I love the weekend, because I ________ get up early on Saturdays and Sundays.",
+      "score": 1,
+      "choices": [
+        "needn’t",
+        "mustn’t",
+        "wouldn’t",
+        "shouldn’t"
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Newly-built wooden cottages line the street, ________ the old town into a dreamland.",
+      "score": 1,
+      "choices": [
+        "turn",
+        "turning",
+        "to turn",
+        "turned"
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "I really enjoy listening to music ________ it helps me relax and takes my mind away from other cares of the day.",
+      "score": 1,
+      "choices": [
+        "because",
+        "before",
+        "unless",
+        "until"
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Why didn’t you tell me about your trouble last week? If you ________ me, I could have helped.",
+      "score": 1,
+      "choices": [
+        "told",
+        "had told",
+        "were to tell",
+        "would tell"
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "I am not afraid of tomorrow, ________ I have seen yesterday and I love today.",
+      "score": 1,
+      "choices": [
+        "so",
+        "and",
+        "for",
+        "but"
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 30.0,
+      "passage": "A Race Against Death\nIt was a cold January in 1925 in North Alaska. The town was cut off from the rest of the world due to heavy snow.\nOn the 20th of that month, Dr. Welch [[Q36]] a sick boy, Billy, and knew he had diphtheria, a deadly infectious（传染的）disease mainly affecting children. The children of Nome would be [[Q37]] if it struck the town. Dr. Welch needed medicine as soon as possible to stop other kids from getting sick. [[Q38]], the closest supply was over 1,000 miles away, in Anchorage.\nHow could the medicine get to Nome? The town’s [[Q39]] was already full of ice, so it couldn’t come by ship. Cars and horses couldn’t travel on the [[Q40]] roads. Jet airplanes and big trucks didn’t exist yet.\n[[Q41]] January 26, Billy and three other children had died. Twenty more were [[Q42]]. Nome’s town officials came up with a(n) [[Q43]]. They would have the medicine sent by [[Q44]] from Anchorage to Nenana. From there, dogsled（狗拉雪橇）drivers—known as “mushers”—would [[Q45]] it to Nome in a relay（接力）.\nThe race began on January 27. The first musher, Shannon, picked up the medicine from the train at Nenana and rode all night. [[Q46]] he handed the medicine to the next musher, Shannon’s face was black from the extreme cold.\nOn January 31, a musher named Seppala had to [[Q47]] a frozen body of water called Norton Sound. It was the most [[Q48]] part of the journey. Norton Sound was covered with ice, which could sometimes break up without warning. If that happened, Seppala might fall into the icy water below. He would [[Q49]], and so would the sick children of Nome. But Seppala made it across.\nA huge snowstorm hit on February 1. A musher named Kaasen had to brave this storm. At one point, huge piles of snow blocked his [[Q50]]. He had to leave the trail (雪橇痕迹) to get around them. Conditions were so bad that it was impossible for him to [[Q51]] the trail again. The only hope was Balto, Kaasen’s lead dog. Balto put his nose to the ground, [[Q52]] to find the smell of other dogs that had traveled on the trail. If Balto failed, it would mean disaster for Nome. The minutes passed by. Suddenly, Balto began to [[Q53]]. He had found the trail.\nAt 5:30 am on February 2, Kaasen and his dog [[Q54]] in Nome. Within minutes, Dr. Welch had the medicine. He quickly gave it to the sick children. All of them recovered. Nome had been [[Q55]].",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "examined",
+            "warned",
+            "interviewed",
+            "cured"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "harmless",
+            "helpless",
+            "fearless",
+            "careless"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "Moreover",
+            "Therefore",
+            "Otherwise",
+            "However"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "airport",
+            "station",
+            "harbor",
+            "border"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "narrow",
+            "snowy",
+            "busy",
+            "dirty"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "From",
+            "On",
+            "By",
+            "After"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "tired",
+            "upset",
+            "pale",
+            "sick"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "plan",
+            "excuse",
+            "message",
+            "topic"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "air",
+            "rail",
+            "sea",
+            "road"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "carry",
+            "return",
+            "mail",
+            "give"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "Though",
+            "Since",
+            "When",
+            "If"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "enter",
+            "move",
+            "visit",
+            "cross"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "shameful",
+            "boring",
+            "dangerous",
+            "foolish"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "escape",
+            "bleed",
+            "swim",
+            "die"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "memory",
+            "exit",
+            "way",
+            "destination"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "find",
+            "fix",
+            "pass",
+            "change"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "pretending",
+            "trying",
+            "asking",
+            "learning"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "run",
+            "leave",
+            "bite",
+            "play"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "gathered",
+            "stayed",
+            "camped",
+            "arrived"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "controlled",
+            "saved",
+            "founded",
+            "developed"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "56–58",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 6,
+      "passage": "December 15, 2014\nDear Alfred,\nI want to tell you how important your help is to my life.\nGrowing up, I had people telling me I was too slow, though, with an IQ of 150+ at 17, I’m anything but stupid. The fact was that I was found to have ADHD（注意力缺陷多动障碍）. Anxious all the time, I was unable to keep focused for more than an hour at a time.\nHowever, when something did interest me, I could become absorbed. In high school, I became curious about the computer, and built my first website. Moreover, I completed the senior course of Computer Basics, plus five relevant pre-college courses.\nWhile I was exploring my curiosity, my disease got worse. I wanted to go to college after high school, but couldn’t. So, I was killing my time at home until June 2012 when I discovered the online computer courses of your training center.\nSince then, I have taken courses like Data Science and Advanced Mathematics. Currently, I’m learning your Probability course. I have hundreds of printer paper, covered in self-written notes from your video. This has given me a purpose.\nLast year, I spent all my time looking for a job where, without dealing with the public, I could work alone, but still have a team to talk to. Luckily, I discovered the job—Data Analyst—this month and have been going full steam ahead. I want to prove that I can teach myself a respectful profession, without going to college, and be just as good as, if not better than, my competitors.\nThank you. You’ve given me hope that I can follow my heart. For the first time, I feel good about myself because I’m doing something, not because someone told me I was doing good. I feel whole.\nThis is why you’re saving my life.\nYours,\nTanis",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "Why didn’t Tanis go to college after high school?",
+          "score": 2,
+          "choices": [
+            "She had learned enough about computer science.",
+            "She had more difficulty keeping focused.",
+            "She preferred taking online courses.",
+            "She was too slow to learn."
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "As for the working environment, Tanis prefers ________.",
+          "score": 2,
+          "choices": [
+            "working by herself",
+            "dealing with the public",
+            "competing against others",
+            "staying with ADHD students"
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "Tanis wrote this letter in order to ________.",
+          "score": 2,
+          "choices": [
+            "explain why she was interested in the computer",
+            "share the ideas she had for her profession",
+            "show how grateful she was to the center",
+            "describe the courses she had taken so far"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "59–62",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Surviving Hurricane Sandy（飓风桑迪）\nNatalie Doan, 14, has always felt lucky to live in Rockaway, New York. Living just a few blocks from the beach, Natalie can see the ocean and hear the wave from her house. “It’s the ocean that makes Rockaway so special,” she says.\nOn October 29, 2012, that ocean turned fierce. That night, Hurricane Sandy attacked the East Coast, and Rockaway was hit especially hard. Fortunately, Natalie’s family escaped to Brooklyn shortly before the city’s bridge closed.\nWhen they returned to Rockaway the next day, they found their neighborhood in ruins. Many of Natalie’s friends had lost their homes and were living far away. All around her, people were suffering, especially the elderly. Natalie’s school was so damaged that she had to temporarily attend a school in Brooklyn.\nIn the following few days, the men and women helping Rockaway recover inspired Natalie. Volunteers came with carloads of donated clothing and toys. Neighbors devoted their spare time to helping others rebuild. Teenagers climbed dozens of flights of stairs to deliver water and food to elderly people trapped in powerless high-rise buildings.\n“My mom tells me that I can’t control what happens to me,” Natalie says, “but I can always choose how I deal with it.”\nNatalie’s choice was to help.\nShe created a website page matching survivors in need with donors who wanted to help. Natalie posted information about a boy named Patrick, who lost his baseball card collection when his house burned down. Within days, Patrick’s collection was replaced.\nIn the coming months, her website page helped lots of kids: Christopher, who received a new basketball; Charlie, who got a new keyboard. Natalie also worked with other organizations to bring much-needed supplies to Rockaway. Her efforts made her a famous person. Last April, she was invited to the White House and honored as a Hurricane Sandy Champion of Change.\nToday, the scars（创痕）of destruction are still seen in Rockaway, but hope is in the air. The streets are clear, and many homes have been rebuilt. “I can’t imagine living anywhere but Rockaway,” Natalie declares. “My neighborhood will be back, even stronger than before.”",
+      "parts": [
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "When Natalie returned to Rockaway after the hurricane, she found ________.",
+          "score": 2,
+          "choices": [
+            "some friends had lost their lives",
+            "her neighborhood was destroyed",
+            "her school had moved to Brooklyn",
+            "the elderly were free from suffering"
+          ]
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "According to paragraph 4, who inspired Natalie most?",
+          "score": 2,
+          "choices": [
+            "The people helping Rockaway rebuild.",
+            "The people trapped in high-rise building.",
+            "The volunteers donating money to survivors.",
+            "Local teenagers bringing clothing to elderly people."
+          ]
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "How did Natalie help the survivors?",
+          "score": 2,
+          "choices": [
+            "She gave her toys to the kids.",
+            "She took care of younger children.",
+            "She called on the White House to help.",
+            "She built an information sharing platform."
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "What does the story intend to tell us?",
+          "score": 2,
+          "choices": [
+            "Little people can make a big difference.",
+            "A friend in need is a friend indeed.",
+            "East or West, home is best.",
+            "Technology is power."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "63–66",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。\n{{media:001}}",
+      "score": 8,
+      "passage": "California Condor’s Shocking Recovery\nCalifornia condors are North America’s largest birds, with wing-length of up to 3 meters. In the 1980s, electrical lines and lead poisoning(铅中毒) nearly drove them to dying out. Now, electric shock training and medical treatment are helping to rescue these big birds.\nIn the late 1980s, the last few condors were taken from the wild to be bred (繁殖). Since 1992, there have been multiple reintroductions to the wild, and there are now more than 150 flying over California and nearby Arizona, Utah and Baja in Mexico.\nElectrical lines have been killing them off. “As they go in to rest for the night, they just don’t see the power lines,” says Bruce Rideout of San Diego Zoo. Their wings can bridge the gap between lines, resulting in electrocution (电死) if they touch two lines at once.\nSo scientists have come up with a shocking idea. Tall poles, placed in large training areas, teach the birds to stay clear of electrical lines by giving them a painful but undeadly electric shock. Before the training was introduced, 66% of set-free birds died of electrocution. This has now dropped to 18%.\nLead poisoning has proved more difficult to deal with. When condors eat dead bodies of other animals containing lead, they absorb large quantities of lead. This affects their nervous systems and ability to produce baby birds, and can lead to kidney（肾）failure and death. So condors with high levels of lead are sent to Los Angeles Zoo, where they are treated with calcium EDTA, a chemical that removes lead from the blood over several days. This work is starting to pay off. The annual death rate for adult condors has dropped from 38% in 2000 to 5.4% in 2011.\nRideout’s team thinks that the California condors’ average survival time in the wild is now just under eight years. “Although these measures are not effective forever, they are vital for now,” he says. “They are truly good birds that are worth every effort we put into recovering them.”",
+      "parts": [
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "California condors attract researchers’ interest because they ________.",
+          "score": 2,
+          "choices": [
+            "are active at night",
+            "had to be bred in the wild",
+            "are found only in California",
+            "almost died out in the 1980s"
+          ]
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "Researchers have found electrical lines are ________.",
+          "score": 2,
+          "choices": [
+            "blocking condors’ journey home",
+            "big killers of California condors",
+            "rest places for condors at night",
+            "used to keep condors away"
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "According to Paragraph 5, lead poisoning ________.",
+          "score": 2,
+          "choices": [
+            "makes condors too nervous to fly",
+            "has little effect on condors’ kidneys",
+            "can hardly be gotten rid of from condors’ blood",
+            "makes it difficult for condors to produce baby birds"
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "The passage shows that ________.",
+          "score": 2,
+          "choices": [
+            "the average survival time of condors is satisfactory",
+            "Rideout’s research interest lies in electric engineering",
+            "the efforts to protect condors have brought good results",
+            "researchers have found the final answers to the problem."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "67–70",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Why College Is Not Home\nThe college years are supposed to be a time for important growth in autonomy（自主性）and the development of adult identity. However, now they are becoming an extended period of adolescence, during which many of today’s students are not shouldered with adult responsibilities.\nFor previous generations, college was a decisive break from parental control; guidance and support needed to come from people of the same age and from within. In the past two decades, however, continued connection with and dependence on family, thanks to cell phones, email and social media, have increased significantly. Some parents go so far as to help with coursework. Instead of promoting the idea of college as a passage from the shelter of the family to autonomy and adult responsibility, universities have given in to the idea that they should provide the same environment as that of the home.\nTo prepare for increased autonomy and responsibility, college needs to be a time of exploration and experimentation. This process involves “trying on” new ways of thinking about oneself both intellectually（在思维方面）and personally. While we should provide “safe spaces” within colleges, we must also make it safe to express opinions and challenge majority views. Intellectual growth and flexibility are fostered on debate and questioning.\nLearning to deal with the social world is equally important. Because a college community（群体）differs from the family, many students will struggle to find a sense of belonging. If students rely on administrators to regulate their social behavior and thinking pattern, they are not facing the challenge of finding an identity within a larger and complex community.\nMoreover, the tendency for universities to monitor and shape student behavior runs up against another characteristic of young adults: the response to being controlled by their elders. If acceptable social behavior is too strictly defined (规定) and controlled, the insensitive or aggressive behavior that administrators are seeking to minimize may actually be encouraged.\nIt is not surprising that young people are likely to burst out, particularly when there are reasons to do so. Our generation once joined hands and stood firm at times of national emergency. What is lacking today is the conflict between adolescents’ desire for autonomy and their understanding of an unsafe world. Therefore, there is the desire for their dorms to be replacement homes and not places to experience intellectual growth.\nEvery college discussion about community values, social climate and behavior should include recognition of the developmental importance of student autonomy and self-regulation, of the necessary tension between safety and self-discovery.",
+      "parts": [
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "What’s the author’s attitude toward continued parental guidance to college students?",
+          "score": 2,
+          "choices": [
+            "Sympathetic",
+            "Disapproving",
+            "Supportive",
+            "Neutral"
+          ]
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "The underlined word “passage” in Paragraph 2 means ________.",
+          "score": 2,
+          "choices": [
+            "change",
+            "choice",
+            "text",
+            "extension"
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "According to the author, what role should college play?",
+          "score": 2,
+          "choices": [
+            "To develop a shared identity among students.",
+            "To define and regulate students’ social behavior.",
+            "To provide a safe world without tension for students.",
+            "To foster students’ intellectual and personal development."
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "Which of the following shows the development of ideas in the passage?",
+          "score": 2,
+          "choices": [
+            "{{media:002}}",
+            "{{media:003}}",
+            "{{media:004}}",
+            "{{media:005}}"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "71–75",
+      "section": "七选五",
+      "task": "七选五",
+      "stem": "根据短文内容，从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。\nA. It all depends on your character.\nB. Those are the risks you should jump to take.\nC. Being better at those things meant a greater chance of survival.\nD. Thus, these well-equipped people survived because they were the fittest.\nE. This is when you start to move away from your family and into the bigger world.\nF. However, we are not all using the same reference standard to weigh risks and rewards.\nG. New brain research suggests our brains work differently when we face a nervous situation.",
+      "score": 10,
+      "passage": "The Science of Risk-Seeking\nSometimes we decide that a little unnecessary danger is worth it because when we weigh the risk and the reward, the risk seems worth taking. [[Q71]] Some of us enjoy activities that would surprise and scare the rest of us. Why? Experts say it may have to do with how our brains work.\nThe reason why any of us take any risks at all might have to do with early humans. Risk-takers were better at hunting, fighting, or exploring. [[Q72]] As the quality of risk-taking was passed from one generation to the next, humans ended up with a sense of adventure and a tolerance for risk.\nSo why aren’t we all jumping out of airplanes then? Well, even 200,000 years ago, too much risk-taking could get one killed. A few daring survived, though, along with a few stay-in-the-cave types. As a result, humans developed a range of character types that still exists today. So maybe you love car racing, or maybe you hate it. [[Q73]]\nNo matter where you are on the risk-seeking range, scientists say that your willingness to take risks increases during your teenage years. [[Q74]] To help you do that, your brain increases your hunger for new experiences. New experiences often mean taking some risks, so your brain raises your tolerance for risk as well.\n[[Q75]] For the risk-seekers, a part of the brain related to pleasure becomes active, while for the rest of us, a part of the brain related to fear becomes active.\nAs experts continue to study the science of risk-seeking, we’ll continue to hit the mountains, the waves or the shallow end of the pool.",
+      "parts": [
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "空位",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "第四部分第一节",
+      "section": "书面表达 第一节",
+      "task": "书面表达",
+      "stem": "假设你是红星中学高三学生李华。你的英国朋友Jim在给你的邮件中提到他对中国历史很感兴趣, 并请你介绍一位你喜欢的中国历史人物。请你给Jim回信, 内容包括：\n1.该人物是谁；\n2.该人物的主要贡献；\n3.该人物对你的影响。\n注意：\n1.词数不少于50；\n2.开头和结尾已给出，不计入总词数。\nDear Jim,\n________\nYours,\nLi Hua",
+      "score": 15,
+      "parts": [
+        {
+          "key": "Write1",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 15
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "第四部分第二节",
+      "section": "书面表达 第二节",
+      "task": "书面表达",
+      "stem": "假设你是红星中学高三一班的学生李华。你班同学参加了学校的“地球日”系列活动。请按照以下四幅图的先后顺序，以“Actions for a Greener Earth”为题，给校刊“英语角”写一篇英文稿件，介绍活动的全过程。\n注意：词数不少于60。\n提示词：地球日 Earth Day\n{{table}}",
+      "table": [
+        [
+          "{{media:006}}"
+        ]
+      ],
+      "score": 20,
+      "parts": [
+        {
+          "key": "Write2",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 20
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "001": {
+      "web": "figures/001.svg",
+      "print": "figures/001.pdf"
+    },
+    "002": {
+      "web": "figures/002.svg",
+      "print": "figures/002.pdf"
+    },
+    "003": {
+      "web": "figures/003.svg",
+      "print": "figures/003.pdf"
+    },
+    "004": {
+      "web": "figures/004.svg",
+      "print": "figures/004.pdf"
+    },
+    "005": {
+      "web": "figures/005.svg",
+      "print": "figures/005.pdf"
+    },
+    "006": {
+      "web": "figures/006.png",
+      "print": "figures/006.png"
+    }
+  },
+  "figureHashes": {
+    "figures/001.svg": "00626dcb8ec892084b46d2b7c0e4e8717ae0d2751ce6e70bb544359bc8838899",
+    "figures/001.pdf": "29d165021fba8b53f1ff0a198f45b3887124816a86d03fc9df649de9f4c5ac59",
+    "figures/002.svg": "4272f5433a9b9749077b2914228f4c39cb57eeed67c8913f9d0fb0cfd393be0c",
+    "figures/002.pdf": "fb4feace561ca133375b579134a495138402963c55b8d69be7aea0dc088f0bee",
+    "figures/003.svg": "082e01ef1ce0b093f4e1f7045d6f894385465f0c9a1dac123c616e187d894949",
+    "figures/003.pdf": "3f1872f59d7f3356f4b705c1fe836a39c1396e8e03e43d1c3b90256cfe91afb9",
+    "figures/004.svg": "8d734d6fa63e3c392ab4d4f42dc87d179737327a5d2691aa0fb7fe78fa945b77",
+    "figures/004.pdf": "c2b99fc3128dacb1d15e3b4aef6be56da558009c534294dc3ee94989ceb03b64",
+    "figures/005.svg": "6f19a8915bba676f295399be2dd65d6096c550b24faef9816a8e8621993d63bb",
+    "figures/005.pdf": "144172639bf04aa2105d2bf027131295bd6c9099970f13d8e8c47e516650da8a",
+    "figures/006.png": "855a48635892ab28508e57d73ed753eaf4b5fd780a639e567ad097ad056247ac"
+  }
+}

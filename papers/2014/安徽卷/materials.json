@@ -1,0 +1,1391 @@
+{
+  "year": 2014,
+  "paper": "安徽卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "人民网 2014 年 6 月 9 日刊出的安徽省教育招生考试院印本试题和答案",
+  "items": 86,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Excuse me. This is the address. How do I find it?"
+        },
+        {
+          "speaker": "A",
+          "text": "Right. You'll need a street map. Here's one and I'll show you where it is."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What does the woman want to do?",
+          "choices": [
+            "Find a place.",
+            "Buy a map.",
+            "Get an address."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Oh my! My car broke down and I have to meet my aunt at the railway station before noon."
+        },
+        {
+          "speaker": "A",
+          "text": "You're lucky. I can drop you off on my way."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What will the man do for the woman?",
+          "choices": [
+            "Repair her car.",
+            "Give her a ride.",
+            "Pick up her aunt."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Did you hear that Mr. Peterson is coming next week, Gordon?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes. So I called all the department heads to my office this morning. We need to give him reports on our program."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "Who might Mr. Peterson be?",
+          "choices": [
+            "A new professor.",
+            "A department head.",
+            "A company director."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I hope you like the book I lent you. I wasn't sure if you'd be interested."
+        },
+        {
+          "speaker": "A",
+          "text": "I had the same doubt at first. But once I started, I simply couldn't put it down."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What does the man think of the book?",
+          "choices": [
+            "Quite difficult.",
+            "Very interesting.",
+            "Too simple."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "What is going on? It's May and we still have to wear warm clothes!"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, there's some good news on the radio. You probably can wear shorts tomorrow!"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What are the speakers talking about?",
+          "choices": [
+            "Weather.",
+            "Clothes.",
+            "News."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Harry, let's play some Ping-Pong today."
+        },
+        {
+          "speaker": "A",
+          "text": "I'd love to play a set or two, but my right arm hurts. I've decided to stop playing Ping-Pong until it feels better."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, how about going skating?"
+        },
+        {
+          "speaker": "A",
+          "text": "I'd like to, but my knee hurts, too."
+        },
+        {
+          "speaker": "B",
+          "text": "Harry, stop making excuses! You're just lazy."
+        },
+        {
+          "speaker": "A",
+          "text": "No, I'm not. You know, there's a basketball match on TV today. Let's just stay home and watch it."
+        },
+        {
+          "speaker": "B",
+          "text": "OK, you stay and I'll play with Helen."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Why is Harry unwilling to join the woman?",
+          "choices": [
+            "He has a pain in his knee.",
+            "He wants to watch TV.",
+            "He is too lazy."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What will the woman probably do next?",
+          "choices": [
+            "Stay at home.",
+            "Take Harry to hospital.",
+            "Do some exercise."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "What do you want to do tonight?"
+        },
+        {
+          "speaker": "A",
+          "text": "How about going to the cinema? I should be home from work at 5:45. Then we can go out and eat before we see a film."
+        },
+        {
+          "speaker": "B",
+          "text": "What do you want to see?"
+        },
+        {
+          "speaker": "A",
+          "text": "There's a good art film at the Green House Cinema."
+        },
+        {
+          "speaker": "B",
+          "text": "Let's see... It starts at 6:15. I don't think we can get there in time to see the beginning. How about the action film at the New State Cinema? It starts at 6:50. Perhaps, the 7:00 one at the UME Cinema is even better. It stars Jackie Chan."
+        },
+        {
+          "speaker": "A",
+          "text": "OK, that's fine. I like him, too."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "When will the man be home from work?",
+          "choices": [
+            "At 5:45.",
+            "At 6:15.",
+            "At 6:50."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "Where will the speakers go?",
+          "choices": [
+            "The Green House Cinema.",
+            "The New State Cinema.",
+            "The UME Cinema."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–12",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hey, Lucy. Do you have some time to talk about next week's trip with me?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure, Dave."
+        },
+        {
+          "speaker": "A",
+          "text": "OK. So, we're leaving on Monday from Hartsfield International Airport and returning on Friday. Do we take ourselves to the airport? Maybe we need to book a taxi or just go by bus."
+        },
+        {
+          "speaker": "B",
+          "text": "No, we don't have to. The company car will pick us up and take us there."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, that's good. When?"
+        },
+        {
+          "speaker": "B",
+          "text": "Our flight leaves at 11:00 am, so they should pick us up between 8 and 9 am. Besides, the company pays for our trip, including hotel and food."
+        },
+        {
+          "speaker": "A",
+          "text": "How much will that be?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, New York is a pretty expensive city, so each of us will get $200 a day."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, OK. Thanks for telling me that."
+        },
+        {
+          "speaker": "B",
+          "text": "You're welcome."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "How will the speakers go to New York?",
+          "choices": [
+            "By air.",
+            "By taxi.",
+            "By bus."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "Why are the speakers making the trip?",
+          "choices": [
+            "For business.",
+            "For shopping.",
+            "For holiday."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What is the probable relationship between the speakers?",
+          "choices": [
+            "Driver and passenger.",
+            "Husband and wife.",
+            "Fellow workers."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13–16",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Please sit down. Let's see, you're Mr. Smith. Is that correct?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, John Smith."
+        },
+        {
+          "speaker": "B",
+          "text": "And you're interested in this job?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, I am. I'll graduate from college the coming June. My major is Chinese."
+        },
+        {
+          "speaker": "B",
+          "text": "I see. Have you ever done any work in this field?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, I used to be a tour guide for Chinese travelers."
+        },
+        {
+          "speaker": "B",
+          "text": "Good. Now how much money do you expect to have for a year?"
+        },
+        {
+          "speaker": "A",
+          "text": "From what I've read, it seems that a starting pay would be around $12,000 a year."
+        },
+        {
+          "speaker": "B",
+          "text": "Here you would start at $10,500 for the first year—a kind of training period. Then you would go to $15,000."
+        },
+        {
+          "speaker": "A",
+          "text": "That sounds fair enough. What do you think are the chances for me to get a job here?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I'm talking to three people today and four tomorrow. We'll be hiring two people. You'll hear from us sometime next month. Good luck and thanks for coming in today."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "Where does this conversation probably take place?",
+          "choices": [
+            "In a restaurant.",
+            "In an office.",
+            "In a classroom."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What does John do now?",
+          "choices": [
+            "He's a trainer.",
+            "He's a tour guide.",
+            "He's a college student."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "How much can a new person earn for the first year?",
+          "choices": [
+            "＄10,500.",
+            "＄12,000.",
+            "＄15,000."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "How many people will the woman hire?",
+          "choices": [
+            "Four.",
+            "Three.",
+            "Two."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "17–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Well, I'd love to share with you my personal opinions on city life and life in small towns. I grew up in a small town until I was 18 and then moved to a big city, so I have experienced the good and bad sides of both. I never thought that I would like living in a big city, but I was wrong. After ten years of living in one, I can't imagine ever living in a small town again. Surely, small towns and big cities both have some problems in terms of transport. In a small town, you have to own a car to make life comfortable. You can't get around without one because there isn't any kind of public transport. Big cities generally have heavy traffic and expensive parking, but there you have a choice of taking public transport, which is cheaper than driving. So, if you don't have a car, you'd better live in the city. I also love the exciting life in big cities. I can always enjoy a lot of films, concerts, and other wonderful shows. However, these things are not common in small towns. The final thing I like about large cities is that you can meet different kinds of people. However, you seldom find such a variety of people in a smaller town. I think that living in an area where everyone was just like me would quickly become dull. Of course, safety should be considered, and that's one area where small towns are better than big cities. Still, I would rather be a bit more careful and live in a large city than to feel safe but dull."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "How long has the speaker lived in a big city?",
+          "choices": [
+            "One year.",
+            "Ten years.",
+            "Eighteen years."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "What is the speaker's opinion on public transport?",
+          "choices": [
+            "It's comfortable.",
+            "It's time-saving.",
+            "It's cheap."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "What is good about living in a small town?",
+          "choices": [
+            "It's safer.",
+            "It's healthier.",
+            "It's more convenient."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "What kind of life does the speaker seem to like most?",
+          "choices": [
+            "Busy.",
+            "Colourful.",
+            "Quiet."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Reading is the best way to pass time on the train.\n— ________. I never go traveling without a book.",
+      "score": 1,
+      "choices": [
+        "You are joking",
+        "That's true",
+        "I don't think so",
+        "It sounds like fun"
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The exact year ________ Angela and her family spent together in China was 2008.",
+      "score": 1,
+      "choices": [
+        "when",
+        "where",
+        "why",
+        "which"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The twins, who ________ their homework, were allowed to play badminton on the playground.",
+      "score": 1,
+      "choices": [
+        "will finish",
+        "finish",
+        "have finished",
+        "had finished"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "You can ask anyone for help. ________ here is willing to lend you a hand.",
+      "score": 1,
+      "choices": [
+        "One",
+        "No one",
+        "Everyone",
+        "Someone"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The meaning of the word \"nice\" changed a few times ________ it finally came to include the sense \"pleasant.\"",
+      "score": 1,
+      "choices": [
+        "before",
+        "after",
+        "since",
+        "while"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Terry, please ________ your cell phone when Grandma is talking to you.",
+      "score": 1,
+      "choices": [
+        "look up from",
+        "look into",
+        "look back on",
+        "look through"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "My good performance in the job interview left me ________ about my future and about what I can do here.",
+      "score": 1,
+      "choices": [
+        "puzzled",
+        "sensitive",
+        "optimistic",
+        "embarrassed"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "When the sports hero ________ at our party, he was welcomed with open arms.",
+      "score": 1,
+      "choices": [
+        "turned up",
+        "left off",
+        "moved on",
+        "got away"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Why not buy a second-hand car first if you don't have enough money for a new one?\n— That's a good ________.",
+      "score": 1,
+      "choices": [
+        "saying",
+        "question",
+        "suggestion",
+        "account"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "People are recycling many things which they ________ away in the past.",
+      "score": 1,
+      "choices": [
+        "had thrown",
+        "will be throwing",
+        "were throwing",
+        "would have thrown"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "What we expect from you is working hard ________ hardly working.",
+      "score": 1,
+      "choices": [
+        "less than",
+        "rather than",
+        "as well as",
+        "as much as"
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "While waiting for the opportunity to get ________, Henry did his best to perform his duty.",
+      "score": 1,
+      "choices": [
+        "promote",
+        "promoted",
+        "promoting",
+        "to promote"
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "It's our hope that we will play a greater role in the market place and, ________, supply more jobs.",
+      "score": 1,
+      "choices": [
+        "however",
+        "anywhere",
+        "therefore",
+        "otherwise"
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Shakespeare's writing is still popular today. It has really ________ the test of time.",
+      "score": 1,
+      "choices": [
+        "failed",
+        "stood",
+        "taken",
+        "conducted"
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— I get at least half an hour of exercise almost every day.\n— Oh great! ________.",
+      "score": 1,
+      "choices": [
+        "Good luck",
+        "Cheer up",
+        "Same to you",
+        "Keep it up"
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 30.0,
+      "passage": "In 2012, I had just recovered from a serious illness when I received an invitation to a writer's conference in Orlando, Florida. My family persuaded me that a(n) [[Q36]] might be just what the doctor ordered, so off I [[Q37]].\nArriving in the Sunshine State was rather tiring, but I [[Q38]] to catch a taxi to my [[Q39]] and settle in. Next morning, I took another [[Q40]] to the shopping centre to buy a few souvenirs. [[Q41]] I went to a café to have lunch, but all the tables were [[Q42]]. Then I heard a friendly voice saying, “You can [[Q43]] my table.”\nI gratefully sat down with the [[Q44]] lady and we had a happy lunch together. As the [[Q45]] drew to a close she asked how long I would be in Orlando. I had already told her that I hadn't [[Q46]] a car, and hadn't realised how [[Q47]] taking taxis would be. After a while she said, “My dear, don't use any more taxis. I'm retired and it would be my pleasure to [[Q48]] you wherever you wish.” I told her that I couldn't put her to that [[Q49]], but she brushed aside my protests (反对). She asked me where I was [[Q50]] and next morning she was waiting at my apartment at the [[Q51]] time to take me to Disney World. She spent some time with me before leaving me to [[Q52]] alone. At the end of the day, she [[Q53]] to take me back to my accommodation. I [[Q54]] her money but she refused to take any.\nI'll never forget that wonderful lady who, through her [[Q55]], filled my brief holiday in Florida with wonderful memories.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "holiday",
+            "ceremony",
+            "operation",
+            "experiment"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "kept",
+            "went",
+            "dropped",
+            "knocked"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "intended",
+            "promised",
+            "managed",
+            "deserved"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "hospital",
+            "company",
+            "university",
+            "accommodation"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "colleague",
+            "passenger",
+            "suitcase",
+            "taxi"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "Instead",
+            "First",
+            "Later",
+            "Once"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "classified",
+            "occupied",
+            "decorated",
+            "painted"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "share",
+            "reserve",
+            "set",
+            "possess"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "old",
+            "poor",
+            "innocent",
+            "stubborn"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "journey",
+            "meal",
+            "speech",
+            "interview"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "donated",
+            "repaired",
+            "hired",
+            "guided"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "convenient",
+            "worthwhile",
+            "unfortunate",
+            "expensive"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "inspire",
+            "entertain",
+            "call",
+            "drive"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "business",
+            "argument",
+            "trouble",
+            "challenge"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "working",
+            "staying",
+            "moving",
+            "shopping"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "appointed",
+            "limited",
+            "favourite",
+            "regular"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "digest",
+            "explore",
+            "perform",
+            "calculate"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "forgot",
+            "refused",
+            "returned",
+            "preferred"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "sent",
+            "lent",
+            "offered",
+            "owed"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "confidence",
+            "dignity",
+            "curiosity",
+            "kindness"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "56–59",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Personal Robot\nMake your parents and teachers happy!\nAre you having problems finishing your homework on time? Do you avoid tidying your room until your mom shouts at you? You don’t need to worry if you buy a Mr. Helping Hand personal robot. Mr. H can be programmed to organize your homework. Your own personal robot will follow you around, putting away books and objects that you have left on the floor or bed.\nMr. H also has these features (特点)：\n· weighs only 500 grams\n· includes long-lasting batteries\n· comes with a 5-year guarantee\n· remembers simple instructions\nOriginally (最初) sold for $499\nNOW ONLY $299\nBUY NOW\nWATCH CONTROL\nThis is a watch that James Bond would be proud to wear!\nThis is NOT a watch for ordinary people!\nYour electronic PENGO WATCH CONTROL\n· acts as a remote control for TVs and videos\n· gives you a daily weather forecast\n· reminds you when to hand in your homework\n· sets off a silent warning alarm when parents or teachers are near\nBesides, your PENGO WATCH CONTROL will always tell you the time accurately!\nOriginally sold for $199\nNOW ONLY $99\nFor further information, click here.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "With help from a Mr. H, you can ________.",
+          "score": 2,
+          "choices": [
+            "stop using batteries.",
+            "finish your homework on time.",
+            "remember your teachers’ instructions.",
+            "get your room tidied on your way home."
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "A PENGO WATCH CONTROL can help you to ________.",
+          "score": 2,
+          "choices": [
+            "repair your TV",
+            "organize your homework",
+            "be a James Bond",
+            "know what the weather is like"
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "You can get your Mr. H for ________.",
+          "score": 2,
+          "choices": [
+            "＄499",
+            "＄299",
+            "＄199",
+            "＄99"
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "Where would you be most likely to find the two texts?",
+          "score": 2,
+          "choices": [
+            "On a notice board.",
+            "In a company brochure.",
+            "On a teenage website.",
+            "In a college newspaper."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "60–63",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Recordings of angry bees are enough to send big, tough African elephants running away, a new study says. Beehives (蜂窝)—either recorded or real—may even prevent elephants from damaging farmers’ crops.\nIn 2002, scientist Lucy King and her team found that elephants avoid certain trees with bees living in them. Today, Lucy wants to see if African honeybees might discourage elephants from eating crops. But before she asked farmers to go to the trouble of setting up beehives on their farms, she needed to find out if the bees would scare elephants away.\nLucy found a wild beehive inside a tree in northern Kenya and set up a recorder. Then she threw a stone into the beehive, which burst into life. Lucy and her assistant hid in their car until the angry bees had calmed down. Next, Lucy searched out elephant families in Samburu National Reserve in northern Kenya and put a speaker in a tree close to each family.\nFrom a distance, Lucy switched on the pre-recorded sound of angry bees while at the same time recording the elephants with a video camera. Half the elephant groups left the area within ten seconds. Out of a total of 17 groups, only one group ignored the sound of the angry bees. Lucy reported that all the young elephants immediately ran to their mothers to hide under them. When Lucy played the sound of a waterfall (瀑布) instead of the angry bees to many of the same elephant families, the animals were undisturbed. Even after four minutes, most of the groups stayed in one place.\nLucy is now studying whether the elephants will continue to avoid the sound of angry bees after hearing it several times. She hasn't tested enough groups yet to know, but her initial (最初的) results were promising enough to begin trials with farmers. She has now begun placing speakers in the fields to see if elephants are frightened away.",
+      "parts": [
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "We know from the passage that elephants may be frightened of ________.",
+          "score": 2,
+          "choices": [
+            "loud noises",
+            "some crops",
+            "video cameras",
+            "angry bees"
+          ]
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "As mentioned in the passage, Lucy ________.",
+          "score": 2,
+          "choices": [
+            "works by herself in Africa",
+            "needs to test more elephant groups",
+            "has stopped elephants eating crops",
+            "has got farmers to set up beehives on their farms"
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "Why did Lucy throw a stone into a wild beehive?",
+          "score": 2,
+          "choices": [
+            "To record the sound of bees.",
+            "To make a video of elephants.",
+            "To see if elephants would run away.",
+            "To find out more about the behavior of bees."
+          ]
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "Which of the following is true according to the passage?",
+          "score": 2,
+          "choices": [
+            "Young elephants ignore African honeybees.",
+            "Waterfalls can make elephants stay in one place.",
+            "Elephants do not go near trees with bees living in them.",
+            "Farmers do not allow Lucy to conduct tests in their fields."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "64–67",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "You are the collector in the gallery of your life. You collect. You might not mean to but you do. One out of three people collects tangible （有形的） things such as cats, photos and noisy toys.\nThese are among some 40 collections that are being shown at “The Museum Of”—the first of several new museums which, over the next two years, will exhibit the objects accumulated by unknown collectors. In doing so, they will promote a popular culture of museums, not what museums normally represent.\nSome of the collections are fairly common—records, model houses. Others are strangely beautiful—branches that have fallen from trees, for example. But they all reveal （显露） a lot of things: ask someone what they collect and their answers will tell you who they are.\nOthers on the way include “The Museum of Collectors” and “The Museum of Me.” These new ones, it is hoped, will build on the success of “The Museum Of.” The thinkers behind the project want to explore why people collect, and what it means to do so. They hope that visitors who may not have considered themselves collectors will begin to see they, too, collect.\nSome collectors say they started or stopped making collections at important points: the beginning or end of adolescence—“it’s a growing-up thing; you stop when you grow up,” says one. Other painful times are mentioned, such as the end of a relationship. For time and life can seem so uncontrollable that a steady serial （顺序排列的） arrangement is comforting.",
+      "parts": [
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "How will the new museums promote a popular culture of museums?",
+          "score": 2,
+          "choices": [
+            "By collecting more tangible things.",
+            "By showing what ordinary people have collected.",
+            "By correcting what museums normally represent.",
+            "By accumulating 40 collections two years from now."
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "What can be learned about collectors from their collections?",
+          "score": 2,
+          "choices": [
+            "Who they are.",
+            "How old they are.",
+            "Where they were born.",
+            "Why they might not mean to collect."
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "Which of the following is an aim of the new museums?",
+          "score": 2,
+          "choices": [
+            "To help people sell their collections.",
+            "To encourage more people to collect.",
+            "To study the significance of collecting.",
+            "To find out why people visit museums."
+          ]
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "According to the last paragraph, people may stop collecting when they ________.",
+          "score": 2,
+          "choices": [
+            "become adults",
+            "feel happy with life",
+            "are ready for a relationship",
+            "feel time to be uncontrollable"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "68–71",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Should we allow modern buildings to be built next to older buildings in a historic area of a city? In order to answer this question, we must first examine whether people really want to preserve the historic feel of an area. Not all historical buildings are attractive. However, there may be other reasons—for example, economic (经济的) reasons—why they should be preserved. So, let us assume that historical buildings are both attractive and important to the majority of people. What should we do then if a new building is needed?\nIn my view, new architectural styles can exist perfectly well alongside an older style. Indeed, there are many examples in my own home town of Tours where modern designs have been placed very successfully next to old buildings. As long as the building in question is pleasing and does not dominate (影响) its surroundings too much, it often improves the attractiveness of the area.\nIt is true that there are examples of new buildings which have spoilt (破坏) the area they are in, but the same can be said of some old buildings too. Yet people still speak against new buildings in historic areas. I think this is simply because people are naturally conservative (保守的) and do not like change.\nAlthough we have to respect people's feelings as fellow users of the buildings, I believe that it is the duty of the architect and planner to move things forward. If we always reproduced what was there before, we would all still be living in caves. Thus, I would argue against copying previous architectural styles and choose something fresh and different, even though that might be the more risky choice.",
+      "parts": [
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "What does the author say about historical buildings in the first paragraph?",
+          "score": 2,
+          "choices": [
+            "Some of them are not attractive.",
+            "Most of them are too expensive to preserve.",
+            "They are more pleasing than modern buildings.",
+            "They have nothing to do with the historic feel of an area."
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "Which of the following is true according to the author?",
+          "score": 2,
+          "choices": [
+            "We should reproduce the same old buildings.",
+            "Buildings should not dominate their surroundings.",
+            "Some old buildings have spoilt the area they are in.",
+            "No one understands why people speak against new buildings."
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "By “move things forward” in the last paragraph, the author probably means “________”.",
+          "score": 2,
+          "choices": [
+            "Destroy old buildings",
+            "Put things in a different place",
+            "Choose new architectural styles",
+            "Respect people’s feelings for historical buildings"
+          ]
+        },
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "What is the main purpose of the passage?",
+          "score": 2,
+          "choices": [
+            "To explain why people dislike change.",
+            "To warn that we could end up living in caves.",
+            "To admit how new buildings have ruined their surroundings.",
+            "To argue that modern buildings can be built in historic areas."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "72–75",
+      "section": "阅读 E",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "You may not have heard of Ashoka, but for the past 27 years, this association, founded by Bill Drayton, has fought poverty (贫穷) and sickness, promoted education and encouraged small businesses. To support these worthy causes, Ashoka provides money for the world's most promising “changemakers” seeking to solve (解决) urgent problems and would like to create a world in which every citizen is a changemaker.\nDrayton believes that anyone can become an agent for change. The important thing is to simply give yourself permission. If you see a problem that you care about, you can help solve it. The young in particular are willing to accept this concept because at heart every child wants to grow into a happy, healthy, contributing adult. In fact, it is many young people's ambition to set up programmes or businesses that improve social conditions. An excellent example is an Ashoka project started in 1995 in Dhaka, which handled the rubbish problem facing the city, helped local farmers and provided an income for poor people there.\nWhen Masqsood and Iftekhar began to study the problem of all the uncollected rubbish that lay in Dhaka’s streets, attracting rats and disease, they discovered that 80% of it was natural waste. So they educated the poor people in the city to compost (把…制成堆肥) this waste. They knew that they would have a market for the end product because local farmers were struggling with chemical fertilisers (化肥) which were expensive and had reduced the natural minerals in the soil over the years. At first, they were refused, but once they were able to persuade them that there was money to be made, the project took off. In 2009 sales were $14,000.\nDrayton is optimistic that in ten years Ashoka will be making really serious, practical progress in bringing about social change by changing the way we look at economic development.",
+      "parts": [
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "Which of the following could be the best title for the passage?",
+          "score": 2,
+          "choices": [
+            "Changemakers",
+            "Businessmen",
+            "Social Conditions",
+            "Rubbish Problem"
+          ]
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "The underlined word “them” in Paragraph 3 probably refers to “________”.",
+          "score": 2,
+          "choices": [
+            "the local farmers",
+            "Masqsood and Iftekhar",
+            "Drayton and his team",
+            "the poor people in Dhaka"
+          ]
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "It can be concluded from the passage that anyone can become a changemaker if he ________.",
+          "score": 2,
+          "choices": [
+            "considers Drayton's concept",
+            "gets permission from Ashoka",
+            "tries to improve social conditions",
+            "is a young, happy and healthy adult"
+          ]
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "The author’s attitude towards Ashoka's program can be described as ________.",
+          "score": 2,
+          "choices": [
+            "changing",
+            "forgiving",
+            "cautious",
+            "positive"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "76–85",
+      "section": "任务型读写",
+      "task": "阅读理解",
+      "stem": "阅读下面短文，根据所读内容在表格中的空白处填入恰当的单词。\n注意：每个空格只填一个单词。表中 (a) 至 (j) 依次与各小问对应。\n{{table}}",
+      "table": [
+        [
+          "{{media:001}}"
+        ]
+      ],
+      "score": 10,
+      "passage": "Many people believe that classical music is not relevant to young people today. However, this issue (问题) frequently causes heated debate.\nSome people say that classical music is associated only with old people. For example, if you look at the audience at a classical concert, the majority is over the age of fifty.\nOthers say it is more popular than we first imagine. Many young people listen to classical music without realising. It is often used in films and advertisements. For example, a famous piece of classical music was used as the theme music for the 1990 World Cup. Not many people could have given its name, but millions enjoyed it.\nAlso, some people point out that young people produce new music based on classical ideas: for example, it is said that rap (说唱) music was invented by a classical musician in 1912, but it is now used by young people in pop music.\nHowever, young people point to the fact that classical music has been outstripped (超越) by technology. To play a classical instrument, such as a violin, you need to study hard and practise for hours. Nowadays, you don't need to get aching arms from practising. A teenager can write and make music using a computer program in the comfort of their own bedroom.\nA final point to bear in mind is that the term “classical music” is used to refer to a great variety of music, from jazz to pieces for large orchestras (管弦乐队).This makes it even more difficult to say whether classical music is relevant to young people.\nSo, it may be only a minority of young people who play classical instruments, but when it comes to enjoying classical music, it depends on the piece of music. It may be more relevant to young people in the modern world than they realise!",
+      "parts": [
+        {
+          "key": "Q76",
+          "number": "76",
+          "stem": "表中 (a)",
+          "score": 1
+        },
+        {
+          "key": "Q77",
+          "number": "77",
+          "stem": "表中 (b)",
+          "score": 1
+        },
+        {
+          "key": "Q78",
+          "number": "78",
+          "stem": "表中 (c)",
+          "score": 1
+        },
+        {
+          "key": "Q79",
+          "number": "79",
+          "stem": "表中 (d)",
+          "score": 1
+        },
+        {
+          "key": "Q80",
+          "number": "80",
+          "stem": "表中 (e)",
+          "score": 1
+        },
+        {
+          "key": "Q81",
+          "number": "81",
+          "stem": "表中 (f)",
+          "score": 1
+        },
+        {
+          "key": "Q82",
+          "number": "82",
+          "stem": "表中 (g)",
+          "score": 1
+        },
+        {
+          "key": "Q83",
+          "number": "83",
+          "stem": "表中 (h)",
+          "score": 1
+        },
+        {
+          "key": "Q84",
+          "number": "84",
+          "stem": "表中 (i)",
+          "score": 1
+        },
+        {
+          "key": "Q85",
+          "number": "85",
+          "stem": "表中 (j)",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "第四部分第二节",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "为了帮助中学生健康成长，某中学英文报开辟了“HEART-TO-HEART”专栏。假设你是该栏目的编辑 Jamie，收到一封署名为 Worried 的求助信。信中该同学向你诉说了自己的困扰：近日容易发脾气，使正常的学习和生活受到了影响。请用英文给该同学写一封回信。\n内容要点如下：\n1. 表示理解并给予安慰；\n2. 提出建议并说明理由。\n注意：\n1. 词数 120 左右；\n2. 信中不能出现与本人相关的信息；\n3. 信的开头与结尾已为你拟好，不计入总词数。\n参考词汇：temper n. 脾气，情绪\nHi Worried,\nI’m sorry to know that you’re having such a bad time at the moment. ________\nYours,\nJamie",
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "001": {
+      "web": "figures/001.svg",
+      "print": "figures/001.pdf"
+    }
+  },
+  "figureHashes": {
+    "figures/001.svg": "b7725a8d72d98f9b641a5466d1849ce8eca4569d1ffb0d97711ddee12563ae6e",
+    "figures/001.pdf": "f711ffa717de0e7ec401c0d90cc603f649768a847fd424975fd8ffab83a6a4f1"
+  }
+}

@@ -1,0 +1,1447 @@
+{
+  "year": 2012,
+  "paper": "福建卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "高考英语真题数据库、考试酷 167192",
+  "items": 86,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Excuse me, Madam."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes?"
+        },
+        {
+          "speaker": "A",
+          "text": "How long can I keep the book?"
+        },
+        {
+          "speaker": "B",
+          "text": "For one month. Please make sure you return the book before it's due."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "Where does this conversation probably take place?",
+          "choices": [
+            "In a bookstore.",
+            "In a classroom.",
+            "In a library."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hurry up, Jenny! It's already 7. We'll be late for the film."
+        },
+        {
+          "speaker": "B",
+          "text": "Don't worry, dear. We still have 20 minutes, and it takes us only 15 minutes to get there. We'll be there just in time."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "At what time will the film begin?",
+          "choices": [
+            "7:20.",
+            "7:15.",
+            "7:00."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I heard on the radio that it'll be sunny during the holiday weekend. Maybe we can take a trip to Boston."
+        },
+        {
+          "speaker": "B",
+          "text": "That sounds great! I'll call Jane to see if she'd like to join us."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What are the two speakers mainly talking about?",
+          "choices": [
+            "Their friend Jane.",
+            "A weekend trip.",
+            "A radio programme."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "It's nearly eight. If you want to catch the 9 o'clock train, you'd better go now."
+        },
+        {
+          "speaker": "A",
+          "text": "Don't worry. I'll drive to the station."
+        },
+        {
+          "speaker": "B",
+          "text": "In that case, let me go with you and you drop me off at the City Center. I'll go to the open market."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What will the woman probably do?",
+          "choices": [
+            "Catch a train.",
+            "See the man off.",
+            "Go shopping."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I'm sorry the cake is late. We'll do better next time, I promise."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I'm sorry too. You'll have to take it back. The birthday party is over and we don't need the cake any more."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "Why did the woman apologize?",
+          "choices": [
+            "She made a late delivery.",
+            "She went to the wrong place.",
+            "She couldn't take the cake back."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Oh, it's broken! Jack is not going to be happy when he sees this. It's his favorite CD. He'll tell Mum."
+        },
+        {
+          "speaker": "A",
+          "text": "Please, Kathy, can I borrow ten dollars? I'll buy him a new one, and I'll clean up your room."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Whose CD is broken?",
+          "choices": [
+            "Kathy's.",
+            "Mum's.",
+            "Jack's."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What does the boy promise to do for the girl?",
+          "choices": [
+            "Buy her a new CD.",
+            "Do some cleaning.",
+            "Give her 10 dollars."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "How did you like the dishes, Sir?"
+        },
+        {
+          "speaker": "A",
+          "text": "Delicious! Everything was excellent here, thank you!"
+        },
+        {
+          "speaker": "B",
+          "text": "Do you want some coffee? Tea, sir?"
+        },
+        {
+          "speaker": "A",
+          "text": "No thanks. I'm fine. I'll just have the bill, please. How much is your service charge?"
+        },
+        {
+          "speaker": "B",
+          "text": "15% and it's included in your bill. Thank you very much, sir. We look forward to seeing you again."
+        },
+        {
+          "speaker": "A",
+          "text": "Sure, good night."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What did the man think of the meal?",
+          "choices": [
+            "Just so-so.",
+            "Quite satisfactory.",
+            "A bit disappointing."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What was the 15% on the bill paid for?",
+          "choices": [
+            "The food.",
+            "The drinks.",
+            "The service."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–12",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Can I help you?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, my daughter bought this camera here for my wife's birthday, but it doesn't work, so I'd like to change it for another one."
+        },
+        {
+          "speaker": "B",
+          "text": "I see. Let me have a look... Well, we'll be happy to change it for you, but I am afraid we don't have another pink one."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, what will I do then?"
+        },
+        {
+          "speaker": "B",
+          "text": "Would you like to choose a different colour? We do have this camera in black and orange."
+        },
+        {
+          "speaker": "A",
+          "text": "My wife doesn't like either of those colours."
+        },
+        {
+          "speaker": "B",
+          "text": "If you want, we can order another camera just like this one. There wouldn't be any extra charge for it."
+        },
+        {
+          "speaker": "A",
+          "text": "That sounds fine. Would you please go ahead and do that?"
+        },
+        {
+          "speaker": "B",
+          "text": "We'd be very happy to. But it'll take at least a week, maybe ten days. We'll call you when it comes in."
+        },
+        {
+          "speaker": "A",
+          "text": "Thank you very much."
+        },
+        {
+          "speaker": "B",
+          "text": "You're welcome."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "Why is the man at the shop?",
+          "choices": [
+            "To order a camera for his wife.",
+            "To have a camera repaired.",
+            "To get a camera changed."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What colour does the man want?",
+          "choices": [
+            "Pink.",
+            "Black.",
+            "Orange."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What will the man do afterwards?",
+          "choices": [
+            "Make a phone call.",
+            "Wait until further notice.",
+            "Come again the next day."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13–16",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hi, Joe. Many people in our department are leaving for Thanksgiving. What are you going to do?"
+        },
+        {
+          "speaker": "A",
+          "text": "I think I'll just stay at home. I may see some friends and watch a few DVDs. And I probably would go to the Ottawa Car Show. What about you, Ariel? What's your plan?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm going to do some traveling with my family."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, where to?"
+        },
+        {
+          "speaker": "B",
+          "text": "Toronto. And on our way we're going to visit my aunt Betty in Kingston."
+        },
+        {
+          "speaker": "A",
+          "text": "That's exciting. How long do you plan to stay?"
+        },
+        {
+          "speaker": "B",
+          "text": "Two days. I have a get-together party with my college friends on the 10th in Toronto. Oh, I'm afraid I've got to go now. My husband is waiting for me and we'll have to pick up Daniel from school. Have a nice holiday, Joe!"
+        },
+        {
+          "speaker": "A",
+          "text": "Thank you. You too!"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What would Joe probably do during the Thanksgiving holiday?",
+          "choices": [
+            "Go to a play.",
+            "Stay at home.",
+            "Visit Kingston."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What is Ariel going to do in Toronto?",
+          "choices": [
+            "Attend a party.",
+            "Meet her aunt.",
+            "See a car show."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "Why is Ariel in a hurry to leave?",
+          "choices": [
+            "To call up Betty.",
+            "To buy some DVDs.",
+            "To pick up Daniel."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What might be the relationship between the speakers?",
+          "choices": [
+            "Classmates.",
+            "Fellow workers.",
+            "Guide and tourist."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "17–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Where can you look if you want to know how tall the tallest person in the world is, or who the oldest person in the world is? There's only one place where you'll find all this information and that's in The Guinness Book of Records. This morning, we have someone from the Guinness Company that produced that famous book, Thomas Manning. Welcome to the program, Thomas."
+        },
+        {
+          "speaker": "A",
+          "text": "Thanks, Sue, it's a pleasure to be here."
+        },
+        {
+          "speaker": "B",
+          "text": "Perhaps you could start by telling us where the idea for the book came from."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, it was first suggested in the early 1950s. Sir Hugh Beaver, the managing director of Guinness, was out shooting birds with some friends. A bird flew away so quickly that no one was able to shoot it. Sir Hugh wondered whether this bird was the fastest bird in Europe, and if it wasn't the fastest, he wondered what was."
+        },
+        {
+          "speaker": "B",
+          "text": "So, I suppose he went to the nearest library to look for the information and he couldn't find it?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, that's exactly what happened and this made Sir Hugh think there must be other people in the same situation who wanted this kind of information. He thought that, like himself, people would be interested in finding facts about records to satisfy their curiosity."
+        },
+        {
+          "speaker": "B",
+          "text": "So the idea for a book of records was born. And when did the first book come out?"
+        },
+        {
+          "speaker": "A",
+          "text": "A few years later, in 1955. So, to answer your first question, the tallest person in the world is 231.7 cm tall. And the oldest person is Jeanne L. Calment who was born in February, 1875."
+        },
+        {
+          "speaker": "B",
+          "text": "There are also some rather strange records, aren't there, Thomas?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, that's right. Did you know, Sue, that the shortest time it has taken..."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "Where does Thomas Manning work?",
+          "choices": [
+            "In the Guinness Company.",
+            "At a radio station.",
+            "In a museum."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "Where did the idea of a book of records come from?",
+          "choices": [
+            "A bird-shooting trip.",
+            "A visit to Europe.",
+            "A television talk show."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "When did Sir Hugh's first book of records appear?",
+          "choices": [
+            "In 1875.",
+            "In 1950.",
+            "In 1955."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "What are the two speakers going to talk about next?",
+          "choices": [
+            "More records of unusual facts.",
+            "The founder of the company.",
+            "The oldest person in the world."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— What are you going to do this weekend?\n— ________. If time permits, I may go to Shanghai with my friends.",
+      "score": 1,
+      "choices": [
+        "Don’t mention it",
+        "It doesn’t matter",
+        "Forget it",
+        "It depends"
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Have you figured out how much the trip will cost?\n— ＄4,000, or ________ like that.",
+      "score": 1,
+      "choices": [
+        "anything",
+        "everything",
+        "something",
+        "nothing"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The air quality in the city, ________ is shown in the report, has improved over the past two months.",
+      "score": 1,
+      "choices": [
+        "that",
+        "it",
+        "as",
+        "what"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— When did the computer crash?\n— This morning, while I ________ the reading materials downloaded from some websites.",
+      "score": 1,
+      "choices": [
+        "have sorted",
+        "was sorting",
+        "am sorting",
+        "had sorted"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Why do you choose to work in an international travel agency?\n— Well, you know, English is my ________. So it is my best choice.",
+      "score": 1,
+      "choices": [
+        "strength",
+        "talent",
+        "ability",
+        "skill"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "China has been pushing the reform of public hospitals ________ all its citizens.",
+      "score": 1,
+      "choices": [
+        "in charge of",
+        "for the purpose of",
+        "in honor of",
+        "for the benefit of"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Anyone, whether he is an official or a bus driver, should be ________ respected.",
+      "score": 1,
+      "choices": [
+        "especially",
+        "equally",
+        "naturally",
+        "normally"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "China recently tightened its waters controls near the Huangyan Island to prevent Chinese fishing boats from ________ in the South China Sea.",
+      "score": 1,
+      "choices": [
+        "attacking",
+        "having attacked",
+        "being attacked",
+        "having been attacked"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "You had better ________ some time every day for sports so that you can keep yourself energetic.",
+      "score": 1,
+      "choices": [
+        "set aside",
+        "take up",
+        "put away",
+        "give out"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "It is hard for the Greek government to get over the present difficulties ________ it gets more financial support from the European Union.",
+      "score": 1,
+      "choices": [
+        "if",
+        "unless",
+        "because",
+        "since"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "We lost our way in that small village, otherwise we ________ more places of interest yesterday.",
+      "score": 1,
+      "choices": [
+        "visited",
+        "had visited",
+        "would visit",
+        "would have visited"
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Can you lend me the book Gone with the Wind?\n— Sorry. I returned it to the library just now. Maybe it is still ________.",
+      "score": 1,
+      "choices": [
+        "available",
+        "affordable",
+        "acceptable",
+        "valuable"
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Nothing is so easy as ________ parents to raise their expectations of their children too high.",
+      "score": 1,
+      "choices": [
+        "of",
+        "to",
+        "by",
+        "for"
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Pressed from his parents, and ________ that he has wasted too much time, the boy is determined to stop playing video games.",
+      "score": 1,
+      "choices": [
+        "realizing",
+        "realized",
+        "to realize",
+        "being realized"
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "We promise ________ attends the party a chance to have a photo taken with the movie star.",
+      "score": 1,
+      "choices": [
+        "who",
+        "whom",
+        "whoever",
+        "whomever"
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的四个选项中，选出可以填入空白处的最佳选项。\n{{table}}",
+      "table": [
+        [
+          "{{media:001}}"
+        ]
+      ],
+      "score": 30.0,
+      "passage": "I often read of incidents of misunderstanding or conflict. I’m left [[Q36]]. Why do these people create mistrust and problems, especially with those from other [[Q37]]?\nI was growing up in Kuala Lumpur in the early 1960s, [[Q38]] children from different races and religions played and studied [[Q39]] in harmony. At that time my family lived a stone’s [[Q40]] from Ismail’s. And no one was bothered that Ismail was a Malay Muslim and I was an Indian Hindu—we just [[Q41]] our differences. Perhaps, our elders had not filled our heads with unnecessary advice, well [[Q42]] or otherwise.\nWe were nine when we became friends. During the school holidays, we’d [[Q43]] the countryside on our bicycles, hoping to [[Q44]] the unexpected. At times Ismail would accompany my family as we made a rare shopping trip to town. We would be glad of his [[Q45]].\nWhen I was twelve, my family moved to Johor. Ismail’s family later returned to their village, and I [[Q46]] touch with him.\nOne spring afternoon in 1983, I stopped a taxi in Kuala Lumpur. I [[Q47]] my destination. The driver acknowledged my [[Q48]] but did not move off. Instead, he looked [[Q49]] at me. “Raddar?” he said, using my childhood nickname (绰号). I was astonished at being so [[Q50]] addressed (称呼). Unexpectedly! It was Ismail! Even after two [[Q51]] we still recognized each other. Grasping his shoulder, I felt a true affection, something [[Q52]] to describe.\nIf we can allow our children to be [[Q53]] without prejudice, they’ll build friendships with people, regardless of race or religion, who will be [[Q54]] their side through thick and thin. On such friendships are societies built and [[Q55]] we can truly be, as William Shakespeare once wrote, “we happy few, we band of brothers”.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "interested",
+            "pleased",
+            "puzzled",
+            "excited"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "parties",
+            "cities",
+            "villages",
+            "races"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "why",
+            "which",
+            "how",
+            "when"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "together",
+            "around",
+            "alone",
+            "apart"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "drop",
+            "throw",
+            "move",
+            "roll"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "refused",
+            "made",
+            "sought",
+            "accepted"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "paid",
+            "meant",
+            "preserved",
+            "treated"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "explore",
+            "search",
+            "discover",
+            "desert"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "get through",
+            "deal with",
+            "come across",
+            "take away"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "arrival",
+            "choice",
+            "effort",
+            "company"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "lost",
+            "gained",
+            "developed",
+            "missed"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "stated",
+            "ordered",
+            "decided",
+            "chose"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "attempts",
+            "instructions",
+            "opinions",
+            "arrangements"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "anxiously",
+            "carelessly",
+            "disappointedly",
+            "fixedly"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "familiarly",
+            "strangely",
+            "fully",
+            "coldly"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "departures",
+            "months",
+            "years",
+            "decades"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "possible",
+            "funny",
+            "hard",
+            "clear"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "them",
+            "themselves",
+            "us",
+            "ourselves"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "from",
+            "by",
+            "with",
+            "against"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "still",
+            "otherwise",
+            "then",
+            "instead"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "56–59",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Some people believe that a Robin Hood is at work, others that a wealthy person simply wants to distribute his or her fortune before dying. But the donator who started sending envelopes with cash to deserving causes, accompanied by an article from the local paper, has made a northern German city believe in fairytales (童话).\nThe first envelope was sent to a victim support group. It contained €10,000 with a cutting from the Braunschweiger Zeitung about how the group supported a woman who was robbed of her handbag; similar plain white anonymous (匿名) envelopes, each containing €10,000, then arrived at a kindergarten and a church.\nThe envelopes keep coming, and so far at least €190,000 has been distributed. Last month, one of them was sent to the newspaper’s own office. It came after a story it published about Tom, a 14-year-old boy who was severely disabled in a swimming accident. The receptionist at the Braunschweiger Zeitung opened an anonymous white envelope to find 20 notes of €500 inside, with a copy of the article. The name of the family was underlined.\n“I was driving when I heard the news,” Claudia Neumann, the boy’s mother, told Der Spiegel magazine. “I had to park on the side of the road; I was speechless.”\nThe money will be used to make the entrance to their house wheelchair-accessible and for a course of treatment that their insurance company refused to pay for.\n“For someone to act so selflessly, for this to happen in such a society in which everyone thinks of himself, was astonishing,” Mrs. Neumann said. Her family wonder whether the donator is a Robin Hood character, taking from banks to give to the needy.\nHenning Noske, the editor of the Braunschweiger Zeitung, said: “Maybe it is an old person who is about to die. We just do not know.” However, he has told his reporters not to look for the city’s hero, for fear that discovery may stop the donations.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "The Braunschweiger Zeitung is the name of ________.",
+          "score": 2,
+          "choices": [
+            "a church",
+            "a bank",
+            "a newspaper",
+            "a magazine"
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "Which of the following is TRUE about the donation to Tom?",
+          "score": 2,
+          "choices": [
+            "The donation amounted to €190,000.",
+            "The donation was sent directly to his house.",
+            "The money will be used for his education.",
+            "His mother felt astonished at the donation."
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "It can be inferred from the passage that ________.",
+          "score": 2,
+          "choices": [
+            "the donator is a rich old man",
+            "the donation will continue to come",
+            "the donation comes from the newspaper",
+            "the donator will soon be found out"
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "What would be the best title for the passage?",
+          "score": 2,
+          "choices": [
+            "Money Is Raised by the Newspaper",
+            "Newspaper Distributes Money to the Needy",
+            "Unknown Hero Spreads Love in Envelopes",
+            "Robin Hood Returns to the City"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "60–62",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 6,
+      "passage": "At exactly eleven Sir Percival knocked and entered, with anxiety and worry in every line of his face. This meeting would decide his future life, and he obviously knew it.\n“You may wonder, Sir Percival,” said Laura calmly, “if I am going to ask to be released (免除) from my promise to marry you. I am not going to ask this. I respect my father’s wishes too much.”\nHis face relaxed a little, but one of his feet kept beating the carpet.\n“No, if we are going to withdraw (退出) from our planned marriage, it will be because of your wish, not mine.”\n“Mine?” he said in great surprise. “What reason could I have for withdrawing?”\n“A reason that is very hard to tell you,” she answered. “There is a change in me.”\nHis face went so pale that even his lips lost their color. He turned his head to one side.\n“What change?” he asked, trying to appear calm.\n“When the promise was made two years ago,” she said, “my love did not belong to anyone. Will you forgive me, Sir Percival, if I tell you that it now belongs to another person?”\n“I wish you to understand,” Laura continued, “that I will never see this person again, and that if you leave me, you only allow me to remain a single woman for the rest of my life. All I ask is that you forgive me and keep my secret.”\n“I will do both those things,” he said. Then he looked at Laura, as if he was waiting to hear more.\n“I think I have said enough to give you reason to withdraw from our marriage,” she added quietly.\n“No. You have said enough to make it the dearest wish of my life to marry you,” he said.",
+      "parts": [
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "How did Percival feel during his meeting with Laura?",
+          "score": 2,
+          "choices": [
+            "Angry.",
+            "Calm.",
+            "Nervous.",
+            "Excited."
+          ]
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "We can learn from the passage that ________.",
+          "score": 2,
+          "choices": [
+            "Laura had once promised to marry Percival",
+            "Laura’s father wished to end her marriage",
+            "Percival had been married to Laura for two years",
+            "Percival asked to be released from the marriage"
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "The passage is probably taken out of ________.",
+          "score": 2,
+          "choices": [
+            "a novel",
+            "a report",
+            "a diary",
+            "an essay"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "63–66",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文和配套资费表，从每题所给的四个选项中，选出最佳选项。\n{{table}}",
+      "table": [
+        [
+          "Monthly Minutes",
+          "50",
+          "100"
+        ],
+        [
+          "Monthly Rate",
+          "＄14.99",
+          "＄19.99"
+        ],
+        [
+          "911 Access",
+          "FREE",
+          "FREE"
+        ],
+        [
+          "Long Distance Calls",
+          "No additional charge",
+          "No additional charge"
+        ],
+        [
+          "Friendly Return Policy",
+          "30 days",
+          "30 days"
+        ]
+      ],
+      "score": 8,
+      "passage": "Finally, a cell phone\nThat’s…a phone\nWith rates as low as $3.75 per week!\n“Well, I finally did it. I finally decided to enter the digital age and get a cell phone. My kids have been annoying me and the last straw was when my car broke down, and I was stuck by the highway for an hour before someone stopped to help. But when I went to the cell phone store, I almost changed my mind. The phones all have cameras, computers and a ‘global-positioning’ something or other that’s supposed to spot me from space. Goodness, all I want to do is to be able to talk to my grandkids! The people at the store weren’t much help. They couldn’t understand why someone wouldn’t want a phone the size of a postage stamp. And the rate plans! They were confusing, and expensive…and the contract (合同) lasted for two years! I’d almost given up until a friend told me about her new Jitterbug phone. Now, I have the convenience and safety of being about to stay in touch…with a phone I can actually use.”\nAffordable plans that I can understand—and no contract to sign (签订)! Unlike other cell phones, Jitterbug has plans that make sense. Why should I pay for minutes I’m never going to use? And if I do talk more than I plan, I won’t find myself with no minutes like my friend who has a prepaid phone. Best of all, there is no contract to sign—so I’m not locked in for years at a time. The US-based customer service is second to none. And the phone gets service anywhere in the country.\nCall now and receive a FREE gift when you order. Try Jitterbug for 30 days and if you don’t love it, just return it! Why wait, the Jitterbug comes ready to use right out of the box. If you aren’t as happy with it as I am, you can return it and get your money back. Call now, the Jitterbug product experts are ready to answer your questions.\nCall 1-888-809-8794 or visit www.jitterbugdirect.com.",
+      "parts": [
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "What made “I” finally think of getting a cell phone?",
+          "score": 2,
+          "choices": [
+            "Being stuck by the highway.",
+            "Being urged by his grandkids.",
+            "Being persuaded by cell phone salespersons.",
+            "Being attracted by the friendly return policy."
+          ]
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "On the monthly basis of 100 minutes, the Jitterbug weekly rate is about ________.",
+          "score": 2,
+          "choices": [
+            "＄3.75",
+            "＄4.99",
+            "＄14.99",
+            "＄19.99"
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "An advantage of Jitterbug mentioned in the passage is ________.",
+          "score": 2,
+          "choices": [
+            "its discount price with a free gift",
+            "its reasonable rate plans without a contract",
+            "its “global-positioning” system with 911 access",
+            "its good customer service all over the world"
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "The main purpose of the passage is to ________.",
+          "score": 2,
+          "choices": [
+            "tell a customer’s story of Jitterbug",
+            "provide two ways to order Jitterbug",
+            "give a brief introduction of Jitterbug",
+            "attract potential customers to Jitterbug"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "67–70",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Do you know how it is when you see someone yawn and you start yawning too? Or how hard it is to be among people laughing and not laugh yourself? Well, apparently it’s because we have mirror neurons (神经元) in our brains.\nPut simply, the existence of mirror neurons suggests that every time we see someone else do something, our brains imitate (模仿) it, whether or not we actually perform the same action. This explains a great deal about how we learn to smile, talk, walk, dance or play sports. But the idea goes further: mirror neurons not only appear to explain physical actions, they also tell us that there is a biological basis for the way we understand other people.\nMirror neurons can undoubtedly be found all over our brains, but especially in the areas which relate to our ability to use languages, and to understand how other people feel. Researchers have found that mirror neurons relate strongly to language. A group of researchers discovered that if they gave people sentences to listen to (for example: “The hand took hold of the ball”), the same mirror neurons were triggered as when the action was actually performed (in this example, actually taking hold of a ball).\nAny problems with mirror neurons may well result in problems with behavior. Much research suggests that people with social and behavioral problems have mirror neurons which are not fully functioning. However, it is not yet known exactly how these discoveries might help find treatments for social disorders.\nResearch into mirror neurons seems to provide us with ever more information concerning how humans behave and interact (互动). Indeed, it may turn out to be the equivalent (相等物) for neuroscience of what Einstein’s theory of relativity was for physics. And the next time you feel the urge to cough in the cinema when someone else does—well, perhaps you’ll understand why.",
+      "parts": [
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "Mirror neurons can explain ________.",
+          "score": 2,
+          "choices": [
+            "why we cry when we are hurt",
+            "why we cough when we suffer from a cold",
+            "why we smile when we see someone else smile",
+            "why we yawn when we see someone else stay up late"
+          ]
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "The underlined word “triggered” in the third paragraph probably means “________”.",
+          "score": 2,
+          "choices": [
+            "set off",
+            "cut off",
+            "built up",
+            "broken up"
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "We can learn from the passage that mirror neurons ________.",
+          "score": 2,
+          "choices": [
+            "relate to human behavior and interaction",
+            "control human physical actions and feelings",
+            "result in bad behavior and social disorders",
+            "determine our knowledge and language abilities"
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "What is the passage mainly about?",
+          "score": 2,
+          "choices": [
+            "Ways to find mirror neurons.",
+            "Problems of mirror neurons.",
+            "Existence of mirror neurons.",
+            "Functions of mirror neurons."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "71–75",
+      "section": "阅读 E",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 10,
+      "passage": "Holidays are really important. Many of us will have childhood memories of summer holidays where we were taken away from home to experience new environments and learn in different ways.\nBut holidays are expensive and, for those on low wages or living on benefits, they are often unobtainable. Even the cheapest holidays require travel and other additional costs that are difficult for many families to meet.\nFor working parents, the long summer break can be a very difficult problem for childcare. When an annual leave allowance amounts to only five weeks, there is a need to spread this across the year. Couples can find themselves taking leave in turn in order to care for children who are on holiday. For some, this makes even an affordable family holiday difficult.\nThe schools that I visit in Nottingham are full of experienced staff committed to giving our children a caring and inspiring learning environment. The number of children receiving free school meals is quite large in Nottingham and many schools have breakfast clubs to make sure that children get a healthy start to the day. Most schools undertake programs of group or individual educational support. Schools also have an important role in safeguarding children’s welfare through the ongoing touch and support with their pupils. During the long summer holidays, much of this is missed.\nWhile teachers are holidaying in the UK, many of their pupils spend the whole six weeks on the street where they live. The lack of free school meals for six weeks can result in pressure on a family budget and an inability to afford the inspiring experiences that help children to continue their learning.\nIn setting out its plans for a five-term year, Nottingham City Council (委员会) is seeking to reduce the summer holiday down to four and a half weeks, with a more balanced five terms of roughly eight weeks, each followed by a two-week break. We believe this will give real “down time” for school staff and pupils alike but will be short enough not to cause a real break in learning.\nWe acknowledge that this change may be difficult for some school staff, particularly whose own children are educated in other authorities. However, this must be weighed against the benefits for city children for whom we all have the greatest duty of care.",
+      "parts": [
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "The passage is probably written by ________.",
+          "score": 2,
+          "choices": [
+            "an experienced teacher",
+            "a working parent",
+            "an inspired student",
+            "a city council member"
+          ]
+        },
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "The underlined word “they” in the second paragraph refers to “________”.",
+          "score": 2,
+          "choices": [
+            "environments",
+            "holidays",
+            "wages",
+            "benefits"
+          ]
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "It is suggested in the passage that the summer break be reduced to ________.",
+          "score": 2,
+          "choices": [
+            "2 weeks",
+            "4.5 weeks",
+            "5 weeks",
+            "6 weeks"
+          ]
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "The plans for a shorter summer holiday will help students ________.",
+          "score": 2,
+          "choices": [
+            "obtain the cheapest holidays without additional costs",
+            "get a chance to spend six weeks a term with teachers in school",
+            "benefit more from the caring and inspiring learning environment",
+            "have more school days to receive free school meals"
+          ]
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "It can be inferred from the passage that ________.",
+          "score": 2,
+          "choices": [
+            "working parents can enjoy a five-week break to care for their children",
+            "the suggested plans for a five-term school year can hardly be carried out",
+            "the long summer holiday gives teachers and students real “down time”",
+            "some school staff will say “No” to the plans for a shorter summer holiday"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "76–85",
+      "section": "短文填词",
+      "task": "语法填空",
+      "stem": "阅读下面短文，根据以下提示，在每个空格内填入一个适当的英语单词。按汉语提示、首字母提示或上下文语境作答。填写完整单词，要求所填单词意义准确，拼写正确。",
+      "score": 10,
+      "passage": "People often don’t do what they really want to for fear of failure. You don’t apply for a job [[Q76]] case you don’t get it. You don’t perform at the school concert [[Q77]] others might laugh at you. A lack of confidence can [[Q78]] to a lot of suffering.\nThe key to [[Q79]] this problem is to believe in yourself. This might be [[Q80]] said than done, but there are many [[Q81]] to help you do this. Talk about your problem with a friend or look [[Q82]] advice on the Internet. Imagine yourself being [[Q83]] and practise breathing techniques to keep you calm when you get nervous. And the [[Q84]] important thing is: believe you can do it. When you’ve [[Q85]] to do that, you are well on your way.",
+      "parts": [
+        {
+          "key": "Q76",
+          "number": "76",
+          "stem": "无提示词",
+          "score": 1
+        },
+        {
+          "key": "Q77",
+          "number": "77",
+          "stem": "首字母 b",
+          "score": 1
+        },
+        {
+          "key": "Q78",
+          "number": "78",
+          "stem": "首字母 l",
+          "score": 1
+        },
+        {
+          "key": "Q79",
+          "number": "79",
+          "stem": "首字母 o",
+          "score": 1
+        },
+        {
+          "key": "Q80",
+          "number": "80",
+          "stem": "汉语提示 容易",
+          "score": 1
+        },
+        {
+          "key": "Q81",
+          "number": "81",
+          "stem": "首字母 w",
+          "score": 1
+        },
+        {
+          "key": "Q82",
+          "number": "82",
+          "stem": "无提示词",
+          "score": 1
+        },
+        {
+          "key": "Q83",
+          "number": "83",
+          "stem": "汉语提示 成功",
+          "score": 1
+        },
+        {
+          "key": "Q84",
+          "number": "84",
+          "stem": "无提示词",
+          "score": 1
+        },
+        {
+          "key": "Q85",
+          "number": "85",
+          "stem": "汉语提示 学会",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "第四部分第二节",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "假定你是某中学生英语报的小记者，以下漫画内容是你的所见所闻，请根据要求写一篇英语短文投稿。内容要求：\n1. 描述漫画内容；\n2. 发表个人感想。\n{{table}}\n注意：\n1. 短文标题与开头已给出，不计入总词数；\n2. 考生可适当发挥，使文章内容充实、连贯；\n3. 词数 120 左右；\n4. 文中不能出现考生的具体信息。\n参考词汇：告示牌 sign\nMind Your Behavior in Public Places\nLast Sunday, I went sightseeing with my friends in the Fairy Lake Park. ________",
+      "table": [
+        [
+          "{{media:002}}"
+        ]
+      ],
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "001": {
+      "web": "figures/001.png",
+      "print": "figures/001.png"
+    },
+    "002": {
+      "web": "figures/002.png",
+      "print": "figures/002.png"
+    }
+  },
+  "figureHashes": {
+    "figures/001.png": "34c143d036658b16ab8ae1ca33d3d1456ce18499d4ae1f3ea808a3ed7d3efbd3",
+    "figures/002.png": "99fec70a0f9d12e50ea1a3e66a4ed5b65a3d8f8438756809eb7347cb607ac678"
+  }
+}

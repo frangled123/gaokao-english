@@ -1,0 +1,170 @@
+{
+  "year": 2018,
+  "paper": "广东 2018 D",
+  "category": "分场",
+  "status": "部分题组",
+  "missing": "Part C 原场提示卡未核得，现有五个关键词取自考后教学整理版",
+  "evidence": "按场次与适用地区对照，见分场及卷型另核表。Part C 为第四梯队，取自 OpenCELST 的同场教学整理版。",
+  "items": 10,
+  "listeningStatus": "可读 2 组听力原文，朗读材料见题面，以本页已列材料为准",
+  "listeningGroups": 2,
+  "groups": [
+    {
+      "order": 1,
+      "no": "Part A",
+      "section": "英语听说 · 模仿朗读",
+      "task": "口语",
+      "stem": "Watch the video clip and read after the speaker in the video.",
+      "score": 20,
+      "passage": "The wind has had some of its most dramatic effects on human history when it interacts with the energy of the oceans. It's an interaction that can have major long term consequences. But it can also bring short term disaster. The sea acts as a main store of the sun's heat. There's more energy in the top 3 meters of the ocean than the whole of the atmosphere. By pumping this energy into the air, the ocean is constantly influencing the wind. A principle that is demonstrated each year: the hotter the ocean, the faster the air above rises.",
+      "parts": [
+        {
+          "key": "A1",
+          "number": "A1",
+          "stem": "模仿朗读所给短文。",
+          "score": 20
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "Part B",
+      "section": "英语听说 · 角色扮演",
+      "task": "听力",
+      "stem": "Listen to the conversation. Ask the speaker three questions in English, then answer five questions in English.\n角色：你是 Mary。\n任务：（1）与同学 Tom 谈论生态设计的话题；（2）根据谈话内容回答另一同学的提问。\n生词：eco-design 生态设计；complain 抱怨",
+      "score": 16,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hi, Tom. How was your summer vacation?"
+        },
+        {
+          "speaker": "A",
+          "text": "Good. I went to Beijing in August."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh! How did you like it?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I have been there several times. This time I had a three-day tour and I noticed something different. I like it better now."
+        },
+        {
+          "speaker": "B",
+          "text": "Really? What is the difference?"
+        },
+        {
+          "speaker": "A",
+          "text": "I have seen a lot of fantastic office buildings and some of them are of eco-design."
+        },
+        {
+          "speaker": "A",
+          "text": "It means that the design combines environmentally friendly ideas. I visited one building with eco-designs. They helped cut energy cost greatly. Last year, that building saved up to 20 percent energy cost compared to other ordinary buildings, thanks to the various wonderful designs."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I think what impresses me most is the high-tech curtain wall. For one thing, it is used to adjust temperature automatically in the building. The indoor temperature will not be affected by conditions outside. For another, it enables 90 percent of the office area to enjoy natural sunlight which makes people feel like closer to nature."
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, of course. For example, there is only one elevator in the building. Many staff have to walk to their offices. At first, some of them complained. But gradually they realized walking is pretty good exercise to keep them fit. Another example is that the parking spaces are reserved mostly for small cars, so the use of small cars is encouraged."
+        },
+        {
+          "speaker": "N",
+          "text": "When did Tom visit Beijing?"
+        },
+        {
+          "speaker": "N",
+          "text": "How long was Tom's trip?"
+        },
+        {
+          "speaker": "N",
+          "text": "What is used to adjust temperature in the building?"
+        },
+        {
+          "speaker": "N",
+          "text": "How much of the office area can enjoy natural sunlight?"
+        },
+        {
+          "speaker": "N",
+          "text": "How is the use of small cars encouraged?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "BQ1",
+          "number": "BQ1",
+          "stem": "提问　那是什么意思？",
+          "score": 2
+        },
+        {
+          "key": "BQ2",
+          "number": "BQ2",
+          "stem": "提问　让你印象最深刻的设计是什么？",
+          "score": 2
+        },
+        {
+          "key": "BQ3",
+          "number": "BQ3",
+          "stem": "提问　这栋大楼里还有其他新设计吗？",
+          "score": 2
+        },
+        {
+          "key": "BA1",
+          "number": "BA1",
+          "stem": "听第一个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA2",
+          "number": "BA2",
+          "stem": "听第二个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA3",
+          "number": "BA3",
+          "stem": "听第三个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA4",
+          "number": "BA4",
+          "stem": "听第四个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA5",
+          "number": "BA5",
+          "stem": "听第五个口播问题，用英语作答。",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "Part C",
+      "section": "英语听说 · 故事复述（教学整理版）",
+      "task": "听力",
+      "stem": "Listen to the monologue twice, then retell the story in your own words.\n梗概：Tom 丢失珍贵手表，众人久寻未果，后来一个小孙子独自设法找到。\n关键词：missing（丢失） search（寻找） in vain（徒劳） silence（安静） tick（钟表的“滴答”声）",
+      "score": 24,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Tom was an old man. He lived alone in a small village. His grandchildren visited him during their holidays. It was vacation time again and Tom was happy receiving his grandchildren at home. The next day, he found his favorite watch missing. The watch was a gift given by his wife when they got married. Tom treasured the watch very much. Now he was very upset. His grandchildren promised to find the watch for him. Tom told them that he last saw the watch when he was arranging things in the basement. The grandchildren decided to search there for the watch. But they searched for two hours in vain. Tom felt desperate. Then one grandson volunteered to search the basement again and requested others not to follow him and to remain silent. Although the others were a little surprised, they agreed. The little boy went to the basement and sat in silence. Ten minutes later, he rushed to his grandfather with the watch. Tom was surprised with joy and asked how he found it. The little boy replied, \"When it was quiet in the basement, I heard the 'tick, tick' sound and found the watch.\""
+        }
+      ],
+      "parts": [
+        {
+          "key": "C1",
+          "number": "C1",
+          "stem": "用自己的话以英语口头复述故事。",
+          "score": 24
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

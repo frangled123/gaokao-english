@@ -1,0 +1,1228 @@
+{
+  "year": 2010,
+  "paper": "陕西卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "新浪同期陕西笔试题图 1–86，另据同排文字稿参考核对",
+  "items": 77,
+  "listeningStatus": "不要求随卷听力",
+  "listeningGroups": 0,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "语音知识",
+      "task": "语音",
+      "stem": "从每小题的 A、B、C、D 四个选项中，找出所给单词的正确读音。",
+      "score": 1,
+      "passage": "taste",
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "请选择。",
+          "score": 1,
+          "choices": [
+            "{{media:001}}",
+            "{{media:002}}",
+            "{{media:003}}",
+            "{{media:004}}"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "语音知识",
+      "task": "语音",
+      "stem": "从每小题的 A、B、C、D 四个选项中，找出所给单词的正确读音。",
+      "score": 1,
+      "passage": "touch",
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "请选择。",
+          "score": 1,
+          "choices": [
+            "{{media:005}}",
+            "{{media:006}}",
+            "{{media:007}}",
+            "{{media:008}}"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "语音知识",
+      "task": "语音",
+      "stem": "从每小题的 A、B、C、D 四个选项中，找出所给单词的正确读音。",
+      "score": 1,
+      "passage": "rely",
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "请选择。",
+          "score": 1,
+          "choices": [
+            "{{media:009}}",
+            "{{media:010}}",
+            "{{media:011}}",
+            "{{media:012}}"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "语音知识",
+      "task": "语音",
+      "stem": "从每小题的 A、B、C、D 四个选项中，找出所给单词的正确读音。",
+      "score": 1,
+      "passage": "loss",
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "请选择。",
+          "score": 1,
+          "choices": [
+            "{{media:013}}",
+            "{{media:014}}",
+            "{{media:015}}",
+            "{{media:016}}"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "语音知识",
+      "task": "语音",
+      "stem": "从每小题的 A、B、C、D 四个选项中，找出所给单词的正确读音。",
+      "score": 1,
+      "passage": "agriculture",
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "请选择。",
+          "score": 1,
+          "choices": [
+            "{{media:017}}",
+            "{{media:018}}",
+            "{{media:019}}",
+            "{{media:020}}"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–10",
+      "section": "补全对话",
+      "task": "七选五",
+      "stem": "根据对话内容，从对话后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。\nA. What a pity!\nB. It must be cool.\nC. Where did you stay?\nD. But how did you get there?\nE. So what else did you do out there?\nF. But the water wasn’t warm enough.\nG. Then why not stay there for a longer time?",
+      "score": 5,
+      "passage": "Jerry: Hi, Mike. Look like you’ve got some sun.\nMike: I guess so. I spent the weekend on the beach.\nJerry: Really? That sounds exciting. [[Q06]]\nMike: At my friend’s house. He invited me to stay there for as long as I wanted.\nJerry: [[Q07]]\nMike: Oh, I have a paper to work on.\nJerry: [[Q08]] I mean besides lying out in the sun.\nMike: I played some volleyball. I never realized how hard it is to run on sand.\nJerry: [[Q09]] Did you go swimming?\nMike: I intended to. [[Q10]] So I just went fishing.\nJerry: All sounds so relaxing.",
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "空位",
+          "score": 1
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "空位",
+          "score": 1
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "空位",
+          "score": 1
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "空位",
+          "score": 1
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "空位",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "11",
+      "section": "语法和词汇知识",
+      "task": "综合运用",
+      "stem": "The old temple ________ roof was damaged in a storm is now under repair.",
+      "score": 1,
+      "choices": [
+        "where",
+        "which",
+        "its",
+        "whose"
+      ]
+    },
+    {
+      "order": 8,
+      "no": "12",
+      "section": "语法和词汇知识",
+      "task": "综合运用",
+      "stem": "The cost of renting a house in central Xi’an is higher than ________ in any other area of the city.",
+      "score": 1,
+      "choices": [
+        "that",
+        "this",
+        "it",
+        "one"
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13",
+      "section": "语法和词汇知识",
+      "task": "综合运用",
+      "stem": "— What’s the noise? It sounds as if it comes from upstairs.\n— ________. It must be the window-cleaner working next door.",
+      "score": 1,
+      "choices": [
+        "I’m not sure",
+        "I hope not",
+        "I’d rather not",
+        "I don’t think so"
+      ]
+    },
+    {
+      "order": 10,
+      "no": "14",
+      "section": "语法和词汇知识",
+      "task": "综合运用",
+      "stem": "You look well. The air and the sea foods in Sanya must ________ you, I suppose.",
+      "score": 1,
+      "choices": [
+        "agree with",
+        "agree to",
+        "agree on",
+        "agree about"
+      ]
+    },
+    {
+      "order": 11,
+      "no": "15",
+      "section": "语法和词汇知识",
+      "task": "综合运用",
+      "stem": "If we ________ the other road, we might have arrived here in time for the meeting.",
+      "score": 1,
+      "choices": [
+        "take",
+        "had taken",
+        "took",
+        "have taken"
+      ]
+    },
+    {
+      "order": 12,
+      "no": "16",
+      "section": "语法和词汇知识",
+      "task": "综合运用",
+      "stem": "________ from the top of the tower, the south foot of the mountain is a sea of trees.",
+      "score": 1,
+      "choices": [
+        "Seen",
+        "Seeing",
+        "Having seen",
+        "To see"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "17",
+      "section": "语法和词汇知识",
+      "task": "综合运用",
+      "stem": "John opened the door. There ________ he had never seen before.",
+      "score": 1,
+      "choices": [
+        "a girl did stand",
+        "a girl stood",
+        "did a girl stand",
+        "stood a girl"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "18",
+      "section": "语法和词汇知识",
+      "task": "综合运用",
+      "stem": "It never occurred to me ________ you could succeed in persuading him to change his mind.",
+      "score": 1,
+      "choices": [
+        "which",
+        "what",
+        "that",
+        "if"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "19",
+      "section": "语法和词汇知识",
+      "task": "综合运用",
+      "stem": "His first book ________ next month is based on a true story.",
+      "score": 1,
+      "choices": [
+        "published",
+        "to be published",
+        "to publish",
+        "being published"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "20",
+      "section": "语法和词汇知识",
+      "task": "综合运用",
+      "stem": "John thinks it won’t be long ________ he is ready for his new job.",
+      "score": 1,
+      "choices": [
+        "when",
+        "after",
+        "before",
+        "since"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "21",
+      "section": "语法和词汇知识",
+      "task": "综合运用",
+      "stem": "I have to see the doctor because I ________ a lot lately.",
+      "score": 1,
+      "choices": [
+        "have been coughing",
+        "had coughed",
+        "coughed",
+        "cough"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "22",
+      "section": "语法和词汇知识",
+      "task": "综合运用",
+      "stem": "Studies show that people are more ________ to suffer from back problems if they always sit before computer screens for long hours.",
+      "score": 1,
+      "choices": [
+        "likely",
+        "possible",
+        "probable",
+        "sure"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "23",
+      "section": "语法和词汇知识",
+      "task": "综合运用",
+      "stem": "— May I take this book out of the reading room?\n— No, you ________. You read it in here.",
+      "score": 1,
+      "choices": [
+        "mightn’t",
+        "won’t",
+        "needn’t",
+        "mustn’t"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "24",
+      "section": "语法和词汇知识",
+      "task": "综合运用",
+      "stem": "It is reported that many a new house ________ at present in the disaster area.",
+      "score": 1,
+      "choices": [
+        "are being built",
+        "were being built",
+        "was being built",
+        "is being built"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "25",
+      "section": "语法和词汇知识",
+      "task": "综合运用",
+      "stem": "— What a fine day! Shall we go picnicking?\n— ________. But we need to be home before six o’clock for the football match.",
+      "score": 1,
+      "choices": [
+        "Have a nice time",
+        "Pardon me",
+        "That’s great",
+        "You are right"
+      ]
+    },
+    {
+      "order": 22,
+      "no": "26–45",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 30.0,
+      "passage": "I used to live selfishly, I should admit. But one moment changed me.\nI was on my lunch break and had [[Q26]] the office to get something to eat. On the way, I [[Q27]] a busker (街头艺人), with a hat in front of him. I had some [[Q28]] in my pocket, but I would not give them to him, thinking to myself he would [[Q29]] use the money to feed his addiction to drugs or alcohol. He [[Q30]] like that type—young and ragged. [[Q31]] what was I going to spend the money on? Only to feed my addiction to Coca-Cola or chocolate! I then [[Q32]] I had no right to place myself above [[Q33]] just because he was busking.\nI [[Q34]] and dropped all the coins into his [[Q35]], and he smiled at me. I watched for a while. As [[Q36]] as it sounds, I expected something more to come from that moment—a feeling of [[Q37]] or satisfaction, for example. But nothing happened. [[Q38]], I walked off. “It proved to be a waste of [[Q39]],” I thought.\nOn my way home at the end of the [[Q40]], I saw the busker again and he was [[Q41]]. I watched him pick up the hat and walk [[Q42]] a cafe counter. There he poured the [[Q43]] contents into a tin collecting [[Q44]] an earthquake fund-raising (募捐) event. He was busking for charity (慈善)!\nNow I donate any [[Q45]] I have to charity tins and enjoy the feeling of giving.",
+      "parts": [
+        {
+          "key": "Q26",
+          "number": "26",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "left",
+            "cleaned",
+            "prepared",
+            "searched"
+          ]
+        },
+        {
+          "key": "Q27",
+          "number": "27",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "led",
+            "chose",
+            "saw",
+            "fooled"
+          ]
+        },
+        {
+          "key": "Q28",
+          "number": "28",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "chocolates",
+            "coins",
+            "tins",
+            "drugs"
+          ]
+        },
+        {
+          "key": "Q29",
+          "number": "29",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "almost",
+            "only",
+            "rather",
+            "still"
+          ]
+        },
+        {
+          "key": "Q30",
+          "number": "30",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "acted",
+            "looked",
+            "sounded",
+            "smelt"
+          ]
+        },
+        {
+          "key": "Q31",
+          "number": "31",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "Though",
+            "For",
+            "Therefore",
+            "But"
+          ]
+        },
+        {
+          "key": "Q32",
+          "number": "32",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "declared",
+            "realized",
+            "expected",
+            "guessed"
+          ]
+        },
+        {
+          "key": "Q33",
+          "number": "33",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "it",
+            "all",
+            "him",
+            "them"
+          ]
+        },
+        {
+          "key": "Q34",
+          "number": "34",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "waited",
+            "followed",
+            "stopped",
+            "arrived"
+          ]
+        },
+        {
+          "key": "Q35",
+          "number": "35",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "rag",
+            "hat",
+            "pocket",
+            "counter"
+          ]
+        },
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "selfish",
+            "awkward",
+            "innocent",
+            "special"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "happiness",
+            "sadness",
+            "love",
+            "hate"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "Disappointedly",
+            "Unfortunately",
+            "Coincidentally",
+            "Comfortably"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "words",
+            "effort",
+            "space",
+            "money"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "moment",
+            "day",
+            "break",
+            "event"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "walking around",
+            "passing by",
+            "packing up",
+            "running off"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "around",
+            "in",
+            "behind",
+            "to"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "chief",
+            "basic",
+            "actual",
+            "total"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "by",
+            "for",
+            "on",
+            "with"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "work",
+            "time",
+            "energy",
+            "change"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 23,
+      "no": "46–49",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。\n{{media:021}}",
+      "score": 8,
+      "passage": "This month Dr. Jeffers is answering questions about the human brain and how it works.\nDear Dr. Jeffers,\nOne of my colleagues, Felix Moeller, told me that scientists are learning to use computers to ‘read minds’. Is there any truth to this story?\n—Jane Leon, New York, USA\nDear Ms. Leon,\nWell, a lot of research is being conducted in this area, but so far, the brain scanning equipment and corresponding computer programs haven’t been able to actually read thoughts. In one experiment, test subjects (受试者) were connected to scanning equipment and shown two numbers on a screen. They were then asked to choose between adding or subtracting (减) the two numbers. Using this method, researchers were able to follow brain processes and make the correct assumptions (假设) 70 percent of the time. It’s not quite mind reading, but it’s certainly a first step.\n—Dr. J.\nDear Dr. Jeffers,\nMy three-year-old son loves it when I dig my fingers into his sides and tickle (胳肢) him until he laughs uncontrollably. The other day I noticed him trying to tickle himself but he couldn’t do it. Why not?\n—Glenn Lewis, Vancouver, Canada\nDear Mr. Lewis,\nIt’s because of how the brain works. The brain is trained to know what to pay attention to and what to ignore. It causes us to ignore physical feelings we expect to happen, but it causes a mild panic reaction when there is an unexpected feeling. For example, you don’t notice how your shoulder feels while you’re walking down the street. But if someone comes up behind you and touches you lightly on the shoulder, you may jump in fear. It’s that unexpected part that causes the tickle reaction.\n—Dr. J.",
+      "parts": [
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "What can we learn from the answer to the first question?",
+          "score": 2,
+          "choices": [
+            "Some equipment is able to read human minds.",
+            "Some progress has been made in mind reading.",
+            "Test subjects have been used to make decisions.",
+            "Computer programs can copy brain processes."
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "People laugh when tickled by others because the feeling is ________.",
+          "score": 2,
+          "choices": [
+            "unexpected",
+            "expected",
+            "comfortable",
+            "uncomfortable"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "Who has got a little child according to the text?",
+          "score": 2,
+          "choices": [
+            "Ms. Leon",
+            "Mr. Lewis",
+            "Mr. Moeller",
+            "Dr. Jeffers"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "According to the text, Jeffers is probably ________.",
+          "score": 2,
+          "choices": [
+            "a computer programmer",
+            "a test subject",
+            "a human brain expert",
+            "a medical doctor"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "no": "50–53",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Brave Frenchman Found Half-way Around the World\n(NEW YORK) A French tourist highly praised for rescuing a two-year-old girl in Manhattan said he didn’t think twice before diving into the freezing East River.\nTuesday’s Daily News said 29-year-old Julien Duret from France is the man who left the spot quickly after the rescue last Saturday.\nHe lifted the little girl out of the water after she fell off the bank at the South Street Seaport museum. He handed the girl to her father, David Anderson, who had dived in after him.\n“I didn’t think at all,” Duret told the Daily News. “It happened very fast. I reacted very fast.”\nDuret, an engineer on vacation, was walking with his girlfriend along the pier (码头) when he saw something falling into the water. He thought it was a doll, but realized it was a child when he approached the river. In an instant, he took off his coat and jumped into the water.\nWhen he reached the girl, she appeared lifeless, he said. Fortunately, when she was out of the water, she opened her eyes.\nAnderson said his daughter slipped off the bank when he was adjusting his camera. An ambulance came later for her, said Duret, who was handed dry clothes from onlookers. Duret caught a taxi with his girlfriend shortly after.\nThe rescue happened on the day before he left for France. Duret said he didn’t realize his tale of heroism had greatly moved New York until he was leaving the city the next morning.\n“I don’t really think I’m a hero,” said Duret. “Anyone would do the same thing.”",
+      "parts": [
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "Why was Duret in New York?",
+          "score": 2,
+          "choices": [
+            "To meet his girlfriend.",
+            "To work as an engineer.",
+            "To spend his holiday.",
+            "To visit the Andersons."
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "What did Duret do shortly after the ambulance came?",
+          "score": 2,
+          "choices": [
+            "He was interviewed by a newspaper.",
+            "He asked his girlfriend for his dry clothes.",
+            "He went to the hospital in the ambulance.",
+            "He disappeared from the spot quickly."
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "Who dived after Duret into the river to save the little girl?",
+          "score": 2,
+          "choices": [
+            "David Anderson.",
+            "A passer-by.",
+            "His girlfriend.",
+            "A taxi driver."
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "When was Duret most probably found to be the very hero?",
+          "score": 2,
+          "choices": [
+            "The day when he was leaving for home.",
+            "A couple of days after the girl was rescued.",
+            "The first day when he was in New York.",
+            "The same day when he was interviewed."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 25,
+      "no": "54–56",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 6,
+      "passage": "The 1900 House\nThe Bowler family was one of more than 400 families who applied to 1900 House, a reality TV show which took a typical family back a hundred years to see how people lived in the days before the Internet, computer games and even electricity.\nThe Bowler family spent three months in a London home without a telephone, computers, TV, or fast food. The Bowlers wore clothes from 1900, ate only food available in England at that time, and cooked their meals on a single stove. Paul Bowler still went to work every day in a then uniform. The children changed their clothes on the way to and from school and their classmates didn’t know about their unusual home life. Joyce stayed at home, cooking and cleaning like a typical housewife of the time, though everything took three times as long.\nSo does Joyce think that people’s lives were better in the old days?\n“I think people in the old days had just as many troubles and worries,” Joyce said, “and I don’t think their life was better or worse. There were lots of things back then that I’m happy I don’t have to deal with nowadays, but on the other hand life was simpler.” “We had a lot more time with our family, and it was hard being nice to each other all the time,” eleven-year-old Hilary said.\nSo what did the Bowler family miss most about modern life while living in the 1900 house?\nPaul, 39: “telephone and a hot shower”\nJoyce, 44: “a quick cup of tea from a kettle you could just turn on”\nHilary, 11: “rock CD”\nJoseph, 9: “hamburger and computer games”",
+      "parts": [
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "While the Bowler family was living in the 1900 house, ________.",
+          "score": 2,
+          "choices": [
+            "the mother spent more time on housework",
+            "the two children wore the then clothes for school",
+            "they prepared their meals together on a stove",
+            "they ate simple foods they had never seen"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "According to Paragraph 4, what’s Joyce’s opinion about life in 1900?",
+          "score": 2,
+          "choices": [
+            "There were fewer problems for the family.",
+            "Life was simpler but worse than it is now.",
+            "There were things she liked and disliked.",
+            "The family had more time to stay together."
+          ]
+        },
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "What would Hilary expect most from modern life in the three months?",
+          "score": 2,
+          "choices": [
+            "To play computer games.",
+            "To make phone calls.",
+            "To listen to music.",
+            "To chat on the Internet."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "no": "57–60",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Stop Spam!\nWhen I first got an e-mail account ten years ago, I received communications only from family, friends, and colleagues. Now it seems that every time I check my e-mail, I have an endless series of advertisements and other correspondence that do not interest me at all. If we want e-mail to continue to be useful, we need specific laws that make spamming (发送垃圾邮件) a crime.\nIf lawmakers do not do something soon to prohibit spam, the problem will certainly get much worse. Computer programs allow spammers to send hundreds of millions of e-mails almost instantly. As more and more advertisers turn to spam to sell their products, individual (个人的) e-mail boxes are often flooded with spam e-mails. Would people continue to use e-mail if they had to deal with an annoying amount of spam each time?\nThis problem is troubling for individuals and companies as well. Many spam e-mails contain computer viruses that can shut down the entire network of a company. Companies rely on e-mail for their employees to communicate with each other. Spam frequently causes failures in their local communications networks, and their employees are thus unable to communicate effectively. Such a situation results in a loss of productivity and requires companies to repeatedly repair their networks. These computer problems raise production costs of companies, which are, in the end, passed on to the consumer.\nFor these reasons, I believe that lawmakers need to legislate (立法) against spam. Spammers should be fined, and perhaps sent to prison if they continue to disturb people. E-mail is a tool which helps people all over the world to communicate conveniently, but spam is destroying this convenience.",
+      "parts": [
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "What does the underlined word “correspondence” in Paragraph 1 probably mean?",
+          "score": 2,
+          "choices": [
+            "messages",
+            "ideas",
+            "connections",
+            "programs"
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "According to the text, what is the major cause of the flooding spam?",
+          "score": 2,
+          "choices": [
+            "Companies rely on e-mail for communications.",
+            "More people in the world communicate by e-mail.",
+            "Many computer viruses contain spam e-mails.",
+            "More advertisers begin to promote sales through spam."
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "According to Paragraph 3, who is the final victim of spam?",
+          "score": 2,
+          "choices": [
+            "The business.",
+            "The advertiser.",
+            "The employee.",
+            "The consumer."
+          ]
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "What is the purpose of the text?",
+          "score": 2,
+          "choices": [
+            "To inform.",
+            "To educate.",
+            "To persuade.",
+            "To instruct."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "61–65",
+      "section": "段落主题匹配",
+      "task": "匹配",
+      "stem": "根据短文内容，从 A—F 选项中选出能概括每段主题的最佳选项。选项中有一项为多余项。\nA. Gift giving proven to be valuable\nB. Memories from gift giving\nC. Moments and events for gift giving\nD. Various functions of gift giving\nE. Gift giving as a wasteful practice\nF. Gift giving as a two-way social activity",
+      "score": 10,
+      "passage": "Gift Giving\n(a) ________\nThere are many occasions (场合) for giving gifts in modern industrialized societies: birthdays, naming ceremonies, weddings, anniversaries, New Year. It is common to give gifts on many of these celebrations in western cultures. In addition, special events, such as one’s first day of school or graduation from university, often require gift giving.\n(b) ________\nWhat is happening when we give gifts? Most important, we are exchanging gifts. If someone gives me a gift for my birthday, I know that I am usually expected to give one on his or her next birthday. A gift builds up or confirms a social obligation (义务).\n(c) ________\nGifts tighten personal relationships and provide a means of communication between loved ones. People say that a gift lets the recipient (接受者) know we are thinking of them, and that we want to make the person “feel special”. We want people to feel wanted, to feel part of our social or family group. We give presents to say “I’m sorry.” Sometimes it is difficult for us to find a present that someone will like. Sometimes we give things that we like or would feel comfortable with. In all these cases, the gifts are sending out messages—often very expressive ones.\n(d) ________\nPeople tend to talk about presents in a fairly loving way. A woman whose mother had died years ago described the many gifts around her house. These were gifts that her mother had given her over the years: “I appreciate these, and they mean something to me,” the woman said, “because I remember the occasions they were given on, and that they were from my mother, and the relationship we’ve had.” The gifts remain and keep the relationship alive in mind. This woman felt the same way about the gifts she gave to others. She hoped that the recipients would look at her gifts in years to come and remember her.\n(e) ________\nEmotions (情感) like these suggest that a positive spirit still lies behind gift giving. They prove that the anthropologist Claude Levi-Strauss was wrong to say that modern western gift giving is highly wasteful. Studies in Canada and elsewhere have also shown that this is not the case. Each gift is unique even if so many are given. The emotional benefit for those who exchange gifts is the very reason for the tradition to continue.",
+      "parts": [
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "第 (a) 段的标题",
+          "score": 2
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "第 (b) 段的标题",
+          "score": 2
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "第 (c) 段的标题",
+          "score": 2
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "第 (d) 段的标题",
+          "score": 2
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "第 (e) 段的标题",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "66",
+      "section": "单词拼写",
+      "task": "词汇运用",
+      "stem": "根据下列句子及所给汉语注释，在空缺处写出各单词的正确形式。每空只写一词。",
+      "score": 1,
+      "passage": "The car is running at a ________（速度） of eighty kilometers an hour.",
+      "parts": [
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "请按要求填写单词。",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "67",
+      "section": "单词拼写",
+      "task": "词汇运用",
+      "stem": "根据下列句子及所给汉语注释，在空缺处写出各单词的正确形式。每空只写一词。",
+      "score": 1,
+      "passage": "The teacher is glad that everyone in her class is ________（渴望的） to learn.",
+      "parts": [
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "请按要求填写单词。",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "68",
+      "section": "单词拼写",
+      "task": "词汇运用",
+      "stem": "根据下列句子及所给汉语注释，在空缺处写出各单词的正确形式。每空只写一词。",
+      "score": 1,
+      "passage": "Jeff has the ________（习惯） of listening to music while reading.",
+      "parts": [
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "请按要求填写单词。",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "69",
+      "section": "单词拼写",
+      "task": "词汇运用",
+      "stem": "根据下列句子及所给汉语注释，在空缺处写出各单词的正确形式。每空只写一词。",
+      "score": 1,
+      "passage": "Mr. White has been ________（缺席的） from work for days, so he knows nothing about our new plan.",
+      "parts": [
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "请按要求填写单词。",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "70",
+      "section": "单词拼写",
+      "task": "词汇运用",
+      "stem": "根据下列句子及所给汉语注释，在空缺处写出各单词的正确形式。每空只写一词。",
+      "score": 1,
+      "passage": "He tried to ________（解释）, but she wouldn’t listen.",
+      "parts": [
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "请按要求填写单词。",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "71",
+      "section": "单词拼写",
+      "task": "词汇运用",
+      "stem": "根据下列句子及所给汉语注释，在空缺处写出各单词的正确形式。每空只写一词。",
+      "score": 1,
+      "passage": "The local government is ________（讨论） how to help the poor in the countryside.",
+      "parts": [
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "请按要求填写单词。",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 34,
+      "no": "72",
+      "section": "单词拼写",
+      "task": "词汇运用",
+      "stem": "根据下列句子及所给汉语注释，在空缺处写出各单词的正确形式。每空只写一词。",
+      "score": 1,
+      "passage": "When things aren’t going well, my parents always ________（鼓励） me, telling me not to give up.",
+      "parts": [
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "请按要求填写单词。",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 35,
+      "no": "73",
+      "section": "单词拼写",
+      "task": "词汇运用",
+      "stem": "根据下列句子及所给汉语注释，在空缺处写出各单词的正确形式。每空只写一词。",
+      "score": 1,
+      "passage": "Miss Harper closed her eyes and ________（假装） to be asleep.",
+      "parts": [
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "请按要求填写单词。",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 36,
+      "no": "74",
+      "section": "单词拼写",
+      "task": "词汇运用",
+      "stem": "根据下列句子及所给汉语注释，在空缺处写出各单词的正确形式。每空只写一词。",
+      "score": 1,
+      "passage": "We sat chatting for a few ________（分钟） after finishing our meal.",
+      "parts": [
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "请按要求填写单词。",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 37,
+      "no": "75",
+      "section": "单词拼写",
+      "task": "词汇运用",
+      "stem": "根据下列句子及所给汉语注释，在空缺处写出各单词的正确形式。每空只写一词。",
+      "score": 1,
+      "passage": "I have been ________（深深地） impressed by a number of experiences in her life.",
+      "parts": [
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "请按要求填写单词。",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 38,
+      "no": "第三部分第二节",
+      "section": "短文改错",
+      "task": "综合运用",
+      "stem": "假定英语课上老师要求同桌之间交换修改作文，请你修改你同桌写的以下作文。文中共有 10 处语言错误，每句中最多有两处。每处错误仅涉及一个单词的增加、删除或修改。\n增加：在缺词处加一个漏字符号（^），并在其下面写出该加的词。\n删除：把多余的词用斜线（＼）划掉。\n修改：在错的词下画一横线，并在该词下面写出修改后的词。\n注意：\n1. 每处错误及其修改均仅限一词；\n2. 只允许修改 10 处，多者（从第 11 处起）不计分。",
+      "score": 15,
+      "passage": "My sister saw a lovely cup when we are shopping the other day. She liked it at once. Then she bent down and picked up to look at a price on it. As she did this, lots of tea splashed on his T-shirt! I had to try hardly not to laugh at her shocked face! My sister wanted get out of the shop as fast as she could when a shop assistant came over to us. It was turned out to be her own cup, that she’d left on the shelf by mistake. The assistant was clearly as embarrassing as my sister, for I just thought it was funny!",
+      "parts": [
+        {
+          "key": "Edit",
+          "number": "1",
+          "stem": "按要求修改原文中的十处错误。",
+          "score": 15
+        }
+      ]
+    },
+    {
+      "order": 39,
+      "no": "第三部分第三节",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "假定你是李华。你们学校和一所美国中学签署了教师交流协议。在过去的一年里，你们的英文老师是来自这所中学的 Sue Wood。不久前她返回美国任教。请你根据写作要点和要求给 Sue 写封电子邮件。\n写作要点：\n1. 对她表达感谢之意；\n2. 介绍她离开后你自己及班里发生的事情；\n3. 希望了解她的近况。\n要求：\n1. 短文须写在答题卡的指定区域；\n2. 短文词数不少于 100（不含已写好的部分）；\n3. 内容充实，结构完整，语意连贯；\n4. 书写须清晰、工整；\n5. 邮件中不能体现本人真实信息。\nDear Sue,\nI’m Li Hua, one of your students in China.\n________\nAll the best\nLi Hua",
+      "score": 30,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 30
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "001": {
+      "web": "figures/001.svg",
+      "print": "figures/001.pdf"
+    },
+    "002": {
+      "web": "figures/002.svg",
+      "print": "figures/002.pdf"
+    },
+    "003": {
+      "web": "figures/003.svg",
+      "print": "figures/003.pdf"
+    },
+    "004": {
+      "web": "figures/004.svg",
+      "print": "figures/004.pdf"
+    },
+    "005": {
+      "web": "figures/005.svg",
+      "print": "figures/005.pdf"
+    },
+    "006": {
+      "web": "figures/006.svg",
+      "print": "figures/006.pdf"
+    },
+    "007": {
+      "web": "figures/007.svg",
+      "print": "figures/007.pdf"
+    },
+    "008": {
+      "web": "figures/008.svg",
+      "print": "figures/008.pdf"
+    },
+    "009": {
+      "web": "figures/009.svg",
+      "print": "figures/009.pdf"
+    },
+    "010": {
+      "web": "figures/010.svg",
+      "print": "figures/010.pdf"
+    },
+    "011": {
+      "web": "figures/011.svg",
+      "print": "figures/011.pdf"
+    },
+    "012": {
+      "web": "figures/012.svg",
+      "print": "figures/012.pdf"
+    },
+    "013": {
+      "web": "figures/013.svg",
+      "print": "figures/013.pdf"
+    },
+    "014": {
+      "web": "figures/014.svg",
+      "print": "figures/014.pdf"
+    },
+    "015": {
+      "web": "figures/015.svg",
+      "print": "figures/015.pdf"
+    },
+    "016": {
+      "web": "figures/016.svg",
+      "print": "figures/016.pdf"
+    },
+    "017": {
+      "web": "figures/017.svg",
+      "print": "figures/017.pdf"
+    },
+    "018": {
+      "web": "figures/018.svg",
+      "print": "figures/018.pdf"
+    },
+    "019": {
+      "web": "figures/019.svg",
+      "print": "figures/019.pdf"
+    },
+    "020": {
+      "web": "figures/020.svg",
+      "print": "figures/020.pdf"
+    },
+    "021": {
+      "web": "figures/021.svg",
+      "print": "figures/021.pdf"
+    }
+  },
+  "figureHashes": {
+    "figures/001.svg": "4ce8d75288057790a023a2e6f007143553650f0b578150f9cf32e4387e2f4fe5",
+    "figures/001.pdf": "80ee68b6a921c8ac69cd2f233e7552b0d995062030c7b2a3d90da8159c459a05",
+    "figures/002.svg": "22cb0af8811eb8e89c3617b9abf40356876fcf0b4bca07fa44f8a6e4a739a0c1",
+    "figures/002.pdf": "3cdab4c656c9cc0983428a5b1ef7b585e2362f0932c50be8c3f8f2e590b016ea",
+    "figures/003.svg": "27327eab9a03480654f3a006035bd500100ca0750517328a883e938528306484",
+    "figures/003.pdf": "948bf89160a8a7826a5c217ed8c69394afe97feb8b6d1eb785eadaadbc7ac8fb",
+    "figures/004.svg": "ccd1549bb6d5c515ea040eccfdd1155fbd8fbe52eb1f2c6dc5f99f3af9a90f6f",
+    "figures/004.pdf": "3c30ccea32ada032c41fb843d9ef5a676405b4b5dc9ad039a898ef6512277c7e",
+    "figures/005.svg": "be3a103d3ef495fc2e7d184e475bc870e1ed84d93040195e3dc1b90d01fb3e89",
+    "figures/005.pdf": "29b79524dcd72d19c080337f6c5d2a30eda47d1c5e31c699abc20be083f61c91",
+    "figures/006.svg": "d40d6d615d4827c97f038d44ce71604f1ad010f5e47880129f1bb237d526c45a",
+    "figures/006.pdf": "266ee571800927268b1944e279571217d403b6cbd1f7769ad7416f8b3279c224",
+    "figures/007.svg": "254a86c1ce95f6cc448412c2beb3001ea514299427bae6185ed624085437be19",
+    "figures/007.pdf": "28634219a2cddc3a0e8f2e7fe05cb63aa21d30130d72ff0f20fce9c1f91f5e6b",
+    "figures/008.svg": "6009934cba98f8890bfe2e26a9c4bafa9eddb784fd393c9c8e93038bd489775c",
+    "figures/008.pdf": "5c8f573de2e111ee0c808ebd6a44bbf3d25de15093e130b9e26f9b79bc83a8a8",
+    "figures/009.svg": "6c4f9c1e5d7eac5c49254460171b4bb5e3ee11f7c749b067467e6d39565d2b53",
+    "figures/009.pdf": "01f67580f52c8dec16e8b1627d73634a4ec717fa667b47ea39918775e66bec2a",
+    "figures/010.svg": "01abaacde9bac83b7dbeb9a61ea368b1c791dd3910d22ab1dbc2faa71396af51",
+    "figures/010.pdf": "78b8be5ec7dd23886cb12b996b379c4c084e17cd179a0c76f81aeb1f1adaf194",
+    "figures/011.svg": "1ff40efd69f260d29747e59bcc63c8d123bf2a6c487609093cd4a26be7cd51bc",
+    "figures/011.pdf": "caab7aef9289a95e2dab016d2133db6198da2fccc32fe256a906b21fe21342c1",
+    "figures/012.svg": "4d7cadf317ced3a6e2f5095578676c3efebfeffe0a731f73fb21c2f0fba7b8c3",
+    "figures/012.pdf": "eacf3739dd4f4f0e4978be661a95a5fd4dd97566e98d7b45c1d4135e8bb1e41d",
+    "figures/013.svg": "7270de7509f6c700c884b30790efd98f921bfaef1d59ab38984e9e313e95fd7b",
+    "figures/013.pdf": "0f528f441580bfbef542efd0eb467e239e197b09dda4ade28084cb5f0b89182d",
+    "figures/014.svg": "31a35be8cca7c08dbaef3944e571a5f313d2246dfed2e35164746ea3509f607d",
+    "figures/014.pdf": "3311273510470df5c59dc1d672e46e1d3797a82d00bf44cca7141448f33fb3db",
+    "figures/015.svg": "6fb4cc8158b2c5e313edfd83640c13b0ac338ba381115a7bf313bfe7b18bcde1",
+    "figures/015.pdf": "b9d6ea4b3e1390866d7286263a07720588951d9dc0017ebaf7f021b8bdf1087b",
+    "figures/016.svg": "f5a635ac1b8589d97b56e4cc3548d9957293d421c647ecd5e214fbb4f81bcce6",
+    "figures/016.pdf": "550cf9faefaa0a03c7ce32292fe6e71234c511bc133c333a9a16be56e566b79b",
+    "figures/017.svg": "7bd7adf745c767a963ad94d0a0634506f01dd5dc159f2f6428fde0c1b0a7c8d1",
+    "figures/017.pdf": "2dc05227587e39fd54e5f0dffa6177420456a1a52aad636fa78c2db1e1bf14ab",
+    "figures/018.svg": "2deb4cb07e4cdb551208a8a51cd946dcdc972a027c8a5c6204c4efc73660d3ff",
+    "figures/018.pdf": "b841658a143b4c4d3f1897e467ba746773182666a0b8cfe37609416b716602f8",
+    "figures/019.svg": "0ee398938d18e5aaa1721b4eb102996b1476b49323b877ff17d00f2342fc1117",
+    "figures/019.pdf": "63f07e1223fa38605bca6ff3a47df7aabd4c9f3578209028f6351904b403d91a",
+    "figures/020.svg": "1573d67f21df94815341047bff09d9f34a946ca832717007d6c1c0bef35fd68d",
+    "figures/020.pdf": "36f3459044189d93144a7968b1178d68fac871f41f4d022a0bb0de03c5631e22",
+    "figures/021.svg": "029977269591d85ee27f88baa55066a31f6f58ed8c6aa4620d4e94ad03d7995f",
+    "figures/021.pdf": "4659f589b9c547646ffd458ed55dd3ed40dceb378129cb36af3a776e0412f044"
+  }
+}

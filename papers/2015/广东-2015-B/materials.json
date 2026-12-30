@@ -1,0 +1,170 @@
+{
+  "year": 2015,
+  "paper": "广东 2015 B",
+  "category": "分场",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "按场次与适用地区对照，见分场及卷型另核表",
+  "items": 10,
+  "listeningStatus": "可读 2 组听力原文，朗读材料见题面",
+  "listeningGroups": 2,
+  "groups": [
+    {
+      "order": 1,
+      "no": "Part A",
+      "section": "英语听说 · 模仿朗读",
+      "task": "口语",
+      "stem": "Watch the video clip and read after the speaker in the video.",
+      "score": 20,
+      "passage": "In the 1960s, a group of researchers came here to study dolphins. Inspired by new discoveries about the animal mind, the researchers believed they could, for the first time, communicate with another species, by teaching dolphins to speak. And so, Margaret's extraordinary experiment began. Over the coming months, she would live with Peter in the Dolphin House almost full-time. Margaret would immerse him completely in her world to try to teach him English, like a mother teaching a child to speak. After months of living with Peter, the experiment was over. It was time for Margaret to say goodbye.",
+      "parts": [
+        {
+          "key": "A1",
+          "number": "A1",
+          "stem": "模仿朗读所给短文。",
+          "score": 20
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "Part B",
+      "section": "英语听说 · 角色扮演",
+      "task": "听力",
+      "stem": "Listen to the conversation. Ask the speaker three questions in English, then answer five questions in English.\n角色：你是校报记者 Mary。\n任务：（1）和 Dr. Brown 讨论如何改变坏情绪；（2）根据采访内容回答另一同学的提问。\n生词：mood 情绪",
+      "score": 16,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Good morning, Dr. Brown. I'm Mary from the school newspaper."
+        },
+        {
+          "speaker": "A",
+          "text": "Good morning, Mary. What can I do for you?"
+        },
+        {
+          "speaker": "B",
+          "text": "Dr. Brown, this is almost the end of the term. You know, students are struggling for their final exams."
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, I see. Students are having a pretty hard time."
+        },
+        {
+          "speaker": "B",
+          "text": "Many students may suffer from this or that kind of stress. Some of them will be in bad moods sometimes. One of my roommates, Jenny, looks so anxious these days that she can't have a good sleep."
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, our mood has ups and downs. That's quite normal. Studies show that there are more than ten ways to change a bad mood."
+        },
+        {
+          "speaker": "A",
+          "text": "The first and most useful thing is doing physical exercises. Running, cycling and swimming are all good for you. You will take in more oxygen by doing these exercises. It helps to refresh you. Basically, you need to do these things for about twenty minutes, three to five times a week."
+        },
+        {
+          "speaker": "A",
+          "text": "Sure, if you want to use music to change your bad mood, start with music which is similar to your mood, and then change it gradually until you finish with happier music. You know what, colors can also have an influence."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, dark colors sometimes will make people sad. Soft and light colors calm you down. Red will make you excited. So if you are sad, go for bright colors. And if you are angry, you may try blue."
+        },
+        {
+          "speaker": "N",
+          "text": "What problem does Jenny suffer from?"
+        },
+        {
+          "speaker": "N",
+          "text": "How many ways are there to change a bad mood?"
+        },
+        {
+          "speaker": "N",
+          "text": "How often should we do exercise to change a bad mood?"
+        },
+        {
+          "speaker": "N",
+          "text": "What kind of music should we start with when we are in a bad mood?"
+        },
+        {
+          "speaker": "N",
+          "text": "What color may you try if you are angry?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "BQ1",
+          "number": "BQ1",
+          "stem": "提问　什么是改变坏情绪最有用的方法？",
+          "score": 2
+        },
+        {
+          "key": "BQ2",
+          "number": "BQ2",
+          "stem": "提问　音乐有助于改变坏情绪吗？",
+          "score": 2
+        },
+        {
+          "key": "BQ3",
+          "number": "BQ3",
+          "stem": "提问　颜色怎样影响我们的情绪？",
+          "score": 2
+        },
+        {
+          "key": "BA1",
+          "number": "BA1",
+          "stem": "听第一个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA2",
+          "number": "BA2",
+          "stem": "听第二个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA3",
+          "number": "BA3",
+          "stem": "听第三个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA4",
+          "number": "BA4",
+          "stem": "听第四个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA5",
+          "number": "BA5",
+          "stem": "听第五个口播问题，用英语作答。",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "Part C",
+      "section": "英语听说 · 故事复述",
+      "task": "听力",
+      "stem": "Listen to the monologue twice, then retell the story in your own words.\n梗概：Tom 收到期末成绩单，全班排名第一，家人很高兴，但他很快就发现弄错了。\n关键词：average（一般的） report card（成绩单） pride（骄傲） mistake（错误） honest（诚实的）",
+      "score": 24,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "The Report Card. Tom was an average student in the class. “Could do better” were usually the words at the bottom of his report card. His parents cared a lot about Tom's marks. Whenever they read his report card, they were quite disappointed, shaking their heads. At the end of the term, the report card was to be sent home. Tom wished to find a safe place away from the disappointed faces of his parents. One morning, when Tom was still in bed, his mother rushed into his room, holding the report card in hand. “Well done, son. You are the number one in the class. You are our pride.” She gave Tom a big kiss. Tom could not believe it, so he looked at the report card carefully. Very soon, Tom found out it was Tommy's report card, not his. The teacher had made a mistake. His mother had left busy calling all the family about the good news. Tom wondered what the right thing to do was. He thought for a while, whether to please his parents or to be an honest boy. Finally, he decided to tell his parents the truth."
+        }
+      ],
+      "parts": [
+        {
+          "key": "C1",
+          "number": "C1",
+          "stem": "用自己的话以英语口头复述故事。",
+          "score": 24
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

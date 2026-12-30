@@ -1,0 +1,404 @@
+{
+  "year": 2012,
+  "paper": "天津 2012 B",
+  "category": "分场",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "按场次与适用地区对照，见分场及卷型另核表",
+  "items": 15,
+  "listeningStatus": "可读 8 组听力原文",
+  "listeningGroups": 8,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you alright? You don't look well."
+        },
+        {
+          "speaker": "B",
+          "text": "Er, I'm sure I'm OK, really-just not very warm."
+        },
+        {
+          "speaker": "A",
+          "text": "How about a hot drink?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "How is the woman feeling?",
+          "choices": [
+            "Ill.",
+            "Hot.",
+            "Cold."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Did you remember to bring the book you promised me?"
+        },
+        {
+          "speaker": "A",
+          "text": "I'm sorry. It completely slipped my mind. I'll bring it tomorrow."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "Why does the man apologize?",
+          "choices": [
+            "He has lost the book.",
+            "He has forgotten to bring the book.",
+            "He has brought the wrong book."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I can't remember whether I told you or not, but I'm from France."
+        },
+        {
+          "speaker": "A",
+          "text": "Really? You hardly have an accent."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What does the man imply?",
+          "choices": [
+            "The woman speaks English very well.",
+            "The woman has a strong French accent.",
+            "The woman must be from France."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hey, Joe, do you think it's going to rain today?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, see the dark clouds over there? It's very likely. But the weather forecast says it's going to be a good day. I think they will make another mistake this time."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What does the man think the weather will be like?",
+          "choices": [
+            "Fine.",
+            "Rainy.",
+            "Cloudy."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I can't wait to see the look on Jack's face when he sees his grade."
+        },
+        {
+          "speaker": "B",
+          "text": "Neither can I."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What do we learn about the speakers?",
+          "choices": [
+            "They are unwilling to wait for Jack.",
+            "They can't see Jack's grade.",
+            "They are eager to see Jack's reaction."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–8",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I'm having problems getting into the school email system. It keeps telling me that my password is wrong."
+        },
+        {
+          "speaker": "A",
+          "text": "Hmm, when was the last time you checked your email?"
+        },
+        {
+          "speaker": "B",
+          "text": "Beats me —sometime last week, maybe Monday?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, if you keep having the problem, you can go to the school IT Center. Show the teachers there your student card, and they will give you a new password. You can then get in with the new one."
+        },
+        {
+          "speaker": "B",
+          "text": "But where is the IT Center?"
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, it's in the round building behind Frost Hall, over there. You see?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, thank you very much!"
+        },
+        {
+          "speaker": "A",
+          "text": "You're welcome! By the way, the center isn't open now. It's closed every Tuesday afternoon. You'd better go there tomorrow."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "What is the woman's problem?",
+          "choices": [
+            "Her passport is out of date.",
+            "Her password is not recognized.",
+            "Her past work is left unfinished."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "Where should the woman go to solve her problem?",
+          "choices": [
+            "The IT Center.",
+            "Frost Hall.",
+            "The Student Center."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "On what day does the conversation take place?",
+          "choices": [
+            "Monday.",
+            "Tuesday.",
+            "Wednesday."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "9–11",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Good morning, Susan! Did you sleep well last night?"
+        },
+        {
+          "speaker": "B",
+          "text": "I fell asleep right away, didn't wake up once, and didn't have any bad dreams!"
+        },
+        {
+          "speaker": "A",
+          "text": "Great! You look much more relaxed today."
+        },
+        {
+          "speaker": "B",
+          "text": "Much better, but I'm still worried about something."
+        },
+        {
+          "speaker": "A",
+          "text": "What's that?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I have to drive to school for a meeting this morning, and I'm afraid I may get stuck in the rush-hour traffic and I will be pretty upset."
+        },
+        {
+          "speaker": "A",
+          "text": "Don't worry. Just breathe deeply when that happens."
+        },
+        {
+          "speaker": "B",
+          "text": "Ok, I'll try that."
+        },
+        {
+          "speaker": "A",
+          "text": "Is there anything else bothering you?"
+        },
+        {
+          "speaker": "B",
+          "text": "Just one more thing. A school called me this morning to see if I could teach a few classes this weekend, but I'm supposed to work on a paper that's due on Monday."
+        },
+        {
+          "speaker": "A",
+          "text": "Try not to take on more than you can handle."
+        },
+        {
+          "speaker": "B",
+          "text": "You're right. I'll probably focus on my paper. Thanks!"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "How did the woman sleep last night?",
+          "choices": [
+            "She slept well.",
+            "She woke up once.",
+            "She had bad dreams."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What does the woman worry about this morning?",
+          "choices": [
+            "Her difficulty in breathing.",
+            "The meeting at school.",
+            "The rush-hour traffic."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What does the woman probably decide to do this weekend?",
+          "choices": [
+            "To work on her paper.",
+            "To teach a few classes.",
+            "To attend a writing course."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "12–15",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "In our program today, we'll talk about amusement parks. As places to have fun, they first appeared in the U.S. in the 1800s. For many years, the most famous amusement parks in the world were on Coney Island, New York. Around the 1820s, Coney Island was a popular place for wealthy people. In the late 1800s, it became popular with working-class people, too. Several amusement parks were built there in the late 1800s and early 1900s. Today, ten million people a year still visit Coney Island, although many of its attractions are now gone. The U.S. amusement parks began to change in the mid-1900s. Before that time, they were usually found in cities. Now they are mostly in the suburbs. Today, most amusement parks are called “theme parks”. Their rides, shows, restaurants, and shops follow historical or cultural themes. At most U.S. theme parks, people do not have to pay for each ride or show. They pay only to enter the park. Then they can see the shows and go on the rides as many times as they want to in one day. Of course, they must pay for any food or souvenirs they buy in the park. Next, we are going to..."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "When were the first amusement parks built in the U.S.?",
+          "choices": [
+            "In the 1700s.",
+            "In the 1800s.",
+            "In the 1900s."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What can we know about Coney Island?",
+          "choices": [
+            "It was an attraction for the rich in the early 1800s.",
+            "It's no longer popular with people today.",
+            "It began to appeal to the working class in the 1820s."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What does the entrance fee cover in most U.S. theme parks?",
+          "choices": [
+            "Gifts and souvenirs.",
+            "Food and drinks.",
+            "Shows and rides."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What is the talk mainly about?",
+          "choices": [
+            "Amusement parks on Coney Island.",
+            "The facilities in U.S. amusement parks.",
+            "The development of U.S. amusement parks."
+          ],
+          "score": 1.5
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

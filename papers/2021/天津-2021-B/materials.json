@@ -1,0 +1,440 @@
+{
+  "year": 2021,
+  "paper": "天津 2021 B",
+  "category": "分场",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "按场次与适用地区对照，见分场及卷型另核表",
+  "items": 15,
+  "listeningStatus": "可读 8 组听力原文",
+  "listeningGroups": 8,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hi Mark, it's Mary. I hope you have not forgotten that we arranged to play tennis this afternoon."
+        },
+        {
+          "speaker": "A",
+          "text": "Of course not. I'll see you then."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What are the speakers going to do this afternoon?",
+          "choices": [
+            "Play tennis.",
+            "See a movie.",
+            "Arrange a party."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "How long do you think it will take to repair this phone?"
+        },
+        {
+          "speaker": "A",
+          "text": "Hard to tell, but we should have it ready for you by 3 o'clock."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What is most probably the man?",
+          "choices": [
+            "A postman.",
+            "A policeman.",
+            "A repairman."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why do I have to put out my cigarette?"
+        },
+        {
+          "speaker": "B",
+          "text": "This is a non-smoking flight, Sir. Actually, all our flights are non-smoking."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, I'm sorry. I didn't know."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "Where does the conversation take place?",
+          "choices": [
+            "On a bus.",
+            "On a plane.",
+            "On a train."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you know the Scotts are moving to Paris?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, they are really looking forward to it."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "How do the Scotts feel about moving to Paris?",
+          "choices": [
+            "Nervous.",
+            "Happy.",
+            "Uncertain."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you like your cake?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, it's fresh and sweet. How about yours?"
+        },
+        {
+          "speaker": "A",
+          "text": "Not good. It's too hard."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What does the man think of his cake?",
+          "choices": [
+            "It's not soft.",
+            "It's not fresh.",
+            "It's not sweet."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–8",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hey, Andrew. Stop wasting water. Turn the shower off."
+        },
+        {
+          "speaker": "A",
+          "text": "What? I can't hear you. I have the shower running."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, exactly."
+        },
+        {
+          "speaker": "A",
+          "text": "What? Oh... okay, I can hear you now. What do you want?"
+        },
+        {
+          "speaker": "B",
+          "text": "Listen, you were in the shower for almost an hour. It's more than enough water for 10 people. I mean, don't you care about the planet? That is a terrible waste."
+        },
+        {
+          "speaker": "A",
+          "text": "I wasn't in the shower that long."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, you were. You went in at 7:00. Look, what time it is now?"
+        },
+        {
+          "speaker": "A",
+          "text": "You timed me?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I did. Our water bill was $130 last month, and it's going up. You didn't pay for any of it."
+        },
+        {
+          "speaker": "A",
+          "text": "You know I lost my job and dad helped us pay the bill last month."
+        },
+        {
+          "speaker": "B",
+          "text": "But it's not easy for dad to earn money. Please be careful."
+        },
+        {
+          "speaker": "A",
+          "text": "OK, I will."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "How long was the man in the shower?",
+          "choices": [
+            "For about 10 minutes.",
+            "For about 30 minutes.",
+            "For about 60 minutes."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What do we know about the man?",
+          "choices": [
+            "He tried to save water.",
+            "He is out of work now.",
+            "He paid the water bill last month."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What is the most probable relationship between the speakers?",
+          "choices": [
+            "Brother and sister.",
+            "Host and guest.",
+            "Teacher and student."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "9–11",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Good morning, Frank."
+        },
+        {
+          "speaker": "A",
+          "text": "Morning, Sarah."
+        },
+        {
+          "speaker": "B",
+          "text": "It's so rainy today. The weather here in London is horrible."
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, but the weather in Boston was even worse when I lived there."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh... I didn't know that you lived in Boston, Frank. How cool!"
+        },
+        {
+          "speaker": "A",
+          "text": "One winter, it was so cold and windy that I fell on the ice and broke my leg in three places."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh no, you are joking."
+        },
+        {
+          "speaker": "A",
+          "text": "I wish I was, Sarah. I wish I was. I was never the same after that winter. And my leg is still bad today."
+        },
+        {
+          "speaker": "B",
+          "text": "Really? I'm sorry to hear that. Poor you!"
+        },
+        {
+          "speaker": "A",
+          "text": "But it's not all bad. I met my wife in the hospital. She was a doctor who looked at my leg."
+        },
+        {
+          "speaker": "B",
+          "text": "No way!"
+        },
+        {
+          "speaker": "A",
+          "text": "It was love at first sight."
+        },
+        {
+          "speaker": "B",
+          "text": "Ah, that's brilliant."
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, and we are still in love 40 years later."
+        },
+        {
+          "speaker": "B",
+          "text": "So, in the end, breaking your leg was the best thing that could have happened."
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, Sarah. I suppose it was."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What does the man think of the weather in Boston?",
+          "choices": [
+            "Better than that in London.",
+            "Similar to that in London.",
+            "Worse than that in London."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What happened to the man when he lived in Boston?",
+          "choices": [
+            "He hurt his eyes.",
+            "He broke his leg badly.",
+            "He fell in love with Sarah."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What was the man's wife when he first met her?",
+          "choices": [
+            "A doctor.",
+            "A patient.",
+            "A nurse."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "12–15",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Good morning, everybody. Welcome to our school in England. Our school has been open for 20 years and I have been here since the beginning. The school has 14 classrooms, a small study center and a computer room. We have 12 teachers and office staff for this course. My office is on the first floor next to the teachers' room. Both are open to you at all times as well as your classes here. There is a wide range of social activities that you can participate in. On weekday evenings, you can go swimming. At weekends, you can go horse riding or visit local museums. Over the years, we have kept in close contact with local organizations. So, when you are out and about, please remember that you are representing the school. Finally, we hope you enjoy your course here with us for the months of July and August."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "When did the speaker begin to work in this school?",
+          "choices": [
+            "Twelve years ago.",
+            "Fourteen years ago.",
+            "Twenty years ago."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "Where is the speaker's office?",
+          "choices": [
+            "On the first floor.",
+            "Next to the study center.",
+            "Opposite the teachers' room."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What can the students do on Wednesday evenings?",
+          "choices": [
+            "Ride horses.",
+            "Visit museums.",
+            "Go swimming."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What do the students come here for?",
+          "choices": [
+            "A spring break.",
+            "A summer course.",
+            "A winter school."
+          ],
+          "score": 1.5
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

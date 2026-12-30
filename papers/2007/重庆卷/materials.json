@@ -1,0 +1,1102 @@
+{
+  "year": 2007,
+  "paper": "重庆卷",
+  "category": "主目录",
+  "status": "部分题组",
+  "missing": "听力第 4 题及第 6–20 题的同场原文或录音",
+  "evidence": "新浪同期分题及题后参考与另版文字",
+  "items": 70,
+  "listeningStatus": "可读 4 组听力原文，以本页已列材料为准",
+  "listeningGroups": 4,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "听下面一段对话，从 A、B、C 三个选项中选出最佳选项。对话仅读一遍。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Would you like some coffee or tea?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, thanks. I'd better have some water."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What does the woman want?",
+          "choices": [
+            "Tea.",
+            "Water.",
+            "Coffee."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "听下面一段对话，从 A、B、C 三个选项中选出最佳选项。对话仅读一遍。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Good morning, Madam, can I help you?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I want to buy some stamps and a post letter."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "Where are the two speakers?",
+          "choices": [
+            "In a bank.",
+            "In a restaurant.",
+            "In a post office."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "听下面一段对话，从 A、B、C 三个选项中选出最佳选项。对话仅读一遍。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Have you bought the books?"
+        },
+        {
+          "speaker": "B",
+          "text": "I've got my English book, but not math and history."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "Which book has the woman bought?",
+          "choices": [
+            "The math book.",
+            "The history book.",
+            "The English book."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "听下面一段对话，从 A、B、C 三个选项中选出最佳选项。对话仅读一遍。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you meet the new director yesterday?"
+        },
+        {
+          "speaker": "B",
+          "text": "I just came back from London this morning."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What does the woman mean?",
+          "choices": [
+            "She hasn't met the new director yet.",
+            "The new director went to London.",
+            "She doesn't like the new director."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。\n例：A computer can only do ______ you have instructed it to do.\nA. how　B. after　C. what　D. when\n答案是 C。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q21",
+          "number": "21",
+          "stem": "Jim sold most of his things. He has hardly ______ left in the house.",
+          "score": 1,
+          "choices": [
+            "anything",
+            "everything",
+            "nothing",
+            "something"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q22",
+          "number": "22",
+          "stem": "My parents live in a small village. They always keep candles in the house ______ there is a power cut.",
+          "score": 1,
+          "choices": [
+            "if",
+            "unless",
+            "in case",
+            "so that"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q23",
+          "number": "23",
+          "stem": "—Did Alan enjoy seeing his old friends yesterday?\n—Yes, he did. He ______ his old friends for a long time.",
+          "score": 1,
+          "choices": [
+            "didn’t see",
+            "wouldn’t see",
+            "hasn’t seen",
+            "hadn’t seen"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q24",
+          "number": "24",
+          "stem": "George couldn’t remember when he first met Mr. Anderson, but he was sure it was ______ Sunday because everybody was at ______ church.",
+          "score": 1,
+          "choices": [
+            "/; the",
+            "the; /",
+            "a; /",
+            "/; a"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q25",
+          "number": "25",
+          "stem": "The children went home from the grammar school, their lessons ______ for the day.",
+          "score": 1,
+          "choices": [
+            "finishing",
+            "finished",
+            "had finished",
+            "were finished"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q26",
+          "number": "26",
+          "stem": "—Now let’s move on to another topic. Do you follow me?\n—______, Professor.",
+          "score": 1,
+          "choices": [
+            "No, I am not",
+            "Yes, I will",
+            "No, I haven’t",
+            "Yes, perfectly"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q27",
+          "number": "27",
+          "stem": "It is not who is right but what is right ______ is of importance.",
+          "score": 1,
+          "choices": [
+            "which",
+            "it",
+            "that",
+            "this"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q28",
+          "number": "28",
+          "stem": "Leonardo da Vinci(1452-1519) ______ birds kept in cages in order to have the pleasure of setting them free.",
+          "score": 1,
+          "choices": [
+            "is said to be buying",
+            "is said to have bought",
+            "had said to buy",
+            "has said to have bought"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q29",
+          "number": "29",
+          "stem": "—What do you think we can do for our aged parents?\n—You ______ do anything except to be with them and be yourself.",
+          "score": 1,
+          "choices": [
+            "don’t have to",
+            "oughtn’t to",
+            "mustn’t",
+            "can’t"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q30",
+          "number": "30",
+          "stem": "Human facial expressions differ from those of animals in the degree ______ they can be controlled on purpose.",
+          "score": 1,
+          "choices": [
+            "with which",
+            "to which",
+            "of which",
+            "for which"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q31",
+          "number": "31",
+          "stem": "She’s having a lot of trouble with the new computer, but she doesn’t know whom to ______.",
+          "score": 1,
+          "choices": [
+            "turn to",
+            "look for",
+            "deal with",
+            "talk about"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q32",
+          "number": "32",
+          "stem": "—Do you have any idea what Paul does all day?\n—As I know, he spends at least as much time playing as he ______.",
+          "score": 1,
+          "choices": [
+            "writes",
+            "does writing",
+            "is writing",
+            "does write"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q33",
+          "number": "33",
+          "stem": "When I called you this morning, nobody answered the phone. Where ______?",
+          "score": 1,
+          "choices": [
+            "did you go",
+            "have you gone",
+            "were you",
+            "had you been"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q34",
+          "number": "34",
+          "stem": "______, his idea was accepted by all the people at the meeting.",
+          "score": 1,
+          "choices": [
+            "Strange as might it sound",
+            "As it might sound strange",
+            "As strange it might sound",
+            "Strange as it might sound"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q35",
+          "number": "35",
+          "stem": "—I’ve studied growing plants as one of my interests. Could I make some suggestions?\n—______.",
+          "score": 1,
+          "choices": [
+            "You will make it",
+            "Go right ahead",
+            "Don’t mention it",
+            "Take it easy"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36–55",
+      "section": "第二部分 英语知识运用 第二节 完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，掌握其大意，然后从各题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 30.0,
+      "passage": "In the clinic, I asked if Michael could be retested, so the specialist tested him again. To my [[Q36]], it was the same score.\nLater that evening, I [[Q37]] told Frank what I had learned that day. After talking it over, we agreed that we knew our [[Q38]] much better than an IQ（智商） test. We [[Q39]] that Michael’s score must have been a [[Q40]] and we should treat him [[Q41]] as usual.\nWe moved to Indiana in 1962, and Michael studied at Concordia High School in the same year. He got [[Q42]] grades in the school, especially [[Q43]] biology and chemistry, which was a great comfort.\nMichael [[Q44]] Indiana University in 1965 as a pre-medical student. Soon afterwards, his teacher permitted him to take more courses than [[Q45]]. In 1968, he was accepted by the School of Medicine, Yale University.\nOn graduation day in 1972, Frank and I [[Q46]] the ceremony（典礼） at Yale. After the ceremony, we told Michael about the [[Q47]] IQ score he got when he was six. Since that day, Michael sometimes would look at us and say [[Q48]], “My dear mom and dad never told me that I couldn’t be a doctor, not until after I graduated from medical school!” It is his special way of thanking us for the [[Q49]] we had in him.\nInterestingly, Michael then [[Q50]] another IQ test. We went to the same clinic where he had [[Q51]] the test eighteen years before. This time Michael scored 126, an increase of 36 points. A result like that was supposed to be [[Q52]].\nChildren often do as [[Q53]] as what adults, particularly parents and teachers, [[Q54]] of them. That is, tell a child he is “[[Q55]],” and he may play the role of a foolish child.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "joy",
+            "surprise",
+            "dislike",
+            "disappointment"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "tearfully",
+            "fearfully",
+            "cheerfully",
+            "hopefully"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "student",
+            "son",
+            "friend",
+            "doctor"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "argued",
+            "realized",
+            "decided",
+            "understood"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "joke",
+            "mistake",
+            "warning",
+            "wonder"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "specially",
+            "strictly",
+            "naturally",
+            "carefully"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "poor",
+            "good",
+            "average",
+            "standard"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "in",
+            "about",
+            "of",
+            "for"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "visited",
+            "chose",
+            "passed",
+            "entered"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "allowed",
+            "described",
+            "required",
+            "offered"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "missed",
+            "held",
+            "delayed",
+            "attended"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "high",
+            "same",
+            "low",
+            "different"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "curiously",
+            "eagerly",
+            "calmly",
+            "jokingly"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "faith",
+            "interest",
+            "pride",
+            "delight"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "looked for",
+            "asked for",
+            "waited for",
+            "prepared for"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "received",
+            "accepted",
+            "organized",
+            "discussed"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "imperfect",
+            "impossible",
+            "uncertain",
+            "unsatisfactory"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "honestly",
+            "much",
+            "well",
+            "bravely"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "hear",
+            "learn",
+            "expect",
+            "speak"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "wise",
+            "rude",
+            "shy",
+            "stupid"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "56–58",
+      "section": "第三部分 阅读理解 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 6,
+      "passage": "The very wealthy English Baron Fitzgerald had only one child, a son, who understandably was the apple of his eye. His wife died when the child was in his early teens. So Fitzgerald devoted himself to fathering the kid. Unfortunately the son died in his late teens.\nMeanwhile, Fitzgerald’s wealth greatly increased. He spent a lot on art works of the masters. Later Fitzgerald himself became seriously ill. Before his death, he had carefully prepared his will as to how his wealth would be settled—to sell his entire collection at an auction（拍卖）.\nBecause of the large quantity and high quality of his collection, a huge crowd of possible buyers gathered for the auction. Many of them were museum directors and private collectors eager to bid（出价）. Before the auction, the art works were shown, among which was a painting of Fitzgerald’s son by an unknown artist. Because of its poor quality, it received little attention.\nWhen it was time for the auction, the auctioneer gaveled（敲槌） the crowd to attention. First the lawyer read from Fitzgerald’s will that the first art work to be auctioned was the painting of his son.\nThe poor-quality painting didn’t receive any bidders...except one—the old servant who had served the son and loved him, and who for emotional reasons offered the only bid.\nAs soon as the servant bought the painting for less than one English pound, the auctioneer stopped the bidding and asked the lawyer to read again from the will. The crowd became quiet, and the lawyer read from the will: “Whoever buys the painting of my son gets all my collection.” Then the auction was over.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "The English Baron Fitzgerald was ______.",
+          "score": 2,
+          "choices": [
+            "a museum director",
+            "a master of art",
+            "an art collector",
+            "an art dealer"
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "Why did the old servant bid for the painting of Fitzgerald’s son?",
+          "score": 2,
+          "choices": [
+            "He was devoted to the family.",
+            "He saw that no one bid for it.",
+            "He knew the content of the will.",
+            "He found it cheap for him to buy."
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "Fitzgerald’s will showed ______.",
+          "score": 2,
+          "choices": [
+            "his desire to fool the bidders",
+            "his invaluable love for his son",
+            "his sadness at the death of his son",
+            "his regret of having no children to take over his wealth"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "59–62",
+      "section": "第三部分 阅读理解 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 8,
+      "passage": "Camp memories last forever! We make sure they are unforgettable!\nShadow Ridge Summer Camps offer so many exciting things for campers to do. Unlike other camp programs that include horses as a small part of their program, at Shadow Ridge horses ARE the program! We are 100% horse from stable（马厩） management, nature walks, and track rides to bedroom furnishings.\nHorses help us achieve many of our aims. Girls can learn to develop responsibility, self-confidence and personal connections in their lives while having fun. Using horses as a wonderful tool for education, our camps offer an interesting place for growth and learning.\nImagine each girl having her very own horse to spend time with and a best friend to love and take care of. Each camper is responsible for a horse for the week. Our riding program provides a lot of riding and lesson time. Campers will learn how to take care of the horse and the tack（马具）, as well as how to ride. Days are filled with horse-related activities to strengthen the connection between each girl and horse, as the girls learn to work safely around the horses.\nAt Shadow Ridge we try to create a loving, caring family atmosphere for our campers. We have “The Bunkhouse”(4 girls), the “Wranglers Roost”(4 girls), and “The Hideout”(2 girls) in our comfortable 177-year-old farm house. All meals are home cooked, offering delicious and healthy food for the hungry rider.\nOur excellent activities create personalized memories of your child’s vacation. Each child will receive a camp T-shirt and a photo album (usually 300-500 pictures) of their stay at camp.\nOur camps are offered during June, July and August 2007, for small groups of girls aged 13-16 years, not only from Canada but also other parts of the world.\nWe will send you full program descriptions at your request.",
+      "parts": [
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "What is the main purpose of the passage?",
+          "score": 2,
+          "choices": [
+            "To attract people to the camps.",
+            "To talk about camping experiences.",
+            "To describe the programs of the camps.",
+            "To explain the aims of the camps."
+          ]
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "What do we know about the camp programs at Shadow Ridge?",
+          "score": 2,
+          "choices": [
+            "Campers are required to wear camp T-shirts.",
+            "Horses play a central role in the activities.",
+            "Campers learn to cook food for themselves.",
+            "Horse lessons are offered all the year round."
+          ]
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "The programs at Shadow Ridge mainly aim to help people ______.",
+          "score": 2,
+          "choices": [
+            "understand horses better",
+            "enjoy a family atmosphere",
+            "have fun above other things",
+            "achieve an educational purpose"
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "The passage is written mainly for ______.",
+          "score": 2,
+          "choices": [
+            "horse riders",
+            "teenage girls",
+            "Canadian parents",
+            "international travelers"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "63–66",
+      "section": "第三部分 阅读理解 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。〔〕表示划线范围。",
+      "score": 8,
+      "passage": "Dear all,\nPlease read Professor Hume’s email about his next lecture on Rosa Parks.\nSusan Miller\nSecretary\nDear Susan,\nPlease 〔forward〕 this message to students of my history class.\nBesides the life story of Rosa Parks in the textbook, the students are also required to read the passage below and some related stories that can be borrowed from the school library.\nTed Hume\nThe early experiences of Rosa Parks(1913-2005), long known as the “mother of the civil rights movement,” were not different from those of many African-Americans at that time. The black woman, however, turned the course of American history in December 1955 when she refused to give up her seat on a bus to a white man. “By sitting down,” remarked John Lewis, “she was standing up for all Americans.”\nAmong the numerous awards Parks received in her life were the Presidential Medal of Freedom(1996) and the Congressional Gold Medal(1999).\nParks died on Oct. 24, 2005. At St. Paul A. M. E. Church in Montgomery, a large crowd including Secretary of State Condoleezza Rice celebrated her life. Rice said she and others, who grew up when the political activities of Parks held public attention, might not have realized her impact（影响） on their lives, “but I can honestly say that without Mrs. Parks, I probably would not be standing here as Secretary of State.”\nAfter her casket（灵柩） was placed at the Capitol, U.S. President Bush, members of Congress and ordinary Americans paid their respects. In American history Parks is the first woman to lie in state at the Capitol, a very high regard usually reserved for Presidents of the United States.",
+      "parts": [
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "What is the main purpose of Susan’s email?",
+          "score": 2,
+          "choices": [
+            "To make arrangements for Professor Hume’s class.",
+            "To introduce to the students Rosa Parks.",
+            "To help the students organize a lecture.",
+            "To answer Professor Hume’s last email."
+          ]
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "What does the underlined word “forward” mean?",
+          "score": 2,
+          "choices": [
+            "Explain.",
+            "Send.",
+            "Take.",
+            "Read."
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "The political impact of Rosa Parks lies in the fact that she ______.",
+          "score": 2,
+          "choices": [
+            "helped Condoleezza Rice achieve political success",
+            "joined the civil rights movement at a young age",
+            "made racial equality a common value in American society",
+            "set a good example in her early life for other black Americans"
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "How was Rosa Parks treated after her death?",
+          "score": 2,
+          "choices": [
+            "She was named “mother of the civil rights movement.”",
+            "She was received by President Bush at the Capitol.",
+            "She was given the Presidential Medal of Freedom.",
+            "She was honored to lie in state at the Capitol."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "67–70",
+      "section": "第三部分 阅读理解 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。〔〕表示划线范围。",
+      "score": 8,
+      "passage": "The African elephant, the largest land animal remaining on earth, is of great importance to African ecosystem（生态系统）. Unlike other animals, the African elephant is to a great extent the builder of its environment. As a big plant-eater, it largely shapes the forest-and-savanna（大草原） surroundings in which it lives, therefore 〔setting the terms〕 of existence for millions of other animals that live in its habitat（栖息地）.\nIt is the elephant’s great desire for food that makes it a disturber of the environment and an important builder of its habitat. In its continuous search for the 300 pounds of plants it must have every day, it kills small trees and under-bushes, and pulls branches off big trees. This results in numerous open spaces in both deep tropical forests and in the woodlands that cover part of the African savannas. In these open spaces are numerous plants in various stages of growth that attract a variety of other plant-eaters.\nTake the rain forests for example. In their natural state, the spreading branches overhead shut out sunlight and prevent the growth of plants on the forest floor. By pulling down trees and eating plants, elephants make open spaces, allowing new plants to grow on the forest floor. In such situations, the forests become suitable for large hoofed plant-eaters to move around and for small plant-eaters to get their food as well.\nWhat worries scientists now is that the African elephant has become an endangered species. If the elephant disappears, scientists say, many other animals will also disappear from vast areas of forest and savanna, greatly changing and worsening the whole ecosystem.",
+      "parts": [
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "What is the passage mainly about?",
+          "score": 2,
+          "choices": [
+            "Disappearance of African elephants.",
+            "Forests and savannas as habitats for African elephants.",
+            "The effect of African elephants’ search for food.",
+            "The eating habit of African elephants."
+          ]
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "What does the underlined phrase “setting the terms” most probably mean?",
+          "score": 2,
+          "choices": [
+            "Fixing the time.",
+            "Worsening the state.",
+            "Improving the quality.",
+            "Deciding the conditions."
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "What do we know about the open spaces in the passage?",
+          "score": 2,
+          "choices": [
+            "They result from the destruction of rain forests.",
+            "They provide food mainly for African elephants.",
+            "They are home to many endangered animals.",
+            "They are attractive to plant-eating animals of different kinds."
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "The passage is developed mainly by ______.",
+          "score": 2,
+          "choices": [
+            "showing the effect and then explaining the causes",
+            "pointing out similarities and differences",
+            "describing the changes in space order",
+            "giving examples"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "71–75",
+      "section": "第三部分 阅读理解 E",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。〔〕表示划线范围。",
+      "score": 10,
+      "passage": "Throughout the history of the arts, the nature of creativity has remained constant to artists. No matter what objects they select, artists are to bring forth new forces and forms that cause change—to find 〔poetry〕 where no one has ever seen or experienced it before.\nLandscape（风景） is another unchanging element of art. It can be found from ancient times through the 17th-century Dutch painters to the 19th-century romanticists and impressionists. In the 1970s Alfred Leslie, one of the new American realists, continued this practice. Leslie sought out the same place where Thomas Cole, a romanticist, had produced paintings of the same scene a century and a half before. Unlike Cole who insists on a feeling of loneliness and the idea of finding peace in nature, Leslie paints what he actually sees. In his paintings, there is no particular change in emotion, and he includes ordinary things like the highway in the background. He also takes advantage of the latest developments of color photography（摄影术） to help both the eye and the memory when he improves his painting back in his workroom.\nBesides, all art begs the age-old question: What is real? Each generation of artists has shown their understanding of reality in one form or another. The impressionists saw reality in brief emotional effects, the realists in everyday subjects and in forest scenes, and the Cro-Magnon cave people in their naturalistic drawings of the animals in the ancient forests. To sum up, understanding reality is a necessary struggle for artists of all periods.\nOver thousands of years the function of the arts has remained relatively constant. Past or present, Eastern or Western, the arts are a basic part of our immediate experience. Many and different are the faces of art, and together they express the basic need and hope of human beings.",
+      "parts": [
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "The underlined word “poetry” most probably means ______.",
+          "score": 2,
+          "choices": [
+            "an object for artistic creation",
+            "a collection of poems",
+            "an unusual quality",
+            "a natural scene"
+          ]
+        },
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "Leslie’s paintings are extraordinary because ______.",
+          "score": 2,
+          "choices": [
+            "they are close in style to works in ancient times",
+            "they look like works by 19th-century painters",
+            "they draw attention to common things in life",
+            "they depend heavily on color photography"
+          ]
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "What is the author’s opinion of artistic reality?",
+          "score": 2,
+          "choices": [
+            "It will not be found in future works of art.",
+            "It does not have a long-lasting standard.",
+            "It is expressed in a fixed artistic form.",
+            "It is lacking in modern works of art."
+          ]
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "What does the author suggest about the arts in the last paragraph?",
+          "score": 2,
+          "choices": [
+            "They express people’s curiosity about the past.",
+            "They make people interested in everyday experience.",
+            "They are considered important for variety in form.",
+            "They are regarded as a mirror of the human situation."
+          ]
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "Which of the following is the main topic of the passage?",
+          "score": 2,
+          "choices": [
+            "History of the arts.",
+            "Basic questions of the arts.",
+            "New developments in the arts.",
+            "Use of modern technology in the arts."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "76–85",
+      "section": "第四部分 写作 第一节 短文改错",
+      "task": "综合运用",
+      "stem": "以下标有题号的每一行均有一个错误，请找出，并按下列情况改正：\n此行多一个词：把多余的词用斜线（＼）划掉，在该行右边横线上写出该词，并也用斜线划掉。\n此行缺一个词：在缺词处加一个漏字符号（^），在该行右边横线上写出该加的词。\n此行错一个词：在错的词下划一横线，在该行右边横线上写出改正后的词。\n注意：请在答题卡上作答。",
+      "score": 10,
+      "passage": "Last weekend we went mountain-climbing. Even the\nL1  heavy rain in the morning could not prevent us go. Setting\nL2  off very early, we went along an extreme narrow road, all\nL3  in high spirits. On every side of the road were green fields\nL4  and some farm house. We could hear the sound of the\nL5  rain and our footsteps mixing with our laughter. At noon\nL6  we reached the top of the mountain. That surprised us\nL7  most there was the beauty of scenes. After having a short\nL8  rest there and sharing with the food we had brought, we\nL9  started going down. It had rained even harder. We were\nL10  wet to the skin, and we still sang and laughed happily.",
+      "parts": [
+        {
+          "key": "Q76",
+          "number": "76",
+          "stem": "第 1 行",
+          "score": 1
+        },
+        {
+          "key": "Q77",
+          "number": "77",
+          "stem": "第 2 行",
+          "score": 1
+        },
+        {
+          "key": "Q78",
+          "number": "78",
+          "stem": "第 3 行",
+          "score": 1
+        },
+        {
+          "key": "Q79",
+          "number": "79",
+          "stem": "第 4 行",
+          "score": 1
+        },
+        {
+          "key": "Q80",
+          "number": "80",
+          "stem": "第 5 行",
+          "score": 1
+        },
+        {
+          "key": "Q81",
+          "number": "81",
+          "stem": "第 6 行",
+          "score": 1
+        },
+        {
+          "key": "Q82",
+          "number": "82",
+          "stem": "第 7 行",
+          "score": 1
+        },
+        {
+          "key": "Q83",
+          "number": "83",
+          "stem": "第 8 行",
+          "score": 1
+        },
+        {
+          "key": "Q84",
+          "number": "84",
+          "stem": "第 9 行",
+          "score": 1
+        },
+        {
+          "key": "Q85",
+          "number": "85",
+          "stem": "第 10 行",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "第四部分 第二节",
+      "section": "第四部分 写作 第二节 书面表达",
+      "task": "书面表达",
+      "stem": "据报道，7 岁的美国女孩 Amy Bruce 得知自己身患肺癌（lung cancer）后处于极度的痛苦之中。美国抗癌协会（ACS）决定，每当 Amy 收到一封慰问信，就给她增加 3 美分的治疗款。\n假如你是新华中学的学生李华，请你用英文给 Amy 写一封慰问信，主要内容应包括：\n• 自我简介\n• 得知的情况\n• 表示鼓励\n• 打算为她做什么\n• 祝她早日康复\n注意：\n1．信的格式已为你写好。\n2．信中不得出现你的真实情况。\n3．词数 100 左右。\n4．请在答题卡上作答。",
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "请按要求写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

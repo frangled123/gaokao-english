@@ -1,0 +1,1420 @@
+{
+  "year": 2008,
+  "paper": "湖北卷",
+  "category": "主目录",
+  "status": "部分题组",
+  "missing": "阅读 C（69–72）",
+  "evidence": "新浪教育同期分题图和参考页",
+  "items": 77,
+  "listeningStatus": "可读 10 组听力原文，以本页已列材料为准",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Excuse me, is this dictionary available?"
+        },
+        {
+          "speaker": "B",
+          "text": "Hmm, Oxford Learner's Dictionary, the 7th edition? I'm sorry, it's sold out."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, that's too bad."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "Where does the conversation most probably take place?",
+          "choices": [
+            "In an office.",
+            "In a library.",
+            "In a bookstore."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Did you see my purse, honey?"
+        },
+        {
+          "speaker": "A",
+          "text": "Your purse? No, why the purse? We are not going shopping anyway."
+        },
+        {
+          "speaker": "B",
+          "text": "I know, but our opera tickets are in it and we have only one hour left."
+        },
+        {
+          "speaker": "A",
+          "text": "Did you have it when we left the parking lot?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "Where did the speakers plan to go?",
+          "choices": [
+            "A shopping center.",
+            "An opera house.",
+            "The parking lot."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What do you think of the film, Ellen?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, the plot is not so good."
+        },
+        {
+          "speaker": "A",
+          "text": "But the music..."
+        },
+        {
+          "speaker": "B",
+          "text": "The music is just so-so. Anyway, the dialogue is very humorous."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "Which aspect of the film does the woman like?",
+          "choices": [
+            "The plot.",
+            "The music.",
+            "The dialogue."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You look smart in this red jacket."
+        },
+        {
+          "speaker": "B",
+          "text": "Thank you. A really good bargain I think. You can get one for your sister. It goes on sale today."
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, but I don't know what size she takes."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What do we know about the woman's jacket?",
+          "choices": [
+            "It is sold at a lower price.",
+            "Its color is her favorite.",
+            "It is her sister's size."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hi, John, how was your exam?"
+        },
+        {
+          "speaker": "A",
+          "text": "It couldn't be better."
+        },
+        {
+          "speaker": "B",
+          "text": "Really? But remember this: hope for the best and be prepared for the worst."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What does the woman imply?",
+          "choices": [
+            "The man is so forgetful.",
+            "The man is too careless.",
+            "The man is over confident."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "You look tired."
+        },
+        {
+          "speaker": "A",
+          "text": "Yeah, I'm worn out. I've been surfing the internet."
+        },
+        {
+          "speaker": "B",
+          "text": "Were you doing schoolwork or playing games?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I wanted to get some information about Canada for my project, but I found a really interesting chat room with people from that country and started chatting."
+        },
+        {
+          "speaker": "B",
+          "text": "Did you get the information you needed?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes. But then we spent a lot of time chatting about other interests."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "What makes the man so tired?",
+          "choices": [
+            "Playing games.",
+            "Surfing the Internet.",
+            "Searching for interesting people."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "Whom did the man chat with?",
+          "choices": [
+            "People from Canada.",
+            "People in need of his help.",
+            "People on the same project."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I hear a businessman is building a dog park in our city."
+        },
+        {
+          "speaker": "B",
+          "text": "Really? What for?"
+        },
+        {
+          "speaker": "A",
+          "text": "Obviously because there is a law against having dogs in the streets."
+        },
+        {
+          "speaker": "B",
+          "text": "Does it mean that dogs have to stay at home all the time?"
+        },
+        {
+          "speaker": "A",
+          "text": "Sounds pretty cruel, right? Maybe a dog park is a good idea."
+        },
+        {
+          "speaker": "B",
+          "text": "Maybe they should just allow people to walk their dogs in the streets."
+        },
+        {
+          "speaker": "A",
+          "text": "But then streets will be a mess."
+        },
+        {
+          "speaker": "B",
+          "text": "Couldn't people just clean up after their dogs?"
+        },
+        {
+          "speaker": "A",
+          "text": "Would they?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What does the law forbid people to do?",
+          "choices": [
+            "To take dogs to parks.",
+            "To walk dogs in the streets.",
+            "To treat dogs cruelly."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What do we know from what the woman said?",
+          "choices": [
+            "Dogs should be kept at home.",
+            "Building a dog park is necessary.",
+            "People would remove the dog waste."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–12",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Mr. Parker, when did you arrive home yesterday evening?"
+        },
+        {
+          "speaker": "A",
+          "text": "At about 8 o'clock."
+        },
+        {
+          "speaker": "B",
+          "text": "What did you do right after you entered your flat?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I washed my hands and then watched sports news."
+        },
+        {
+          "speaker": "B",
+          "text": "When did you have supper?"
+        },
+        {
+          "speaker": "A",
+          "text": "At about a quarter to nine, I guess."
+        },
+        {
+          "speaker": "B",
+          "text": "Did you stay at home all evening?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes."
+        },
+        {
+          "speaker": "B",
+          "text": "But your friend says that he phoned you several times between 8 and 9, but you didn't answer."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I think I was in the bath at that time."
+        },
+        {
+          "speaker": "B",
+          "text": "No, you weren't. You were not even at home last night. You robbed a bank in James Street."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "According to the man, what did he do before he watched TV?",
+          "choices": [
+            "He washed his hands.",
+            "He had his supper.",
+            "He took a bath."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What place had the man been to the night before?",
+          "choices": [
+            "James Street.",
+            "A restaurant.",
+            "A friend's home."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What does the man try to do in the conversation?",
+          "choices": [
+            "To prove the truth.",
+            "To find the truth.",
+            "To hide the truth."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13–16",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hi, mom."
+        },
+        {
+          "speaker": "B",
+          "text": "There you are. I am getting worried, it's so late."
+        },
+        {
+          "speaker": "A",
+          "text": "Yes. I ran into Linda and we went to a pub. She told me a funny thing."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh? What was that?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, she was driving home after work and she suddenly saw an old lady on her hands and knees in the middle of the road."
+        },
+        {
+          "speaker": "B",
+          "text": "Really?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes. Linda was so shocked that she stopped suddenly and the car behind crashed into hers."
+        },
+        {
+          "speaker": "B",
+          "text": "Was she hurt?"
+        },
+        {
+          "speaker": "A",
+          "text": "No."
+        },
+        {
+          "speaker": "B",
+          "text": "And what was the old lady doing?"
+        },
+        {
+          "speaker": "A",
+          "text": "I'm just coming to that. So Linda got out of her car and saw the old lady pick up something and walk away."
+        },
+        {
+          "speaker": "B",
+          "text": "Lucky indeed, Linda didn't run her over."
+        },
+        {
+          "speaker": "A",
+          "text": "Then a policeman came, but he didn't believe what Linda said."
+        },
+        {
+          "speaker": "B",
+          "text": "Well."
+        },
+        {
+          "speaker": "A",
+          "text": "Luckily, there was a witness, a man waiting for a bus. He saw it all. Guess what the old lady was doing?"
+        },
+        {
+          "speaker": "B",
+          "text": "I haven't the slightest idea."
+        },
+        {
+          "speaker": "A",
+          "text": "She was looking for her gold tooth."
+        },
+        {
+          "speaker": "B",
+          "text": "A gold tooth?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes. It fell out as she was crossing the road. The witness heard her saying: oh, my gold tooth."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "Why did the son come back late?",
+          "choices": [
+            "He hurt his hands and knees.",
+            "He went to a pub with Linda.",
+            "He waited a long time for the bus."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What was the old lady doing in the middle of the road?",
+          "choices": [
+            "Looking for something.",
+            "Struggling to stand up.",
+            "Trying to seek help."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What happened to Linda?",
+          "choices": [
+            "She was fired.",
+            "She got injured.",
+            "She had an accident."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "Where was the witness?",
+          "choices": [
+            "Outside the pub.",
+            "At a bus stop.",
+            "In his car."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "17–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "In my spoken English class, I asked the students about their impressions of university life. To my surprise, many of them expressed disappointment. After their highly controlled high school lives, they were having difficulty adjusting to the free time in the university. When I asked them to describe their high school lives, many of them told me they got up at 6 in the morning and studied until 10 at night. Most of this time was spent at school, doing piles of homework to help them prepare for the university entrance exams. Once they entered the university, in my opinion, the students are not expected to devote all their waking hours to studying. They should also take an active part in social activities. Therefore, they should learn to divide their time outside class between sports and clubs. What's more, they should spend some time watching TV and chatting with their roommates. These activities are useful in helping them prepare for their future. But what struck me most was that many of them did not seem particularly happy about their new found freedom. As they had so many choices, they felt that no matter what they were doing, they should be doing something else. That's why they were not happy. To those students, my advice was: get used to it and learn to make decisions for yourselves."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "What's the problem of some of the university students?",
+          "choices": [
+            "They don't spend all their time on studies.",
+            "They don't know what to do with their free time.",
+            "They don't have choices for outside class activities."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "How is the students' high school life?",
+          "choices": [
+            "Controlled and busy.",
+            "Regular and colorful.",
+            "Active and independent."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "According to the speaker, what is the role of outside class activities at university?",
+          "choices": [
+            "To make students healthier.",
+            "To improve students' test scores.",
+            "To enrich students' experience."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "What does the speaker advise his students to do?",
+          "choices": [
+            "Learn to enjoy themselves.",
+            "Learn to be their own masters.",
+            "Learn to develop their potential."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "The young man made a ________ to his parents that he would try to earn his own living after graduation.",
+      "score": 1,
+      "choices": [
+        "prediction",
+        "promise",
+        "plan",
+        "contribution"
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "The top leaders of the two countries are holding talks in a friendly ________.",
+      "score": 1,
+      "choices": [
+        "atmosphere",
+        "state",
+        "situation",
+        "phenomenon"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "Though having lived abroad for years, many Chinese still ________ the traditional customs.",
+      "score": 1,
+      "choices": [
+        "perform",
+        "possess",
+        "observe",
+        "support"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "As nobody here knows what is wrong with the machine, we must send for an engineer to ________ the problem.",
+      "score": 1,
+      "choices": [
+        "handle",
+        "raise",
+        "face",
+        "present"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "The teacher stressed again that the students should not ________ any important details while retelling the story.",
+      "score": 1,
+      "choices": [
+        "bring out",
+        "let out",
+        "leave out",
+        "make out"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "In modern times, people have to learn to ________ all kinds of pressure although they are leading a comfortable life.",
+      "score": 1,
+      "choices": [
+        "keep with",
+        "stay with",
+        "meet with",
+        "live with"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "The present situation is very complex, so I think it will take me some time to ________ its reality.",
+      "score": 1,
+      "choices": [
+        "make up",
+        "figure out",
+        "look through",
+        "put off"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "In those days, our ________ concern was to provide people who were stopped by the snow storm with food and health care.",
+      "score": 1,
+      "choices": [
+        "normal",
+        "constant",
+        "permanent",
+        "primary"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "As he works in a remote area, he visits his parents only ________.",
+      "score": 1,
+      "choices": [
+        "occasionally",
+        "anxiously",
+        "practically",
+        "urgently"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "多项选择",
+      "task": "综合运用",
+      "stem": "When she first arrived in China, she wondered what the future might have ________ for her, but now all her worries are gone.",
+      "score": 1,
+      "choices": [
+        "in need",
+        "in time",
+        "in preparation",
+        "in store"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "完成句子",
+      "task": "综合运用",
+      "stem": "阅读下列句子，根据括号内的汉语提示，用句末括号内的英语单词完成句子。",
+      "score": 1.5,
+      "passage": "________（最长的三条河流） in the world are the Niles, the Amazon, and the Changjiang River. (long)",
+      "parts": [
+        {
+          "key": "Q31",
+          "number": "31",
+          "stem": "填写所缺的英语部分。",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "完成句子",
+      "task": "综合运用",
+      "stem": "阅读下列句子，根据括号内的汉语提示，用句末括号内的英语单词完成句子。",
+      "score": 1.5,
+      "passage": "Seldom ________（他们玩） video games ever since they entered college. (play)",
+      "parts": [
+        {
+          "key": "Q32",
+          "number": "32",
+          "stem": "填写所缺的英语部分。",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "完成句子",
+      "task": "综合运用",
+      "stem": "阅读下列句子，根据括号内的汉语提示，用句末括号内的英语单词完成句子。",
+      "score": 1.5,
+      "passage": "The city ________（我成长的） is very hot and damp in summer. (grow)",
+      "parts": [
+        {
+          "key": "Q33",
+          "number": "33",
+          "stem": "填写所缺的英语部分。",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "完成句子",
+      "task": "综合运用",
+      "stem": "阅读下列句子，根据括号内的汉语提示，用句末括号内的英语单词完成句子。",
+      "score": 1.5,
+      "passage": "________（我花了） one thousand dollars to buy the painting last week. (cost)",
+      "parts": [
+        {
+          "key": "Q34",
+          "number": "34",
+          "stem": "填写所缺的英语部分。",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "完成句子",
+      "task": "综合运用",
+      "stem": "阅读下列句子，根据括号内的汉语提示，用句末括号内的英语单词完成句子。",
+      "score": 1.5,
+      "passage": "I feel so sick. I wish Mum ________（没有逼我） to eat so much. (force)",
+      "parts": [
+        {
+          "key": "Q35",
+          "number": "35",
+          "stem": "填写所缺的英语部分。",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36",
+      "section": "完成句子",
+      "task": "综合运用",
+      "stem": "阅读下列句子，根据括号内的汉语提示，用句末括号内的英语单词完成句子。",
+      "score": 1.5,
+      "passage": "—You’d better go and ________（把你的轿车洗洗）. \n—No, I’ll do it myself. (wash)",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "填写所缺的英语部分。",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "37",
+      "section": "完成句子",
+      "task": "综合运用",
+      "stem": "阅读下列句子，根据括号内的汉语提示，用句末括号内的英语单词完成句子。",
+      "score": 1.5,
+      "passage": "With the rapid development of science and technology, I can’t imagine ________（我的家乡会是什么样子） in ten years. (what)",
+      "parts": [
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "填写所缺的英语部分。",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "38",
+      "section": "完成句子",
+      "task": "综合运用",
+      "stem": "阅读下列句子，根据括号内的汉语提示，用句末括号内的英语单词完成句子。",
+      "score": 1.5,
+      "passage": "It is your efforts, not your intelligence, ________（决定） your success. (determine)",
+      "parts": [
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "填写所缺的英语部分。",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "39",
+      "section": "完成句子",
+      "task": "综合运用",
+      "stem": "阅读下列句子，根据括号内的汉语提示，用句末括号内的英语单词完成句子。",
+      "score": 1.5,
+      "passage": "He looks sleepy. He must ________（熬夜了） last night, writing the essay. (stay)",
+      "parts": [
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "填写所缺的英语部分。",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "40",
+      "section": "完成句子",
+      "task": "综合运用",
+      "stem": "阅读下列句子，根据括号内的汉语提示，用句末括号内的英语单词完成句子。",
+      "score": 1.5,
+      "passage": "At present, lots of food, water, tents, and medicine ________（正在运往） from all over China and other parts of the world to the earthquake-stricken areas. (transport)",
+      "parts": [
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "填写所缺的英语部分。",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "41–60",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 30.0,
+      "passage": "On a warm Monday, Jenny Neilson bought a sandwich and parked her car under some trees. Rolling down the windows to [[Q41]] in fresh air, she settled back to enjoy her lunch. Suddenly she [[Q42]] a big bald (秃顶的) man running through the parking lot. Before she came to [[Q43]] what would happen, the man was there, shouting through her window, “Get out!”\nNeilson [[Q44]].\nPulling open her door, the man seized her [[Q45]] the neck and hair, and threw her out of the car onto the ground. She screamed, [[Q46]] her purse and the keys.\nTwo reporters of the local newspaper, Robert Bruce and Jeff Jackson, just outside their office building on a [[Q47]], heard the screams and began running.\nWhen they [[Q48]] Neilson’s car, the attacker had jumped into the driver’s seat and was [[Q49]] searching for the keys. Bruce opened the door, and he and Jackson dragged the man out. The attacker [[Q50]] back. But even in his cornered panic, he was no [[Q51]] for the two athletic men.\nReggie Miller, a worker of the local newspaper, heard the screams, too. He rushed back to the office to [[Q52]] the police, and then ran back with some plastic ropes — used to tie up newspapers.\nWith his arms [[Q53]] tightly behind him, the prisoner looked up and said [[Q54]], “I hope you guys feel good about yourselves — you just caught one of the most wanted men.” They [[Q55]] him and waited for the police.\nLater, Bruce and Jackson were shocked to learn the man was the [[Q56]] carjacker (劫车者) and suspected murderer, whose [[Q57]] — but with a full head of hair — had been recently printed in their own newspaper.\nNeilson considers herself lucky [[Q58]] she suffered injuries. She believes the story might have had a [[Q59]] ending if those good people had not come to her aid. “Unfortunately,” she says, “many people would [[Q60]] have done what they did, and that is the real truth.”",
+      "parts": [
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "bring",
+            "let",
+            "gather",
+            "send"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "recognized",
+            "watched",
+            "noticed",
+            "met"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "realize",
+            "understand",
+            "imagine",
+            "conclude"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "escaped",
+            "struggled",
+            "refused",
+            "obeyed"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "by",
+            "around",
+            "with",
+            "on"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "burying",
+            "forgetting",
+            "offering",
+            "grabbing"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "trip",
+            "visit",
+            "break",
+            "holiday"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "started",
+            "stopped",
+            "entered",
+            "reached"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "carefully",
+            "madly",
+            "disappointedly",
+            "patiently"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "fought",
+            "turned",
+            "jumped",
+            "shouted"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "match",
+            "target",
+            "equal",
+            "companion"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "remind",
+            "phone",
+            "invite",
+            "beg"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "rolled",
+            "folded",
+            "bent",
+            "tied"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "angrily",
+            "kindly",
+            "coldly",
+            "warmly"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "caught",
+            "thanked",
+            "comforted",
+            "ignored"
+          ]
+        },
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "ordinary",
+            "professional",
+            "honest",
+            "outstanding"
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "picture",
+            "background",
+            "character",
+            "story"
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "and",
+            "but",
+            "though",
+            "when"
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "ridiculous",
+            "similar",
+            "strange",
+            "different"
+          ]
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "sometimes",
+            "never",
+            "often",
+            "forever"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "61–64",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Margaret, married with two small children, has been working for the last seven years as a night cleaner, cleaning offices in a big building.\nShe trained as a nurse, but had to give it up when her elder child became seriously ill. “I would have liked to go back to it, but the shifts（工作班次） are all wrong for me, as I have to be home to get the children up and off to school.”\nSo she works as a cleaner instead, from 9 p.m. till 6 a.m. five nights a week for just ￡90, before tax and insurance. “It’s better than it was last year, but I still think that people who work ‘unsocial hours’ should get a bit extra.”\nThe hours she’s chosen to work mean that she sees plenty of the children, but very little of her husband. However, she doesn’t think that puts any pressure on their relationship.\nHer work isn’t physically very hard, but it’s not exactly pleasant, either. “I do get angry with people who leave their offices like a place for raising pigs. If they realized people like me have to do it, perhaps they’d be a bit more careful.”\nThe fact that she’s working all night doesn’t worry Margaret at all. Unlike some dark buildings at night, the building where she works is fully lit, and the women work in groups of three. “Since I’ve got to be here, I try to enjoy myself — and I usually do, because of the other girls. We all have a good laugh, so the time never drags.”\nAnother challenge Margaret has to face is the reaction of other people when she tells them what she does for a living. “They think you’re a cleaner because you don’t know how to read and write,” said Margaret. “I used to think what my parents would say if they knew what I’d been doing, but I don’t think that way any more. I don’t dislike the work though I can’t say I’m mad about it.”",
+      "parts": [
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "Margaret quit her job as a nurse because _______.",
+          "score": 2,
+          "choices": [
+            "she wanted to earn more money to support her family",
+            "she had suffered a lot of mental pressure",
+            "she needed the right time to look after her children",
+            "she felt tired of taking care of patients"
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "Margaret gets angry with people who work in the office because _______.",
+          "score": 2,
+          "choices": [
+            "they never clean their offices",
+            "they look down upon cleaners",
+            "they never do their work carefully",
+            "they always make a mess in their offices"
+          ]
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "When at work, Margaret feels _______.",
+          "score": 2,
+          "choices": [
+            "light-hearted because of her fellow workers",
+            "happy because the building is fully lit",
+            "tired because of the heavy workload",
+            "bored because time passes slowly"
+          ]
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "The underlined part in the last paragraph implies that Margaret’s parents would _______. (“what my parents would say if they knew what I’d been doing”)",
+          "score": 2,
+          "choices": [
+            "help care for her children",
+            "regret what they had said",
+            "show sympathy for her",
+            "feel disappointed in her"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "65–68",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Kathy started at my nursery school at the age of three. She settled into the group easily, and would be first on the slide and highest up the climbing frame. She could put on her coat without help and not only fasten her own buttons but other children’s too.\nShe was a lovely child but unfortunately a scratcher. If anyone upset her or stood in her way, her right hand would flash out fast and scratch down the face of her playmates. Children twice her age would fly in fear from her.\nThis must have been very rewarding for Kathy but obviously it had to be stopped. All the usual ways failed and then I remembered an account by G. Atkinson of Highfield School, of how fights in the playground had been stopped. No punishment had been given, but the attacker had been ignored and the victims rewarded. So I decided to try this out on Kathy.\nWith a pocketful of Smarties I followed Kathy around. She was so quick that it was impossible to prevent her scratching, but I was determined to stay within arm’s length all afternoon.\nAll was peaceful but then I saw Kathy’s hand move and heard the scream. Gently I gathered up the little hurt one in my arms and said “Nice, nice sweetie” and put a Smartie into her mouth. Kathy opened her mouth, expecting a Smartie and then looked puzzled when she got nothing.\nSoon came another scream, this time from John. While holding him in my arms, I said, “Look, Kathy, a nice Smartie for John” and put it into John’s mouth.\nA smile of understanding flashed across Kathy’s face. Minutes later, she came to me and said loudly, “Give me a Smartie! I have hurt my finger!”\n“No,” I replied, “you’ll get it if someone hurts you.”\nOn purpose, she turned and scratched a nearby boy, Tom, and waited quietly while I mothered and rewarded him, then she walked away.\nShe has never scratched a child since.\nParents who find older children bullying younger brothers and sisters might do well to replace shouting and punishment by rewarding and giving more attention to the injured ones. It’s certainly much easier and more effective.",
+      "parts": [
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "From the passage, we know that Kathy is _______.",
+          "score": 2,
+          "choices": [
+            "sensitive but slow",
+            "smart but a bit rude",
+            "independent but selfish",
+            "quick but sort of passive."
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "Kathy scratched Tom because _______.",
+          "score": 2,
+          "choices": [
+            "she was angry at Tom, who was in her way",
+            "she wanted to get a Smartie from the teacher",
+            "she was in the habit of scratching other children",
+            "she wanted to know if the teacher meant what she had said"
+          ]
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "According to the passage, the underlined word “bullying” is closest in meaning to “_______”.",
+          "score": 2,
+          "choices": [
+            "helping",
+            "punishing",
+            "hurting",
+            "protecting"
+          ]
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "The writer of this passage aims to recommend an approach to _______.",
+          "score": 2,
+          "choices": [
+            "rewarding children’s good behavior",
+            "correcting children’s bad behavior",
+            "punishing badly-behaved children",
+            "praising well-behaved children"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 35,
+      "no": "73–76",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "One morning a few years ago, Harvard President Neil Rudenstine overslept. For this busy man, it was a sort of alarm: after years of non-stop hard work, he might wear himself out and die an early death.\nOnly after a week’s leave — during which he read novels, listened to music and walked with his wife on a beach — was Rudenstine able to return to work.\nIn our modern life, we have lost the rhythm between action and rest. Amazingly, within this world there is a universal but silly saying: “I am so busy.”\nWe say this to one another as if our tireless efforts were a talent by nature and an ability to successfully deal with stress. The busier we are, the more important we seem to ourselves and, we imagine, to others. To be unavailable to our friends and family, and to be unable to find time to relax — this has become the model of a successful life.\nBecause we do not rest, we lose our way. We miss the guide telling us where to go, the food providing us with strength, the quiet giving us wisdom.\nHow have we allowed this to happen? I believe it is this: we have forgotten the Sabbath, the day of the week — for followers of some religions — for rest and praying. It is a day when we are not supposed to work, a time when we devote ourselves to enjoying and celebrating what is beautiful. It is a good time to bless our children and loved ones, give thanks, share meals, walk and sleep. It is a time for us to take a rest, to put our work aside, trusting that there are larger forces at work taking care of the world.\nRest is a spiritual and biological need; however, in our strong ambition to be successful and care for our many responsibilities, we may feel terribly guilty when we take time to rest. The Sabbath gives us permission to stop work. In fact, “Remember the Sabbath” is more than simply permission to rest; it is a rule to obey and a principle to follow.",
+      "parts": [
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "The “alarm” in the first paragraph refers to “_______”.",
+          "score": 2,
+          "choices": [
+            "a signal of stress",
+            "a warning of danger",
+            "a sign of age",
+            "a spread of disease"
+          ]
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "According to Paragraph 4, a successful person is one who is believed to _______.",
+          "score": 2,
+          "choices": [
+            "be able to work without stress",
+            "be more talented than other people",
+            "be more important than anyone else",
+            "be busy working without time to rest"
+          ]
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "Some people feel guilty when taking time to rest because they _______.",
+          "score": 2,
+          "choices": [
+            "think that taking a rest means lacking ambitions",
+            "fail to realize that rest is an essential part of life",
+            "fail to realize that religions force them to rest",
+            "think that taking a rest means being lazy"
+          ]
+        },
+        {
+          "key": "Q76",
+          "number": "76",
+          "stem": "What is the main idea of this passage?",
+          "score": 2,
+          "choices": [
+            "We should balance work with rest.",
+            "The Sabbath gives us permission to rest.",
+            "It is silly for anyone to say “I am so busy.”",
+            "We should be available to our family and friends."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 36,
+      "no": "77–80",
+      "section": "阅读 E",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Downing the last drop of an expensive famous brand H2O as well as remembering to throw the empty bottle in the recycling bin, makes you feel pretty good about yourself, right? It shouldn’t. Even when the bottles are recycled, there are all kinds of other consequences of swallowing bottled water, says Melissa Peffers, the air-quality program manager for Environmental Defense.\nThe containers are often filled in faraway lands, then shipped from abroad, and stored in refrigerators at your local store. Compare that with the influence on environment of turning on your tap, filling a glass, and drinking up!\nAnyone who is choosing bottled water for health reasons is misguided, says Peffers, “Most bottled water is just tap water.” And what comes out of your tap is carefully monitored to follow the strict rules. Consider another fact that bottled water is surprisingly expensive, especially when compared with the alternative, which is almost free, and it is astonishing that America’s desire for bottled water seems impossible to satisfy, reaching nearly 30 billion bottles a year.\n“My parents’ generation never had bottled water,” says Isabelle Silverman, an Environmental Defense legal adviser. She has made a commitment to going bottle free. “You don’t need to fetch it home from the store, and it’s cheaper,” she adds.\nBottled water’s role as a status symbol needs to change, Peffers points out. So when a waiter at an expensive restaurant offers “And what’s your drink?” that’s no reason to forget your conviction（信念）. “Don’t be afraid to say, ‘I’ll have tap.’ Say it loud enough that the other tables nearby can hear you,” Peffers says. “And then spend that money on a dessert.”",
+      "parts": [
+        {
+          "key": "Q77",
+          "number": "77",
+          "stem": "In the first paragraph, the underlined sentence “It shouldn’t.” suggests that people _______.",
+          "score": 2,
+          "choices": [
+            "shouldn’t feel pleased with finishing the water in the bottle",
+            "shouldn’t feel good about drinking an expensive brand H2O",
+            "shouldn’t be content with just recycling empty bottles",
+            "shouldn’t be satisfied with drinking only bottled water"
+          ]
+        },
+        {
+          "key": "Q78",
+          "number": "78",
+          "stem": "According to the author, tap water is _______.",
+          "score": 2,
+          "choices": [
+            "as safe as bottled water",
+            "more likely to be polluted",
+            "healthier than bottled water",
+            "less convenient than bottled water"
+          ]
+        },
+        {
+          "key": "Q79",
+          "number": "79",
+          "stem": "The underlined part “going bottle free” (in Para. 4) means “_______”.",
+          "score": 2,
+          "choices": [
+            "making bottled water free",
+            "abandoning bottled water",
+            "recycling used water bottles",
+            "providing free water containers"
+          ]
+        },
+        {
+          "key": "Q80",
+          "number": "80",
+          "stem": "Why does Peffers ask people to say “I’ll have tap.” loudly?",
+          "score": 2,
+          "choices": [
+            "To encourage them to set an example for others to follow.",
+            "To advise them to save the money for one more dessert.",
+            "To remind them to be aware of their social status.",
+            "To persuade them to speak confidently in public."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 37,
+      "no": "第四部分",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "假设你是卜曼宜，你购买了一部某外国公司生产的手机，因有质量问题，要求该公司更换。请根据下列要点，用英文写一封电子邮件。\n要点：\n1、 问题：手机不响铃，不能发短信；\n该产品已售完，无法更换；\n型号新，无配件，无法维修。\n2、 要求：公司应尽快予以更换。\n注意：1、 词数为100左右；\n2、 参考词汇：配件—— spare part;\n3、 电子邮件的开头和结尾已为你写好（不计入你所写词数）；\n4、已给出的电子邮件的开头和结尾不得抄入答题卡。\n（以下内容不得抄入答题卡）\nDear Sir,\nI am writing to you for the mobile phone of Dephone-S250 I bought on 20th Apr. 2008 at Tele Mall in Wuhan, P.R. China. …\nThank you for your consideration.\nSincerely yours,\nBu Manyi",
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

@@ -1,0 +1,408 @@
+{
+  "year": 2017,
+  "paper": "天津 2017 B",
+  "category": "分场",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "按场次与适用地区对照，见分场及卷型另核表",
+  "items": 15,
+  "listeningStatus": "可读 8 组听力原文",
+  "listeningGroups": 8,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Mary, will you be ready to leave at eight?"
+        },
+        {
+          "speaker": "B",
+          "text": "No way. I'll need one more hour."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "When can the woman leave?",
+          "choices": [
+            "At 7:00.",
+            "At 8:00.",
+            "At 9:00."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Do you want the same hairstyle as last time?"
+        },
+        {
+          "speaker": "A",
+          "text": "The same on top, but I'd like it a little longer in the back."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What is the man about to do?",
+          "choices": [
+            "Go to a bank.",
+            "Try on a coat.",
+            "Have his hair cut."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "What are you going to do tonight?"
+        },
+        {
+          "speaker": "A",
+          "text": "I'm going to do some jogging—if the weather's OK. What about you?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm going to visit my friends."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What is the woman going to do tonight?",
+          "choices": [
+            "Go jogging.",
+            "Visit her friends.",
+            "Date the man."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "What are you planning to do after you finish university?"
+        },
+        {
+          "speaker": "A",
+          "text": "I'm taking a year out to travel, and when I come back, I'm going to look for a job."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What are the speakers talking about?",
+          "choices": [
+            "Plans after graduation.",
+            "Travel experiences.",
+            "Job opportunities."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you going camping this weekend?"
+        },
+        {
+          "speaker": "B",
+          "text": "It depends on the weather. If it's sunny we'll go."
+        },
+        {
+          "speaker": "A",
+          "text": "I heard it's going to rain."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What would the woman most probably do this weekend?",
+          "choices": [
+            "Fly a kite.",
+            "Stay at home.",
+            "Go camping."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–8",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hi, Kate. Have any plans for the weekend?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, I'm really excited. I'm going up to New York City for a couple of days."
+        },
+        {
+          "speaker": "A",
+          "text": "That's a coincidence. My roommate's going to New York, too. Are you driving? Maybe you two could ride together."
+        },
+        {
+          "speaker": "B",
+          "text": "No, I'm going there by train. I've already got my ticket."
+        },
+        {
+          "speaker": "A",
+          "text": "So what are you going to do in New York?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm visiting a friend I met last summer at the music camp. Remember I went to a music camp in Michigan? I shared a room with Laura and she's just moved to New York. So I'm going up to see her new place."
+        },
+        {
+          "speaker": "A",
+          "text": "Wow, you two probably have a lot to talk about."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Guess what we are going to do Saturday night."
+        },
+        {
+          "speaker": "A",
+          "text": "Something to do with music, I bet."
+        },
+        {
+          "speaker": "B",
+          "text": "Right. We are going to a concert at Lincoln Center."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "How will Kate travel to her destination?",
+          "choices": [
+            "By train.",
+            "By car.",
+            "By air."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "Where did Laura and Kate meet?",
+          "choices": [
+            "On a train.",
+            "At a camp.",
+            "At a concert."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What do Laura and Kate have in common?",
+          "choices": [
+            "They both like music.",
+            "They both enjoy travelling.",
+            "They both live in New York."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "9–11",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Good morning, can I help you?"
+        },
+        {
+          "speaker": "A",
+          "text": "I'd like to make a complaint about my holiday in Italy last week."
+        },
+        {
+          "speaker": "B",
+          "text": "I'm sorry to hear that. What exactly was the problem?"
+        },
+        {
+          "speaker": "A",
+          "text": "First of all, the bus taking us to the hotel broke down and we had to wait for over two hours in the hot sun. Then when we got to the hotel we found our room hadn't been cleaned."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, dear, did you complain to the hotel staff?"
+        },
+        {
+          "speaker": "A",
+          "text": "Of course, but we were told all the housekeepers were off duty. Anyway, that's not all. The people in the room above sounded like they were having all-night parties, every night. I demanded another room but they told me the hotel was full."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, I see."
+        },
+        {
+          "speaker": "A",
+          "text": "And worst of all, the food in the hotel restaurant was terrible. It was so bad that we had to eat out all the time. But we had already paid for meals in the price of our holiday."
+        },
+        {
+          "speaker": "B",
+          "text": "I do apologise."
+        },
+        {
+          "speaker": "A",
+          "text": "I want to see the manager."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What happened to the bus?",
+          "choices": [
+            "It went down the hill.",
+            "It broke up on the way.",
+            "It stopped working halfway."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "Why was the man unhappy with the hotel?",
+          "choices": [
+            "His room was noisy at night.",
+            "The housekeepers were impolite.",
+            "The manager was off duty."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What was the man most unsatisfied with?",
+          "choices": [
+            "The mess.",
+            "The price.",
+            "The food."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "12–15",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Now I'd like to talk to you, at the end of today's lecture, about the final exam. The exam will be held next Thursday, the last day of the exam week. Unlike the midterm exam, this test will not include multiple-choice questions. It'll consist entirely of essays. You'll have to answer three of the five essay questions. The exam will be quite thorough, which means you'll be responsible for all of the subject matter we've covered in class. I would suggest you review your midterm papers as well as the textbooks and your class notes. The final exam will take up 50% of your grade in the course. The research project will take up 20%, and the mid-term exam 30%. I'll be in my office almost all day on Tuesday next week. If you run into any problems, please feel free to drop in. Good luck with your studying, and I'll see you all on Thursday."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "When will the students take the exam?",
+          "choices": [
+            "On a Tuesday.",
+            "On a Wednesday.",
+            "On a Thursday."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What type of questions will be in the exam?",
+          "choices": [
+            "Essay questions.",
+            "Short answer questions.",
+            "Multiple-choice questions."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What will take up 20% of a student's grade?",
+          "choices": [
+            "The final exam.",
+            "The research project.",
+            "The midterm exam."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "When does this talk most likely take place?",
+          "choices": [
+            "On the last day of the exam week.",
+            "During the midterm week.",
+            "On the last day of class."
+          ],
+          "score": 1.5
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

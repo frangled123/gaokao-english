@@ -1,0 +1,408 @@
+{
+  "year": 2013,
+  "paper": "天津 2013 B",
+  "category": "分场",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "按场次与适用地区对照，见分场及卷型另核表",
+  "items": 15,
+  "listeningStatus": "可读 8 组听力原文",
+  "listeningGroups": 8,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you have this style of shirt in my size?"
+        },
+        {
+          "speaker": "B",
+          "text": "I will check, but to tell you the truth I think this one is right for you."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "Where does the conversation probably take place?",
+          "choices": [
+            "At a shop.",
+            "At a bank.",
+            "At a barber's."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hi, Jennings, do you want to see a movie tonight? I've got two tickets."
+        },
+        {
+          "speaker": "B",
+          "text": "Thanks, but the Olympics are on the television."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What will the woman probably do tonight?",
+          "choices": [
+            "Buy tickets.",
+            "Watch TV.",
+            "See a movie."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Excuse me, can you tell me when the next flight to Boston will be? I need to be there before 7 this evening."
+        },
+        {
+          "speaker": "B",
+          "text": "We have a flight leaving here at 2:00 and arriving in Boston at 5:00."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "When will the man arrive in Boston if he takes the flight?",
+          "choices": [
+            "At 2 p.m.",
+            "At 5 p.m.",
+            "At 7 p.m."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Did you hear they are moving Cathy to the New York office?"
+        },
+        {
+          "speaker": "A",
+          "text": "They are? That's news to me."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What does the man mean?",
+          "choices": [
+            "He hasn't been to New York.",
+            "Cathy is not suitable for the job.",
+            "Nobody told him about it before."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Is it safe to leave those candles burning while we're out for dinner?"
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, wait here a second and I will put them out."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What does the woman remind the man to do?",
+          "choices": [
+            "Put out the candles.",
+            "Go out for dinner.",
+            "Wait for her."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–8",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What is it, Amy?"
+        },
+        {
+          "speaker": "B",
+          "text": "Er, Mr Smith, I've made a tough decision, I'm leaving the company."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I have to tell you that I'm quite surprised. Can I ask why? Are you unhappy working for us?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, no, not at all."
+        },
+        {
+          "speaker": "A",
+          "text": "Have you been given a better offer?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, no, I would never look for another job while working here. I think this is a fantastic place to work in."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, what's the problem then?"
+        },
+        {
+          "speaker": "B",
+          "text": "It's my mother. She's sick and needs someone to take care of her. I'm the only one who can do it."
+        },
+        {
+          "speaker": "A",
+          "text": "I'm sorry to hear that, but you don't need to quit over that. Why don't you just take leave of absence? We can hold your job for you until your mother gets better."
+        },
+        {
+          "speaker": "B",
+          "text": "Really? I didn't know that would be possible. Thank you, Sir."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "What is the possible relationship between the speakers?",
+          "choices": [
+            "Boss and clerk.",
+            "Nurse and patient.",
+            "Teacher and student."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "Why does the woman want to leave?",
+          "choices": [
+            "She is not happy working there.",
+            "She has been given a better offer.",
+            "She has to take care of her mother."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What will the woman probably do?",
+          "choices": [
+            "Quit the job.",
+            "Ask for leave.",
+            "Work as a doctor."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "9–11",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Oh, it is raining."
+        },
+        {
+          "speaker": "A",
+          "text": "This comes as a total shock to me, especially, since the weather report said mostly sunny."
+        },
+        {
+          "speaker": "B",
+          "text": "You can never trust that, but since we've come all the way to eat outdoors. Why don't we just move the blanket under that tree?"
+        },
+        {
+          "speaker": "A",
+          "text": "That's a great idea, it is still dry there. So long as it doesn't rain harder."
+        },
+        {
+          "speaker": "B",
+          "text": "You didn't happen to bring a spare blanket, did you? This one is wet now."
+        },
+        {
+          "speaker": "A",
+          "text": "I do have one in the car, I will go get it."
+        },
+        {
+          "speaker": "B",
+          "text": "And bring up the food. I'm really hungry."
+        },
+        {
+          "speaker": "A",
+          "text": "Where is it?"
+        },
+        {
+          "speaker": "B",
+          "text": "Didn't you bring the food?"
+        },
+        {
+          "speaker": "A",
+          "text": "I thought you were bringing the food."
+        },
+        {
+          "speaker": "B",
+          "text": "This is unbelievable. But I'm hungry, so what now?"
+        },
+        {
+          "speaker": "A",
+          "text": "What is the name of that restaurant you like so much again?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "How does the man feel about the rain?",
+          "choices": [
+            "Excited.",
+            "Afraid.",
+            "Surprised."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "Why are the speakers here?",
+          "choices": [
+            "To plant trees.",
+            "To have a picnic.",
+            "To buy a blanket."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What will the speakers probably do next?",
+          "choices": [
+            "Go to a restaurant.",
+            "Go to a park.",
+            "Go to a dry cleaner's."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "12–15",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Now, let's move on to the next topic. As we all know, community service is an important part of education at our university. We encourage all students to volunteer for at least one community activity before graduation. A new community program called One on One helps schoolchildren who have fallen behind. You might be interested in it because it offers the opportunity to do some teaching. You'll have to volunteer two hours a week for one semester. You can choose to help a child with math, English or both. Half-hour lessons are fine. So you can do a half hour of each subject two days a week. Professor Dodge will help you with lesson plans. He has office hours every Tuesday and Thursday afternoon. You can sign up for the program with him and begin teaching next week. I'm sure you will enjoy this community service and gain valuable experience at the same time. If you'd like to sign up or if you have any questions, please go to Professor Dodge's office this week."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What is the program “One on One” for?",
+          "choices": [
+            "Raising money.",
+            "Helping schoolchildren.",
+            "Teaching job-hunting skills."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "How long must a volunteer work each week?",
+          "choices": [
+            "Half an hour.",
+            "One hour.",
+            "Two hours."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What does Professor Dodge do in the program?",
+          "choices": [
+            "He gives advice to the volunteers.",
+            "He teaches part-time in a primary school.",
+            "He helps students prepare for graduation."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What should students who are interested in the program do?",
+          "choices": [
+            "Contact the primary school.",
+            "Sign up for a competition.",
+            "Go to Professor Dodge."
+          ],
+          "score": 1.5
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

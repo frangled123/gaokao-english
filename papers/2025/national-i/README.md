@@ -2,6 +2,8 @@
 
 考试时间 120 分钟　·　满分 150 分　·　按原卷题号展示
 
+[试卷 TXT](paper.txt) · [听力 TXT](listening.txt)
+
 [返回总目录](../../../README.md) · [分角色听力原文](listening.md) · [题目数据](questions.json) · [卷别与来源](paper.json)
 
 [听力](#listening)　[阅读](#reading)　[语言运用](#language)　[写作](#writing)
@@ -409,6 +411,8 @@ Moving goods and people around the world is responsible for a large part of glob
 
 ![2018 年各类运输方式的排放占比](figures/carbon.svg)
 
+[查看重绘图](figures/carbon.svg) · [印刷 PDF](figures/carbon.pdf)
+
 <details><summary>排放数据文字版</summary>
 
 ROAD VEHICLES: ROAD(PASSENGER) 45.1%
@@ -424,6 +428,8 @@ SHIPPING 10.6%. OTHER 2.2%.
 The fuels for transport need to be not just green, cheap and powerful, but also lightweight and safe enough to be carried around. Each mode of transport has its specific fuel needs. Much is still to be settled, but here are some of the solutions to get us going green.
 
 ![未来运输燃料](figures/future.svg)
+
+[查看重绘图](figures/future.svg) · [印刷 PDF](figures/future.pdf)
 
 <details><summary>未来燃料文字版</summary>
 

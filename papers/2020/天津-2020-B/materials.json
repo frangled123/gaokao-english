@@ -1,0 +1,420 @@
+{
+  "year": 2020,
+  "paper": "天津 2020 B",
+  "category": "分场",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "按场次与适用地区对照，见分场及卷型另核表",
+  "items": 15,
+  "listeningStatus": "可读 8 组听力原文",
+  "listeningGroups": 8,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "What did you get for lunch?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I wanted a hamburger, but there weren't any left, so I had a hot dog."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What did the man have for lunch?",
+          "choices": [
+            "A hot dog.",
+            "A hamburger.",
+            "Nothing."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What are you listening to? Music?"
+        },
+        {
+          "speaker": "B",
+          "text": "A Chinese lesson, actually. I'm learning Chinese and there's a test coming up."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What is the woman going to do?",
+          "choices": [
+            "See a musical.",
+            "Take an exam.",
+            "Teach Chinese."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I do hope Peter does well this semester."
+        },
+        {
+          "speaker": "B",
+          "text": "When our son promises to get good marks, you can count on him."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What is the most probable relationship between the speakers?",
+          "choices": [
+            "Mother and son.",
+            "Husband and wife.",
+            "Professor and student."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "It seems like we've been walking all day. I could go for a glass of ice tea."
+        },
+        {
+          "speaker": "A",
+          "text": "OK. It's my treat, since you paid last time."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What does the man mean?",
+          "choices": [
+            "He will pay for the ice tea.",
+            "He doesn't like walking.",
+            "He was treated badly last time."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How do you like the movie?"
+        },
+        {
+          "speaker": "B",
+          "text": "Considering the reviews, I was expecting a much better film."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "How does the woman find the movie?",
+          "choices": [
+            "Frightening.",
+            "Entertaining.",
+            "Disappointing."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–8",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Michael, what time did you get up this morning?"
+        },
+        {
+          "speaker": "A",
+          "text": "About seven, oh no, six."
+        },
+        {
+          "speaker": "B",
+          "text": "Really, is that your normal schedule?"
+        },
+        {
+          "speaker": "A",
+          "text": "I usually get up around six, and go to bed around eleven."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I always wake up at first sunlight. I can't sleep once it's light outside."
+        },
+        {
+          "speaker": "A",
+          "text": "You're like a natural animal."
+        },
+        {
+          "speaker": "B",
+          "text": "Exactly. Actually I never use an alarm clock. Do you have to have an alarm clock when you get up?"
+        },
+        {
+          "speaker": "A",
+          "text": "Sometimes, but I almost never need it. My dog will wake me up."
+        },
+        {
+          "speaker": "B",
+          "text": "That's what I was wondering."
+        },
+        {
+          "speaker": "A",
+          "text": "She has a natural cycle, so at six in the morning, you start to hear her trying to get attention."
+        },
+        {
+          "speaker": "B",
+          "text": "That's so cool. So do you walk your dog in the morning?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yeah, she needs a walk. So I've got this two-mile route. Almost the exact same route every morning. It takes about 30 minutes."
+        },
+        {
+          "speaker": "B",
+          "text": "Cool."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "At what time did the man get up this morning?",
+          "choices": [
+            "About 6:00.",
+            "About 7:00.",
+            "About 11:00."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What do we know about the woman?",
+          "choices": [
+            "She always wakes up naturally.",
+            "She is usually woken up by a dog.",
+            "She sometimes uses an alarm clock."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "How does the man walk his dog every morning?",
+          "choices": [
+            "By taking a random walk.",
+            "By taking a two-mile route.",
+            "By taking a 20-minute trip."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "9–11",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Excuse me. I'm working on a project on the recent modernization of this railway station. Would you answer some questions please?"
+        },
+        {
+          "speaker": "B",
+          "text": "Certainly."
+        },
+        {
+          "speaker": "A",
+          "text": "Right. Could you tell me where you are travelling to please?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm going to visit my family in Budapest."
+        },
+        {
+          "speaker": "A",
+          "text": "Um right. Now what do you think about the new restaurant?"
+        },
+        {
+          "speaker": "B",
+          "text": "I've only had fast food, and didn't go for the other things in the menu. I think it is pretty good though."
+        },
+        {
+          "speaker": "A",
+          "text": "Right. Thank you. How about the new parking facilities?"
+        },
+        {
+          "speaker": "B",
+          "text": "Very convenient but expensive, I think."
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, OK. The transport link to the station, what do you think about that?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I came by car, so I don't really know."
+        },
+        {
+          "speaker": "A",
+          "text": "Okay. What about the new signs in the station?"
+        },
+        {
+          "speaker": "B",
+          "text": "It's as bad as it's ever been. I've been going around in circles. You follow a sign and you find it pointing the other way."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What is the man doing?",
+          "choices": [
+            "Waiting for boarding.",
+            "Asking for directions.",
+            "Carrying out research."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What is the woman's opinion about the railway station?",
+          "choices": [
+            "The new restaurant is good.",
+            "Parking is inexpensive there.",
+            "The transport link is convenient."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What does the woman think of the new signs?",
+          "choices": [
+            "They are improved.",
+            "They are confusing.",
+            "They are instructive."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "12–15",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Good news! I've received approval to start Central High School's first ever film club. I'm going to be in charge of the club and we're going to have our first meeting next Thursday after school, right here in my classroom. I hope to see lots of you here. In fact, the number of student votes we received to start a film club is the most ever here in our school. So if you're not here on time, you might not get a seat! Well, the purpose of the club is to watch and discuss movies. We'll be watching older movies regularly, but occasionally we'll organize an outing to see something in the theater. This club is going to be fun, but also very educational. We're not just going to watch films. We're going to discuss them and analyze them. That means talking about the characters, the story lines..., like what I do with my students in the literature class. I'm pretty sure it'll help your grades too. So, I hope to see you all then."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What do we know about the first meeting of the club?",
+          "choices": [
+            "It will be held next Thursday.",
+            "It will be in the student center.",
+            "Everyone is required to attend."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "Why is the audience advised to arrive on time?",
+          "choices": [
+            "To sign up for an outing.",
+            "To vote for films to watch.",
+            "To be sure of getting a seat."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What club activities will be organized regularly?",
+          "choices": [
+            "Making short films.",
+            "Going to the cinema.",
+            "Watching older movies."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What is most probably the speaker?",
+          "choices": [
+            "A film director.",
+            "A school teacher.",
+            "A theater manager."
+          ],
+          "score": 1.5
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

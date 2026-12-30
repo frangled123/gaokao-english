@@ -1,0 +1,1390 @@
+{
+  "year": 2008,
+  "paper": "全国Ⅰ卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "新浪教育同期原卷及参考剪图",
+  "items": 86,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I think it's going to rain."
+        },
+        {
+          "speaker": "B",
+          "text": "I guess so. The skies are dark and cloudy."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What is the weather like?",
+          "choices": [
+            "It's raining.",
+            "It's cloudy.",
+            "It's sunny."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Lucy is going back to China next month, Alice."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, really?"
+        },
+        {
+          "speaker": "A",
+          "text": "And she will not take Richard this time."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "Who will go to China next month?",
+          "choices": [
+            "Lucy.",
+            "Alice.",
+            "Richard."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I hate to say it. But Jacky isn't doing well in the film."
+        },
+        {
+          "speaker": "A",
+          "text": "Well. I think he's only playing a different type of role. My sister thinks he is still the best."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What are the speakers talking about?",
+          "choices": [
+            "The man's sister.",
+            "A film.",
+            "An actor."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Professor Miners, could I talk to you about my paper?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure. Come to my office between two to three. It's Room 340."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "Where will the speakers meet?",
+          "choices": [
+            "In Room 340.",
+            "In Room 314.",
+            "In Room 223."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "OK. Time to go home."
+        },
+        {
+          "speaker": "A",
+          "text": "I can't. I haven't finished the report about the newly opened restaurant."
+        },
+        {
+          "speaker": "B",
+          "text": "Well. If you carry on working like that, you'll make yourself ill."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "Where does the conversation most probably take place?",
+          "choices": [
+            "In a restaurant.",
+            "In an office.",
+            "At home."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–8",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I haven't seen you for a long time. Where have you been?"
+        },
+        {
+          "speaker": "B",
+          "text": "I went to New York to visit my sister and stayed there for two months. Actually, I really went to meet my new nephew."
+        },
+        {
+          "speaker": "A",
+          "text": "That's great! How old is he?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well. He was five months old when I got there. And he could possibly be the most beautiful baby I have ever seen."
+        },
+        {
+          "speaker": "A",
+          "text": "What did you do in your sister's home?"
+        },
+        {
+          "speaker": "B",
+          "text": "I held the baby and played with him a lot, which was nice. But what I enjoyed most was feeding him."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Why did the woman go to New York?",
+          "choices": [
+            "To spend some time with the baby.",
+            "To look after her sister.",
+            "To find a new job."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "How old was the baby when the woman left New York?",
+          "choices": [
+            "Two months.",
+            "Five months.",
+            "Seven months."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What did the woman like doing most with the baby?",
+          "choices": [
+            "Holding him.",
+            "Playing with him.",
+            "Feeding him."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "9–11",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Air pollution is so bad in this city. I think the government should stop people from driving cars on certain days."
+        },
+        {
+          "speaker": "B",
+          "text": "You have a point. Air pollution is a problem. But not letting people drive on certain days is a bad idea. People have to go to work by car."
+        },
+        {
+          "speaker": "A",
+          "text": "I'm afraid I don't agree with you there. Reducing air pollution is really important. People are so used to driving that they don't think of other ways to do things. If we stop them from driving on certain days, maybe they could think of new ways to get around."
+        },
+        {
+          "speaker": "B",
+          "text": "I see your point. But I still think it wouldn't be possible to stop people from driving."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What are the speakers talking about?",
+          "choices": [
+            "A way to improve air quality.",
+            "A problem with traffic rules.",
+            "A suggestion for city planning."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What does the man suggest?",
+          "choices": [
+            "Limiting the use of cars.",
+            "Encouraging people to walk.",
+            "Warning drivers of air pollution."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What does the woman think about the man's idea?",
+          "choices": [
+            "It's interesting.",
+            "It's worth trying.",
+            "It's impractical."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "12–14",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Let's go and have lunch together."
+        },
+        {
+          "speaker": "B",
+          "text": "OK!"
+        },
+        {
+          "speaker": "A",
+          "text": "By the way, I'm thinking of going to New Zealand around Christmas for three weeks. It's such a beautiful country. I've never been there before."
+        },
+        {
+          "speaker": "B",
+          "text": "Have you booked a flight?"
+        },
+        {
+          "speaker": "A",
+          "text": "Not yet. I'm planning to book my flight in two weeks' time."
+        },
+        {
+          "speaker": "B",
+          "text": "Book your flight right now."
+        },
+        {
+          "speaker": "A",
+          "text": "Why?"
+        },
+        {
+          "speaker": "B",
+          "text": "Because the longer you leave it, the more expensive it will be. As a matter of fact, the prices may double at Christmas time. New Zealanders usually go home for Christmas."
+        },
+        {
+          "speaker": "A",
+          "text": "Then I'm going to book my flight tomorrow morning."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "How long will the man probably stay in New Zealand?",
+          "choices": [
+            "One week.",
+            "Two weeks.",
+            "Three weeks."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What advice does the woman give to the man?",
+          "choices": [
+            "Go to New Zealand after Christmas.",
+            "Book his flight as soon as possible.",
+            "Save more money for his trip."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What can we learn about flights to New Zealand at Christmas time?",
+          "choices": [
+            "They require early booking.",
+            "They can be twice as expensive.",
+            "They are on special offer."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "15–17",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hello!"
+        },
+        {
+          "speaker": "B",
+          "text": "Hello, Mike! This is Jane."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh. Hello, Jane!"
+        },
+        {
+          "speaker": "B",
+          "text": "Listen, Mike! I've got a real problem."
+        },
+        {
+          "speaker": "A",
+          "text": "What is it?"
+        },
+        {
+          "speaker": "B",
+          "text": "The car's broken down."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, not again."
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah. I checked the oil and I checked almost everything. It's just not starting at all."
+        },
+        {
+          "speaker": "A",
+          "text": "You have to get rid of it, you know."
+        },
+        {
+          "speaker": "B",
+          "text": "I know, I know. But look, the thing is, I've got to pick Tom up at the airport. Can I...?"
+        },
+        {
+          "speaker": "A",
+          "text": "Use my car? Yes, of course."
+        },
+        {
+          "speaker": "B",
+          "text": "That'll be great! It's very kind of you."
+        },
+        {
+          "speaker": "A",
+          "text": "Come around when you like. I don't need it till tonight."
+        },
+        {
+          "speaker": "B",
+          "text": "OK! I'll be around in about an hour. Thanks a lot!"
+        },
+        {
+          "speaker": "A",
+          "text": "It's all right. See you then!"
+        },
+        {
+          "speaker": "B",
+          "text": "See you!"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "Why did Jane call Mike?",
+          "choices": [
+            "To ask him to meet her.",
+            "To tell him about Tom.",
+            "To borrow his car."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "Where will Jane be in about one hour?",
+          "choices": [
+            "At Mike's place.",
+            "At the airport.",
+            "At a garage."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "What can we infer from the conversation?",
+          "choices": [
+            "Jane has just learned to drive.",
+            "Jane's car is in bad condition.",
+            "Mike will go to the airport."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "18–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "OK! When we met last week, we talked about different kinds of short stories and some well-known short story writers. I remember that many of you said you liked the American writer Ernest Hemingway, right? I hope you all followed my advice and finished reading his story “A Day's Wait”, because as I said, we're going to study it together in today's lesson. Now since you're supposed to have read this story, let's have some discussion. Please look at the four questions on the blackboard. First, when and where does the story take place? Second, what does the boy wait for in the story and what kind of person does he show himself to be? Third, what kind of person is the boy's father? Fourth, what is the writer's main purpose of writing this story? I'd like you to work in groups of four or five and present your answers in ten minutes. Is everything clear?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "What did the speaker ask the students to do the week before?",
+          "choices": [
+            "Write a short story.",
+            "Prepare for the lesson.",
+            "Learn more about the writer."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "Why does the speaker ask the questions?",
+          "choices": [
+            "To check the students' understanding of the story.",
+            "To draw the students' attention to reading skills.",
+            "To let the students discuss father-son relationships."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "What will the students do in 10 minutes?",
+          "choices": [
+            "Ask more questions.",
+            "Discuss in groups.",
+            "Give their answers."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Would you like to join me for a quick lunch before class?\n— ________, but I promised Nancy to go out with her.",
+      "score": 1,
+      "choices": [
+        "I’d like to",
+        "I like it",
+        "I don’t",
+        "I will"
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— What fruit is in season now?\n— Pears and apples, ________.",
+      "score": 1,
+      "choices": [
+        "I know",
+        "I think",
+        "I see",
+        "I feel"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The performance ________ nearly three hours, but few people left the theatre early.",
+      "score": 1,
+      "choices": [
+        "covered",
+        "reached",
+        "played",
+        "lasted"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Let’s learn to use the problem we are facing ________ a stepping-stone to future success.",
+      "score": 1,
+      "choices": [
+        "to",
+        "for",
+        "as",
+        "by"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The lawyer seldom wears anything other than a suit ________ the season.",
+      "score": 1,
+      "choices": [
+        "whatever",
+        "wherever",
+        "whenever",
+        "however"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "I like getting up very early in summer. The morning air is so good ________.",
+      "score": 1,
+      "choices": [
+        "to be breathed",
+        "to breathe",
+        "breathing",
+        "being breathed"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Have you known Dr. Jackson for a long time?\n— Yes, since she ________ the Chinese Society.",
+      "score": 1,
+      "choices": [
+        "has joined",
+        "joins",
+        "had joined",
+        "joined"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "You’re driving too fast. Can you drive ________?",
+      "score": 1,
+      "choices": [
+        "more slowly a bit",
+        "slowly a bit more",
+        "a bit more slowly",
+        "slowly more a bit"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The wet weather will continue tomorrow, when a cold front ________ to arrive.",
+      "score": 1,
+      "choices": [
+        "is expected",
+        "is expecting",
+        "expects",
+        "will be expected"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Which of the two computer games did you prefer?\n— Actually I didn’t like ________.",
+      "score": 1,
+      "choices": [
+        "both of them",
+        "either of them",
+        "none of them",
+        "neither of them"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Have you got any idea for the summer vacation?\n— I don’t mind where we go ________ there’s sun, sea and beach.",
+      "score": 1,
+      "choices": [
+        "as if",
+        "as long as",
+        "now that",
+        "in order that"
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The weather was ________ cold that I didn’t like to leave my room.",
+      "score": 1,
+      "choices": [
+        "really",
+        "such",
+        "too",
+        "so"
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The English spoken in the United States is only slightly different from ________ spoken in England.",
+      "score": 1,
+      "choices": [
+        "which",
+        "what",
+        "that",
+        "the one"
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "After studying in a medical college for five years, Jane ________ her job as a doctor in the countryside.",
+      "score": 1,
+      "choices": [
+        "set out",
+        "took over",
+        "took up",
+        "set up"
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Sorry, I made a mistake again.\n— ________. Practice more and you’ll succeed.",
+      "score": 1,
+      "choices": [
+        "Never mind",
+        "Certainly not",
+        "Not at all",
+        "Don’t mention it"
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 30.0,
+      "passage": "After the birth of my second child, I got a job at a restaurant. Having worked with an experienced [[Q36]] for a few days, I was [[Q37]] to wait tables on my own. All went [[Q38]] that first week. When Saturday night came, I was luckily [[Q39]] the tables not far from the kitchen. [[Q40]], I still felt it a little hard to carry the heavy trays (托盘).\nBefore I knew it, the [[Q41]] was full of people. I moved slowly, [[Q42]] every step. I remember how [[Q43]] I was when I saw the tray stand near the tables; it looked different from the one I was [[Q44]] on. It had nice handles (手柄), which made it [[Q45]] to move around. I was pleased with everything and began to [[Q46]] I was a natural at this job.\nThen, an old man came to me and said, “Excuse me, dear, my wife and I loved [[Q47]] you work. It seems your tray stand has been very [[Q48]] to you, but we are getting ready to [[Q49]] now, and my wife needs her [[Q50]] back.”\nAt first his [[Q51]] did not get across. “What was he talking about!” Then I got it. I had set my trays on his wife’s orthopedic walker (助步器). I stood frozen as ice, but my face was [[Q52]]. I wanted to get into a hole and [[Q53]].\nSince then, I have learned from many mistakes such as the one I just [[Q54]]. I have learned to be more [[Q55]] and not to be too sure of myself.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "manager",
+            "assistant",
+            "cook",
+            "waitress"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "promised",
+            "invited",
+            "allowed",
+            "advised"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "well",
+            "quickly",
+            "safely",
+            "wrong"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "left",
+            "given",
+            "brought",
+            "shown"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "Therefore",
+            "However",
+            "Otherwise",
+            "Finally"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "kitchen",
+            "street",
+            "restaurant",
+            "table"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "minding",
+            "changing",
+            "taking",
+            "saving"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "angry",
+            "calm",
+            "sad",
+            "happy"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "fixed",
+            "trained",
+            "loaded",
+            "waited"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "slower",
+            "lighter",
+            "quieter",
+            "easier"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "believe",
+            "agree",
+            "regret",
+            "pretend"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "letting",
+            "making",
+            "watching",
+            "having"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "useful",
+            "familiar",
+            "unusual",
+            "interesting"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "rest",
+            "order",
+            "eat",
+            "leave"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "bag",
+            "walker",
+            "tray",
+            "coat"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "idea",
+            "praise",
+            "message",
+            "need"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "cold",
+            "full of joy",
+            "pale",
+            "on fire"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "lie",
+            "hide",
+            "defend",
+            "stay"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "repeated",
+            "discovered",
+            "corrected",
+            "described"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "careful",
+            "patient",
+            "honest",
+            "practical"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "56–59",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Last week my youngest son and I visited my father at his new home in Tucson, Arizona. He moved there a few years ago, and I was eager to see his new place and meet his friends.\nMy earliest memories of my father are of a tall, handsome, successful man devoted to his work and family, but uncomfortable with his children. As a child I loved him; as a school girl and young adult (成年人) I feared him and felt bitter about him. He seemed unhappy with me unless I got straight A’s and unhappy with my boyfriends if their fathers were not as “successful” as he was. Whenever I went out with him on weekends, I used to struggle to think up things to say, feeling on guard.\nOn the first day of my visit, we went out with one of my father’s friends for lunch at an outdoor cafe. We walked along that afternoon, did some shopping, ate on the street table, and laughed over my son’s funny facial expressions. Gone was my father’s critical(挑剔的) air and strict rules. Who was this person I knew as my father, who seemed so friendly and interesting to be around? What had held him back before?\nThe next day my dad pulled out his childhood pictures and told me quite a few stories about his own childhood. Although our times together became easier over the years, I never felt closer to him at that moment. After so many years, I’m at last seeing another side of my father. And in so doing, I’m delighted with my new friend. My dad, in his new home in Arizona, is back to me from where he was.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "Why did the author feel bitter about her father as a young adult?",
+          "score": 2,
+          "choices": [
+            "He was silent most of the time.",
+            "He was too proud of himself.",
+            "He did not love his children.",
+            "He expected too much of her."
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "When the author went out with her father on weekends, she would feel ______.",
+          "score": 2,
+          "choices": [
+            "nervous",
+            "sorry",
+            "tired",
+            "safe"
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "What does the author think of her father after her visit to Tucson?",
+          "score": 2,
+          "choices": [
+            "More critical.",
+            "More talkative.",
+            "Gentle and friendly.",
+            "Strict and hard-working."
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "The underlined words “my new friend” in the last paragraph refer to ______.",
+          "score": 2,
+          "choices": [
+            "the author’s son",
+            "the author’s father",
+            "the friend of the author’s father",
+            "the cafe owner"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "60–63",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "More than 10 years ago, it was difficult to buy a tasty pineapple (菠萝). The fruits that made it to the UK were green on the outside and, more often than not, hard with an unpleasant taste within. Then in 1996, the Del Monte Gold pineapple produced in Hawaii first hit our shelves.\nThe new type of pineapple looked more yellowy-gold than green. It was slightly softer on the outside and had a lot of juice inside. But the most important thing about this new type of pineapple was that it was twice as sweet as the hit-and-miss pineapples we had known. In no time, the Del Monte Gold took the market by storm, rapidly becoming the world’s best-selling pineapple variety, and delivering natural levels of sweetness in the mouth, up until then only found in tinned pineapple.\nIn nutrition(营养) it was all good news too. This nice-tasting pineapple contained four times more vitamin C(维生素C) than the old green variety. Nutritionists said that it was not only full of vitamins, but also good against some diseases. People were understandably eager to be able to buy this wonderful fruit. The new type of pineapple was selling fast, and the Del Monte Gold pineapple rapidly became a fixture in the shopping basket of the healthy eater.\nSeeing the growing market for its winning pineapple, Del Monte tried to keep the market to itself. But other fruit companies developed similar pineapples. Del Monte turned to law for help, but failed. Those companies argued successfully that Del Monte’s attempts to keep the golden pineapple for itself were just a way to knock them out of the market.",
+      "parts": [
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "We learn from the text that the new type of pineapple is ______.",
+          "score": 2,
+          "choices": [
+            "green outside and sweet inside",
+            "good-looking outside and soft inside",
+            "yellowy-gold outside and hard inside",
+            "a little soft outside and sweet inside"
+          ]
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "Why was the new type of pineapple selling well?",
+          "score": 2,
+          "choices": [
+            "It was rich in nutrition and tasted nice.",
+            "It was less sweet and good for health.",
+            "It was developed by Del Monte.",
+            "It was used as medicine."
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "The underlined word “fixture” in Paragraph 3 probably refers to something ______.",
+          "score": 2,
+          "choices": [
+            "that people enjoy eating",
+            "that is always present",
+            "that is difficult to get",
+            "that people use as a gift"
+          ]
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "We learn from the last paragraph that Del Monte ______.",
+          "score": 2,
+          "choices": [
+            "allowed other companies to develop pineapples",
+            "succeeded in keeping the pineapple for itself",
+            "tried hard to control the pineapple market",
+            "planned to help the other companies"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "64–67",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "It is often necessary to release a fish, that is, set it free after catching, because it is too small, or you just don’t want to take it home to eat. In some cases, releasing fish is a good measure that will help keep fish variety and build their population size. The Department of Game and Inland Fisheries (DGIF) encourages fishermen who practice catch-and-release fishing to use a few simple skills when doing so. The advice provided below will help make sure that the fish you release will survive (存活) to bite again another day.\n—When catching a fish, play it quickly and keep the fish in the water as much as possible. Don’t use a net in landing the fish and release it quickly to prevent it from dying.\n—Hold the fish gently. Do not put your fingers in its eyes. Don’t wipe the scales (鱼鳞) off the fish because it might cause it to develop a disease and reduce its chance of survival.\n—Remove your hook (鱼钩) quickly. If the hook is too deep or hooked in the stomach, cut the line and leave the hook in. The hook left inside will cause no serious problem to the fish.\n—Take good care of the fish by moving it gently in water. Release the fish when it begins to struggle and is able to swim.\n—Do not hold fish in a bucket or some other containers and later decide to release it. If you are going to release a fish, do so right away.\nWith a little care and by following the suggestions given above, you can give the released fish a better chance of survival.",
+      "parts": [
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "People sometimes set a fish free after catching it because they _________.",
+          "score": 2,
+          "choices": [
+            "don’t want it to die",
+            "hope it will grow quickly",
+            "don’t want to have it as food",
+            "want to practice their fishing skills"
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "Which of the following will probably make a fish ill?",
+          "score": 2,
+          "choices": [
+            "Taking the hook off it.",
+            "Removing its scales.",
+            "Touching its eyes",
+            "Holding it in your hand."
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "A proper way to release a fish is to _________.",
+          "score": 2,
+          "choices": [
+            "move it in water till it can swim",
+            "take the hook out of its stomach",
+            "keep it in a bucket for some time",
+            "let it struggle a little in your hand"
+          ]
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "What is the purpose of the text?",
+          "score": 2,
+          "choices": [
+            "To show how to enjoy fishing.",
+            "To persuade people to fish less often.",
+            "To encourage people to set fish free.",
+            "To give advice on how to release fish."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "68–71",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Holidays\nHoliday News\nVacancies(空位) now and in the school holidays at a country hotel in Devon. This comfortable, friendly home-from-home lies near the beautiful quiet countryside, but just a drive away from the sea. The food is simple but good. Children and pets are welcome. Reduced prices for low season.\n\nThe Snowdonia Centre\nThe Snowdonia Centre for young mountain climbers has a mountain climbing lesson. The beginners’ costs are £57 for a week, including food and rooms. Equipment is included except walking shoes, which can be hired at a low cost.\nYou must be in good health and prepared to go through a period of body exercises. This could be the beginning of a lifetime of mountain climbing adventure.\n\nThe World Sea Trip of a Lifetime\nOur World Sea Trip of 2008 will be unlike any holiday you have ever been on before. Instead of one hotel after another, with all its packing and unpacking, waiting and travelling, you just go to bed in one country and wake up in another.\nOn board the ship, you will be well taken care of. Every meal will be first-class and every cabin like your home.\nDuring the trip, you can rest on deck(甲板), enjoy yourself in the games rooms and in the evening dance to our musical team and watch our wonderful play.\nYou will visit all the places most people only dream about — from Acapulco and Hawaii to Tokyo and Hong Kong.\nFor a few thousand pounds, all you’ve ever hoped for can be yours.",
+      "parts": [
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "What can you do if you like to go on holidays with pets?",
+          "score": 2,
+          "choices": [
+            "Choose the holiday in Devon.",
+            "Go to the Snowdonia Centre.",
+            "Join the World Sea Trip of 2008.",
+            "Visit Acapulco and Hawaii."
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "In what way is the Snowdonia Centre different from the other two holidays?",
+          "score": 2,
+          "choices": [
+            "It provides chances of family gatherings.",
+            "It provides customers with good food.",
+            "It offers a sports lesson.",
+            "It offers comfortable rooms."
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "What is special about the World Sea Trip of 2008?",
+          "score": 2,
+          "choices": [
+            "You can have free meals on deck every day.",
+            "You can sleep on a ship and tour many places.",
+            "You will have chances to watch and act in a play.",
+            "You have to do your own packing and unpacking."
+          ]
+        },
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "At the Snowdonia Centre, the beginners’ costs of £57 do not cover ________.",
+          "score": 2,
+          "choices": [
+            "food",
+            "rooms",
+            "body exercises",
+            "walking shoes"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "72–75",
+      "section": "阅读 E",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Edward Wilson is America’s, if not the world’s, leading naturalist. In The Future of Life, he takes us on a tour of the world’s natural resources (资源). How are they used? What has been lost? What remains and is it able to continue with the present speed of use? Wilson also points out the need to understand fully the biodiversity (生物多样性) of our earth.\nWilson begins with an open letter to the pioneer in environment (环境) protection, Henry David Thoreau. He compares today’s Walden Pond with that of Thoreau’s day. Wilson will use such comparisons for the rest of the book. The problem is clear: man has done great damage to his home over the years. Can the earth, with human help, be made to return to biodiversity levels that will be able to support us in the future?\nBiodiversity, Wilson argues, is the key to settling many problems the earth faces today. Even our agricultural crops can gain advantages from it. A mere hundred species (物种) are the basis of our food supply, of which but twenty carry the load. Wilson suggests changing this situation by looking into ten thousand species that could be made use of, which will be a way to reduce the clearing of the natural homes of plants and animals to enlarge farming areas.\nAt the end of the book, Wilson discusses the importance of human values in considering the environment. If you are to continue to live on the earth, you may well read and act on the ideas in this book.",
+      "parts": [
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "We learn from the text that Wilson cares most about ______.",
+          "score": 2,
+          "choices": [
+            "the environment for plants",
+            "the biodiversity of our earth",
+            "the waste of natural resources",
+            "the importance of human values"
+          ]
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "How many species are most important to our present food supply?",
+          "score": 2,
+          "choices": [
+            "Twenty.",
+            "Eighty.",
+            "One hundred",
+            "Ten thousand."
+          ]
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "Wilson suggests that one way to keep biodiversity is to _______.",
+          "score": 2,
+          "choices": [
+            "learn how to farm scientifically",
+            "build homes for some dying species",
+            "make it clear what to eat",
+            "use more species for food"
+          ]
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "We can infer that the text is _______.",
+          "score": 2,
+          "choices": [
+            "a description of natural resources",
+            "a research report",
+            "a book review",
+            "an introduction to a scientist."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "76–85",
+      "section": "短文改错",
+      "task": "综合运用",
+      "stem": "对短文中标有行号的每一行作出判断。如无错误，画一个勾（√）。如有错误，每行只有一个错误，请按下列情况改正。\n此行多一个词：把多余的词用斜线（＼）划掉，写出该词并也用斜线划掉。\n此行缺一个词：在缺词处加一个漏字符号（^），写出该加的词。\n此行错一个词：在错的词下划一横线，写出改正后的词。\n注意：原行没有错的不要改。",
+      "score": 10,
+      "passage": "Dear Alice,\nL1  I have just got some good news to tell to you.\nL2  I win a national prize for painting last week.\nL3  My father was so pleasing that he suggested\nL4  I go to England for a holiday. I’d like to staying\nL5  there for half a month, visiting place of interest\nL6  or practicing my English as well. We’ve been\nL7  writing to each for nearly a year now. I have\nL8  often dreamed of talk face to face with you.\nL9  I imagine you’ll be at vacation yourself by that\nL10  time. Perhaps we could go out to do some\nsightseeing together.\nBest,\nLily",
+      "parts": [
+        {
+          "key": "Q76",
+          "number": "76",
+          "stem": "第 1 行",
+          "score": 1
+        },
+        {
+          "key": "Q77",
+          "number": "77",
+          "stem": "第 2 行",
+          "score": 1
+        },
+        {
+          "key": "Q78",
+          "number": "78",
+          "stem": "第 3 行",
+          "score": 1
+        },
+        {
+          "key": "Q79",
+          "number": "79",
+          "stem": "第 4 行",
+          "score": 1
+        },
+        {
+          "key": "Q80",
+          "number": "80",
+          "stem": "第 5 行",
+          "score": 1
+        },
+        {
+          "key": "Q81",
+          "number": "81",
+          "stem": "第 6 行",
+          "score": 1
+        },
+        {
+          "key": "Q82",
+          "number": "82",
+          "stem": "第 7 行",
+          "score": 1
+        },
+        {
+          "key": "Q83",
+          "number": "83",
+          "stem": "第 8 行",
+          "score": 1
+        },
+        {
+          "key": "Q84",
+          "number": "84",
+          "stem": "第 9 行",
+          "score": 1
+        },
+        {
+          "key": "Q85",
+          "number": "85",
+          "stem": "第 10 行",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "第四部分第二节",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "假定你是李华，从小喜爱大熊猫（panda），一直通过有关网站（website）关注三年前在美国圣迭哥动物园出生的大熊猫“苏琳”和她的母亲“白云”。现在苏琳即将三岁。请根据以下要点给动物园工作人员写一封信：\n1. 自我介绍；\n2. 祝贺苏琳生日；\n3. 感谢工作人员；\n4. 索取苏琳三岁生日照。\n注意：\n1. 词数100左右；\n2. 可以适当增加细节，以使行文连贯；\n3. 开头语已为你写好。\nDear Sir/Madam,\nGreetings from China!\n________\nYours truly,\nLi Hua",
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

@@ -1,0 +1,1538 @@
+{
+  "year": 2005,
+  "paper": "江西卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "新浪同期 21 题至作文分题图与江西文字稿",
+  "items": 86,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Very nice skirts. How much are they?"
+        },
+        {
+          "speaker": "A",
+          "text": "$10 each and $1 off if people buy two. They're on sale."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "How much will the woman pay if she buys two skirts?",
+          "choices": [
+            "＄18.",
+            "＄19.",
+            "＄20."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I know you want to talk about this report. But I'd like to talk about my new computer."
+        },
+        {
+          "speaker": "B",
+          "text": "Let's keep to the point. We can talk about that later. All right?"
+        },
+        {
+          "speaker": "A",
+          "text": "OK."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What will the speakers discuss?",
+          "choices": [
+            "A report.",
+            "A computer.",
+            "A report on computer."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Bill, that is a lovely painting in your living-room."
+        },
+        {
+          "speaker": "A",
+          "text": "I'm glad you like it. It's a Christmas gift from my son."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, it's beautiful. Your son has very good taste."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What are the speakers talking about?",
+          "choices": [
+            "A child.",
+            "A room.",
+            "A present."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "So how is your new roommate?"
+        },
+        {
+          "speaker": "B",
+          "text": "She really makes me angry."
+        },
+        {
+          "speaker": "A",
+          "text": "What happened?"
+        },
+        {
+          "speaker": "B",
+          "text": "She's always making loud noises at midnight. When I remind her, she's always rude."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What can we learn from this conversation?",
+          "choices": [
+            "The woman does not get along well with the man.",
+            "The woman does not get along well with her roommate.",
+            "The man will talk with the woman's roommate."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Excuse me, I'm looking for Mr Tang."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, he is not on this floor. He is on the fourth floor. Go down the stairs and turn left."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "Where are the two speakers now?",
+          "choices": [
+            "On the first floor.",
+            "On the fourth floor.",
+            "On the fifth floor."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you finish typing that report?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I did, but I worked late."
+        },
+        {
+          "speaker": "A",
+          "text": "But it must be a long report, I guess."
+        },
+        {
+          "speaker": "B",
+          "text": "Exactly. Twelve pages. I spent three hours on it."
+        },
+        {
+          "speaker": "A",
+          "text": "By the way, what time did you go home?"
+        },
+        {
+          "speaker": "B",
+          "text": "I left the office at nine o'clock. I got home at ten."
+        },
+        {
+          "speaker": "A",
+          "text": "What did you have for dinner?"
+        },
+        {
+          "speaker": "B",
+          "text": "I sent out for a sandwich and ate at my desk."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "What was the woman doing before she went home?",
+          "choices": [
+            "Typing a report.",
+            "Rewriting a report.",
+            "Reviewing a report."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "Where did the woman have her dinner?",
+          "choices": [
+            "In a restaurant.",
+            "In her office.",
+            "At home."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Ricky, what's going on? Fred just told me that you're going to be leaving us."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I really feel bad about it. But B. N. D. came up with a really good offer."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I didn't know that you were going to look for a new job."
+        },
+        {
+          "speaker": "B",
+          "text": "Just between you and me, I think we have some real problems in this department. Don't get me wrong. It has nothing to do with you, Frank. Everybody says you are an excellent manager."
+        },
+        {
+          "speaker": "A",
+          "text": "Problems, what problems? Do we have time to talk about it?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "Why does the man feel surprised?",
+          "choices": [
+            "The woman has found a new job.",
+            "The woman doesn't feel like leaving.",
+            "The woman disagrees with him."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What does the woman say about her department?",
+          "choices": [
+            "There is a lack of trust.",
+            "There are serious problems.",
+            "There is too much pressure."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–12",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "You know I just finished some very interesting research for the newspaper about things people do in their spare time."
+        },
+        {
+          "speaker": "A",
+          "text": "Really? What did you learn?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I talked to 20 people and 19 of them watch TV."
+        },
+        {
+          "speaker": "A",
+          "text": "That's interesting. I never watch it, do you?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not much. Anyway, about half of them, 9 people, play some kind of sport."
+        },
+        {
+          "speaker": "A",
+          "text": "I'm not surprised. People are getting more exercise these days."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, a few of them go to movies."
+        },
+        {
+          "speaker": "A",
+          "text": "Mm, I do, too."
+        },
+        {
+          "speaker": "B",
+          "text": "But here is the most interesting result: only one of them reads."
+        },
+        {
+          "speaker": "A",
+          "text": "That's terrible."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What are the speakers talking about?",
+          "choices": [
+            "Popular sports events.",
+            "TV programs people like best.",
+            "Things people do after work."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "How did the woman do the research?",
+          "choices": [
+            "She talked to people.",
+            "She sent letters to people.",
+            "She collected information from newspapers."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What do most people do in their spare time?",
+          "choices": [
+            "Go to movies.",
+            "Read books.",
+            "Watch TV."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13–16",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Excuse me, do you mind if I sit here?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not at all. Go ahead."
+        },
+        {
+          "speaker": "A",
+          "text": "Thanks."
+        },
+        {
+          "speaker": "B",
+          "text": "Are you going somewhere or meeting someone?"
+        },
+        {
+          "speaker": "A",
+          "text": "I am on my way to Washington. And you?"
+        },
+        {
+          "speaker": "B",
+          "text": "I am on my way to San Francisco."
+        },
+        {
+          "speaker": "A",
+          "text": "Really? I think San Francisco is probably the most exciting place in the U-S."
+        },
+        {
+          "speaker": "B",
+          "text": "So do I. No other city has as many good restaurants or as much good music."
+        },
+        {
+          "speaker": "A",
+          "text": "Is San Francisco your hometown?"
+        },
+        {
+          "speaker": "B",
+          "text": "I am from a very small town in Pennsylvania. I wouldn't want to live there again, either. I don't like small-town living very much."
+        },
+        {
+          "speaker": "A",
+          "text": "Neither do I, really. But small towns have their advantages: less traffic —"
+        },
+        {
+          "speaker": "B",
+          "text": "And friendlier people. You know, I'm beginning to feel homesick. By the way, where are you from?"
+        },
+        {
+          "speaker": "A",
+          "text": "China."
+        },
+        {
+          "speaker": "B",
+          "text": "China? But you speak English like a native speaker. I didn't have any idea."
+        },
+        {
+          "speaker": "A",
+          "text": "Now, excuse me. It's time for my flight. Well, nice talking to you."
+        },
+        {
+          "speaker": "B",
+          "text": "Me too. Bye!"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "Where does this conversation take place?",
+          "choices": [
+            "At the airport.",
+            "In a restaurant.",
+            "On the street."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "Why does the woman like San Francisco?",
+          "choices": [
+            "It has less traffic.",
+            "It has the best food and music.",
+            "People there are friendlier."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "Where does the woman come from?",
+          "choices": [
+            "Pennsylvania.",
+            "San Francisco.",
+            "China."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What does the woman think of the man's English?",
+          "choices": [
+            "Excellent.",
+            "Acceptable.",
+            "Strange."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "17–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Could you suggest some ways to bring family members closer together?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I feel it is very important for families to have regular meals together. One of my good childhood memories was dinner with my parents and two sisters. Because my husband and I both worked and our three children are busy with their studies, we seldom had a chance to get together with the family. But we thought it would be possible for us to sit down and enjoy meals together every week. First we tried setting three fixed days: Mondays, Wednesdays, and Fridays. But almost everyone was unhappy. Then my son had the idea that everyone told me his or her most convenient days and I would choose the two best days. For a while the children were still unhappy with the idea. They said they would rather spend time with their friends playing sports. Gradually, though, they began to see these evenings together as interesting and helpful. We laughed a lot. We made plans for trips. We discussed each other's problems. After a couple of months anyone who had to miss a family meal felt regretful. And now we all feel that we have been able to build stronger relationships within the family than we had before."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "How many people are there in the woman's family?",
+          "choices": [
+            "Three.",
+            "Four.",
+            "Five."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "What did the children think about having dinner together at home?",
+          "choices": [
+            "They thought it was funny.",
+            "They disliked the idea at first.",
+            "They preferred eating with friends."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "How often did the family finally decide to have meals together?",
+          "choices": [
+            "Every Sunday.",
+            "Twice a week.",
+            "Three times a week."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "Who finally set the time for these family dinners?",
+          "choices": [
+            "The children.",
+            "The father.",
+            "The woman speaker."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。\n例：It is generally considered unwise to give a child ______ he or she wants.\nA. however　B. whatever　C. whichever　D. whenever\n答案是 B。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q21",
+          "number": "21",
+          "stem": "—Shall I give you a ride as you live so far away?\n—Thank you. ______.",
+          "score": 1,
+          "choices": [
+            "It couldn’t be better",
+            "Of course you can",
+            "If you like",
+            "It’s up to you"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q22",
+          "number": "22",
+          "stem": "—Tom is never late for work. Why is he absent today?\n—Something ______ to him.",
+          "score": 1,
+          "choices": [
+            "must happen",
+            "should have happened",
+            "could have happened",
+            "must have happened"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q23",
+          "number": "23",
+          "stem": "—Hello, Mr. Smith. This is Larry Jackson. I am afraid I won’t be able to arrive on time for the meeting in your office.\n—______. We’ll wait for you.",
+          "score": 1,
+          "choices": [
+            "Hurry up",
+            "No doubt",
+            "Cheer up",
+            "That’s all right"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q24",
+          "number": "24",
+          "stem": "Cars do cause us some health problems—in fact far more serious ______ than mobile phones do.",
+          "score": 1,
+          "choices": [
+            "one",
+            "ones",
+            "it",
+            "those"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q25",
+          "number": "25",
+          "stem": "The schools themselves admit that not all children will be successful in the jobs ______ they are being trained.",
+          "score": 1,
+          "choices": [
+            "in that",
+            "for that",
+            "in which",
+            "for which"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q26",
+          "number": "26",
+          "stem": "My friend Martin was very sick with a strange fever; ______, he could neither eat nor sleep.",
+          "score": 1,
+          "choices": [
+            "as a result",
+            "after all",
+            "any way",
+            "otherwise"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q27",
+          "number": "27",
+          "stem": "If you grow up in ______ large family, you are more likely to develop ______ ability to get on well with ______ others.",
+          "score": 1,
+          "choices": [
+            "/; an; the",
+            "a; the; /",
+            "the; an; the",
+            "a; the; the"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q28",
+          "number": "28",
+          "stem": "Please tell me how the accident ______. I am still in the dark.",
+          "score": 1,
+          "choices": [
+            "came by",
+            "came upon",
+            "came to",
+            "came about"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q29",
+          "number": "29",
+          "stem": "______ and no way to reduce her pain and suffering from the terrible disease, the patient sought her doctor’s help to end her life.",
+          "score": 1,
+          "choices": [
+            "Having given up hope of cure",
+            "With no hope for cure",
+            "There being hope for cure",
+            "In the hope of cure"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q30",
+          "number": "30",
+          "stem": "I think you’ll grow ______ him when you know him better.",
+          "score": 1,
+          "choices": [
+            "liking",
+            "to be like",
+            "to like",
+            "to be liking"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q31",
+          "number": "31",
+          "stem": "The manager, ______ it clear to us that he didn’t agree with us, left the meeting room.",
+          "score": 1,
+          "choices": [
+            "who has made",
+            "having made",
+            "made",
+            "making"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q32",
+          "number": "32",
+          "stem": "Your uncle seems to be a good driver; ______, I wouldn’t dare to travel in his car.",
+          "score": 1,
+          "choices": [
+            "even so",
+            "even though",
+            "therefore",
+            "so"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q33",
+          "number": "33",
+          "stem": "The way he did it was different ______ we were used to.",
+          "score": 1,
+          "choices": [
+            "in which",
+            "in what",
+            "from what",
+            "from which"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q34",
+          "number": "34",
+          "stem": "—Must I turn off the gas after cooking?\n—Of course. You can never be ______ careful with that.",
+          "score": 1,
+          "choices": [
+            "enough",
+            "too",
+            "so",
+            "very"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q35",
+          "number": "35",
+          "stem": "—Hurry up! Alice and Sue are waiting for you at the school gate.\n—Oh! I thought they ______ without me.",
+          "score": 1,
+          "choices": [
+            "went",
+            "are going",
+            "have gone",
+            "had gone"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36–55",
+      "section": "第二部分 英语知识运用 第二节 完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，掌握其大意，然后从各题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 30.0,
+      "passage": "In the summer vacation of 1997, I was fixed with a job. I worked as a(n) [[Q36]] at Mr. Breen’s fruit shop. The fruit shop did [[Q37]] business. Most of the trade came from the housewives who lived in the neighbourhood, [[Q38]] he also had regular customers who arrived outside the shop in cars. Mr Breen [[Q39]] them all by name and they sometimes even had their order already made up, always [[Q40]] me to carry it out to their car. They were clearly long-standing customers, and I [[Q41]] they must have stayed faithful to him [[Q42]] he had promised to sell good quality [[Q43]]. He had a way with them — I had to [[Q44]] that. He called every woman “madam” for a start, [[Q45]] those who clearly were not, but when he [[Q46]] it, it did not sound like flattery（奉承）. It just sounded [[Q47]] in an old-fashioned way. He was a great chatter [[Q48]]. If he did not know them, he would greet them with a few [[Q49]] about the weather, [[Q50]] he did, he would ask about their families or make [[Q51]], always cutting his cloth [[Q52]] his customers. Whatever their bills came to, he [[Q53]] gave them back the few odd pence（零钱）, and I am sure they thought he was very generous（慷慨）. But I thought he was the opposite. He never [[Q54]] anything away. He was always looking for [[Q55]] for nothing.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "operator",
+            "assistant",
+            "waiter",
+            "secretary"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "good",
+            "poor",
+            "big",
+            "usual"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "so",
+            "when",
+            "therefore",
+            "but"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "sold",
+            "knew",
+            "gave",
+            "sent"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "making",
+            "letting",
+            "getting",
+            "keeping"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "wish",
+            "insist",
+            "declare",
+            "suppose"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "when",
+            "if",
+            "because",
+            "though"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "food",
+            "fruit",
+            "vegetables",
+            "drink"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "admit",
+            "expect",
+            "announce",
+            "promise"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "yet",
+            "only",
+            "just",
+            "even"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "told",
+            "said",
+            "spoke",
+            "talked"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "serious",
+            "strange",
+            "polite",
+            "familiar"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "as well",
+            "as usual",
+            "either",
+            "also"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "sayings",
+            "questions",
+            "words",
+            "speeches"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "and then",
+            "and so",
+            "even if",
+            "but if"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "preparations",
+            "jokes",
+            "repairs",
+            "friends"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "according to",
+            "due to",
+            "instead of",
+            "up to"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "never",
+            "ever",
+            "seldom",
+            "always"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "took",
+            "moved",
+            "threw",
+            "turned"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "something",
+            "anything",
+            "somebody",
+            "anybody"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "56–59",
+      "section": "第三部分 阅读理解 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。〔〕表示划线范围。",
+      "score": 8,
+      "passage": "He wishes the holiday season would end already. His back aches, his red suit feels like a spacesuit, his cheeks have gone tight from smiling for 12 hours —and still the kids keep coming and coming, like ants at a picnic. As Christmas becomes more commercialized（商业化） across the U.S. and Canada, so must Santas. As the holiday begins earlier each year, so must its 〔spokesmen〕.\nThe questions from children these days are harder than ever. Now, with thousands of children expecting a father or mother serving in Iraq or Afghanistan, the questions are as heart-breaking as they are unanswerable. For example, “Can you please bring Daddy home from the war in time for Christmas morning?”\nSantas also have a pretty good chance of getting sued（指控）. A professional Santa Claus in Canada told a story: A Santa had a girl on his knee, and he commented, “You have nice eyes and nice hair.” The girl later said it was sexual harassment（骚扰）. When a Santa feels anxious, he often shows it in the same ways ordinary people do: The Santas were always seen to hang around at the dinner table when the show ended. Many of them just sleep in bed for several days and don’t see other children again.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "In the first paragraph, “spokesmen” refers to ______.",
+          "score": 2,
+          "choices": [
+            "businessmen",
+            "political leaders",
+            "organisers of the activities",
+            "Santa Clauses"
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "The passage implies that the job of Santa Claus is ______.",
+          "score": 2,
+          "choices": [
+            "well-paid",
+            "very hard",
+            "worth doing",
+            "dangerous"
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "According to the third paragraph, Santas may sometimes be blamed for ______.",
+          "score": 2,
+          "choices": [
+            "doing something against the law",
+            "hanging around the dinner table",
+            "being lazy and sleeping in bed for days",
+            "not playing their roles as expected"
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "What would be the best title for the passage?",
+          "score": 2,
+          "choices": [
+            "Christmas: Not a Good Festival for Santas",
+            "Is Santa Claus Really Alive?",
+            "A Christmas Story",
+            "What Does Santa Claus Do for Children?"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "60–63",
+      "section": "第三部分 阅读理解 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 8,
+      "passage": "When a rather dirty, poorly dressed person kneels at your feet and puts out his hands to beg for a few coins, do you hurry on, not knowing what to do, or do you feel sad and hurriedly hand over some money? What should our attitude to beggars be? There can be no question that the world is full of terribly sad stories. It must be terrible to have no idea where our next meal is going to come from. It seems cruel not to give some money to beggars.\nCertainly, most of the world’s great religions（宗教） order us to be open-hearted and share what we have with those less fortunate than ourselves. But has the world changed? Maybe what was morally（道德方面） right in the old days, when one knew exactly who in the village had suffered misfortune and needed help, is no longer the best idea. Quite a few people will not give to beggars. Let us look at their arguments.\nFirst, some believe that many city beggars dress up on purpose to look pitiable and actually make a good living from begging. Giving to beggars only encourages this sort of evil（恶行）. Secondly, there is the worry that the money you give will be spent on beer, wine or drugs. Thirdly, there is the opinion that there is no real excuse for begging. One might be poor, but that is no reason for losing one’s sense of pride and self-dependence.\nRelated to this is the opinion that the problem should be dealt with by the government rather than ordinary people. Some people think beggars should go to the local government department and receive help.\nIt is hard to come to any final conclusion; there are various cases and we must deal with them differently. A few coins can save a life in some situations, and even if the money is wasted, that does not take away the moral goodness of the giver.",
+      "parts": [
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "What is mainly discussed in the passage?",
+          "score": 2,
+          "choices": [
+            "Moral deeds of people.",
+            "Religious activities of the church.",
+            "Moral goodness of the giver.",
+            "Arguments on giving to beggars."
+          ]
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "What can we infer from the sentence “But has the world changed?” in the second paragraph?",
+          "score": 2,
+          "choices": [
+            "People no longer know who suffers misfortune in the village.",
+            "Some people will not do what was morally right in the past.",
+            "We don’t meet with those who need help any more.",
+            "Now it is the government’s duty to help the beggars."
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "Which of the following is NOT mentioned in the passage?",
+          "score": 2,
+          "choices": [
+            "Some people dress up to pretend to be beggars.",
+            "Some beggars want money to help their children go to school.",
+            "Some beggars use the money to buy drugs.",
+            "Some beggars have no excuse for begging."
+          ]
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "In the last paragraph, the writer thinks that it is hard to come to any final conclusion, because ______.",
+          "score": 2,
+          "choices": [
+            "the cases can be so different",
+            "there are so many beggars",
+            "there is so much money wasted",
+            "there are so many different arguments"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "64–67",
+      "section": "第三部分 阅读理解 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 8,
+      "passage": "YOUR KIDS ARE AMAZING—especially compared with everybody else’s (who seem to cry all the time). How do you show your love for your kids this holiday season? With toys that are smooth and colorful, interactive and exciting. And with ones that have educational value—because you are the boss.\n1. FLAX ART HOSPITAL PUZZLE AND PLAY SET\nHere is a toy that doesn’t need power—and the kids have to put it together themselves. This 50-piece puzzle set is made of soft-edged hardwood and makes a complete hospital, with an X-ray room. It also includes eight patients, a car and a driver. $135; flaxart.com.\n2. TINY LOVE ACTIVITY BALL\nSure, it’s cool, but this colorful baby toy also develops problem solving and motor skills. It has a head and legs, a magnetic（磁性的） hand and a tail. Suitable for little ones from 6 to 36 months. $19.95; tinylove.com.\n3. ROBOSAPIEN\nThis small, remote-control robot is really powerful. It performs 67 preprogrammed functions（功能）, including throwing, kicking, picking up and dancing. You can even program your own function—which, sadly, does not include doing windows. $99; robosapienonline.com.\n4. MINI PEDAL CAR\nWant a Mini Cooper but can’t fit the family inside? Get one for the kids. They can jump into this Mini car, which comes in hot orange with a single adjustable（可调的） seat, and ride away. But it could spoil them for that used car they’ll be driving when they turn 16. For ages 3 to 5. $189; miniusa.com (click on “gear up,” then “Mini motoring gear”).",
+      "parts": [
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "Which toy is said to have the special design for children’s safety?",
+          "score": 2,
+          "choices": [
+            "ROBOSAPIEN",
+            "MINI PEDAL CAR",
+            "FLAX ART HOSPITAL PUZZLE AND PLAY SET",
+            "TINY LOVE ACTIVITY BALL"
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "Which toys are fit for three-year-old kids?",
+          "score": 2,
+          "choices": [
+            "1 and 3.",
+            "2 and 4.",
+            "1 and 2.",
+            "3 and 4."
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "Educational value is mentioned in all the toys EXCEPT ______.",
+          "score": 2,
+          "choices": [
+            "FLAX ART HOSPITAL PUZZLE AND PLAY SET",
+            "TINY LOVE ACTIVITY BALL",
+            "ROBOSAPIEN",
+            "MINI PEDAL CAR"
+          ]
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "This passage is written for ______.",
+          "score": 2,
+          "choices": [
+            "parents",
+            "children",
+            "the writer",
+            "the boss"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "68–71",
+      "section": "第三部分 阅读理解 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。〔〕表示划线范围。",
+      "score": 8,
+      "passage": "The tea gardens in Sri Lanka are actually large estates（种植园）. The best tea usually comes from plants grown on high grounds, the cool hilltops with rows and rows of tea plants. The plants are about one metre apart. The plant is often pruned so that it remains only 60 to 90 centimetres high. 〔Pruning〕 is important because it encourages the growth of tender shoots, or young leaves. It is from these shoots that the best tea is got.\nPractically all the tea pickers are women. The estates prefer to employ women pickers because they are more careful. Their thin fingers can easily remove the twin leaves and new shoots from the plant, which are the parts used for processing（加工） tea. The pickers carry large baskets into which they throw their pickings. A skilled worker can harvest between 9 to 14 kilogrammes of tea leaves a day. Usually new shoots can be picked from the plants about every ten or fifteen days.\nProcessing tea shoots into the familiar dry tea leaves requires great care and skill. There are various methods of processing depending on the type of tea required. For black tea, the young green leaves are first spread out on shelves to dry. This process removes much of its water and the leaves become soft. After this, the leaves are passed through heavy rollers. This operation will press the leaves for juices which give the tea both its colour and taste. Then the leaves are spread out on floors and left to ferment（发酵） under wet conditions. Fermentation develops the rich taste of black tea. The fermented leaves are then dried with a hot-air blower until they become rolled-up black leaves. The final step is to sort and grade them before the black tea is ready for sale to countries all over the world.",
+      "parts": [
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "In the first paragraph, the word “pruning” means ______.",
+          "score": 2,
+          "choices": [
+            "regular cutting of the plants",
+            "frequent watering",
+            "regular use of chemicals",
+            "growing the plants high in the mountain"
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "One of the reasons why women are employed to do the picking is that ______.",
+          "score": 2,
+          "choices": [
+            "they work harder than men do in the picking",
+            "they can throw their pickings more easily into the baskets",
+            "their fingers fit them better for the job.",
+            "they can more easily find the twin leaves."
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "How many processing steps are mentioned in the last paragraph?",
+          "score": 2,
+          "choices": [
+            "Three.",
+            "Four.",
+            "Five.",
+            "Six."
+          ]
+        },
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "What is the writer’s purpose in writing the passage?",
+          "score": 2,
+          "choices": [
+            "To introduce various methods of tea processing.",
+            "To persuade readers to buy tea from Sri Lanka.",
+            "To tell a story that had happened in the tea gardens.",
+            "To inform readers of tea growing, picking and processing."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "72–75",
+      "section": "第三部分 阅读理解 E",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 8,
+      "passage": "Do you have any strong opinion on co-educational or single-sex schools?\nA supporter of co-educational schools would probably say that schools should be like the societies they belong to. In Hong Kong, men and women mix socially on a day-to-day basis. In many fields men are even likely to have female bosses. It is, therefore, desirable that boys and girls grow up together, go to school together, and prepare themselves for a society that does not value sexual separation.\nSome would go on to argue further that growing up with members of the opposite sex is important for personal development. Regular contact（接触） can remove the strange ideas about the opposite sex and lead to more natural relationships. Single-sex conditions are seen as leading to more extreme opinions, and possibly even as encouraging homosexuality（同性恋）, though there is no proof that this is the case.\nThose who are against coeducation often also fix their attention on the sexual side. Some parents fear that close contact with members of the opposite sex is dangerous for teenagers. They want their children to be attentive to their studies. Such parents feel uncomfortable with modern ways and the free mixing of the sexes.\nA stronger argument comes from research into school results. Girls grow up earlier than boys, tend to be more orderly and are likely to be better at languages. In a mixed class, boys who might do well in a single-sex class become discouraged and take on the role of troublemaker. Certainly in the UK this situation has greatly alarmed（惊动） the government for it to be encouraging co-educational schools to have some single-sex classes. In the UK the best schools are all single-sex, strongly suggesting that co-education is not the best answer. This may, however, not be as simple as it looks. It may simply be that the famous old schools that attract the best students happen to be single-sex, rather than that being single-sex makes them better schools.",
+      "parts": [
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "In the third paragraph, by saying “though there is no proof that this is the case”, the writer means that ______.",
+          "score": 2,
+          "choices": [
+            "students in single-sex schools will certainly become homosexual",
+            "students in co-educational schools cannot have extreme opinions",
+            "students in co-educational schools are likely to be homosexual",
+            "single-sex school conditions may or may not have effects on the students."
+          ]
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "All the following arguments can be found in the passage EXCEPT that ______.",
+          "score": 2,
+          "choices": [
+            "co-education can produce a society-like situation",
+            "co-educational schools may lead to love affairs between boys and girls",
+            "co-education will help develop a better understanding about the opposite sex",
+            "co-education can make boys perform well in mixed classes"
+          ]
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "Alarmed by the situation, the UK government encourages ______.",
+          "score": 2,
+          "choices": [
+            "co-education",
+            "single-sex education",
+            "single-sex classes in co-educational schools",
+            "co-educational classes in single-sex schools"
+          ]
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "At the end of the passage the writer suggests that ______.",
+          "score": 2,
+          "choices": [
+            "single-sex schools are the best schools in the UK",
+            "being single-sex does not necessarily make a school better",
+            "co-educational schools are better for both sexes in personal development",
+            "because boys cannot compete with girls in study, they go to single-sex schools"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "76–85",
+      "section": "第四部分 写作 第一节 短文改错",
+      "task": "综合运用",
+      "stem": "此题要求改正所给短文中的错误。对标有题号的每一行作出判断：如无错误，在该行右边横线上画一个勾（√）。如有错误（每行只有一个错误），则按下列情况改正：\n此行多一个词：把多余的词用斜线（＼）划掉，在该行右边横线上写出该词，并也用斜线划掉。\n此行缺一个词：在缺词处加一个漏字符号（^），在该行右边横线上写出该加的词。\n此行错一个词：在错的词下划一横线，在该行右边横线上写出改正后的词。\n注意：原行没有错的不要改。",
+      "score": 10,
+      "passage": "L1  My car just wouldn’t move any further. It was complete\nL2  dead, and I was a few miles far away from anywhere on a cold,\nL3  wet night. I decided walk around a little before accepting I’d\nL4  have to spend the night in the car. Maybe I can find a\nL5  telephone. Actually, I didn’t have to walk far before I\nL6  found a small house standing on a field with a light\nL7  shone from the sitting room. I knocked at the door and\nL8  was delighting when a pleasant old man opened the\nL9  door but listened to my story carefully. He said he had\nL10  no telephone, and it wasn’t one within walking distance,\nbut offered to come and look at my car.",
+      "parts": [
+        {
+          "key": "Q76",
+          "number": "76",
+          "stem": "第 1 行",
+          "score": 1
+        },
+        {
+          "key": "Q77",
+          "number": "77",
+          "stem": "第 2 行",
+          "score": 1
+        },
+        {
+          "key": "Q78",
+          "number": "78",
+          "stem": "第 3 行",
+          "score": 1
+        },
+        {
+          "key": "Q79",
+          "number": "79",
+          "stem": "第 4 行",
+          "score": 1
+        },
+        {
+          "key": "Q80",
+          "number": "80",
+          "stem": "第 5 行",
+          "score": 1
+        },
+        {
+          "key": "Q81",
+          "number": "81",
+          "stem": "第 6 行",
+          "score": 1
+        },
+        {
+          "key": "Q82",
+          "number": "82",
+          "stem": "第 7 行",
+          "score": 1
+        },
+        {
+          "key": "Q83",
+          "number": "83",
+          "stem": "第 8 行",
+          "score": 1
+        },
+        {
+          "key": "Q84",
+          "number": "84",
+          "stem": "第 9 行",
+          "score": 1
+        },
+        {
+          "key": "Q85",
+          "number": "85",
+          "stem": "第 10 行",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "第四部分 第二节",
+      "section": "第四部分 写作 第二节 书面表达",
+      "task": "书面表达",
+      "stem": "人们对于学生网上交友持不同意见。请你用英语写一篇关于学生网上交友的短文，介绍人们的不同观点，并表达自己的看法。\n赞成的理由：1．广交朋友　2．可自由表达思想　3．利于外语学习\n反对的理由：1．浪费时间　2．影响学习　3．可能上当受骗\n你的看法：？\n注意：\n1．文章必须包括表中的全部内容。\n2．词数为 100 左右。\n3．参考词汇：网络朋友 on-line friend(s)，上当受骗 to be cheated",
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "请按要求写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

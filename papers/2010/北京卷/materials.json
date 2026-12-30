@@ -1,0 +1,1359 @@
+{
+  "year": 2010,
+  "paper": "北京卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "同期媒体分题原图，1–77 题",
+  "items": 77,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Congratulations! I hear you are going to join the army."
+        },
+        {
+          "speaker": "A",
+          "text": "Thanks, but actually it's my twin brother who is going to join the army. I am going to university. I wish to become a lawyer in the future."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What does the man want to be in the future?",
+          "choices": [
+            "A soldier.",
+            "A lawyer.",
+            "A teacher."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Dad, can we go to the shop? I want to buy some sweets."
+        },
+        {
+          "speaker": "A",
+          "text": "There are so many other wonderful things you can buy. Why not buy a book or some pencils?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What does the girl want?",
+          "choices": [
+            "Sweets.",
+            "Books.",
+            "Pencils."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Where is Jane? It's 2:15."
+        },
+        {
+          "speaker": "A",
+          "text": "Yeah, we planned to meet here at 2 o'clock. Maybe she missed the train."
+        },
+        {
+          "speaker": "B",
+          "text": "I can wait for another 15 minutes, but then I have to leave."
+        },
+        {
+          "speaker": "A",
+          "text": "OK. Let's wait until 2:30."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "When did the two speakers plan to meet Jane?",
+          "choices": [
+            "At 2:00.",
+            "At 2:15.",
+            "At 2:30."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hey, Jenny, you still play basketball?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sometimes."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, we are playing basketball tonight at the park. Will you join us?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, I can't. I am working tonight. I just got a job at a book store."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What will the woman do tonight?",
+          "choices": [
+            "Go to the park.",
+            "Play basketball.",
+            "Work at a bookstore."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Good morning. May I help you?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'd like to rent a car please."
+        },
+        {
+          "speaker": "A",
+          "text": "OK, full size, mid size or small size, madam?"
+        },
+        {
+          "speaker": "B",
+          "text": "Small size, please. What's the rate?"
+        },
+        {
+          "speaker": "A",
+          "text": "78 dollars a day."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What is the woman doing?",
+          "choices": [
+            "Offering help.",
+            "Asking for information.",
+            "Making an introduction."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hi, I am Martin, are you new here? I haven't seen you around."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. I only started on Monday."
+        },
+        {
+          "speaker": "A",
+          "text": "Great. So what department are you in?"
+        },
+        {
+          "speaker": "B",
+          "text": "Housekeeping."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, yeah. I work on reception."
+        },
+        {
+          "speaker": "B",
+          "text": "I see. Are you American?"
+        },
+        {
+          "speaker": "A",
+          "text": "No. I am from Sydney, Australia. How about you?"
+        },
+        {
+          "speaker": "B",
+          "text": "I am from Brazil. How long have you been here in Singapore?"
+        },
+        {
+          "speaker": "A",
+          "text": "Nearly three years now. I like it here a lot."
+        },
+        {
+          "speaker": "B",
+          "text": "Me too."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Where do the two speakers work?",
+          "choices": [
+            "At a store.",
+            "At a hotel.",
+            "At a school."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "Where does the woman come from?",
+          "choices": [
+            "Brazil.",
+            "Australia.",
+            "Singapore."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "And finally the weather. Tonight will be cool and cloudy in most parts of the country with some showers in the north. The temperature will be cool around 11 degrees. The wind will get stronger overnight, bringing a fresh bright morning, clear skies and a hot sunny day all over. The temperature in the south will hit 23 degrees in the early afternoon but lower in the north, around 20 degrees. The temperature will cool off in the early evening, dropping to around 15 degrees but still clear and warm. So a good day for an evening barbecue. That's all for now, good night."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What is the weather like in the north tonight?",
+          "choices": [
+            "{{media:001}}",
+            "{{media:002}}",
+            "{{media:003}}"
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What is the high temperature in the south tomorrow?",
+          "choices": [
+            "15°C.",
+            "20°C.",
+            "23°C."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–12",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "John, just a few questions on your motivation. I know you've developed your business with local people. What made you do that?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I've always tried to employ local people to help the local industry. But because we are in a province of Spain with little unemployment, I have to use people from outside the area too."
+        },
+        {
+          "speaker": "B",
+          "text": "What about management style? Are you a hard manager, John?"
+        },
+        {
+          "speaker": "A",
+          "text": "No, I don't think so. I've got a strong character. As a manager, I am strong, but when I need to fire people, I give them five or ten more chances."
+        },
+        {
+          "speaker": "B",
+          "text": "And what's the future for you? What will keep you going?"
+        },
+        {
+          "speaker": "A",
+          "text": "For business? Well, a new vice president joined the company two weeks ago. So I can devote more time to customers and new products. And privately I have decided to improve my quality of life. I am thinking of taking every Wednesday afternoon off. This means I can do some training courses, more relaxing activities."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What motivates the man to employ local people?",
+          "choices": [
+            "To help the local business.",
+            "To increase the local employment rate.",
+            "To reduce the number of workers from other places."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What will the man probably do in the future?",
+          "choices": [
+            "Set up a new company.",
+            "Run a training course.",
+            "Lead an easier life."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What is the possible relationship between the two speakers?",
+          "choices": [
+            "Supplier and customer.",
+            "Manager and secretary.",
+            "Interviewer and interviewee."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13–15",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Welcome to Sherwood Holiday Village. We hope you'll enjoy your holiday with us. The sports complex is open from 6 am to 9 pm and is available for tennis, badminton and bowling. You can hire equipment for just 4 pounds. Coaching is available at 10 pounds per hour, but you must book in advance. If you enjoy competition, there will be a variety of games throughout the week. Please write your name on the notice board if you are interested. And if you need something to drink after the game, you can purchase fruit juice, mineral water and other drinks from the bar. Just to remind you that appropriate shoes must be worn in the sports complex. Next to the sports complex is a swimming pool, if you want to look your best in the pool, our sports shop has a wide range of designer swimwear. For good meals, you can go to the Sherwood Restaurant. If you'd like to try the buffet, you can have a good meal for just 8 pounds. If you prefer to eat in, you can purchase food from the mini market. The bread, fresh fruit and vegetables are delivered to the mini market daily. For all inquiries, please come to the reception desk and we'll be glad to assist."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What rule should you follow if you want to enter the sports complex?",
+          "choices": [
+            "Wear appropriate shoes.",
+            "Register on the notice board.",
+            "Make an appointment with a coach."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "How much is the buffet?",
+          "choices": [
+            "£4.",
+            "£8.",
+            "£10."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What is the purpose of the announcement?",
+          "choices": [
+            "To introduce a playing field.",
+            "To introduce a holiday camp.",
+            "To introduce a fruit market."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "16–20",
+      "section": "听力 · 第三节",
+      "task": "听力",
+      "stem": "请听下面一段对话，补全表格，每空只填写一个词。\n{{table}}",
+      "table": [
+        [
+          {
+            "text": "Customer Complaint Form（客户投诉表）",
+            "colspan": 2
+          }
+        ],
+        [
+          "Customer",
+          "Thompson Electronics"
+        ],
+        [
+          {
+            "text": "Problem",
+            "rowspan": 3
+          },
+          "A (a) ______ delivery:"
+        ],
+        [
+          "•  Printers ordered: 25 HW (b) ______"
+        ],
+        [
+          "•  Printers delivered: 25 HW56"
+        ],
+        [
+          "Cause",
+          "A computer (c) ______ problem"
+        ],
+        [
+          {
+            "text": "Solution（解决方案）",
+            "rowspan": 2
+          },
+          "•  Post the correct order (d) ______ delivery"
+        ],
+        [
+          "•  Put a ＄300 (e) ______ on the customer’s account"
+        ]
+      ],
+      "score": 7.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hello, Home and Office Supplies, can I help you?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, it's Thompson Electronics here. We have an account with you."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, yes. How can I help?"
+        },
+        {
+          "speaker": "A",
+          "text": "We've just had some printers delivered, but they are the wrong ones."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, dear, I do apologize for the mistake."
+        },
+        {
+          "speaker": "A",
+          "text": "I don't know how you could have got it wrong? We order from you all the time."
+        },
+        {
+          "speaker": "B",
+          "text": "I know, but unfortunately we've been having a problem with our computer system."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, how can we sort this out?"
+        },
+        {
+          "speaker": "B",
+          "text": "Could you bear with me a moment please? Ah, yes, I have the order here. You want 25 HW3C56 printers. Is that correct?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, that's right. But you sent us 25 HW56 instead."
+        },
+        {
+          "speaker": "B",
+          "text": "I see. I'll sort it out right away and we'll post the order special delivery."
+        },
+        {
+          "speaker": "A",
+          "text": "Thanks."
+        },
+        {
+          "speaker": "B",
+          "text": "I'll put a 300-dollar credit on your account to make up for the inconvenience as well. Is that all right?"
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, that's very nice. Thanks."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "(a) Delivery",
+          "score": 1.5
+        },
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "(b) Printers ordered",
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "(c) Cause",
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "(d) Post the order",
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "(e) Customer’s account",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "________ at my classmates' faces, I read the same excitement in their eyes.",
+      "score": 1,
+      "choices": [
+        "Looking",
+        "Look",
+        "To look",
+        "Looked"
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "In the spoken English of some areas in the US, the \"r\" sounds at the end of the words ________.",
+      "score": 1,
+      "choices": [
+        "are dropped",
+        "drop",
+        "are being dropped",
+        "have dropped"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Good morning. I've got an appointment with Miss Smith in the Personnel Department.\n— Ah, good morning. You ________ be Mrs. Peters.",
+      "score": 1,
+      "choices": [
+        "might",
+        "must",
+        "would",
+        "can"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— I'm not finished with my dinner yet.\n— But our friends ________ for us.",
+      "score": 1,
+      "choices": [
+        "will wait",
+        "wait",
+        "have waited",
+        "are waiting"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "I'm calling to enquire about the position ________ in yesterday's China Daily.",
+      "score": 1,
+      "choices": [
+        "advertised",
+        "to be advertised",
+        "advertising",
+        "having advertised"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— I'm sorry, but I don't quite follow you. Did you say you wanted to return on September 20?\n— Sorry, I ________ myself clear. We want to return on October 20.",
+      "score": 1,
+      "choices": [
+        "hadn't made",
+        "wouldn't make",
+        "don't make",
+        "haven't made"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Children who are not active or ________ diet is high in fat will gain weight quickly.",
+      "score": 1,
+      "choices": [
+        "what",
+        "whose",
+        "which",
+        "that"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "It took me a long time before I was able to fully appreciate what they ________ for me.",
+      "score": 1,
+      "choices": [
+        "had done",
+        "did",
+        "would do",
+        "were doing"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Would you mind not picking the flowers in the garden? They are ________ everyone's enjoyment.",
+      "score": 1,
+      "choices": [
+        "in",
+        "at",
+        "for",
+        "to"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "________ they decide which college to go to, students should research the admission procedures.",
+      "score": 1,
+      "choices": [
+        "As",
+        "While",
+        "Until",
+        "Once"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "I want to be liked and loved for ________ I am inside.",
+      "score": 1,
+      "choices": [
+        "who",
+        "where",
+        "what",
+        "how"
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Part of the reason Charles Dickens loved his own novel, David Copperfield, was ________ it was rather closely modeled on his own life.",
+      "score": 1,
+      "choices": [
+        "what",
+        "that",
+        "why",
+        "whether"
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "________ some people regard as a drawback is seen as a plus by many others.",
+      "score": 1,
+      "choices": [
+        "Whether",
+        "What",
+        "That",
+        "How"
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— The weather has been very hot and dry.\n— Yes. If it had rained even a drop, things would be much better now! And my vegetables ________.",
+      "score": 1,
+      "choices": [
+        "wouldn't die",
+        "didn't die",
+        "hadn't died",
+        "wouldn't have died"
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "First impressions are the most lasting. After all, you never get ________ second chance to make ________ first impression.",
+      "score": 1,
+      "choices": [
+        "a; the",
+        "the; the",
+        "a; a",
+        "the; a"
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 30.0,
+      "passage": "I met Mrs. Neidl in the ninth grade on a stage-design team for a play and she was one of the directors. Almost instantly I loved her. She had an unpleasant voice and a direct way of speaking, [[Q36]] she was encouraging and inspiring. For some reason, she was impressed with my work and me.\nMrs. Neidl would ask me for my [[Q37]]. She wanted to know how I thought we should [[Q38]] things. At first I had no idea how to answer because I knew [[Q39]] about stage design! But I slowly began to respond to her [[Q40]]. It was cause and effect: She believed I had opinions, so I began to [[Q41]] them. She trusted me to complete things, so I completed them perfectly. She loved how [[Q42]] I was, so I began to show up to paint more and more. She believed in me, so I began to believe in myself.\nMrs. Neidl's [[Q43]] that year was, \"Try it. We can always paint over it [[Q44]]!\" I began to take [[Q45]]. I had been so afraid of failing but suddenly there was no failing—only things to be [[Q46]] upon. I learned to dip my brush into the paint and [[Q47]] create something.\nThe shy, quiet freshman achieved success that year. I was [[Q48]] in the program as \"Student Art Assistant\" because of the time and effort I'd put in. It was that year that I [[Q49]] I wanted to spend the rest of my life doing stage design.\nBeing on that stage-design team [[Q50]] Mrs. Neidl changed me completely. Not only was I stronger and more competent than I had thought, but I also [[Q51]] a strong interest and a world I hadn't known existed. She taught me not to [[Q52]] what people think I should do: She taught me to take chances and not be [[Q53]]. Mrs. Neidl was my comforter when I was upset. Her [[Q54]] in me has inspired me to do things that I never imagined [[Q55]].",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "and",
+            "yet",
+            "so",
+            "for"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "opinion",
+            "impression",
+            "information",
+            "intention"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "make",
+            "keep",
+            "handle",
+            "change"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "anything",
+            "something",
+            "everything",
+            "nothing"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "questions",
+            "comments",
+            "explanations",
+            "remarks"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "hold",
+            "follow",
+            "evaluate",
+            "form"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "happy",
+            "lively",
+            "reliable",
+            "punctual"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "message",
+            "motto",
+            "saying",
+            "suggestion"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "again",
+            "more",
+            "instead",
+            "later"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "steps",
+            "control",
+            "charge",
+            "risks"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "improved",
+            "acted",
+            "looked",
+            "reflected"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "easily",
+            "carefully",
+            "confidently",
+            "proudly"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "introduced",
+            "recognized",
+            "identified",
+            "considered"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "confirmed",
+            "decided",
+            "realized",
+            "acknowledged"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "with",
+            "below",
+            "of",
+            "by"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "developed",
+            "discovered",
+            "took",
+            "fostered"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "accept",
+            "care",
+            "judge",
+            "wonder"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "bored",
+            "lazy",
+            "sad",
+            "afraid"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "trust",
+            "patience",
+            "curiosity",
+            "interest"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "accessible",
+            "enjoyable",
+            "possible",
+            "favorable"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "56–59",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Goldie's Secret\nShe turned up at the doorstep of my house in Cornwall. No way could I have sent her away. No way, not me anyway. Maybe someone had kicked her out of their car the night before. \"We're moving house.\" \"No space for her any more with the baby coming.\" \"We never really wanted her, but what could we have done? She was a present.\" People find all sorts of excuses for abandoning an animal. And she was one of the most beautiful dogs I had ever seen.\nI called her Goldie. If I had known what was going to happen I would have given her a more creative name. She was so unsettled during those first few days. She hardly ate anything and had such an air of sadness about her. There was nothing I could do to make her happy, it seemed. Heaven knows what had happened to her at her previous owner's. But eventually at the end of the first week she calmed down. Always by my side, whether we were out on one of our long walks or sitting by the fire.\nThat's why it was such a shock when she pulled away from me one day when we were out for a walk. We were a long way from home, when she started barking and getting very restless. Eventually I couldn't hold her any longer and she raced off down the road towards a farmhouse in the distance as fast as she could.\nBy the time I reached the farm I was very tired and upset with Goldie. But when I saw her licking (舔) the four puppies (幼犬) I started to feel sympathy towards them. \"We didn't know what had happened to her,\" said the woman at the door. \"I took her for a walk one day, soon after the puppies were born, and she just disappeared.\" \"She must have tried to come back to them and got lost,\" added a boy from behind her.\nI must admit I do miss Goldie, but I've got Nugget now, and she looks just like her mother. And I've learnt a good lesson: not to judge people.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "How did the author feel about Goldie when Goldie came to the house?",
+          "score": 2,
+          "choices": [
+            "Shocked.",
+            "Sympathetic.",
+            "Annoyed.",
+            "Upset."
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "In her first few days at the author's house, Goldie ________.",
+          "score": 2,
+          "choices": [
+            "felt worried",
+            "was angry",
+            "ate a little",
+            "sat by the fire"
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "Goldie rushed off to a farmhouse one day because she ________.",
+          "score": 2,
+          "choices": [
+            "saw her puppies",
+            "heard familiar barkings",
+            "wanted to leave the author",
+            "found her way to her old home"
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "The passage is organized in order of ________.",
+          "score": 2,
+          "choices": [
+            "time",
+            "effectiveness",
+            "importance",
+            "complexity"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "60–63",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Open Letter to an Editor\nI had an interesting conversation with a reporter recently—one who works for you. In fact, he's one of your best reporters. He wants to leave.\nYour reporter gave me a copy of his résumé (简历) and photocopies of six stories that he wrote for you. The headlines showed you played them proudly. With great enthusiasm, he talked about how he finds issues (问题), approaches them, and writes about them, which tells me he is one of your best. I'm sure you would hate to lose him.\nSurprisingly, your reporter is not unhappy. In fact, he told me he really likes his job. He has a great assignment (分工), and said you run a great paper. It would be easy for you to keep him, he said. He knows that the paper values him. He appreciates the responsibility you've given him, takes ownership of his profession, and enjoys his freedom.\nSo why is he looking for a way out?\nHe talked to me because he wants his editors to demand so much more of him. He wants to be pushed, challenged, coached to new heights.\nThe reporter believes that good stories spring from good questions, but his editors usually ask how long the story will be, when it will be in, where it can play, and what the budget is.\nHe longs for conversations with an editor who will help him turn his good ideas into great ones. He wants someone to get excited about what he's doing and to help him turn his story idea upside down and inside out, exploring the best ways to report it. He wants to be more valuable for your paper. That's what you want for him, too, isn't it?\nSo your reporter has set me thinking.\nOur best hope in keeping our best reporters, copy editors, photographers, artists—everyone—is to work harder to make sure they get the help they are demanding to reach their potential. If we can't do it, they'll find someone who can.",
+      "parts": [
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "What does the writer think of the reporter?",
+          "score": 2,
+          "choices": [
+            "Optimistic.",
+            "Imaginative.",
+            "Ambitious.",
+            "Proud."
+          ]
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "What does the reporter want most from his editors in their talks?",
+          "score": 2,
+          "choices": [
+            "Finding the news value of his stories.",
+            "Giving him financial support.",
+            "Helping him to find issues.",
+            "Improving his good ideas."
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "Who probably wrote the letter?",
+          "score": 2,
+          "choices": [
+            "An editor.",
+            "An artist.",
+            "A reporter.",
+            "A reader."
+          ]
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "The letter aims to remind editors that they should ________.",
+          "score": 2,
+          "choices": [
+            "keep their best reporters at all costs",
+            "give more freedom to their reporters",
+            "be aware of their reporters' professional development",
+            "appreciate their reporters' working styles and attitudes"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "64–67",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Pacing and Pausing\nSara tried to befriend her old friend Steve's new wife, but Betty never seemed to have anything to say. While Sara felt Betty didn't hold up her end of the conversation, Betty complained to Steve that Sara never gave her a chance to talk. The problem had to do with expectations about pacing and pausing.\nConversation is a turn-taking game. When our habits are similar, there's no problem. But if our habits are different, you may start to talk before I'm finished or fail to take your turn when I'm finished. That's what was happening with Betty and Sara.\nIt may not be coincidental that Betty, who expected relatively longer pauses between turns, is British, and Sara, who expected relatively shorter pauses, is American. Betty often felt interrupted by Sara. But Betty herself became an interrupter and found herself doing most of the talking when she met a visitor from Finland. And Sara had a hard time cutting in on some speakers from Latin America or Israel.\nThe general phenomenon, then, is that the small conversation techniques, like pacing and pausing, lead people to draw conclusions not about conversational style but about personality and abilities. These habitual differences are often the basis for dangerous stereotyping (思维定式). And these social phenomena can have very personal consequences. For example, a woman from the southwestern part of the US went to live in an eastern city to take up a job in personnel. When the Personnel Department got together for meetings, she kept searching for the right time to break in—and never found it. Although back home she was considered outgoing and confident, in Washington she was viewed as shy and retiring. When she was evaluated at the end of the year, she was told to take a training course because of her inability to speak up.\nThat's why slight differences in conversational style—tiny little things like microseconds of pause—can have a great effect on one's life. The result in this case was a judgment of psychological problems—even in the mind of the woman herself, who really wondered what was wrong with her and registered for assertiveness training.",
+      "parts": [
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "What did Sara think of Betty when talking with her?",
+          "score": 2,
+          "choices": [
+            "Betty was talkative.",
+            "Betty was an interrupter.",
+            "Betty did not take her turn.",
+            "Betty paid no attention to Sara."
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "According to the passage, who are likely to expect the shortest pauses between turns?",
+          "score": 2,
+          "choices": [
+            "Americans.",
+            "Israelis.",
+            "The British.",
+            "The Finns."
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "We can learn from the passage that ________.",
+          "score": 2,
+          "choices": [
+            "communication breakdown results from short pauses and fast pacing",
+            "women are unfavorably stereotyped in eastern cities of the US",
+            "one's inability to speak up is culturally determined sometimes",
+            "one should receive training to build up one's confidence"
+          ]
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "The underlined word \"assertiveness\" in the last paragraph probably means ________.",
+          "score": 2,
+          "choices": [
+            "being willing to speak one's mind",
+            "being able to increase one's power",
+            "being ready to make one's own judgment",
+            "being quick to express one's ideas confidently"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "68–70",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 6,
+      "passage": "The Cost of Higher Education\nIndividuals (个人) should pay for their higher education.\nA university education is of huge and direct benefit to the individual. Graduates earn more than non-graduates. Meanwhile, social mobility is ever more dependent on having a degree. However, only some people have it. So the individual, not the taxpayers, should pay for it. There are pressing calls on the resources (资源) of the government. Using taxpayers' money to help a small number of people to earn high incomes in the future is not one of them.\nFull government funding (资助) is not very good for universities. Adam Smith worked in a Scottish university whose teachers lived off student fees. He knew and looked down upon 18th-century Oxford, where the academics lived comfortably off the income received from the government. Guaranteed salaries, Smith argued, were the enemy of hard work; and when the academics were lazy and incompetent, the students were similarly lazy.\nIf students have to pay for their education, they not only work harder, but also demand more from their teachers. And their teachers have to keep them satisfied. If that means taking teaching seriously, and giving less time to their own research interests, that is surely something to celebrate.\nMany people believe that higher education should be free because it is good for the economy (经济). Many graduates clearly do contribute to national wealth, but so do all the businesses that invest (投资) and create jobs. If you believe that the government should pay for higher education because graduates are economically productive, you should also believe that the government should pay part of business costs. Anyone promising to create jobs should receive a gift of capital from the government to invest.\nTherefore, it is the individual, not the government, who should pay for their university education.",
+      "parts": [
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "The underlined word \"them\" in Paragraph 2 refers to ________.",
+          "score": 2,
+          "choices": [
+            "taxpayers",
+            "pressing calls",
+            "college graduates",
+            "government resources"
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "The author thinks that with full government funding ________.",
+          "score": 2,
+          "choices": [
+            "teachers are less satisfied",
+            "students are more demanding",
+            "students will become more competent",
+            "teachers will spend less time on teaching"
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "The author mentions businesses in Paragraph 5 in order to ________.",
+          "score": 2,
+          "choices": [
+            "argue against free university education",
+            "call on them to finance students' studies",
+            "encourage graduates to go into business",
+            "show their contribution to higher education"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "71–75",
+      "section": "七选五",
+      "task": "七选五",
+      "stem": "根据短文内容，从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。\nA. Some people don't like Muzak.\nB. The music gives them extra energy.\nC. Music is playing in the background.\nD. Factory workers produce 13 percent more.\nE. Muzak tends to help people understand music better.\nF. They get as much as ＄4 million a year if their songs are used.\nG. Muzak is played in most of the big supermarkets in the world.",
+      "score": 10,
+      "passage": "Muzak\nThe next time you go into a bank, a store, or a supermarket, stop and listen. What do you hear? [[Q71]] It's similar to the music you listen to, but it's not exactly the same. That's because this music was especially designed to relax you, or to give you extra energy. Sometimes you don't even realize the music is playing, but you react to the music anyway.\nQuiet background music used to be called \"elevator (电梯) music\" because we often heard it in elevators. But lately we hear it in more and more places, and it has a new name \"Muzak\". About one-third of the people in America listen to \"Muzak\" every day. The music plays for 15 minutes at a time, with short pauses in between. It is always more lively between ten and eleven in the morning, and between three and four in the afternoon, when people are more tired. [[Q72]]\nIf you listen to Muzak carefully, you will probably recognize the names of many of the songs. Some musicians or songwriters don't want their songs to be used as Muzak, but others are happy when their songs are chosen. Why? [[Q73]]\nMusic is often played in public places because it is designed to make people feel less lonely when they are in an airport or a hotel. It has been proven that Muzak does what it is designed to do. Tired office workers suddenly have more energy when they hear the pleasant sound of Muzak in the background. [[Q74]] Supermarket shoppers buy 38 percent more groceries.\n[[Q75]] They say it's boring to hear the same songs all the time. But other people enjoy hearing Muzak in public places. They say it helps them relax and feel calm. One way or another, Muzak affects everyone. Some farmers even say their cows give more milk when they hear Muzak!",
+      "parts": [
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "空位",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "第四部分第一节",
+      "section": "情景作文",
+      "task": "书面表达",
+      "stem": "假设你是红星中学高二(1)班的学生李华，利用上周末的时间帮助祖父母安排了去北戴河的旅行。请根据以下四幅图的先后顺序，写一篇英文周记，叙述你从准备到送行的全过程。\n注意：1．周记的开头已为你写好。\n2．词数不少于60。\n{{table}}\nLast weekend, I helped my grandparents prepare their trip to Beidaihe.\n________",
+      "table": [
+        [
+          "{{media:004}}"
+        ]
+      ],
+      "score": 20,
+      "parts": [
+        {
+          "key": "Write1",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 20
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "第四部分第二节",
+      "section": "开放作文",
+      "task": "书面表达",
+      "stem": "请根据下面提示，写一篇短文。词数不少于50。\nIn your spoken English class, your teacher shows you the following picture. You are asked to describe the picture and explain how you understand it.\n{{media:005}}",
+      "score": 15,
+      "parts": [
+        {
+          "key": "Write2",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 15
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "001": {
+      "web": "figures/001.svg",
+      "print": "figures/001.pdf"
+    },
+    "002": {
+      "web": "figures/002.svg",
+      "print": "figures/002.pdf"
+    },
+    "003": {
+      "web": "figures/003.svg",
+      "print": "figures/003.pdf"
+    },
+    "004": {
+      "web": "figures/004.png",
+      "print": "figures/004.png"
+    },
+    "005": {
+      "web": "figures/005.svg",
+      "print": "figures/005.pdf"
+    }
+  },
+  "figureHashes": {
+    "figures/001.svg": "e5a299cb4713c19eb31578c96f09f3257c774a453ff14d486c78d40aa8210df7",
+    "figures/001.pdf": "6bc26737d330988680c6f9bb6b29e5045598427132bf89a0a75a9d190ba39237",
+    "figures/002.svg": "7b7856175d3684dcad6d8ac772c06b6375e79780844b490b661e67aa7e5ed8a7",
+    "figures/002.pdf": "12860eb542613f72346a29c36386fd0b855ccd5a1a47e830ef5131687d9819cd",
+    "figures/003.svg": "986c6ca4c095bf790c7e5a268f79a2da83e9fbf35552472ee317400932e9f10c",
+    "figures/003.pdf": "85e524d7ccbff6d588bdea4e25d34e92a17dfb4be337ea41cd0d5ef03dbb64de",
+    "figures/004.png": "941d7e218fad0210e97fc7b7e7c6641c7ee857676d4b20808e9bc2e25336427d",
+    "figures/005.svg": "e949b055c637586b6d194fe0d0709dee0f4b69471a5abee09ad1e6b99cdada76",
+    "figures/005.pdf": "e52f759e61518238decc4c5636b5d9f2cff54e26fe05e5025d1ab5b4265eda22"
+  }
+}

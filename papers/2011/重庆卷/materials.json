@@ -1,0 +1,1461 @@
+{
+  "year": 2011,
+  "paper": "重庆卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "原题图 15 个不同页，参考图 3 张，沪江和后期解析稿",
+  "items": 86,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Excuse me, are you Mary?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, I'm not. I'm her sister."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "Who is the woman?",
+          "choices": [
+            "Mary.",
+            "Mary's sister.",
+            "Mary's friend."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "These potatoes look nice, how much are they?"
+        },
+        {
+          "speaker": "B",
+          "text": "They are 16 cents a pound."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "How much are the potatoes?",
+          "choices": [
+            "6 cents a pound.",
+            "16 cents a pound.",
+            "60 cents a pound."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What would you like to have, Madam?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I'd like to have a cup of coffee and a chicken sandwich."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "Where does the conversation most probably take place?",
+          "choices": [
+            "In a restaurant.",
+            "On a farm.",
+            "At home."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "After having my hair cut, I'll go to the library."
+        },
+        {
+          "speaker": "B",
+          "text": "Please stop for some food on your way home if you have time."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What does the woman ask the man to do?",
+          "choices": [
+            "Have his hair cut.",
+            "Go to the library.",
+            "Buy some food."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I'd like to take a trip to China during the summer vacation. What about you?"
+        },
+        {
+          "speaker": "B",
+          "text": "I want to get a part-time job."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What is the conversation mainly about?",
+          "choices": [
+            "Vacation plan.",
+            "Summer trip.",
+            "Part-time job."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–8",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hi, Susan, how was your weekend?"
+        },
+        {
+          "speaker": "B",
+          "text": "It was great. I went to a small town to visit my friends."
+        },
+        {
+          "speaker": "A",
+          "text": "That must be interesting. I've never been to a small town."
+        },
+        {
+          "speaker": "B",
+          "text": "I think you should."
+        },
+        {
+          "speaker": "A",
+          "text": "Yeah, if I have time. What did you do there?"
+        },
+        {
+          "speaker": "B",
+          "text": "Quite different things. No movies, no concerts, people just make their own entertainment."
+        },
+        {
+          "speaker": "A",
+          "text": "What do you mean?"
+        },
+        {
+          "speaker": "B",
+          "text": "For example, on Saturday we went to a special party."
+        },
+        {
+          "speaker": "A",
+          "text": "A special party?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah. Every Saturday the whole neighborhood come together. Everybody brings some food to share."
+        },
+        {
+          "speaker": "A",
+          "text": "It's like a dinner party, isn't it?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, somewhat."
+        },
+        {
+          "speaker": "A",
+          "text": "What did you do on Sunday?"
+        },
+        {
+          "speaker": "B",
+          "text": "We went horse-riding. It was exciting, beautiful farmland, cows, sheep..."
+        },
+        {
+          "speaker": "A",
+          "text": "Wow, you really enjoyed yourself."
+        },
+        {
+          "speaker": "B",
+          "text": "Sure."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Why did the woman go to a small town?",
+          "choices": [
+            "To meet a neighbor.",
+            "To visit her friends.",
+            "To go horse-riding."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What did the woman do on Saturday?",
+          "choices": [
+            "She went to a party.",
+            "She went to a farm.",
+            "She went to a concert."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What are the two speakers mainly talking about?",
+          "choices": [
+            "An interesting party.",
+            "A beautiful farm.",
+            "A wonderful weekend."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "9–11",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hey Jane, it's a lovely painting."
+        },
+        {
+          "speaker": "B",
+          "text": "Thanks, Mark, but it doesn't look right to me. You know I'm just learning."
+        },
+        {
+          "speaker": "A",
+          "text": "Let me see. I think it might be the color of the sky."
+        },
+        {
+          "speaker": "B",
+          "text": "Why? The sky is blue, isn't it?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, that depends. I mean the sunset can be full of reds and purples."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh yeah, that's the point."
+        },
+        {
+          "speaker": "A",
+          "text": "By adding some other colors to the sky, you'll get a more natural picture."
+        },
+        {
+          "speaker": "B",
+          "text": "I'll try that. How do you know so much about painting? Taken some courses?"
+        },
+        {
+          "speaker": "A",
+          "text": "No. Actually my father is an artist. He told me a lot about painting and took me to different exhibitions."
+        },
+        {
+          "speaker": "B",
+          "text": "Ah, I see. I hope I can meet him some day."
+        },
+        {
+          "speaker": "A",
+          "text": "That could be arranged. Er...it's three now, how about a cup of coffee?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'd love to."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What are the two speakers mainly talking about?",
+          "choices": [
+            "The course of painting.",
+            "The meaning of a painting.",
+            "The color of a painting."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "How does the man know much about painting?",
+          "choices": [
+            "He has taken painting courses.",
+            "He has worked for an artist.",
+            "He has learned it from his father."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What does the man invite the woman to do?",
+          "choices": [
+            "Meet his father.",
+            "Have a cup of coffee.",
+            "Go to an exhibition."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "12–14",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hello, Lucy speaking."
+        },
+        {
+          "speaker": "A",
+          "text": "Hi Lucy, this is Jack. Are you still going to the health club?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Why?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I went to the hospital yesterday and my doctor suggested I do more exercise."
+        },
+        {
+          "speaker": "B",
+          "text": "I see. Why not join the club I am going to?"
+        },
+        {
+          "speaker": "A",
+          "text": "Is it good?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure. Wonderful equipment, nice people and it's not far from my home."
+        },
+        {
+          "speaker": "A",
+          "text": "What do you do there?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I often start by running, then swimming."
+        },
+        {
+          "speaker": "A",
+          "text": "Does the club offer training courses?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, basketball, tennis, dancing, you have a lot of choices."
+        },
+        {
+          "speaker": "A",
+          "text": "Sounds great. How often do you go there?"
+        },
+        {
+          "speaker": "B",
+          "text": "Usually twice a week, on Mondays and Thursdays."
+        },
+        {
+          "speaker": "A",
+          "text": "Not bad. I think I can manage."
+        },
+        {
+          "speaker": "B",
+          "text": "Hey, I'm going again tonight, why not come along with me?"
+        },
+        {
+          "speaker": "A",
+          "text": "OK, where shall we meet?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'll wait for you in front of my house at 7:00."
+        },
+        {
+          "speaker": "A",
+          "text": "See you then."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "Why does the man call the woman?",
+          "choices": [
+            "To tell her about his doctor's advice.",
+            "To discuss his health plan with her.",
+            "To ask for information about a health club."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What does the woman usually do in the club?",
+          "choices": [
+            "Dancing.",
+            "Playing tennis.",
+            "Swimming."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "Where are the two speakers going to meet tonight?",
+          "choices": [
+            "In front of a health club.",
+            "In front of the woman's house.",
+            "In front of a hospital."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "15–17",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Our next topic will be a great scientist in the 20th century, Albert Einstein. You know Einstein was born in Germany in 1879. As a small boy, he was fond of asking questions and showed great interest in nature. From the age of 17, he studied in Switzerland. During that time, he did several jobs in order to continue his study. He first taught in a school and then worked in a government office. In 1905, he began his physics research, which finally led him to win the Nobel Prize. In 1933, Einstein left Europe for the United States and lived the rest of his life there. Besides physics, Einstein loved music very much. He often made music at home with his friends. He died in 1955 at the age of 76."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What was Einstein's first job in Switzerland?",
+          "choices": [
+            "Teaching in a school.",
+            "Working for the government.",
+            "Doing research in a lab."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "When did Einstein move to the United States?",
+          "choices": [
+            "In 1905.",
+            "In 1933.",
+            "In 1955."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "What is the talk mainly about?",
+          "choices": [
+            "Einstein's life experience.",
+            "Einstein's scientific research.",
+            "Einstein's musical ability."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "18–20",
+      "section": "听力 · 第三节",
+      "task": "听力",
+      "stem": "请听下面一段独白，用所听到的独白中的词或数填空，每空限填一个词或一个数。\n{{table}}",
+      "table": [
+        [
+          {
+            "text": "Information about a Park",
+            "colspan": 2
+          }
+        ],
+        [
+          "The best season to visit the park",
+          "(a) ______"
+        ],
+        [
+          "The length of the valley",
+          "(b) ______ kilometers"
+        ],
+        [
+          "The best-loved activity",
+          "(c) ______"
+        ]
+      ],
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Welcome to our national park, my name is Linda, your tour guide today. You have made a right choice to be here in spring, the best time of the year because summer is a bit hot and winter, too cold. Our park is famous for its 20-kilometer-long valley, a home to thousands of plants and animals. For today's tour, we have arranged a 50-minute valley walk in the morning. You will see beautiful flowers, strange rocks and natural waterfalls. Animal lovers can also have a closer view of different wildlife. In the afternoon, you will have a chance to experience some enjoyable activities such as boating and fishing. If you like, you may have a picnic by the lake, the best-loved activity in our park. Now let's get on the bus and start our tour."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "(a) The best season to visit the park",
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "(b) The length of the valley",
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "(c) The best-loved activity",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "That piece of music sounds quite familiar. Who ________ the piano upstairs?",
+      "score": 1,
+      "choices": [
+        "has played",
+        "played",
+        "plays",
+        "is playing"
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "It is still under discussion ________ the old bus station should be replaced with a modern hotel or not.",
+      "score": 1,
+      "choices": [
+        "whether",
+        "when",
+        "which",
+        "where"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Are you going to take part in the speech contest?\n— ________ It’s too good an opportunity to miss.",
+      "score": 1,
+      "choices": [
+        "No problem!",
+        "That’s for sure.",
+        "Why me?",
+        "Why bother?"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Shirley, a real book lover, often brings home many books to read ________ the library.",
+      "score": 1,
+      "choices": [
+        "in",
+        "for",
+        "by",
+        "from"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Why didn’t you come to Simon’s party last night?\n— I wanted to, but my mom simply ________ not let me out so late at night.",
+      "score": 1,
+      "choices": [
+        "could",
+        "might",
+        "would",
+        "should"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "In communication, a smile is usually ________ strong sign of a friendly and ________ open attitude.",
+      "score": 1,
+      "choices": [
+        "the; /",
+        "a; an",
+        "a; /",
+        "the; an"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Silly me! I forget what my luggage looks like.\n— What do you think of ________ over there?",
+      "score": 1,
+      "choices": [
+        "the one",
+        "this",
+        "it",
+        "that"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "I told them not everybody could run as fast as you did, ________?",
+      "score": 1,
+      "choices": [
+        "could he",
+        "didn’t I",
+        "didn’t you",
+        "could they"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "More TV programs, according to government officials, will be produced ________ people’s concern over food safety.",
+      "score": 1,
+      "choices": [
+        "to raise",
+        "raising",
+        "to have raised",
+        "having raised"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "To show our respect, we usually have to take our gloves off ________ we are to shake hands with.",
+      "score": 1,
+      "choices": [
+        "whichever",
+        "whenever",
+        "whoever",
+        "wherever"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Look at the pride on Tom’s face. He ________ to have been praised by the manager just now.",
+      "score": 1,
+      "choices": [
+        "seemed",
+        "seems",
+        "had seemed",
+        "is seeming"
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Have you seen the film Under the Hawthorn Tree?\n— Of course, I have. It was in our village ________ it was made.",
+      "score": 1,
+      "choices": [
+        "that",
+        "where",
+        "when",
+        "which"
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Michael put up a picture of Yao Ming beside the bed to keep himself ________ of his own dreams.",
+      "score": 1,
+      "choices": [
+        "reminding",
+        "to remind",
+        "reminded",
+        "remind"
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "It is not always easy for the public to see ________ use a new invention can be of to human life.",
+      "score": 1,
+      "choices": [
+        "whose",
+        "what",
+        "which",
+        "that"
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Do you have Mary’s phone number?\n— Sorry, ________.",
+      "score": 1,
+      "choices": [
+        "I don’t know",
+        "forget it",
+        "here you are",
+        "I can’t remember it"
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 30.0,
+      "passage": "My father brought home a sailboat when I was ten, and almost each Sunday in summers we would go sailing. Dad was quite skilled in sailing, but not good at [[Q36]]. As for me, I [[Q37]] both before twelve because of living close to Lake Ontario.\nThe last time Dad and I set sail together is really [[Q38]]. It was a perfect weekend after I graduated from university. I came home and [[Q39]] Dad to go sailing. Out we set soon on the [[Q40]] lake. Dad hadn’t sailed for years, but everything [[Q41]] well with the tiller (舵柄) in his hands.\nWhen we were in the middle of the lake, a [[Q42]] wind came all of a sudden. The boat was hit [[Q43]]. Dad was always at his best in any [[Q44]], but at this moment he [[Q45]].\n“John! [[Q46]]!” he shouted in a trembling voice, with the tiller still in his hands.\nIn my memory he could fix any [[Q47]]. He was the one I always [[Q48]] for strength and security. Before I could respond, a [[Q49]] of water got into the boat. I rushed to the tiller [[Q50]] it was too late. Another huge wall of water [[Q51]] the boat in a minute. We were thrown into the water, and Dad was struggling aimlessly. At that moment, I felt fiercely [[Q52]] of him.\nI swam to Dad [[Q53]] and assisted him in climbing onto the hull (船壳) of the boat. Upon sitting on the hull, Dad was a little awkward about his flash of [[Q54]]. “It’s all right, Dad. We are safe now,” I comforted him.\nThat was the first time Dad had counted on me in a moment of emergency. More importantly, I found it was my turn to start [[Q55]] for my father.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "boating",
+            "running",
+            "swimming",
+            "teaching"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "enjoyed",
+            "desired",
+            "hated",
+            "learned"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "unforgivable",
+            "unforgettable",
+            "cheerful",
+            "regretful"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "sent",
+            "ordered",
+            "invited",
+            "allowed"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "calm",
+            "icy",
+            "stormy",
+            "thundery"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "finished",
+            "went",
+            "seemed",
+            "sounded"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "strong",
+            "gentle",
+            "cold",
+            "hot"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "repeatedly",
+            "lightly",
+            "hardly",
+            "violently"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "danger",
+            "place",
+            "sport",
+            "job"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "suffered",
+            "fell",
+            "froze",
+            "withdrew"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "Look",
+            "Help",
+            "Run",
+            "Jump"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "problem",
+            "relationship",
+            "machine",
+            "boat"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "turned to",
+            "lived with",
+            "argued with",
+            "objected to"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "fountain",
+            "stream",
+            "shower",
+            "wave"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "if",
+            "for",
+            "after",
+            "but"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "got through",
+            "poured into",
+            "turned over",
+            "lifted up"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "ashamed",
+            "protective",
+            "tired",
+            "afraid"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "hopelessly",
+            "quickly",
+            "slowly",
+            "helplessly"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "pain",
+            "anger",
+            "fear",
+            "shame"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "making up",
+            "getting ready",
+            "paying off",
+            "looking out"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "56–59",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "There was a gardener who looked after his garden with great care. To water his flowers, he used two buckets. One was a shiny and new bucket. The other was a very old and dilapidated one, which had seen many years of service, but was now past its best.\nEvery morning, the gardener would fill up the two buckets. Then he would carry them along the path, one on each side, to the flowerbeds. The new bucket was very proud of itself. It could carry a full bucket of water without a single drop spilled (溢出). The old bucket felt very ashamed because of its holes: before it reached the flowerbeds, much water had leaked along the path.\nSometimes the new bucket would say, “See how capable I am! How good it is that the gardener has me to water the flowers every day! I don’t know why he still bothers with you. What a waste of space you are!”\nAnd all that the old bucket could say was, “I know I’m not very useful, but I can only do my best. I’m happy that the gardener still finds a little bit of use in me, at least.”\nOne day, the gardener heard that kind of conversation. After watering the flowers as usual, he said, “You both have done your work very well. Now I am going to carry you back. I want you to look carefully along the path.”\nThen the two buckets did so. All along the path, they noticed, on the side where the new bucket was carried, there was just bare (光秃秃的) earth; on the other side where the old bucket was carried, there was a joyous row of wild flowers, leading all the way to the garden.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "What does the underlined word “dilapidated” probably mean?",
+          "score": 2,
+          "choices": [
+            "Dirty.",
+            "Dark.",
+            "Worn-out.",
+            "Plain-looking."
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "What was the old bucket ashamed of?",
+          "score": 2,
+          "choices": [
+            "His past.",
+            "His aging.",
+            "His manner.",
+            "His leaking."
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "The new bucket made conversations with the old one mainly to ________.",
+          "score": 2,
+          "choices": [
+            "laugh at the old one",
+            "take pity on the old one",
+            "show off its beautiful looks",
+            "praise the gardener’s kindness"
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "Why was the old bucket still kept by the gardener?",
+          "score": 2,
+          "choices": [
+            "Because it was used to keep a balance.",
+            "Because it stayed in its best condition.",
+            "Because it was taken as a treasure.",
+            "Because it had its own function."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "60–63",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Mapping Your World\nDifferent forms of maps are appearing. They allow independent travelers to get local knowledge of places they are visiting, from the official to the unusual. Meanwhile, hi-tech developments are creating new ways for us to map the world. Here are two of our favorites:\nGreen Maps\nGreen Maps allows people to share with the world their knowledge of environmentally friendly places and attractions in the local areas. Users add information with a set of icons (图标), making it easy to read any map, whatever the nationalities of those who produce it. At present there are over five hundred map projects being developed in 54 countries. Green Maps’ advertised idea is “think global, map local”. It is a wonderful way of gaining all sorts of information of a place, ranging from community gardens to good places of birdwatching.\nGreen Maps is not specifically intended for travelers. Not all of its maps are online, so it may be necessary for some users to communicate with the producers through the Green Maps website.\nMap Mashups\nMany people use online maps developed by Google, but not many know about the mashups of them. Working in a similar way to Green Maps, Map Mashups allows people to add icons of their own to existing maps to express a certain topic. The mashups is so called because it combines all the knowledge you could ever need. It ranges from the extremely useful, such as where all the World Heritage Sites are, to the most bizarre (古怪的), such as where America’s drunkest cities are. With the mashups added to the basic Google Maps, a multi-layered (多层的) map can be created.",
+      "parts": [
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "According to the passage, which of the following is a characteristic of Green Maps?",
+          "score": 2,
+          "choices": [
+            "Aiming at environmental protection.",
+            "Introducing local attractions with icons.",
+            "Offering advice to independent travelers.",
+            "Collecting icons worldwide for local maps."
+          ]
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "Which of the following icons is most probably NOT used in Green Maps?",
+          "score": 2,
+          "choices": [
+            "{{media:001}}",
+            "{{media:002}}",
+            "{{media:003}}",
+            "{{media:004}}"
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "“Map Mashups” is named with the word “mashups” because ________.",
+          "score": 2,
+          "choices": [
+            "it is produced by users all over the world",
+            "it gathers various kinds of information",
+            "it shares icons with Green Maps",
+            "it is a branch of Google Maps"
+          ]
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "What do Green Maps and Map Mashups have in common?",
+          "score": 2,
+          "choices": [
+            "They are created by local people.",
+            "They are environmentally friendly.",
+            "Users can edit maps on the Internet.",
+            "Users need to communicate with producers."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "64–67",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Getting rid of dirt, in the opinion of most people, is a good thing. However, there is nothing fixed about attitudes to dirt.\nIn the early 16th century, people thought that dirt on the skin was a means to block out disease, as medical opinion had it that washing off dirt with hot water could open up the skin and let ills in. A particular danger was thought to lie in public baths. By 1538, the French king had closed the bath houses in his kingdom. So did the king of England in 1546. Thus began a long time when the rich and the poor in Europe lived with dirt in a friendly way. Henry IV, King of France, was famously dirty. Upon learning that a nobleman had taken a bath, the king ordered that, to avoid the attack of disease, the nobleman should not go out.\nThough the belief in the merit of dirt was long-lived, dirt has no longer been regarded as a nice neighbor ever since the 18th century. Scientifically speaking, cleaning away dirt is good to health. Clean water supply and hand washing are practical means of preventing disease. Yet, it seems that standards of cleanliness have moved beyond science since World War Ⅱ. Advertisements repeatedly sell the idea: clothes need to be whiter than white, cloths ever softer, surfaces to shine. Has the hate for dirt, however, gone too far?\nAttitudes to dirt still differ hugely nowadays. Many first-time parents nervously try to warn their children off touching dirt, which might be responsible for the spread of disease. On the contrary, Mary Ruebush, an American immunologist (免疫学家), encourages children to play in the dirt to build up a strong immune system. And the latter position is gaining some ground.",
+      "parts": [
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "The kings of France and England in the 16th century closed bath houses because ________.",
+          "score": 2,
+          "choices": [
+            "they lived healthily in a dirty environment",
+            "they thought bath houses were too dirty to stay in",
+            "they believed disease could be spread in public baths",
+            "they considered bathing as the cause of skin disease"
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "Which of the following best describes Henry IV’s attitude to bathing?",
+          "score": 2,
+          "choices": [
+            "Afraid.",
+            "Curious.",
+            "Approving.",
+            "Uninterested."
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "How does the passage mainly develop?",
+          "score": 2,
+          "choices": [
+            "By providing examples.",
+            "By making comparisons.",
+            "By following the order of time.",
+            "By following the order of importance."
+          ]
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "What is the author’s purpose in writing the passage?",
+          "score": 2,
+          "choices": [
+            "To stress the role of dirt.",
+            "To introduce the history of dirt.",
+            "To call attention to the danger of dirt.",
+            "To present the change of views on dirt."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "68–71",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "William Butler Yeats, a most famous Irish writer, was born in Dublin on June 13, 1865. His childhood lacked the harmony (和睦) that was typical of a happy family. Later, Yeats shocked his family by saying that he remembered “little of childhood but its pain”. In fact, he inherited (继承) excellent taste in art from his family—both his father and his brother were painters. But he finally settled on literature, particularly drama (戏剧) and poetry.\nYeats had strong faith in the coming of new artistic movements. He set himself the fresh task in founding an Irish national theatre in the late 1890s. His early theatrical experiments, however, were not received favorably at the beginning. He didn’t lose heart, and finally enjoyed success in his poetical drama.\nCompared with his dramatic works, Yeats’s poems attract much admiring notice. The subject matter includes love, nature, history, time and aging. Though Yeats generally relied on very traditional forms, he brought modern sensibility to them. As his literary life progressed, his poetry grew finer and richer, which led him to worldwide recognition.\nHe had not enjoyed a major public lift since winning the Nobel Prize in 1923. Yet, he continued writing almost to the end of his life. Had Yeats stopped writing at age 40, he would probably now be valued as a minor poet, for there is no other example in literary history of a poet who produces his greatest works between the ages of 50 and 75. After Yeats’s death in 1939, W. H. Auden wrote, among others, the following lines:\nEarth, receive an honoured guest:\nWilliam Yeats is laid to rest.\nLet the Irish vessel (船) lie.\nEmptied of its poetry.",
+      "parts": [
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "Which of the following can describe Yeats’s family?",
+          "score": 2,
+          "choices": [
+            "It filled Yeats’s childhood with laughter.",
+            "It was shocked by Yeats’s choice.",
+            "It was a typically wealthy family.",
+            "It had an artistic atmosphere."
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "According to the passage, what do we know about Yeats’s life?",
+          "score": 2,
+          "choices": [
+            "Yeats founded the first Irish theatre.",
+            "Yeats stuck to modern forms in his poetry.",
+            "Yeats began to produce his best works from the 1910s.",
+            "Yeats was not favored by the public until the 1923 Nobel Prize."
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "What kind of feeling is expressed in W.H. Auden’s lines?",
+          "score": 2,
+          "choices": [
+            "Envy.",
+            "Sympathy.",
+            "Emptiness.",
+            "Admiration."
+          ]
+        },
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "What is the passage mainly about?",
+          "score": 2,
+          "choices": [
+            "Yeats’s literary achievements.",
+            "Yeats’s historical influence.",
+            "Yeats’s artistic ambition.",
+            "Yeats’s national honor."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "72–75",
+      "section": "阅读 E",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Skeptics are a strange lot. Some of them refuse to admit the serious threat of human activities to the environment, and they are tired of people who disagree with them. Those people, say skeptics, spread nothing but bad news about the environment. The “eco-guilt” brought on by the discouraging news about our planet gives rise to the popularity of skeptics as people search for more comforting worldviews.\nPerhaps that explains why a new book by Bjorn Lomborg received so much publicity. That book, The Skeptical Environmentalist, declares that it measures the “real state of the world” as fine. Of course, another explanation is the deep pockets of some big businesses with special interests. Indeed, Mr. Lomborg’s views are similar to those of some industry-funded organizations, which start huge activities through the media to confuse the public about issues like global warming.\nSo it was strange to see Mr. Lomborg’s book go largely unchallenged in the media though his beliefs were contrary to most scientific opinions. One national newspaper in Canada ran a number of articles and reviews full of words of praise, even with the conclusion that “After Lomborg, the environmental movement will begin to die down.”\nSuch one-sided views should have immediately been challenged. But only a different review appeared in Nature, a respected science magazine with specific readership. The review remarked that Mr. Lomborg’s “preference for unexamined materials is incredible (不可信的)”.\nA critical (批判的) eye is valuable, and the media should present information in such a way that could allow people to make informed decisions. Unfortunately, that is often inaccessible as blocked by the desire to be shocking or to defend some special interests. People might become half-blind before a world partially exhibited by the media. That’s a shame, because matters concerning the health of the planet are far too important to be treated lightly.",
+      "parts": [
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "According to the passage, which of the following may be regarded as “skeptics”?",
+          "score": 2,
+          "choices": [
+            "People who agree on the popularity of “eco-guilt”.",
+            "People who disbelieve the serious situation of our planet.",
+            "People who dislike the harmful effect of human activities.",
+            "People who spread comforting news to protect our environment."
+          ]
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "Which of the following can be a reason for the popularity of Lomborg’s book?",
+          "score": 2,
+          "choices": [
+            "Some big businesses intend to protect their own interests.",
+            "The book challenges views about the fine state of the world.",
+            "The author convinces people to seek comforting worldviews.",
+            "Industry-funded media present confusing information."
+          ]
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "The author mentioned the review in Nature in order to ________.",
+          "score": 2,
+          "choices": [
+            "voice a different opinion",
+            "find fault with Lomborg’s book",
+            "challenge the authority of the media",
+            "point out the value of scientific views"
+          ]
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "What is the author’s main purpose in writing the passage?",
+          "score": 2,
+          "choices": [
+            "To encourage the skeptics to have a critical eye.",
+            "To warn the public of the danger of half-blindness with reviews.",
+            "To blame the media’s lack of responsibility in presenting information.",
+            "To show the importance of presenting overall information by the media."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "76–85",
+      "section": "短文改错",
+      "task": "综合运用",
+      "stem": "以下标有行号的每一行均有一个错误，请找出并按下列情况改正。\n此行多一个词：把多余的词用斜线（＼）划掉，写出该词并也用斜线划掉。\n此行缺一个词：在缺词处加一个漏字符号（^），写出该加的词。\n此行错一个词：在错的词下划一横线，写出改正后的词。",
+      "score": 10,
+      "passage": "Today is Sunday. I’ve been in Canada for two months.\nL1  This is the first time that I’ve been away my family for such a\nL2  long time. With the help of Katia, a roommate of me, I’ve\nL3  soon got used to live without my parents around. Katia, like\nL4  many other Russian girls, are nice and lively. We became\nL5  friends shortly after we meet each other. Although her English\nL6  is a little hardly to understand, we enjoy chatting and we\nL7  usually talk a lot about our own family. We’re both surprised\nL8  that Chinese culture or Russian culture are so different. Now,\nL9  we’re planning a small party for the next Sunday. There, Katia\nL10  will introduce me to some of her friends, one of who has been\nto China several times. I just can’t wait.",
+      "parts": [
+        {
+          "key": "Q76",
+          "number": "76",
+          "stem": "第 1 行",
+          "score": 1
+        },
+        {
+          "key": "Q77",
+          "number": "77",
+          "stem": "第 2 行",
+          "score": 1
+        },
+        {
+          "key": "Q78",
+          "number": "78",
+          "stem": "第 3 行",
+          "score": 1
+        },
+        {
+          "key": "Q79",
+          "number": "79",
+          "stem": "第 4 行",
+          "score": 1
+        },
+        {
+          "key": "Q80",
+          "number": "80",
+          "stem": "第 5 行",
+          "score": 1
+        },
+        {
+          "key": "Q81",
+          "number": "81",
+          "stem": "第 6 行",
+          "score": 1
+        },
+        {
+          "key": "Q82",
+          "number": "82",
+          "stem": "第 7 行",
+          "score": 1
+        },
+        {
+          "key": "Q83",
+          "number": "83",
+          "stem": "第 8 行",
+          "score": 1
+        },
+        {
+          "key": "Q84",
+          "number": "84",
+          "stem": "第 9 行",
+          "score": 1
+        },
+        {
+          "key": "Q85",
+          "number": "85",
+          "stem": "第 10 行",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "第四部分第二节",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "某国际动物关爱协会面向全球中学生招募“动物代言人”，希望申请者选择一种自己喜欢的动物，为之代言（speak for）。假设你是重庆新华中学的学生李华，有意参与该活动。现请你用英文在线填写申请表（仅需填写“申请陈述”部分），内容如下：\n1. 表示有意参加；\n2. 说明自己富有爱心、关爱动物；\n3. 打算为何种动物代言，并说明理由；\n4. 希望申请成功。\nApplication Form（申请表）\nName（姓名） Li Hua      Sex（性别） F/M      Age（年龄） 18\nEmail Add.（电子邮件地址） lihua@xinhuaschool.com\nStatement of Application（申请陈述）\nI am a student from Xinhua Middle School in Chongqing, China.\n________\n注意：词数 100 左右。“申请陈述”的第一句已经给出，不计入总词数。",
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "001": {
+      "web": "figures/001.svg",
+      "print": "figures/001.pdf"
+    },
+    "002": {
+      "web": "figures/002.svg",
+      "print": "figures/002.pdf"
+    },
+    "003": {
+      "web": "figures/003.svg",
+      "print": "figures/003.pdf"
+    },
+    "004": {
+      "web": "figures/004.svg",
+      "print": "figures/004.pdf"
+    }
+  },
+  "figureHashes": {
+    "figures/001.svg": "ad479c11a98618e8d2ce5891abc86572f4333f40b1daaed5bc15b5a7e02755b4",
+    "figures/001.pdf": "a69dcf13a7b916b435ff820b0f5bd055f4948a880be820c9cbfc72b06b145424",
+    "figures/002.svg": "266e7321455af140d529b8b94ad1e210fd1f60d6100bd2a6c1be8d4dd80ebdcf",
+    "figures/002.pdf": "351d6f2aff56f494e385305a4c8c31c48d5a43f829ed1294470be7e101167165",
+    "figures/003.svg": "67806cf5073953fb2f3801cec1a04a36627e787bf014736fb967e47292437d78",
+    "figures/003.pdf": "3c929ad007a8dc63c377d17666f393cd0a2fe56b8c2602f3c45df0f81341b8be",
+    "figures/004.svg": "5d9bb6d9900ccfce667566e43b4824b89fbb71bb90f650322927deed2fc4586e",
+    "figures/004.pdf": "4b383c644061f4b7d2d604be0c56dfdf0e4cda8c1be34fb1fb8b0c4b54c135e0"
+  }
+}

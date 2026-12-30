@@ -1,0 +1,1438 @@
+{
+  "year": 2012,
+  "paper": "北京卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "高考英语真题数据库、考试酷 167186",
+  "items": 77,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hello, Henry's book store."
+        },
+        {
+          "speaker": "B",
+          "text": "Hello, is Tom there?"
+        },
+        {
+          "speaker": "A",
+          "text": "Sorry. He is not here right now. Can I take a message?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. Can you tell him Jane called? By the way, may I know your name?"
+        },
+        {
+          "speaker": "A",
+          "text": "Mike Smith."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "Who answered the phone?",
+          "choices": [
+            "Mike.",
+            "Henry.",
+            "Tom."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Which do you prefer, Indian or Chinese food?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, Indian is my favorite. What about you?"
+        },
+        {
+          "speaker": "A",
+          "text": "I prefer Chinese when it's take-away. But I'd rather have Italian when I go out."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What's the woman's favourite food?",
+          "choices": [
+            "Italian.",
+            "Chinese.",
+            "Indian."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Mid-west Air, may I help you?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes. What's your daily flight schedule from Chicago to Detroit?"
+        },
+        {
+          "speaker": "B",
+          "text": "Uh, let's see. Our first flight is at 5:18 am, arriving at 6:10 am. There is one at 8:00 am, arriving at 8:50 am."
+        },
+        {
+          "speaker": "A",
+          "text": "OK, thanks."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "When does the first flight arrive in Detroit?",
+          "choices": [
+            "5:18 am.",
+            "6:10 am.",
+            "8:50 am."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Excuse me, is there a telephone around here?"
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, yeah. It's just past the tennis court."
+        },
+        {
+          "speaker": "B",
+          "text": "The tennis court?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes. It's near the back wall of the zoo."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What is the woman looking for?",
+          "choices": [
+            "Zoo.",
+            "Telephone.",
+            "Tennis court."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Welcome to your 24/7 weather forecast, brought to you by your Internet service provider. The week will begin with snow which will end by Tuesday. Then it's cloudy every day until the end of the week when we'll have some sunshine."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What will the weather be like at the weekend?",
+          "choices": [
+            "Cloudy.",
+            "Snowy.",
+            "Sunny."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Will you be putting this on your credit card?"
+        },
+        {
+          "speaker": "A",
+          "text": "No. I'll pay cash."
+        },
+        {
+          "speaker": "B",
+          "text": "OK. So the total comes to $130, including tax."
+        },
+        {
+          "speaker": "A",
+          "text": "I thought it was $115. That's what they said yesterday when we checked in."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, but there is an extra room charge on your bill."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, I forgot. My wife ordered a cheese cake. Sorry."
+        },
+        {
+          "speaker": "B",
+          "text": "No problem. So, from $140, here is your change. Now, I'll just need to ask you for your room keys."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Where are the two speakers?",
+          "choices": [
+            "In the hotel.",
+            "In a shop.",
+            "In a restaurant."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "How much did the man pay in the end?",
+          "choices": [
+            "＄115.",
+            "＄130.",
+            "＄140."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "What did you do last weekend, Bob? Stay at home again?"
+        },
+        {
+          "speaker": "A",
+          "text": "No. I visited a friend. Then I went to a dance."
+        },
+        {
+          "speaker": "B",
+          "text": "Did you enjoy the dance?"
+        },
+        {
+          "speaker": "A",
+          "text": "No, I didn't. There were too many people. What about you, Ann?"
+        },
+        {
+          "speaker": "B",
+          "text": "On Saturday, I watched TV in the morning and went shopping in the afternoon. I played tennis on Sunday."
+        },
+        {
+          "speaker": "A",
+          "text": "Ah, did you win?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I did."
+        },
+        {
+          "speaker": "A",
+          "text": "Right then. Can I have a game with you sometime this weekend?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What did the man do last weekend?",
+          "choices": [
+            "Watched TV.",
+            "Stayed at home.",
+            "Visited a friend."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What will the woman probably do this weekend?",
+          "choices": [
+            "Play tennis.",
+            "Do some shopping.",
+            "Go to a dance."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–12",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I went to look at those new houses near the sports center this afternoon."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, yes."
+        },
+        {
+          "speaker": "B",
+          "text": "They are really nice. There is lots of space and each house has got three bedrooms and a separate shower room."
+        },
+        {
+          "speaker": "A",
+          "text": "Hmm."
+        },
+        {
+          "speaker": "B",
+          "text": "And there is a garden at the back. John, would you put down your book? Aren't you interested?"
+        },
+        {
+          "speaker": "A",
+          "text": "Not especially."
+        },
+        {
+          "speaker": "B",
+          "text": "But why? I thought you wanted to move."
+        },
+        {
+          "speaker": "A",
+          "text": "You are the one who wants to move."
+        },
+        {
+          "speaker": "B",
+          "text": "But you said the last time your brother stayed, it was impossible without an extra bedroom."
+        },
+        {
+          "speaker": "A",
+          "text": "I didn't say that. I like this flat. I can walk to work."
+        },
+        {
+          "speaker": "B",
+          "text": "You could still walk to work if we moved."
+        },
+        {
+          "speaker": "A",
+          "text": "It's further away and it'd be far too noisy near the sports center."
+        },
+        {
+          "speaker": "B",
+          "text": "But it's not exactly quiet living on this main road."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, we chose this flat together and you didn't mind the noise from the main road then. I seem to remember you liked the idea of being close to a bus station."
+        },
+        {
+          "speaker": "B",
+          "text": "I did and still do. It's simply that we need more space. John, at least come and have a look at the houses."
+        },
+        {
+          "speaker": "A",
+          "text": "Very well then, but don't expect me to change my mind."
+        },
+        {
+          "speaker": "B",
+          "text": "OK, we'll just look."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "Where are the new houses?",
+          "choices": [
+            "On the main road.",
+            "Close to a bus station.",
+            "Near the sports center."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What does the woman like most about the new houses?",
+          "choices": [
+            "The garden.",
+            "The space.",
+            "The quietness."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "How does the man feel about the woman's suggestion?",
+          "choices": [
+            "Delighted.",
+            "Disappointed.",
+            "Uninterested."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13–15",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Welcome to the California Governor's School. Since it is your first day at this school, I am going to give you a brief introduction to our students' safety instructions. First, an announcement. For your safety and the safety of others, all of you must attend a safety training program offered by the office of safety this afternoon. At the end of the program, you will be required to complete the safety sheet prepared by the school. Second, you must not leave the campus during the weekdays. No parties unless a teacher is present. Trips to the beach, bank or post office are not permitted. Third, you must get familiar with the safety equipment such as fire escapes and fire blankets. Never block access to any emergency equipment or exits. Fourth, never work in the laboratory without your teacher. Remember to tie back loose hair, otherwise, it may catch fire or fall into chemical liquids. Also, brushing hair from your face with a gloved hand can pass harmful chemicals to your face or eyes."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What can't the students do without a teacher?",
+          "choices": [
+            "Hold parties.",
+            "Complete the Safety Sheet.",
+            "Use any emergency equipment."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "Why are the students asked to tie back their loose hair in the lab?",
+          "choices": [
+            "It may catch fire.",
+            "It may cover their eyes.",
+            "It may pass chemicals to their faces."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What is the speech mainly about?",
+          "choices": [
+            "Laboratory regulations.",
+            "Safety instructions.",
+            "After-class activities."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "16–20",
+      "section": "听力 · 第三节",
+      "task": "听力",
+      "stem": "请听下面一段对话，补全表格，每空只填写一个词。\n{{table}}",
+      "table": [
+        [
+          {
+            "text": "Telephone Cancellation Request Form",
+            "colspan": 2
+          }
+        ],
+        [
+          "Account Name",
+          "Edward (a) ______"
+        ],
+        [
+          "Telephone No.",
+          "(b) ______"
+        ],
+        [
+          "Home Phone Plan",
+          "Nonrefundable（不退款）(c) ______ pre-paid plan"
+        ],
+        [
+          "Reason for Cancellation",
+          "(d) ______ house"
+        ],
+        [
+          "Cancellation Date Required",
+          "(e) ______ 9, by 5:00 pm"
+        ]
+      ],
+      "score": 7.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Pacific Bell, may I help you?"
+        },
+        {
+          "speaker": "A",
+          "text": "I'd like to have my phone disconnected."
+        },
+        {
+          "speaker": "B",
+          "text": "May I ask why?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I am moving house. I've just graduated and I'm moving to California in August for a new job there."
+        },
+        {
+          "speaker": "B",
+          "text": "Congratulations!"
+        },
+        {
+          "speaker": "A",
+          "text": "Thanks."
+        },
+        {
+          "speaker": "B",
+          "text": "Alright, may I have your phone number please?"
+        },
+        {
+          "speaker": "A",
+          "text": "Sure. It's 3204287859."
+        },
+        {
+          "speaker": "B",
+          "text": "And the name on the account please."
+        },
+        {
+          "speaker": "A",
+          "text": "It's Edward Ryefield, that's R-Y-E-F-I-E-L-D."
+        },
+        {
+          "speaker": "B",
+          "text": "OK. For security purposes, may I have your date of birth please?"
+        },
+        {
+          "speaker": "A",
+          "text": "It's June 5th, 1988."
+        },
+        {
+          "speaker": "B",
+          "text": "Thank you. Now when would you like it to be disconnected?"
+        },
+        {
+          "speaker": "A",
+          "text": "August 9th by 5 pm."
+        },
+        {
+          "speaker": "B",
+          "text": "No problem."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, yes, one more thing. I have a monthly pre-paid home phone plan with you. Can I get some of my money back now that I have canceled my service before the end of the billing cycle?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sorry, you can't."
+        },
+        {
+          "speaker": "A",
+          "text": "That's too bad."
+        },
+        {
+          "speaker": "B",
+          "text": "Sorry about that. Mr. Ryefield, the telephone will be disconnected at 5 pm, August 9th."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "(a) Account Name",
+          "score": 1.5
+        },
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "(b) Telephone No.",
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "(c) Home Phone Plan",
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "(d) Reason for Cancellation",
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "(e) Cancellation Date Required",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Look at those clouds!\n— Don’t worry. ________ it rains, we’ll still have a great time.",
+      "score": 1,
+      "choices": [
+        "Even if",
+        "As though",
+        "In case",
+        "If only"
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "By the time you have finished this book, your meal ________ cold.",
+      "score": 1,
+      "choices": [
+        "gets",
+        "has got",
+        "will get",
+        "is getting"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "One learns a language by making mistakes and ________ them.",
+      "score": 1,
+      "choices": [
+        "corrects",
+        "correct",
+        "to correct",
+        "correcting"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Jerry did not regret giving the comment but felt ________ he could have expressed it differently.",
+      "score": 1,
+      "choices": [
+        "why",
+        "how",
+        "that",
+        "whether"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "George said that he would come to school to see me the next day, but he ________.",
+      "score": 1,
+      "choices": [
+        "wouldn’t",
+        "didn’t",
+        "hasn’t",
+        "hadn’t"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "When deeply absorbed in work, ________ he often was, he would forget all about eating or sleeping.",
+      "score": 1,
+      "choices": [
+        "that",
+        "which",
+        "where",
+        "when"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "________ with care, one tin will last for six weeks.",
+      "score": 1,
+      "choices": [
+        "Use",
+        "Using",
+        "Used",
+        "To use"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Many people have donated that type of blood; however, the blood bank needs ________.",
+      "score": 1,
+      "choices": [
+        "some",
+        "less",
+        "much",
+        "more"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Have you heard about that fire in the market?\n— Yes, fortunately no one ________.",
+      "score": 1,
+      "choices": [
+        "hurt",
+        "was hurt",
+        "has hurt",
+        "had been hurt"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Our friendship ________ quickly over the weeks that followed.",
+      "score": 1,
+      "choices": [
+        "had developed",
+        "was developing",
+        "would develop",
+        "developed"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "________ at the door before you enter my room, please.",
+      "score": 1,
+      "choices": [
+        "Knock",
+        "Knocking",
+        "Knocked",
+        "To knock"
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Birds’ singing is sometimes a warning to other birds ________ away.",
+      "score": 1,
+      "choices": [
+        "to stay",
+        "staying",
+        "stayed",
+        "stay"
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "We ________ the difficulty together, but why didn’t you tell me?",
+      "score": 1,
+      "choices": [
+        "should face",
+        "might face",
+        "could have faced",
+        "must have faced"
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Do you think this shirt is too tight ________ the shoulders?",
+      "score": 1,
+      "choices": [
+        "at",
+        "on",
+        "to",
+        "across"
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Don’t handle the vase as if it ________ made of steel.",
+      "score": 1,
+      "choices": [
+        "is",
+        "were",
+        "has been",
+        "had been"
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 30.0,
+      "passage": "Inspiration\n“Mama, when I grow up, I’m going to be one of those!” I said this after seeing the Capital Dancing Company perform when I was three. It was the first time that my [[Q36]] took on a vivid form and acted as something important to start my training. As I grew older and was [[Q37]] to more, my interests in the world of dance [[Q38]] varied but that little girl’s dream of someday becoming a [[Q39]] in the company never left me. In the summer of 2005 when I was 18, I received the phone call which made that dream a [[Q40]]; I became a member of the company [[Q41]] back to 1925.\nAs I look back on that day now, it surely [[Q42]] any sense of reality. I believe I stayed in a state of pleasant disbelief [[Q43]] I was halfway through rehearsals (排练) on my first day. I never actually [[Q44]] to get the job. After being offered the position, I was completely [[Q45]]. I remember shaking with excitement.\nThough I was absolutely thrilled with the change, it did not come without its fair share of [[Q46]]. Through the strict rehearsal period of dancing six days a week, I found it vital to [[Q47]] up the material fast with every last bit of concentration. It is that extreme [[Q48]] to detail (细节) and stress on practice that set us [[Q49]]. To then follow those high-energy rehearsals [[Q50]] a busy show schedule of up to five performances a day, I discovered a new [[Q51]] of the words “hard work.” What I thought were my physical [[Q52]] were pushed much further than I thought [[Q53]]. I learned to make each performance better than the last.\nToday, when I look at the unbelievable company that I have the great [[Q54]] of being a part of, not only as a member, but as a dance captain, I see a [[Q55]] that has inspired not only generations of little girls but a splendid company that continues to develop and grow—and inspires people every day to follow their dreams.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "hobby",
+            "plan",
+            "dream",
+            "word"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "connected",
+            "expanded",
+            "exposed",
+            "extended"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "rarely",
+            "certainly",
+            "probably",
+            "consistently"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "director",
+            "trainer",
+            "leader",
+            "dancer"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "symbol",
+            "memory",
+            "truth",
+            "reality"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "bouncing",
+            "dating",
+            "turning",
+            "tracking"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "lacks",
+            "adds",
+            "makes",
+            "brings"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "while",
+            "since",
+            "until",
+            "when"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "cared",
+            "expected",
+            "asked",
+            "decided"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "motivated",
+            "relaxed",
+            "convinced",
+            "astonished"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "challenges",
+            "profits",
+            "advantages",
+            "adventures"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "put",
+            "mix",
+            "build",
+            "pick"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "attention",
+            "association",
+            "attraction",
+            "adaptation"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "apart",
+            "aside",
+            "off",
+            "back"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "over",
+            "by",
+            "with",
+            "beyond"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "function",
+            "meaning",
+            "expression",
+            "usage"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "boundaries",
+            "problems",
+            "barriers",
+            "efforts"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "necessary",
+            "perfect",
+            "proper",
+            "possible"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "talent",
+            "honor",
+            "potential",
+            "responsibility"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "victory",
+            "trend",
+            "tradition",
+            "desire"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "56–59",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "The Basics of Math—Made Clear\nBasic Math introduces students to the basic concepts of mathematics, as well as the fundamentals of more tricky areas. These 30 fantastic lectures are designed to provide students with an understanding of arithmetic and to prepare them for Algebra(代数) and beyond.\nThe lessons in Basic Math cover every basic aspect of arithmetic. They also look into exponents(指数), the order of operations, and square roots. In addition to learning how to perform various mathematical operations, students discover why these operations work, how a particular mathematical topic relates to other branches of mathematics, and how these operations can be used practically.\nBasic Math starts from the relatively easier concepts and gradually moves on to the more troublesome ones, so as to allow for steady and sure understanding of the material by students. The lectures offer students the chance to “make sense” of mathematical knowledge that may have seemed so frightening. They also help students prepare for college mathematics and overcome their anxiety about this amazing—and completely understandable—field of study.\nBy the conclusion of the course, students will have improved their understanding of basic math. They will be able to clear away the mystery(神秘性) of mathematics and face their studies with more confidence than they ever imagined. In addition, they will strengthen their ability to accept new and exciting mathematical challenges.\nProfessor H. Siegel, honored by Kentucky Educational Television as “the best math teacher in America,” is a devoted teacher and has a gift for explaining mathematical concepts in ways that make them seem clear and obvious. From the basic concrete ideas to the more abstract problems, he is a master in making math lectures learner-friendlier and less scary.\nWith a PhD in Mathematics Education from Georgia State University, Dr. Siegel teaches mathematics at Central Arizona College. His courses include various make-up classes and a number of lectures for future primary school teachers.\nIf the course fails to provide complete satisfaction to you, you can easily exchange it for any other course that we offer. Or you can get your money back.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "What does the course Basic Math mainly cover?",
+          "score": 2,
+          "choices": [
+            "Algebra.",
+            "College Mathematics.",
+            "Arithmetic.",
+            "Mathematics Education."
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "What benefits can students expect from Basic Math?",
+          "score": 2,
+          "choices": [
+            "Stronger imaginative ability.",
+            "Additional presentation skills.",
+            "More mathematical confidence.",
+            "Greater chances of becoming teachers."
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "What can we learn about Professor H. Siegel?",
+          "score": 2,
+          "choices": [
+            "He is a guest lecturer at Kentucky Educational Television.",
+            "He is to deliver 30 lectures in Basic Math.",
+            "He works in Georgia State University.",
+            "He specializes in training teachers."
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "Where is the passage most likely to have been taken from?",
+          "score": 2,
+          "choices": [
+            "A news report.",
+            "A book review.",
+            "A lesson plan.",
+            "An advertisement."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "60–63",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Peanuts to This\nProudly reading my words, I glanced around the room, only to find my classmates bearing big smiles on their faces and tears in their eyes. Confused, I glanced toward my stone-faced teacher. Having no choice, I slowly raised the report I had slaved over, hoping to hide myself. “What could be causing everyone to act this way?”\nQuickly, I flashed back to the day Miss Lancelot gave me the task. This was the first real talk I received in my new school. It seemed simple: go on the Internet and find information about a man named George Washington. Since my idea of history came from an ancient teacher in my home country, I had never heard of that name before. As I searched the name of this fellow, it became evident that there were two people bearing the same name who looked completely different! One invented hundreds of uses for peanuts, while the other led some sort of army across America. I stared at the screen, wondering which one my teacher meant. I called my grandfather for a golden piece of advice; flip (掷) a coin. Heads—the commander, and tails—the peanuts guy. Ah! Tails, my report would be about the great man who invented peanut butter, George Washington Carver.\nWeeks later, standing before this unfriendly mass, I was totally lost. Oh well, I lowered the paper and sat down at my desk, burning to find out what I had done wrong. As a classmate began his report, it all became clear, “My report is on George Washington, the man who started the American Revolution.” The whole world became quiet! How could I know that she meant that George Washington?\nObviously, my grade was awful. Heartbroken but fearless, I decided to turn this around. I talked to Miss Lancelot, but she insisted: No re-dos; no new grade. I felt that the punishment was not justified, and I believed I deserved a second chance. Consequently, I threw myself heartily into my work for the rest of the school year. Ten months later, that chance unfolded as I found myself sitting in the headmaster’s office with my grandfather, now having an entirely different conversation. I smiled and flashed back to the embarrassing moment at the beginning of the year as the headmaster informed me of my option to skip the sixth grade. Justice is sweet!",
+      "parts": [
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "What did the author’s classmates think about his report?",
+          "score": 2,
+          "choices": [
+            "Controversial.",
+            "Ridiculous.",
+            "Boring.",
+            "Puzzling."
+          ]
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "Why was the author confused about the task?",
+          "score": 2,
+          "choices": [
+            "He was unfamiliar with American history.",
+            "He followed the advice and flipped a coin.",
+            "He forgot his teacher’s instruction.",
+            "He was new at the school."
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "The underlined word “burning” in Para. 3 probably means _______.",
+          "score": 2,
+          "choices": [
+            "annoyed",
+            "ashamed",
+            "ready",
+            "eager"
+          ]
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "In the end, the author turned things around _______.",
+          "score": 2,
+          "choices": [
+            "by redoing his task",
+            "through his own efforts",
+            "with the help of his grandfather",
+            "under the guidance of his headmaster"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "64–66",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 6,
+      "passage": "Decision-making under Stress\nA new review based on research shows that acute stress affects the way the brain considers the advantages and disadvantages, causing it to focus on pleasure and ignore the possible negative (负面的) consequences of a decision.\nThe research suggests that stress may change the way people make choices in predictable ways.\n“Stress affects how people learn,” says Professor Mara Mather. “People learn better about positive than negative outcomes under stress.”\nFor example, two recent studies looked at how people learned to connect images(影像) with either rewards or punishments. In one experiment, some of the participants were first stressed by having to give a speech and do difficult math problems in front of an audience; in the other, some were stressed by having to keep their hands in ice water. In both cases, the stressed participants remembered the rewarded material more accurately and the punished material less accurately than those who hadn’t gone through the stress.\nThis phenomenon is likely not surprising to anyone who has tried to resist eating cookies or smoking a cigarette while under stress — at those moments, only the pleasure associated with such activities comes to mind. But the findings further suggest that stress may bring about a double effect. Not only are rewarding experiences remembered better, but negative consequences are also less easily recalled.\nThe research also found that stress appears to affect decision-making differently in men and women. While both men and women tend to focus on rewards and less on consequences under stress, their responses to risk turn out to be different.\nMen who had been stressed by the cold-water task tended to take more risks in the experiment while women responded in the opposite way. In stressful situations in which risk-taking can pay off big, men may tend to do better, when caution weighs more, however, women will win.\nThis tendency to slow down and become more cautious when decisions are risky might also help explain why women are less likely to become addicted than men: they may more often avoid making the risky choices that eventually harden into addiction.",
+      "parts": [
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "We can learn from the passage that people under pressure tend to ______.",
+          "score": 2,
+          "choices": [
+            "keep rewards better in their memory",
+            "recall consequences more effortlessly",
+            "make risky decisions more frequently",
+            "learn a subject more effectively"
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "According to the research, stress affects people most probably in their ______.",
+          "score": 2,
+          "choices": [
+            "ways of making choices",
+            "preference for pleasure",
+            "tolerance of punishments",
+            "responses to suggestions"
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "The research has proved that in a stressful situation, ______.",
+          "score": 2,
+          "choices": [
+            "women find it easier to fall into certain habits",
+            "men have a greater tendency to slow down",
+            "women focus more on outcomes",
+            "men are more likely to take risks"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "67–70",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Wilderness\n“In wilderness(荒野) is the preservation of the world.” This is a famous saying from a writer regarded as one of the fathers of environmentalism. The frequency with which it is borrowed mirrors a heated debate on environmental protection: whether to place wilderness at the heart of what is to be preserved.\nAs John Sauven of Greenpeace UK points out, there is a strong appeal in images of the wild, the untouched; more than anything else, they speak of the nature that many people value most dearly. The urge to leave the subject of such images untouched is strong, and the danger exploitation(开发) brings to such landscapes(景观) is real. Some of these wildernesses also perform functions that humans need—the rainforests, for example, store carbon in vast quantities. To Mr. Sauven, these “ecosystem services” far outweigh the gains from exploitation.\nLee Lane, a visiting fellow at the Hudson Institute, takes the opposing view. He acknowledges that wildernesses do provide useful services, such as water conservation. But that is not, he argues, a reason to avoid all human presence, or indeed commercial and industrial exploitation. There are ever more people on the Earth, and they reasonably and rightfully want to have better lives, rather than merely struggle for survival. While the ways of using resources have improved, there is still a growing need for raw materials, and some wildernesses contain them in abundance. If they can be tapped without reducing the services those wildernesses provide, the argument goes, there is no further reason not to do so. Being untouched is not, in itself, a characteristic worth valuing above all others.\nI look forward to seeing these views taken further, and to their being challenged by the other participants. One challenge that suggests itself to me is that both cases need to take on the question of spiritual value a little more directly. And there is a practical question as to whether wildernesses can be exploited without harm.\nThis is a topic that calls for not only free expression of feelings, but also the guidance of reason. What position wilderness should enjoy in the preservation of the world obviously deserves much more serious thinking.",
+      "parts": [
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "John Sauven holds that _____.",
+          "score": 2,
+          "choices": [
+            "many people value nature too much",
+            "exploitation of wildernesses is harmful",
+            "wildernesses provide humans with necessities",
+            "the urge to develop the ecosystem services is strong"
+          ]
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "What is the main idea of Para. 3?",
+          "score": 2,
+          "choices": [
+            "The exploitation is necessary for the poor people.",
+            "Wildernesses cannot guarantee better use of raw materials.",
+            "Useful services of wildernesses are not the reason for no exploitation.",
+            "All the characteristics concerning the exploitation should be treated equally."
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "What is the author’s attitude towards this debate?",
+          "score": 2,
+          "choices": [
+            "Objective.",
+            "Disapproving.",
+            "Sceptical.",
+            "Optimistic."
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "Which of the following shows the structure of the passage? CP: Central Point P: Point Sp: Sub-point(次要点) C: Conclusion",
+          "score": 2,
+          "choices": [
+            "{{media:001}}",
+            "{{media:002}}",
+            "{{media:003}}",
+            "{{media:004}}"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "71–75",
+      "section": "七选五",
+      "task": "七选五",
+      "stem": "根据短文内容，从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。\nA. Everyone is different, and levels of empathy differ from person to person.\nB. That could be because so many people have replaced face time with screen time, the researchers said.\nC. “One doesn’t develop empathy by having a lot of opinions and doing a lot of talking,” Freed says.\nD. Humans learn by example—and most of the examples on it are anything but empathetic.\nE. Empathy is a matter of learning how to understand someone else—both what they think and how they feel.\nF. Good social skills—including empathy—are a kind of “emotional intelligence” that will help you succeed in many areas of life.\nG. Having relationships with other people is an important part of being human—and having empathy is decisive to those relationships.",
+      "score": 10,
+      "passage": "Empathy\nLast year, researchers from the University of Michigan reported that empathy, the ability to understand other people, among college students had dropped sharply over the past 10 years. [[Q71]] Today, people spend more time alone and are less likely to join groups and clubs.\nJennifer Freed, a co-director of a teen program, has another explanation. Turn on the TV, and you’re showered with news and reality shows full of people fighting, competing, and generally treating one another with no respect. [[Q72]]\nThere are good reasons not to follow those bad examples. Humans are socially related by nature. [[Q73]] Researchers have also found that empathetic teenagers are more likely to have high self-respect. Besides, empathy can be a cure for loneliness, sadness, anxiety, and fear.\nEmpathy is also an indication of a good leader. In fact, Freed says, many top companies report that empathy is one of the most important things they look for in new managers. [[Q74]] “Academics are important. But if you don’t have emotional (情感的) intelligence, you won’t be as successful in work or in your love life,” she says.\nWhat’s the best way to up your EQ （情商）? For starters, let down your guard and really listen to others. [[Q75]]\nTo really develop empathy, you’d better volunteer at a nursing home or a hospital, join a club or a team that has a diverse membership, have a “sharing circle” with your family, or spend time caring for pets at an animal shelter.",
+      "parts": [
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "空位",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "第四部分第一节",
+      "section": "情景作文",
+      "task": "书面表达",
+      "stem": "假设你是红星中学高三（1）班的学生李华，校报英文版正在开展“续写雷锋日记”活动。请根据以下四幅图的先后顺序，将你所做的一件好事以日记形式记述下来，向校报投稿。\n注意：1.日记的开头已为你写好。\n2.词数不少于60。\n{{table}}\nSaturday, June 2                                  Fine\nThis morning ________",
+      "table": [
+        [
+          "{{media:005}}"
+        ]
+      ],
+      "score": 20,
+      "parts": [
+        {
+          "key": "Write1",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 20
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "第四部分第二节",
+      "section": "开放作文",
+      "task": "书面表达",
+      "stem": "请根据下面提示，写一篇短文。词数不少于50。\nYou are discussing the following picture with your English friend Jim. Now you are telling him how you understand the picture and what makes you think so.\n{{media:006}}",
+      "score": 15,
+      "parts": [
+        {
+          "key": "Write2",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 15
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "001": {
+      "web": "figures/001.svg",
+      "print": "figures/001.pdf"
+    },
+    "002": {
+      "web": "figures/002.svg",
+      "print": "figures/002.pdf"
+    },
+    "003": {
+      "web": "figures/003.svg",
+      "print": "figures/003.pdf"
+    },
+    "004": {
+      "web": "figures/004.svg",
+      "print": "figures/004.pdf"
+    },
+    "005": {
+      "web": "figures/005.png",
+      "print": "figures/005.png"
+    },
+    "006": {
+      "web": "figures/006.svg",
+      "print": "figures/006.pdf"
+    }
+  },
+  "figureHashes": {
+    "figures/001.svg": "630ec6110699903712f7929ae25d0b39e3b0c48ea12bf110789f0581deb58f36",
+    "figures/001.pdf": "83cd7590d08d06d1722809991c59922dce1a2d021feeeacab9e423c22a4fe137",
+    "figures/002.svg": "44a5fd7f2b7a97bc8b4f5fde17de6922153e9dc893d8dc25fd504e183c6aef17",
+    "figures/002.pdf": "26a8af51122e1b2e48df59148fd8413df1adbfe0da1ff8115af01656c9077a51",
+    "figures/003.svg": "d49e9b2c1b49e6588f05bd51748ba4e7761a3d6ddc1e42bc5d8bc1660ca4b838",
+    "figures/003.pdf": "12383d51b1567dcc097d4096da21817891e94ee97de4791cf04c2152bb913fdf",
+    "figures/004.svg": "10ed6ef1bcd8c558104bc92562a4437c89720650181dbb95b7af1f04220696c7",
+    "figures/004.pdf": "e41157f6591b191fd1884618719d263d4265a2a32c5653dfbd30a239423438f8",
+    "figures/005.png": "fb13aa8319b605304d12c58c3ec49eb18b55fbe6be26abfceecf8145222b2df5",
+    "figures/006.svg": "4d33c9d1e3523d8a6013ee5627de5488d6e0ef137e118e717cae2a2600f8ace7",
+    "figures/006.pdf": "13a57362bc2c2c1d1be57b22458a3ffb9fe25e9effa9447bb69390742563c69c"
+  }
+}

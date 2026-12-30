@@ -1,0 +1,178 @@
+{
+  "year": 2014,
+  "paper": "广东 2014 B",
+  "category": "分场",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "按场次与适用地区对照，见分场及卷型另核表",
+  "items": 10,
+  "listeningStatus": "可读 2 组听力原文，朗读材料见题面",
+  "listeningGroups": 2,
+  "groups": [
+    {
+      "order": 1,
+      "no": "Part A",
+      "section": "英语听说 · 模仿朗读",
+      "task": "口语",
+      "stem": "Watch the video clip and read after the speaker in the video.",
+      "score": 20,
+      "passage": "What is nothing? It's an extremely, extremely difficult question to answer. Because if you think about it, wherever you look around you, there always seems to be something there. Things appear almost impossible to escape from. Even just trying to imagine true nothingness seems like an impossible task. But this is more than just a philosophical question. I have here a box. What, then, exists inside the space in the box? Is it really nothing? You might wonder why this matters. It's about reality at the very furthest reaches of human perception, a place where the deepest mysteries of the universe may be held.",
+      "parts": [
+        {
+          "key": "A1",
+          "number": "A1",
+          "stem": "模仿朗读所给短文。",
+          "score": 20
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "Part B",
+      "section": "英语听说 · 角色扮演",
+      "task": "听力",
+      "stem": "Listen to the conversation. Ask the speaker three questions in English, then answer five questions in English.\n角色：你是记者。\n任务：（1）向 Dr. Brown 了解老年人生活问题；（2）根据谈话内容回答另一同学的提问。",
+      "score": 16,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Good morning, Dr. Brown."
+        },
+        {
+          "speaker": "A",
+          "text": "Good morning."
+        },
+        {
+          "speaker": "B",
+          "text": "This is a very good place for old people. They are taken good care of here. It's very impressive."
+        },
+        {
+          "speaker": "A",
+          "text": "Yes. They can enjoy their life comfortably."
+        },
+        {
+          "speaker": "B",
+          "text": "What do they do every day here?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, as they like, we have a TV room, a chess room and a library. We even have a piano. Mrs. Jones, that old lady there plays the piano very well. She used to be a piano teacher."
+        },
+        {
+          "speaker": "B",
+          "text": "That's great. So they've got many activities and their life is very colorful and meaningful."
+        },
+        {
+          "speaker": "A",
+          "text": "Yes. We are trying our best to make them feel at home."
+        },
+        {
+          "speaker": "A",
+          "text": "Yeah, old people tend to have poor health. We have two doctors and fourteen nurses here. They deal with small problems such as colds and stomach problems. But for some major health problems, we send them to the nearby hospitals."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, the government pays for most of their living expenses, such as food, accommodation, medical care and so on. And the old people just need to pay a small sum of money, about $200 a month. Most of them can afford it."
+        },
+        {
+          "speaker": "A",
+          "text": "Some old people hope to see their families very often, but normally on weekends their children come and visit them. On some special days, such as birthdays and festivals, they take their parents home to celebrate with other family members."
+        },
+        {
+          "speaker": "N",
+          "text": "What did Mrs. Jones use to be?"
+        },
+        {
+          "speaker": "N",
+          "text": "How many nurses are there in this place?"
+        },
+        {
+          "speaker": "N",
+          "text": "What will be done when old people have serious diseases?"
+        },
+        {
+          "speaker": "N",
+          "text": "Who pays for most of their living expenses?"
+        },
+        {
+          "speaker": "N",
+          "text": "When will the children take their parents home?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "BQ1",
+          "number": "BQ1",
+          "stem": "提问　你们怎么解决老人的健康问题？",
+          "score": 2
+        },
+        {
+          "key": "BQ2",
+          "number": "BQ2",
+          "stem": "提问　谁支付他们在这里的生活费用？",
+          "score": 2
+        },
+        {
+          "key": "BQ3",
+          "number": "BQ3",
+          "stem": "提问　他们的子女多久来看望他们一次？",
+          "score": 2
+        },
+        {
+          "key": "BA1",
+          "number": "BA1",
+          "stem": "听第一个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA2",
+          "number": "BA2",
+          "stem": "听第二个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA3",
+          "number": "BA3",
+          "stem": "听第三个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA4",
+          "number": "BA4",
+          "stem": "听第四个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA5",
+          "number": "BA5",
+          "stem": "听第五个口播问题，用英语作答。",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "Part C",
+      "section": "英语听说 · 故事复述",
+      "task": "听力",
+      "stem": "Listen to the monologue twice, then retell the story in your own words.\n梗概：Mary 很怕黑，姨妈教她秘诀，帮助 Mary 克服了恐惧。\n关键词：terrified（害怕），courage（勇气），secret（秘诀），touch（触摸），realize（意识到）",
+      "score": 24,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Fear of the Dark. Mary was terrified of the dark. When the lights were off at night, everything in her bedroom looked like terrible things. Many times her parents explained that people could not see clearly in the dark, so everything became strange. But Mary still had an awful feeling of fear in the dark. One day, her aunt came for a visit. She was famous for her courage and for her many adventures. Mary asked her aunt for help to overcome her fear. Her aunt told Mary a secret: when you are afraid of the things in your bedroom, close your eyes and touch them with your hands. You'll know there is nothing to be afraid of. That night, Mary turned off the light. After a while, she felt afraid of the things in the bedroom again. Following her aunt's advice, she closed her eyes, gathering all her courage. She then moved forward and touched something soft. Her big smile appeared on Mary's face. She realized that it was her favorite toy bear. Excited, Mary touched everything in her room with her eyes closed. All the things that seemed terrible were actually her toys. Mary was not afraid of the dark anymore."
+        }
+      ],
+      "parts": [
+        {
+          "key": "C1",
+          "number": "C1",
+          "stem": "用自己的话以英语口头复述故事。",
+          "score": 24
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

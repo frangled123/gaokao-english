@@ -1,0 +1,1217 @@
+{
+  "year": 2010,
+  "paper": "湖南卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "同期媒体分题原图，1–85 题",
+  "items": 85,
+  "listeningStatus": "可读 7 组听力原文",
+  "listeningGroups": 7,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1–2",
+      "section": "听力 · Section A · Conversation 1",
+      "task": "听力",
+      "stem": "Listen carefully and then choose the best answer for each question.",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Jack, could we buy some flowers for mom's birthday? Mom loves flowers."
+        },
+        {
+          "speaker": "A",
+          "text": "Flowers? No, we just bought her flowers for Mother's Day. How about a nice box of chocolates?"
+        },
+        {
+          "speaker": "B",
+          "text": "She's been trying to lose weight since Women's Day, silly."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, we could get her a book. She enjoys reading novels."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "Why do they want to buy a gift for their mother?",
+          "choices": [
+            "It's her birthday.",
+            "It's Mother's Day.",
+            "It's Women's Day."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What are they going to buy?",
+          "choices": [
+            "Some flowers.",
+            "A box of chocolates.",
+            "A book."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "3–4",
+      "section": "听力 · Section A · Conversation 2",
+      "task": "听力",
+      "stem": "Listen carefully and then choose the best answer for each question.",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "It's 9 o'clock now. Here Bill, I need to mail these letters right away."
+        },
+        {
+          "speaker": "A",
+          "text": "OK, Ms. Brown. I'll do it right now."
+        },
+        {
+          "speaker": "B",
+          "text": "And while you are there, please buy me 10 one-dollar stamps."
+        },
+        {
+          "speaker": "A",
+          "text": "No problem. I should be back in half an hour."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What does the woman ask the man to do?",
+          "choices": [
+            "Go to a bank.",
+            "Mail letters.",
+            "Buy some magazines."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What time will the man probably be back?",
+          "choices": [
+            "9:00.",
+            "9:30.",
+            "10:00."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "5–6",
+      "section": "听力 · Section A · Conversation 3",
+      "task": "听力",
+      "stem": "Listen carefully and then choose the best answer for each question.",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I am thinking about going to the rock concert in the students' center tonight. Will you join me?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sorry, I don't think I'll go to the concert tonight. I'll have to wait for my doctor's call and then prepare for the exam."
+        },
+        {
+          "speaker": "A",
+          "text": "Are we having an exam tomorrow?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, our class will have a math exam at 10 tomorrow morning. Did you forget it?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yipes! Then I don't think I'll go to the concert, either."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What is the woman going to do tonight?",
+          "choices": [
+            "Go to a concert.",
+            "Phone her doctor.",
+            "Prepare for an exam."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "What is the probable relationship between the two speakers?",
+          "choices": [
+            "Teacher and student.",
+            "Classmates.",
+            "Doctor and patient."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "7–9",
+      "section": "听力 · Section A · Conversation 4",
+      "task": "听力",
+      "stem": "Listen carefully and then choose the best answer for each question.",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Excuse me, can you tell me how to get to the history museum?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure. Go through Central Park, past the high school; then turn left at the Hilton Hotel, a five-star hotel. It's two, hmm...oh no, three blocks from here."
+        },
+        {
+          "speaker": "A",
+          "text": "Thank you. That sounds easy to find."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, but it's closed today. It's not open on Saturday and Sunday. Just on weekdays, you know."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "Where does the man want to go?",
+          "choices": [
+            "The history museum.",
+            "The Central Park.",
+            "The high school."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "How far away is the place?",
+          "choices": [
+            "Two blocks.",
+            "Three blocks.",
+            "Five blocks."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "When is the place open?",
+          "choices": [
+            "From Monday to Friday.",
+            "Through the whole week.",
+            "On Saturday and Sunday."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "10–12",
+      "section": "听力 · Section A · Conversation 5",
+      "task": "听力",
+      "stem": "Listen carefully and then choose the best answer for each question.",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Mr. Jackson had a car accident last night. His wife called us this morning and said this."
+        },
+        {
+          "speaker": "B",
+          "text": "That's terrible. He was supposed to go to London tomorrow. Is he all right?"
+        },
+        {
+          "speaker": "A",
+          "text": "Not really. He will be out of the office a while, about one week in the hospital I think, and then another two weeks at home."
+        },
+        {
+          "speaker": "B",
+          "text": "I guess his boss already knows. Well I know the secretary will have to take on most of his work while he is gone."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "Why is Mr. Jackson out of the office?",
+          "choices": [
+            "He has been injured.",
+            "He has gone to London.",
+            "He is looking after his wife."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "How long will he probably be away from work?",
+          "choices": [
+            "One week.",
+            "Two weeks.",
+            "Three weeks."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "Who will do his work while he is away?",
+          "choices": [
+            "His wife.",
+            "The boss.",
+            "The secretary."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "13–15",
+      "section": "听力 · Section A · Conversation 6",
+      "task": "听力",
+      "stem": "Listen carefully and then choose the best answer for each question.",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Mary, can I sit here?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure, Mark. What are you having for lunch? Let me see what's in your plate. Ah, pork and fried chicken again."
+        },
+        {
+          "speaker": "A",
+          "text": "They are really delicious and I cannot imagine a meal without meat."
+        },
+        {
+          "speaker": "B",
+          "text": "You never eat vegetables. That's not good for you. How is your cold then? Have you seen the doctor?"
+        },
+        {
+          "speaker": "A",
+          "text": "It's nothing serious and it's unnecessary to bother the doctor. I've taken some medicine and I'll be well soon."
+        },
+        {
+          "speaker": "B",
+          "text": "You are so careless about your health."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, do not speak like a doctor. I know what's good for me."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, I finally understand Dr. Kevin's lecture."
+        },
+        {
+          "speaker": "A",
+          "text": "What do you mean?"
+        },
+        {
+          "speaker": "B",
+          "text": "He said men live shorter than women because they always pay little attention to their health."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "Where are the two speakers?",
+          "choices": [
+            "In a dining hall.",
+            "In a hospital.",
+            "In a lecture room."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What did the man do?",
+          "choices": [
+            "He saw a doctor.",
+            "He took some medicine.",
+            "He had vegetables for lunch."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What does the woman think the man should do?",
+          "choices": [
+            "Have meals regularly.",
+            "Go to Dr. Kevin's office.",
+            "Pay attention to his health."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "16–20",
+      "section": "听力 · Section B",
+      "task": "听力",
+      "stem": "Listen carefully and then fill in the numbered blanks with the information you have heard. Fill in each blank with NO MORE THAN THREE WORDS.\n{{table}}",
+      "table": [
+        [
+          {
+            "text": "Hong Kong Arts Cinema",
+            "colspan": 1
+          }
+        ],
+        [
+          "Open: (a) ______ a week"
+        ],
+        [
+          "Next week's film: (b) ______"
+        ],
+        [
+          "Time: at (c) ______ p.m. and 10:30 p.m."
+        ],
+        [
+          "Student card required for (d) ______"
+        ],
+        [
+          "Nearest car park: on (e) ______ Road"
+        ]
+      ],
+      "score": 7.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Thank you for calling the Hong Kong Arts Cinema. There is no one to answer your call at the moment. The Hong Kong Arts Cinema is open 7 days a week, showing a variety of Chinese and foreign films. Next week we will show the Chinese film “My Happy Life”. You can see that film from Monday to Friday. It will be on twice a day in the evenings, that's at 8:10 and 10:30. The film lasts two hours. Tickets are 150 Hong Kong dollars. But there is a special student ticket at 50 Hong Kong dollars for all our midweek films. Please bring your student card if you want a cheaper ticket. The nearest car park to the cinema is on Nathan Road, that's N-A-T-H-A-N. It's just 5 minutes' walk from the cinema. Thank you for calling the Hong Kong Arts Cinema. If you require further information, phone during office hours, 9:00 am-5:00 pm on weekdays."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "(a) Open",
+          "score": 1.5
+        },
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "(b) Next week's film",
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "(c) Time",
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "(d) Student card required for …",
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "(e) Nearest car park",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "21",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Listen! Do you hear someone ________ for help?",
+      "score": 1,
+      "choices": [
+        "calling",
+        "call",
+        "to call",
+        "called"
+      ]
+    },
+    {
+      "order": 9,
+      "no": "22",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Father ________ goes to the gym with us although he dislikes going there.",
+      "score": 1,
+      "choices": [
+        "hardly",
+        "seldom",
+        "sometimes",
+        "never"
+      ]
+    },
+    {
+      "order": 10,
+      "no": "23",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "You ________ buy a gift, but you can if you want to.",
+      "score": 1,
+      "choices": [
+        "must",
+        "mustn't",
+        "have to",
+        "don't have to"
+      ]
+    },
+    {
+      "order": 11,
+      "no": "24",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "This coastal area ________ a national wildlife reserve last year.",
+      "score": 1,
+      "choices": [
+        "was named",
+        "named",
+        "is named",
+        "names"
+      ]
+    },
+    {
+      "order": 12,
+      "no": "25",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "John's success has nothing to do with good luck. It is years of hard work ________ has made him what he is today.",
+      "score": 1,
+      "choices": [
+        "why",
+        "when",
+        "which",
+        "that"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "26",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Dina, ________ for months to find a job as a waitress, finally took a position at a local advertising agency.",
+      "score": 1,
+      "choices": [
+        "struggling",
+        "struggled",
+        "having struggled",
+        "to struggle"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "27",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "I was just going to cut my rose bushes but someone ________ it. Was it you?",
+      "score": 1,
+      "choices": [
+        "has done",
+        "had done",
+        "would do",
+        "will do"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "28",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "I've become good friends with several of the students in my school ________ I met in the English speech contest last year.",
+      "score": 1,
+      "choices": [
+        "who",
+        "where",
+        "when",
+        "which"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "29",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "If he ________ my advice, he wouldn't have lost his job.",
+      "score": 1,
+      "choices": [
+        "followed",
+        "should follow",
+        "had followed",
+        "would follow"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "30",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "So far nobody has claimed the money ________ in the library.",
+      "score": 1,
+      "choices": [
+        "discovered",
+        "to be discovered",
+        "discovering",
+        "having discovered"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "31",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "I walked slowly through the market, where people ________ all kinds of fruits and vegetables. I studied the prices carefully and bought what I needed.",
+      "score": 1,
+      "choices": [
+        "sell",
+        "were selling",
+        "had sold",
+        "have sold"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "32",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Tim is in good shape physically ________ he doesn't get much exercise.",
+      "score": 1,
+      "choices": [
+        "if",
+        "even though",
+        "unless",
+        "as long as"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "33",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Listening to loud music at rock concerts ________ caused hearing loss in some teenagers.",
+      "score": 1,
+      "choices": [
+        "is",
+        "are",
+        "has",
+        "have"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "34",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "I'm tired out. I ________ all afternoon and I don't seem to have finished anything.",
+      "score": 1,
+      "choices": [
+        "shopped",
+        "have shopped",
+        "had shopped",
+        "have been shopping"
+      ]
+    },
+    {
+      "order": 22,
+      "no": "35",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Cindy shut the door heavily and burst into tears. No one in the office knew ________ she was so angry.",
+      "score": 1,
+      "choices": [
+        "where",
+        "whether",
+        "that",
+        "why"
+      ]
+    },
+    {
+      "order": 23,
+      "no": "36–47",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "Directions: For each blank in the following passage there are four words or phrases marked A, B, C and D. Fill in each blank with the word or phrase that best fits the context.",
+      "score": 18.0,
+      "passage": "Behind our house is the start of a fascinating trail (小径). This trail is one of the old roads that wind through untold miles of forest. My [[Q36]], Beans, and I walk the trail frequently. Normally, Beans sniffs alongside the trail to follow the smell of a deer track or [[Q37]] some cause known only to him.\nBeans is a white dog, quite handsome and very [[Q38]]. He not only understands what we tell him, but also often makes sounds as if he were trying to [[Q39]] back.\nOne morning, we took a different route, which led us to an unfamiliar trail. I was sure this trail would eventually lead us to our familiar [[Q40]]. But, no. We seemed to be far off course. After two hours, I suddenly realized that Beans probably [[Q41]] the way home. So I urged, “Beans, take me home.” He ran down a new trail. But it merely led to an intersection (岔道口) of trails.\nSoon it became [[Q42]] that we were getting nowhere. I began to picture the rest of the day in the [[Q43]], without food or drink. We had walked about ten miles. But Beans seemed totally [[Q44]]. The sniffing and exploring was going well for him.\nFinally, we [[Q45]] a crossroad near a highway. Lady Luck suggested I should turn left. We did and [[Q46]] reached a cottage beside a field. I knocked on the door and explained my situation to an old man. He laughed and then drove us home.\nSince our adventure, I [[Q47]] that Beans probably knew all along how to get home. He was just having too much fun exploring new trails.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "deer",
+            "dog",
+            "lady",
+            "man"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "imagine",
+            "consider",
+            "explore",
+            "present"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "smart",
+            "sweet",
+            "slow",
+            "shy"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "turn",
+            "kick",
+            "jump",
+            "speak"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "driveway",
+            "path",
+            "crossroad",
+            "highway"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "knew",
+            "saw",
+            "showed",
+            "made"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "mysterious",
+            "ridiculous",
+            "fascinating",
+            "apparent"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "house",
+            "forest",
+            "field",
+            "cottage"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "unconcerned",
+            "unconscious",
+            "undecided",
+            "uncomfortable"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "left for",
+            "went off",
+            "came to",
+            "drove toward"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "punctually",
+            "frequently",
+            "formally",
+            "shortly"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "regretted",
+            "remembered",
+            "concluded",
+            "confirmed"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "no": "48–55",
+      "section": "短文填空",
+      "task": "语法填空",
+      "stem": "Directions: Complete the following passage by filling in each blank with one word that best fits the context.",
+      "score": 12.0,
+      "passage": "Parents are busy people. If they are working, they are usually not at home [[Q48]] their children return from school. Sometimes it is necessary for a parent to write [[Q49]] after-school note for their children. They sometimes put the note on the kitchen table, the refrigerator, [[Q50]] another place where their children are sure to find it.\nA note is often a [[Q51]] way to “talk” with a child than using the telephone. For one thing, parents have time to think about [[Q52]] they want to say before they write. [[Q53]] another, the note lists all the information in one place. It is easy to read again and again. People often forget all the details that [[Q54]] hear in a telephone call. Finally, cell phones can be turned [[Q55]] or telephone calls not answered. For these reasons, after-school notes are very popular with parents.",
+      "parts": [
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "无提示词",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 25,
+      "no": "56–60",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "Directions: Read the following passage. Each passage is followed by several questions or unfinished statements. For each of them there are four choices marked A, B, C and D. Choose the one that fits best according to the information given in the passage.",
+      "score": 10,
+      "passage": "LIPITOR\nABOUT LIPITOR\nLipitor is a prescription medicine. Along with diet and exercise, it lowers “bad” cholesterol (胆固醇) in your blood. It can also raise “good” cholesterol.\nLipitor can lower the risk of heart attack in patients with several common risk factors, including family history of early heart disease, high blood pressure, age and smoking.\nWHO IS LIPITOR FOR?\nWho can take LIPITOR:\n- People who cannot lower their cholesterol enough with diet and exercise\n- Adults and children over 10\nWho should NOT take LIPITOR:\n- Women who are pregnant, may be pregnant, or may become pregnant. Lipitor may harm your unborn baby.\n- Women who are breast-feeding. Lipitor can pass into your breast milk and may harm your baby.\n- People with liver (肝脏) problems\nPOSSIBLE SIDE EFFECTS OF LIPITOR\nSerious side effects in a small number of people:\n- Muscle (肌肉) problems that can lead to kidney (肾脏) problems, including kidney failure\n- Liver problems. Your doctor may do blood tests to check your liver before you start Lipitor and while you are taking it.\nCall your doctor right away if you have:\n- Unexplained muscle pain or weakness, especially if you have a fever or feel very tired\n- Swelling of the face, lips, tongue, and/or throat that may cause difficulty in breathing or swallowing\n- Stomach pain\nSome common side effects of LIPITOR:\n- Muscle pain\n- Upset stomach\n- Changes in some blood tests\nHOW TO TAKE LIPITOR\nDo:\n- Take Lipitor as prescribed by your doctor.\n- Try to eat heart-healthy foods while you take Lipitor.\n- Take Lipitor at any time of day, with or without food.\n- If you miss a dose (一剂), take it as soon as you remember. But if it has been more than 12 hours since your missed dose, wait. Take the next dose at your regular time.\nDon’t:\n- Do not change or stop your dose before talking to your doctor.\n- Do not start new medicines before talking to your doctor.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "What is a major function of Lipitor?",
+          "score": 2,
+          "choices": [
+            "To help quit smoking.",
+            "To control blood pressure.",
+            "To improve unhealthy diet.",
+            "To lower “bad” cholesterol."
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "Taking Lipitor is helpful for ________.",
+          "score": 2,
+          "choices": [
+            "breast-feeding women",
+            "women who are pregnant",
+            "adults having heart disease",
+            "teenagers with liver problems"
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "If it has been over 12 hours since you missed a dose, you should ________.",
+          "score": 2,
+          "choices": [
+            "change the amount of your next dose",
+            "eat more when taking your next dose",
+            "have a dose as soon as you remember",
+            "take the next dose at your regular time"
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "Which of the following is a common side effect of taking Lipitor?",
+          "score": 2,
+          "choices": [
+            "Face swelling.",
+            "Upset stomach.",
+            "Kidney failure.",
+            "Muscle weakness."
+          ]
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "What is the main purpose of the passage?",
+          "score": 2,
+          "choices": [
+            "To teach patients ways for quick recovery.",
+            "To present a report on a scientific research.",
+            "To show the importance of a good lifestyle.",
+            "To give information about a kind of medicine."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "no": "61–65",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "Directions: Read the following passage. Each passage is followed by several questions or unfinished statements. For each of them there are four choices marked A, B, C and D. Choose the one that fits best according to the information given in the passage.",
+      "score": 10,
+      "passage": "When Mary Moore began her high school in 1951, her mother told her, “Be sure and take a typing course so when this show business thing doesn't work out, you'll have something to rely on.” Mary responded in typical teenage fashion. From that moment on, “the very last thing I ever thought about doing was taking a typing course,” she recalls.\nThe show business thing worked out, of course. In her career, Mary won many awards. Only recently, when she began to write Growing Up Again, did she regret ignoring her mom. “I don't know how to use a computer,” she admits.\nUnlike her 1995 autobiography, After All, her second book is less about life as an award-winning actress and more about living with diabetes (糖尿病).All the money from the book is intended for the Juvenile Diabetes Research Foundation (JDRF), an organization she serves as international chairman. “I felt there was a need for a book like this,” she says. “I didn't want to lecture, but I wanted other diabetics to know that things get better when we're self-controlled and do our part in managing the disease.”\nBut she hasn't always practiced what she teaches. In her book, she describes that awful day, almost 40 years ago, when she received two pieces of life-changing news. First, she had lost the baby she was carrying and second, tests showed that she had diabetes. In a childlike act, she left the hospital and treated herself to a box of doughnuts (甜甜圈). Years would pass before she realized she had to grow up—again—and take control of her diabetes, not let it control her. Only then did she kick her three-pack-a-day cigarette habit, overcome her addiction to alcohol, and begin to follow a balanced diet.\nAlthough her disease has affected her eyesight and forced her to the sidelines of the dance floor, she refuses to fall into self-pity. “Everybody on earth can ask,‘why me?’ about something or other,” she insists. “It doesn't do any good. No one is immune (免疫的) to heartache, pain, and disappointments. Sometimes we can make things better by helping others. I've come to realize the importance of that as I've grown up this second time. I want to speak out and be as helpful as I can be.”",
+      "parts": [
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "Why did Mary feel regretful?",
+          "score": 2,
+          "choices": [
+            "She didn't achieve her ambition.",
+            "She didn't take care of her mother.",
+            "She didn't complete her high school.",
+            "She didn't follow her mother's advice."
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "We can know that before 1995 Mary ________.",
+          "score": 2,
+          "choices": [
+            "had two books published",
+            "received many career awards",
+            "knew how to use a computer",
+            "supported the JDRF by writing"
+          ]
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "Mary's second book Growing Up Again is mainly about her ________.",
+          "score": 2,
+          "choices": [
+            "living with diabetes",
+            "successful show business",
+            "service for an organization",
+            "remembrance of her mother"
+          ]
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "When Mary received the life-changing news, she ________.",
+          "score": 2,
+          "choices": [
+            "lost control of herself",
+            "began a balanced diet",
+            "tried to get a treatment",
+            "behaved in an adult way"
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "What can we know from the last paragraph?",
+          "score": 2,
+          "choices": [
+            "Mary feels pity for herself.",
+            "Mary has recovered from her disease.",
+            "Mary wants to help others as much as possible.",
+            "Mary determines to go back to the dance floor."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "66–70",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "Directions: Read the following passage. Each passage is followed by several questions or unfinished statements. For each of them there are four choices marked A, B, C and D. Choose the one that fits best according to the information given in the passage.",
+      "score": 10,
+      "passage": "People from East Asia tend to have more difficulty than those from Europe in distinguishing facial expressions—and a new report published online in Current Biology explains why.\nRachael Jack, University of Glasgow researcher, said that rather than scanning evenly (均匀地) across a face as Westerners do, Easterners fix their attention on the eyes.\n“We show that Easterners and Westerners look at different face features to read facial expressions,” Jack said. “Westerners look at the eyes and the mouth in equal measure, whereas Easterners favor the eyes and neglect (忽略) the mouth.”\nAccording to Jack and her colleagues, the discovery shows that human communication of emotion is more complex than previously believed. As a result, facial expressions that had been considered universally recognizable cannot be used to reliably convey emotion in cross-cultural situations.\nThe researchers studied cultural differences in the recognition of facial expressions by recording the eye movements of 13 Western Caucasian and 13 East Asian people while they observed pictures of expressive faces and put them into categories:happy, sad, surprised, fearful, disgusted, angry, or neutral. They compared how accurately participants read those facial expressions using their particular eye movement strategies.\nIt turned out that Easterners focused much greater attention on the eyes and made significantly more errors than Westerners did. “The cultural difference in eye movements that they show is probably a reflection of cultural difference in facial expressions,” Jack said. “Our data suggest that whereas Westerners use the whole face to convey emotion, Easterners use the eyes more and mouth less.”\nIn short, the data show that facial expressions are not universal signals of human emotion. From here on, examining how cultural factors have diversified these basic social skills will help our understanding of human emotion. Otherwise, when it comes to communicating emotions across cultures, Easterners and Westerners will find themselves lost in translation.",
+      "parts": [
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "The discovery shows that Westerners ________.",
+          "score": 2,
+          "choices": [
+            "pay equal attention to the eyes and the mouth",
+            "consider facial expressions universally reliable",
+            "observe the eyes and the mouth in different ways",
+            "have more difficulty in recognizing facial expressions"
+          ]
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "What were the people asked to do in the study?",
+          "score": 2,
+          "choices": [
+            "To make a face at each other.",
+            "To get their faces impressive.",
+            "To classify some face pictures.",
+            "To observe the researchers' faces."
+          ]
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "What does the underlined word “they” in “that they show” in Paragraph 6 refer to?",
+          "score": 2,
+          "choices": [
+            "The participants in the study.",
+            "The researchers of the study.",
+            "The errors made during the study.",
+            "The data collected from the study."
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "In comparison with Westerners, Easterners are likely to ________.",
+          "score": 2,
+          "choices": [
+            "do translation more successfully",
+            "study the mouth more frequently",
+            "examine the eyes more attentively",
+            "read facial expressions more correctly"
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "What can be the best title for the passage?",
+          "score": 2,
+          "choices": [
+            "The Eye as the Window to the Soul",
+            "Cultural Differences in Reading Emotions",
+            "Effective Methods to Develop Social Skills",
+            "How to Increase Cross-cultural Understanding"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "71–80",
+      "section": "任务型阅读",
+      "task": "阅读理解",
+      "stem": "Directions: Read the following passage. Fill in the numbered blanks by using the information from the passage. Write NO MORE THAN THREE WORDS for each answer.\n注意：每空不超过 3 个单词。图中 (a) 至 (j) 依次与各小问对应。\n{{table}}",
+      "table": [
+        [
+          "{{media:001}}"
+        ]
+      ],
+      "score": 10,
+      "passage": "An apprenticeship is a form of on-the-job training that combines workplace experience and classroom learning. It can last anywhere from one to six years, but four years is typical for most. An apprentice spends the majority of the time in a workplace environment learning the practical skills of a career from a journeyman—someone who has done the job for many years. The rest of the apprentice's time is spent in a classroom environment learning the theoretical skills the career requires. Being an apprentice is a full-time undertaking.\nOne of the advantages of apprenticeship is that it does not cost apprentices anything. The companies that hire them pay for school. What's more, it offers apprentices an “earn while you learn” opportunity. They usually start out at half the pay of a journeyman, and the pay increases gradually as they move further along in the job and studies. Near the end of the apprenticeship, their wages are usually 90 percent of what a journeyman would receive. Apprenticeship also pays off for employers. It can offer employers a pool of well-trained workers to draw from.\nDespite the advantages, apprentices are usually required to work during the day and attend classes at night, which leaves little time for anything else. Sometimes, they might be laid off (下岗) if business for the employers is slow.\nOnce they have completed the apprenticeship and become journeymen, they receive a nationally recognized and portable certification and their pay also increases again. Some journeymen continue employment with the companies they apprenticed with; others go on to different companies or become self-employed contractors.",
+      "parts": [
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "图中 (a)",
+          "score": 1
+        },
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "图中 (b)",
+          "score": 1
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "图中 (c)",
+          "score": 1
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "图中 (d)",
+          "score": 1
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "图中 (e)",
+          "score": 1
+        },
+        {
+          "key": "Q76",
+          "number": "76",
+          "stem": "图中 (f)",
+          "score": 1
+        },
+        {
+          "key": "Q77",
+          "number": "77",
+          "stem": "图中 (g)",
+          "score": 1
+        },
+        {
+          "key": "Q78",
+          "number": "78",
+          "stem": "图中 (h)",
+          "score": 1
+        },
+        {
+          "key": "Q79",
+          "number": "79",
+          "stem": "图中 (i)",
+          "score": 1
+        },
+        {
+          "key": "Q80",
+          "number": "80",
+          "stem": "图中 (j)",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "81–84",
+      "section": "阅读表达",
+      "task": "阅读理解",
+      "stem": "Directions: Read the following passage. Answer the questions according to the information given in the passage.",
+      "score": 10,
+      "passage": "Secret Santas\nOn Christmas morning, Linda wakes up, and tries to imagine the wide-eyed surprise of children in another household as they unwrap the presents she carefully chose for them. Linda has never met the children, but that's all part of the joy of giving as secret Santas, she says.\n“It's an amazing feeling to buy gifts on an anonymous (匿名的) basis,” says Linda. “It brings a whole new meaning to the holidays.”\nLinda and Tony are an American couple living in Toronto, Canada, and Linda did charitable work as a member of the American Women's Club of Toronto. As the name suggests, members are U.S. citizens living in Toronto, who join together for fellowship and community service.\nTo find her “adopted” family, Linda goes to the local schools and requests a wish list for a family that's struggling to survive. Last year she helped a single mother with three children. The mother works as a cleaning lady in a nursing home.\n“The list is always heartbreaking. They have an opportunity to ask for anything and do just the opposite, asking for basic clothes or simple toys,” she says. “We always buy the kids a new winter coat, hats, and gloves.” She also buys gifts for the parents.\nLast year Linda asked the mother for a second wish list—one that didn't include the basics. “Every child should have a Christmas that sticks with them for a lifetime.” She purchased iPods for the two older children and a video game system for the youngest. “I have learned a very valuable lesson in all of this,” says Linda. “Pay attention to what's going on in your own backyard—no matter where you live.”\nThe joy of giving as secret Santas is much sweeter when the gift is anonymous.",
+      "parts": [
+        {
+          "key": "Q81",
+          "number": "81",
+          "stem": "What reaction does Linda imagine the children will have? (No more than 5 words)",
+          "score": 2
+        },
+        {
+          "key": "Q82",
+          "number": "82",
+          "stem": "Why did Linda join the American Women’s Club of Toronto? (No more than 10 words)",
+          "score": 2
+        },
+        {
+          "key": "Q83",
+          "number": "83",
+          "stem": "Why did Linda ask for a second wish list? (No more than 15 words)",
+          "score": 3
+        },
+        {
+          "key": "Q84",
+          "number": "84",
+          "stem": "What kind of people does “secret Santas” in the passage refer to? (No more than 12 words)",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "Part IV Section C",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "Directions: Write an English composition according to the instructions given below in Chinese.\n假设你和几位同学成立了一个英语俱乐部，开展了为期两个月的活动。现在，你将代表俱乐部在课堂上进行经验交流，请写一篇英语发言稿，主要内容如下：\n1. 简要描述俱乐部开展的一项与英语有关的主要活动；\n2. 谈谈你们开展该活动的收获。\n注意：1. 词数不少于 120 个；2. 不能使用真实姓名和学校名称。",
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "001": {
+      "web": "figures/001.svg",
+      "print": "figures/001.pdf"
+    }
+  },
+  "figureHashes": {
+    "figures/001.svg": "94dbcd49fa224d7bca784edbb59b60f454f71309a93c085e86f0f68bbbd9172e",
+    "figures/001.pdf": "c4e3d216e9970e72e8879979f5d0f353b651f83c7f46137d31362ed2c3164970"
+  }
+}

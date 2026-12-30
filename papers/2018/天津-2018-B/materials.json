@@ -1,0 +1,404 @@
+{
+  "year": 2018,
+  "paper": "天津 2018 B",
+  "category": "分场",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "按场次与适用地区对照，见分场及卷型另核表",
+  "items": 15,
+  "listeningStatus": "可读 8 组听力原文",
+  "listeningGroups": 8,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Ah, this bus seems to be running late. How long have you been waiting?"
+        },
+        {
+          "speaker": "A",
+          "text": "I've been here for at least fifteen minutes now."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "Where does this conversation most probably take place?",
+          "choices": [
+            "At a gym.",
+            "At a bus stop.",
+            "At a train station."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I've been reading a fascinating book about life in the old west."
+        },
+        {
+          "speaker": "A",
+          "text": "I wonder if it's the same one I read last month."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What are the speakers talking about?",
+          "choices": [
+            "A historical book.",
+            "A western movie.",
+            "A science course."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "It's almost midnight. Why don't we leave these dishes until tomorrow?"
+        },
+        {
+          "speaker": "B",
+          "text": "Good idea. I'm worn out."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "How does the woman feel?",
+          "choices": [
+            "Tired.",
+            "Excited.",
+            "Hungry."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Can you lend me some money for lunch? I left my purse in the car."
+        },
+        {
+          "speaker": "A",
+          "text": "You bought me lunch last week. It's my turn to treat you."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What will the man probably do?",
+          "choices": [
+            "Lend the woman some money.",
+            "Pay for the woman's lunch.",
+            "Get the woman's purse."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I just love this new CD. Have you heard it?"
+        },
+        {
+          "speaker": "A",
+          "text": "I really don't listen to pop music. I prefer classical."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What does the man mean?",
+          "choices": [
+            "He does not enjoy classical music.",
+            "He is not interested in the CD.",
+            "He has heard the new CD."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–8",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Good afternoon. Melrose apartments. May I help you?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, I'm interested in renting a one-bedroom apartment. Do you have any available?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, I'm sorry, none are available at this time, but I expect a vacancy in about three weeks. Could I interest you in a two-bedroom?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I'm a student, and I have to be careful with money. How much more would a two-bedroom apartment cost me?"
+        },
+        {
+          "speaker": "B",
+          "text": "The one-bedroom rents for one hundred and fifty dollars a month. And the two-bedroom is only thirty-five dollars more."
+        },
+        {
+          "speaker": "A",
+          "text": "Is the two-bedroom a great deal larger than the one bedroom?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, it is. Also, I might tell you that the one-bedroom doesn't have a dishwasher. All of our two-bedroom apartments do."
+        },
+        {
+          "speaker": "A",
+          "text": "When could I see an apartment?"
+        },
+        {
+          "speaker": "B",
+          "text": "How about later this afternoon? Let's see. I have an appointment at 3:30 and another one at four. How about five o'clock this afternoon?"
+        },
+        {
+          "speaker": "A",
+          "text": "That would be fine."
+        },
+        {
+          "speaker": "B",
+          "text": "I'll be looking forward to seeing you then."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "How long will the man have to wait for a one-bedroom apartment?",
+          "choices": [
+            "For a month.",
+            "For two weeks.",
+            "For three weeks."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "How much should one pay for a two-bedroom apartment?",
+          "choices": [
+            "＄150 a month.",
+            "＄175 a month.",
+            "＄185 a month."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What does the woman probably do?",
+          "choices": [
+            "A hotel clerk.",
+            "A house agent.",
+            "A housekeeper."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "9–11",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Come in. What can I do for you?"
+        },
+        {
+          "speaker": "B",
+          "text": "Professor Donna, are you giving your advanced geography course again next semester?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, I'm planning on it."
+        },
+        {
+          "speaker": "B",
+          "text": "I wonder if I could register for it. I know it's a graduate course and I'm only a junior. But..."
+        },
+        {
+          "speaker": "A",
+          "text": "Aren't you a bit young? I've allowed qualified seniors to take the course. And they usually have a hard time keeping up."
+        },
+        {
+          "speaker": "B",
+          "text": "I know. But the geography of the American west is my favourite interest. And I've done a lot of reading in the field. Last semester I took Professor Berman's course and I didn't find it nearly challenging enough."
+        },
+        {
+          "speaker": "A",
+          "text": "I see. You certainly aren't one of those students who are out for easy grades."
+        },
+        {
+          "speaker": "B",
+          "text": "I should say not. I really want to learn something."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I'll speak to professor Berman. If he thinks you're ready, I'll let you register."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, thanks. Professor Donna. That's really very nice of you."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "Why does the woman talk to the professor?",
+          "choices": [
+            "She wants to take an advanced course.",
+            "She wants him to recommend books.",
+            "She wants him to give her a good grade."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "How does the woman feel about the course she has already taken?",
+          "choices": [
+            "Much too easy.",
+            "Hard to keep up.",
+            "Unsatisfied with her grade."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What does the professor promise to do?",
+          "choices": [
+            "Ask another professor for his opinion.",
+            "Let her register for an easier course.",
+            "Pick out some books for her."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "12–15",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Good afternoon, everyone. Today I'm going to talk about a man who is kind of a hero of mine. How many of you have heard about Lewis Pugh? I can see only a few of you have raised your hands. Well, I hadn't heard of him either until 2007, when I read that he completed a one-kilometer swim in the Arctic Ocean. In a TV interview, he said that when he jumped into the water, the pain was so alarming and so strong that he considered quitting. However, he finished that swim because he wanted to raise awareness about the climate change crisis. Pretty impressive, right? So in this presentation, I'm going to talk about his background, his amazing swims, and his work as an environmentalist. Ok. So Lewis Pugh was born on December 5, 1969 in England. When Lewis was a child, his family lived both in England and in South Africa. When he was in South Africa, his father took him to a lot of nature reserves and wild animal parks. Some people believe these trips excited his interest in animals and the environment. As an environmentalist..."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "Why does the speaker introduce Pugh?",
+          "choices": [
+            "Pugh is a well-known person.",
+            "The speaker admires Pugh.",
+            "Pugh is often seen on TV."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What did Pugh say in a TV interview?",
+          "choices": [
+            "The swim could raise awareness of crises.",
+            "It was dangerous to swim in the ocean.",
+            "He once considered quitting the swim."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "Why did Pugh swim in the Arctic Ocean?",
+          "choices": [
+            "To become a top swimmer.",
+            "To be close to wildlife in the ocean.",
+            "To show his concern about climate change."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What made Pugh interested in animals and environment?",
+          "choices": [
+            "His childhood in England.",
+            "His experiences in South Africa.",
+            "The challenges he met in the ocean."
+          ],
+          "score": 1.5
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

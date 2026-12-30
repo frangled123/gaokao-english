@@ -1,0 +1,99 @@
+{
+  "year": 2023,
+  "paper": "北京 2023 届第 1 次英语听说 第 5、6 场（2023-02-25，考后整理）",
+  "category": "北京听说附卷",
+  "status": "部分题组",
+  "missing": "听后选择 1–14、朗读及回答 短文朗读及回答1–3、未核实考场录音",
+  "evidence": "按场次核对的考后书面材料。没有可确认的考场原声，未采用教学录音转写。",
+  "items": 5,
+  "listeningStatus": "可读 1 组听力原文，以本页已列材料为准",
+  "listeningGroups": 1,
+  "groups": [
+    {
+      "order": 10,
+      "no": "15–18及转述",
+      "section": "第二大题 · 听后记录并转述",
+      "task": "听力",
+      "stem": "先听短文两遍，根据所听内容和提示将表中缺少的关键信息补全，每空只填一个词。再听一遍，用英语转述短文内容。\n{{table}}",
+      "table": [
+        [
+          {
+            "text": "How to keep safe while travelling",
+            "colspan": 2
+          }
+        ],
+        [
+          {
+            "text": "Do research before you go",
+            "rowspan": 2
+          },
+          "Find where to go in an emergency"
+        ],
+        [
+          "Talk with local people over the (a) ______"
+        ],
+        [
+          {
+            "text": "Never go out (b) ______ at night",
+            "rowspan": 2
+          },
+          "Be with friends or a (c) ______"
+        ],
+        [
+          "Stick to well-lit public roads"
+        ],
+        [
+          {
+            "text": "Keep an eye on your important items",
+            "rowspan": 2
+          },
+          "Make copies of the important (d) ______ and..."
+        ],
+        [
+          "Stay watchful when you're travelling"
+        ]
+      ],
+      "score": 15.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Hello, everyone, I'm Sam Smith. Travelling opens you up to new experiences, but it can be dangerous. So there are a few tips to help teenagers stay safe while traveling. First, do research before you go. You should always research the area you are interested and know where to go in an emergency. You can talk to local people over the Internet and ask them to recommend good places to go and where is safe to go. Second, never go out alone at night. Be with friends or a crowd. It is safer if you have someone around. Stick to well lit public roads in a dark area, someone can attack you much more easily, and it will be much harder to get help if you need it. Third, keep an eye on your important items, make copies of important documents and keep them in a different place. Always stay watchful when you are traveling. Check around your area if you have been sitting somewhere for a while. Hope you will travel safely all the time."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "(a) Talk with local people over the …",
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "(b) Never go out … at night",
+          "score": 1.5
+        },
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "(c) Be with friends or a …",
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "(d) Make copies of the important …",
+          "score": 1.5
+        },
+        {
+          "key": "RT",
+          "number": "5",
+          "stem": "从下面的提示开始口头转述。\nSam Smith has given some tips on how to keep safe while travelling...",
+          "score": 9
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

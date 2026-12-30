@@ -1,0 +1,1398 @@
+{
+  "year": 2011,
+  "paper": "福建卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "新浪教育 2011 年同期刊载的福建英语笔试原页及参考答案",
+  "items": 86,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Jack, how do you like the play?"
+        },
+        {
+          "speaker": "A",
+          "text": "It's a simple story with a happy ending, but luckily they had a very strong actor and he managed to carry the whole play."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What does the man like about the play?",
+          "choices": [
+            "The story.",
+            "The ending.",
+            "The actor."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Have we missed it? The man said it's only 5 blocks away, opposite the bank."
+        },
+        {
+          "speaker": "B",
+          "text": "Wait a minute. The Chinese restaurant, the national bank... There it is, the Radisson Hotel."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "Which place are the speakers trying to find?",
+          "choices": [
+            "A hotel.",
+            "A bank.",
+            "A restaurant."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Let's meet at twenty to five."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, could we make it twenty past five?"
+        },
+        {
+          "speaker": "A",
+          "text": "That's a bit late for me. I could manage ten past."
+        },
+        {
+          "speaker": "B",
+          "text": "OK. See you then."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "At what time will the two speakers meet?",
+          "choices": [
+            "5:20.",
+            "5:10.",
+            "4:40."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What time are we leaving for the outing?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'll phone you tomorrow—I should have everything sorted out by then."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What will the man do?",
+          "choices": [
+            "Change the plan.",
+            "Wait for a phone call.",
+            "Sort things out."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Thanks for all you've done for me. Hey, listen, would you like to go to see a film sometime?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yeah, that'd be great. I'd love it."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What does the woman want to do?",
+          "choices": [
+            "See a film with the man.",
+            "Offer the man some help.",
+            "Listen to some great music."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hey, where is everybody?"
+        },
+        {
+          "speaker": "A",
+          "text": "They took Ben to the park. Where have you been?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sorry I'm late. I picked up the cake and it took me longer than I expected. When will the party start?"
+        },
+        {
+          "speaker": "A",
+          "text": "Ben invited 8 children from school and they'll arrive at about two in the afternoon."
+        },
+        {
+          "speaker": "B",
+          "text": "Okay then, I'll put the candles on the cake and leave it in the kitchen, and then I'll come and help set the table."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Where is Ben?",
+          "choices": [
+            "In the kitchen.",
+            "At school.",
+            "In the park."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What will the children do in the afternoon?",
+          "choices": [
+            "Help set the table.",
+            "Have a party.",
+            "Do their homework."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "So Macy, how was your holiday?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, we loved it. Tom liked Germany best, but France was my favorite."
+        },
+        {
+          "speaker": "A",
+          "text": "So did Rachel finally go with you?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, she wasn't able to. She was called away for a business trip to China."
+        },
+        {
+          "speaker": "A",
+          "text": "That's a pity. So where exactly did you go and visit?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, we traveled all over, Italy, Spain and Holland. We even bathed in a Swiss lake."
+        },
+        {
+          "speaker": "A",
+          "text": "You did? Really?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What are the two speakers talking about?",
+          "choices": [
+            "A family holiday.",
+            "A business trip.",
+            "A travel plan."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "Where did Rachel go?",
+          "choices": [
+            "Spain.",
+            "Italy.",
+            "China."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–12",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Bob, I'm sure you know about second-hand smoke."
+        },
+        {
+          "speaker": "A",
+          "text": "Of course, I do."
+        },
+        {
+          "speaker": "B",
+          "text": "But have you heard about third-hand smoke?"
+        },
+        {
+          "speaker": "A",
+          "text": "Third-hand smoke? I'm afraid not. What is it then?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, it's here in today's paper. “Parents may think they are protecting children from second-hand smoke when they smoke outside their home or only when the children are not there. But now researchers are warning about what they call'third-hand smoke.' When you smoke, dangerous matter from cigarettes gets into your hair and clothing. As babies are the weakest, when you come to a baby, you pass it to the baby and increase the chances of disease in the baby.”"
+        },
+        {
+          "speaker": "A",
+          "text": "Is that so? In that case I have to say that I should never get close to a baby."
+        },
+        {
+          "speaker": "B",
+          "text": "That's right. Actually all smoking parents should do the same. Or, better give it up completely."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "How did the woman get to know about third-hand smoke?",
+          "choices": [
+            "From young smokers.",
+            "From a newspaper article.",
+            "From some smoking parents."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "Why does the man say that he should keep away from babies?",
+          "choices": [
+            "He has just become a father.",
+            "He wears dirty clothes.",
+            "He is a smoker."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What does the woman suggest smoking parents should do?",
+          "choices": [
+            "Stop smoking altogether.",
+            "Smoke only outside their houses.",
+            "Reduce dangerous matter in cigarettes."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13–16",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hello, welcome to our program Today's City. I'm Larry. We're going to Louisville, Kentucky, where our guest Michelle Ray comes from. She is proud of her “middle-sized city with a small-town feel and big-city dreams.” Now Michelle, tell us about your city."
+        },
+        {
+          "speaker": "B",
+          "text": "Thank you Larry. Here's my city. Louisville is my city. The first place I take a visitor from out of town is to the Highlands for shopping and nightlife. When I have delicious Asian food, I always go to the Zen Garden, which provides wonderful, all vegetable dishes."
+        },
+        {
+          "speaker": "A",
+          "text": "Wow, that's interesting. Many people go for healthy food now."
+        },
+        {
+          "speaker": "B",
+          "text": "You can say that again! If I want to go camping and fishing, I go to the Red River area. For complete quiet, I can hide away in my house with a good book from one of our public libraries."
+        },
+        {
+          "speaker": "A",
+          "text": "That all sounds very exciting! I'm sure some of our listeners will include Louisville in their travel plan for their next holiday. Thank you, Michelle."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "Where does Michelle Ray come from?",
+          "choices": [
+            "A middle-sized city.",
+            "A small town.",
+            "A big city."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "Which place would Michelle Ray take her visitors to for shopping?",
+          "choices": [
+            "The Zen Garden.",
+            "The Highlands.",
+            "The Red River area."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What does Michelle Ray do for complete quiet?",
+          "choices": [
+            "Go camping.",
+            "Study in a library.",
+            "Read at home."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What are the speakers talking about in general?",
+          "choices": [
+            "Late-night shopping.",
+            "Asian food.",
+            "Louisville."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "17–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "We are glad to have Dr. Garfield to talk to us today about dreams. Let me start by asking the first question: Does everyone dream?"
+        },
+        {
+          "speaker": "B",
+          "text": "It appears that everyone does. Mostly when people say that they never dream, what they really mean is that they don't remember their dreams or they don't think their dreams are important. The reason behind is that they might have been made fun of as a child when they first reported their dreams or it was so frightening that they just turned off dreaming completely. The other day, someone named Davis came to me and said that he used to be a great dreamer but suddenly he stopped having dreams. I asked him what had happened. It turned out that his brother died of a heart attack and he never expected that such a terrible thing would happen to a young person. Generally, when there was some frightening event, and to dream about it was too terrible, people prefer not to dream about it. Actually, the worst thing you can do is stop dreaming, because it means that the bad experience was too painful to even appear in dreams. As long as you're dreaming about it and even if the dreams are frightening, your mind is working on it. My personal opinion about what dreams do is that they help us deal with our problems. We see certain patterns take place in dreams when a person is hurt deep inside, when a person is seriously ill, or when a person has been really sad. If people turn off their dreams totally, it means they don't allow themselves to even think about it."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "Why do some people say they never have dreams according to Dr. Garfield?",
+          "choices": [
+            "They forget about their dreams.",
+            "They don't want to tell the truth.",
+            "They have no bad experiences."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "Why did Davis stop having dreams?",
+          "choices": [
+            "He got a serious heart attack.",
+            "He was too sad about his brother's death.",
+            "He was frightened by a terrible dream."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "What is Dr. Garfield's opinion about dreaming?",
+          "choices": [
+            "It is very useful.",
+            "It makes things worse.",
+            "It prevents the mind from working."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "Why do some people turn off their dreams completely?",
+          "choices": [
+            "To sleep better.",
+            "To recover from illnesses.",
+            "To stay away from their problems."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "We have various summer camps for your holidays. You can choose ________ based on your own interests.",
+      "score": 1,
+      "choices": [
+        "either",
+        "each",
+        "one",
+        "it"
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "________ good service, the restaurant offers different kinds of traditional Fujian dishes.",
+      "score": 1,
+      "choices": [
+        "Far from",
+        "Apart from",
+        "Instead of",
+        "Regardless of"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Tsinghua University, ________ in 1911, is home to a great number of outstanding figures.",
+      "score": 1,
+      "choices": [
+        "found",
+        "founding",
+        "founded",
+        "to be founded"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "She has a gift for creating an atmosphere for her students ________ allows them to communicate freely with each other.",
+      "score": 1,
+      "choices": [
+        "which",
+        "where",
+        "what",
+        "who"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Shall I inform him of the change of the schedule right now?\n— I am afraid you ________, in case he comes late for the meeting.",
+      "score": 1,
+      "choices": [
+        "will",
+        "must",
+        "may",
+        "can"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The lack of eco-friendly habits among the public is thought to be a major ________ of global climate change.",
+      "score": 1,
+      "choices": [
+        "result",
+        "cause",
+        "warning",
+        "reflection"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The difference in thickness and weight from the earlier version makes the iPad 2 more comfortable ________.",
+      "score": 1,
+      "choices": [
+        "held",
+        "holding",
+        "be held",
+        "to hold"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "I’d prefer to ________ my judgement until I find all the evidence.",
+      "score": 1,
+      "choices": [
+        "show",
+        "express",
+        "pass",
+        "reserve"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— It’s nice. Never before ________ such a special drink!\n— I’m glad you like it.",
+      "score": 1,
+      "choices": [
+        "I have had",
+        "I had",
+        "have I had",
+        "had I"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Nowadays, there is a ________ increase in children’s creativity, for they are greatly encouraged to develop their talents.",
+      "score": 1,
+      "choices": [
+        "sharp",
+        "slight",
+        "natural",
+        "modest"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Born into a family with three brothers, David was ________ to value the sense of sharing.",
+      "score": 1,
+      "choices": [
+        "brought up",
+        "turned down",
+        "looked after",
+        "held back"
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Last month, the Japanese government expressed their thanks for the aid they ________ from China.",
+      "score": 1,
+      "choices": [
+        "receive",
+        "are receiving",
+        "have received",
+        "had received"
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "It was April 29, 2011 ________ Prince William and Kate Middleton walked into the palace hall of the wedding ceremony.",
+      "score": 1,
+      "choices": [
+        "that",
+        "when",
+        "since",
+        "before"
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Pity you missed the lecture on nuclear pollution.\n— I ________ it, but I was busy preparing for a job interview.",
+      "score": 1,
+      "choices": [
+        "attended",
+        "had attended",
+        "would attend",
+        "would have attended"
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— My teacher says she’s canceling the class play. I just can’t understand.\n— ________. You were looking forward to it.",
+      "score": 1,
+      "choices": [
+        "It doesn’t matter",
+        "It’s very unwise of her",
+        "Don’t worry about it",
+        "You must be disappointed"
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 30.0,
+      "passage": "Diana Velez does everything with maximum effort—and at maximum speed. That [[Q36]] learning a new language, completing two certificates and opening a store.\nWhen arriving in Canada in 2008, she had one [[Q37]]: to have what she had back home in Colombia. “I didn’t want to [[Q38]] what I do, like so many who come to a new country,” she said. “I [[Q39]] to open a store here in Canada but knew I had to [[Q40]] myself properly.”\nDiana quickly realized that making her dream of shop ownership in Canada a [[Q41]] meant going to school to get the [[Q42]] education and certification. “My experience of owning a shop and working as a designer in Colombia gave me [[Q43]] in my abilities, but I couldn’t speak the language and I had to [[Q44]] how to do things in Canada. It was like having to [[Q45]] all over again,” said Diana.\n[[Q46]], she found just the help she needed for her relaunch (重新开张) [[Q47]] continuing education at George Brown College. She began taking [[Q48]] for both the Essential Skills in Fashion Certificate and the Image Consulting Certificate in May 2009. [[Q49]] Diana met with the language barrier, she was always going [[Q50]] while at college.\nBy the end of October 2009, she had completed all certificate requirements. Within two years after her [[Q51]] in Canada, Diana at last achieved her [[Q52]] goal when her new store opened its doors in Toronto’s Sheppard Centre. She was on the fast-track to [[Q53]].\nLooking back, Diana, a fashion (时装) designer, [[Q54]] her achievements to the goal she set, the education she received from the college, and [[Q55]], the efforts she made. Now Diana is very happy doing what she is doing.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "requires",
+            "encourages",
+            "includes",
+            "advises"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "goal",
+            "memory",
+            "choice",
+            "problem"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "continue",
+            "choose",
+            "change",
+            "lose"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "demanded",
+            "decided",
+            "agreed",
+            "hesitated"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "teach",
+            "prepare",
+            "enjoy",
+            "persuade"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "reality",
+            "fact",
+            "challenge",
+            "wonder"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "physical",
+            "private",
+            "primary",
+            "necessary"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "pressure",
+            "judgement",
+            "influence",
+            "confidence"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "put away",
+            "depend on",
+            "learn about",
+            "look into"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "advance",
+            "start",
+            "suffer",
+            "work"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "Naturally",
+            "Gradually",
+            "Luckily",
+            "Clearly"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "through",
+            "for",
+            "before",
+            "with"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "notes",
+            "responsibilities",
+            "chances",
+            "courses"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "Though",
+            "As",
+            "Since",
+            "Once"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "around",
+            "back",
+            "ahead",
+            "out"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "adventure",
+            "arrival",
+            "performance",
+            "journey"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "original",
+            "common",
+            "another",
+            "distant"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "success",
+            "wealth",
+            "glory",
+            "happiness"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "adds",
+            "connects",
+            "devotes",
+            "owes"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "after all",
+            "above all",
+            "at least",
+            "at first"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "56–59",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Driving a car is not just handling controls and judging speed and distance. It requires you to predict what other road users will do and get ready to react to something unexpected. When alcohol is consumed, it enters your bloodstream and acts as a depressant (抑制药), damaging eyesight, judgement and co-ordination (协调), slowing down reaction time and greatly increasing the risk of accidents. Even below the drink driving limit, driving will be affected.\nAlcohol may take a few minutes to be absorbed into the bloodstream and start action on the brain. Absorption rate is increased when drinking on an empty stomach or when consuming drinks mixed with fruit juice. To get rid of alcohol from the body is a very slow process and it is not possible to speed it up with any measures like taking a shower or having a cup of tea or coffee.\nThe present Road Traffic Ordinance states clearly that the limit of alcohol concentration is:\n• 50 milligrams of alcohol per 100ml of blood; or\n• 22 micrograms of alcohol per 100ml of breath; or\n• 67 milligrams of alcohol per 100ml of urine (尿液).\nDrivers who cause traffic accidents, or who commit a moving traffic offence or are being suspected of drink driving will be tested.\nAny driver found drinking beyond the limit will be charged. The driver declared guilty may be fined a maximum of HK$25,000 and be sentenced to up to 3 years in prison and punished for 10 driving-offence points; or temporarily banned from driving.\nThe same punishment applies to failing to provide specimens (样本) for breath, blood or urine tests without good excuse.\nDrink driving is a criminal offence. Be a responsible driver, think before you drink. For the safety of yourself and other road users, never drive after consuming alcohol.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "The first paragraph is mainly about ________.",
+          "score": 2,
+          "choices": [
+            "the introduction of driving skills",
+            "the damage of drinking to your body",
+            "the effect of drinking on driving",
+            "the process of alcohol being absorbed"
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "The underlined word “it” in the second paragraph refers to “________”.（画线处为 “speed it up” 中的 it。）",
+          "score": 2,
+          "choices": [
+            "alcohol",
+            "absorption",
+            "blood",
+            "process"
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "Which of the following is TRUE according to the passage?",
+          "score": 2,
+          "choices": [
+            "Drinking below the drink driving limit has no effect on driving.",
+            "Alcohol is taken in more quickly when drunk with fruit juice.",
+            "Having a cup of tea helps to get rid of alcohol from the body.",
+            "50 milligrams of alcohol per 100ml of breath is below the drink driving limit."
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "A driver suspected of drink driving ________.",
+          "score": 2,
+          "choices": [
+            "should provide specimens for testing",
+            "will be forbidden to drive for 3 years",
+            "will be punished for 10 driving-offence points",
+            "should pay a maximum fine of HK＄25,000"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "60–63",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "For five days, Edmonton’s Downtown Park is transformed into one huge stage where artists are able to share their talents, and where people are able to celebrate and enjoy themselves. Since its beginning in 1980, the Edmonton Folk Music Festival has been commemorating (纪念) the true feeling of what folk music is all about and that’s the traditional togetherness (友爱) that is felt when people gather to share stories and feelings through song.\nThis year will be the sixth year when volunteer Riedel will be offering up her time to the festival. “People coming off a busy spring and summer have a moment of relaxation,” Riedel said. “It’s really easy to relax, and it’s great seeing family and friends have fun together.” These families and friends come from all different kinds of musical tastes. People who take pleasure in Blues are there, so are people who love Bluegrass. This festival does its best to develop everyone’s musical interests.\nWith so many years of experience, the festival has become a well-oiled machine, and does whatever it can to make attendees feel as comfortable as possible. There are free water stations throughout the venue (举办地) for people to fill up their travel cups. When people buy food, reusable dishes are given a $2 plate fee, but that is returned when the plate is brought back.\nThe festival has completely sold out of tickets, and in record time. But with big names such as Van Morrison and Jakob Dylan, it’s easy to see how that was going to happen. There is no parking area during the festival, so using the Park & Ride system or Edmonton Transit is highly recommended. A bike lock-up area is provided and will be available Thursday until Sunday one hour before the gates open until 45 minutes after the gates close.\nThe Edmonton Folk Music Festival begins on Wednesday, Aug. 4 with Van Morrison playing the special donation fund (基金) concert, and will finish up on Sunday, Aug. 8.",
+      "parts": [
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "The Edmonton Folk Music Festival is held mainly to ________.",
+          "score": 2,
+          "choices": [
+            "gather people with different musical tastes",
+            "remind people of the real sense of folk music",
+            "exhibit the good voices of great talents in folk music",
+            "collect old stories of folk music"
+          ]
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "Which of the following is TRUE according to the passage?",
+          "score": 2,
+          "choices": [
+            "Riedel has volunteered for the festival for at least 5 years.",
+            "It’s hard for people to appreciate Blues.",
+            "It costs people a little to fill up their cups from water stations.",
+            "People have to pay ＄2 for a plate of food."
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "We can learn from the passage that ________.",
+          "score": 2,
+          "choices": [
+            "people can get tickets easily for the festival",
+            "the Edmonton Folk Music Festival is well organized",
+            "driving one’s own car to the festival is highly recommended",
+            "bikes are available at the festival from Wednesday to Sunday"
+          ]
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "What would be the best title for this passage?",
+          "score": 2,
+          "choices": [
+            "Folk Music of Blues",
+            "One Festival for All",
+            "Festival for Family Gathering",
+            "Edmonton’s Downtown Park"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "64–67",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列五则书籍简介，从每题所给的四个选项中，选出最佳选项。\n{{table}}",
+      "table": [
+        [
+          "{{media:001}}",
+          "{{media:002}}",
+          "{{media:003}}",
+          "{{media:004}}",
+          "{{media:005}}"
+        ],
+        [
+          "Book 1",
+          "Book 2",
+          "Book 3",
+          "Book 4",
+          "Book 5"
+        ]
+      ],
+      "score": 8,
+      "passage": "Book 1\nElixir\nwritten by Eric Walters\nTwelve-year-old Roth becomes a friend of Dr. Banting and his assistant, Mr. Best, who are in search of a cure for diabetes (糖尿病). She finds herself torn between her sympathy for the animals being experimented on and her friendship with Banting and Best.\nBook 2\nGeorge Washington Carver\nwritten by Elizabeth Macleod\nMeet the “Peanut (花生) Specialist”, George Washington Carver, the inventor and professor who made over 325 products out of peanuts. Through his agricultural research, he also greatly improved the lives of countless black farmers in the southern United States. See also MacLeod’s Albert Einstein: A Life of Genius.\nBook 3\nThe Inuit Thought of It: Amazing Arctic Innovations\nwritten by Alootook Ipellie & David MacDonald\nExplore more than 40 ideas necessary to Inuit survival. From ideas familiar to us today to inventive concepts that shaped their lives, celebrate the creativity of a remarkably intelligent people. Also see other books: The Chinese Thought of It by Tingxing Ye and A Native American Thought of It by Rocky Landon and David MacDonald.\nBook 4\nMade in Canada: 101 Amazing Achievements\nwritten by Bev Spencer\nWhat things do we use daily that have a Canadian connection? Here are 101 common things that were invented in Canada or by a Canadian, including the Blackberry, alkaline (碱性) batteries and the Blue Box recycling program.\nBook 5\nNewton and the Time Machine\nwritten by Michael McGowan\nTen-year-old boy Newton has invented a time machine to see dinosaurs up close. But it disappears on a test run with his two huge friends, King Herbert and Queen Certrude, in it! Can he save them before time runs out?",
+      "parts": [
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "Which of the following best describes Roth’s feeling in Book 1?",
+          "score": 2,
+          "choices": [
+            "Painful.",
+            "Curious.",
+            "Frightened.",
+            "Disappointed."
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "Which of the following is TRUE according to the passage?",
+          "score": 2,
+          "choices": [
+            "Animals are mentioned in Book 1 and Book 5.",
+            "Book 3 introduces 40 inventive concepts.",
+            "Alkaline batteries were invented by Dr. Banting.",
+            "George Washington Carver was a black farmer in the US."
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "In Book 5, King Herbert and Queen Certrude are ________.",
+          "score": 2,
+          "choices": [
+            "Newton’s human friends",
+            "the names of the time machine",
+            "two dinosaurs",
+            "the inventors of the time machine"
+          ]
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "If you are interested in native Americans, you may read the book by ________.",
+          "score": 2,
+          "choices": [
+            "Elizabeth Macleod",
+            "Eric Walters",
+            "Rocky Landon & David MacDonald",
+            "Bev Spencer"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "68–71",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Jacqueline Bouvier Kennedy Onassis was one of the most private women in the world, yet when she went to work as an editor in the last two decades of her life, she revealed (展现) herself as she did nowhere else.\nAfter the death of her second husband, Greek shipping magnate (巨头) Aristotle Onassis, Jacqueline’s close friend and former White House social secretary Letitia Baldrige made a suggestion that she consider a career (职业) in publishing. After consideration, Jacqueline accepted it. Perhaps she hoped to find there some ideas about how to live her own life. She became not less but more interested in reading. For the last 20 years of her life, Jacqueline worked as a publisher’s editor, first at Viking, then at Doubleday, pursuing (追求) a late-life career longer than her two marriages combined. During her time in publishing, she was responsible for managing and editing more than 100 successfully marketed books. Among the first books were In the Russian Style and Inventive Paris Clothes. She also succeeded in persuading TV hosts Bill Moyers and Joseph Campbell to transform their popular television conversations into a book, The Power of Myth. The book went on to become an international best-seller. She dealt, too, with Michael Jackson as he prepared his autobiography (自传), Moonwalk.\nJacqueline may have been hired for her name and for her social relations, but she soon proved her worth. Her choices, suggestions and widespread social relations were of benefit both to the publishing firms and to Jacqueline herself. In the books she selected for publication, she built on a lifetime of spending time by herself as a reader and left a record of the growth of her mind. Her books are the autobiography she never wrote. Her role as First Lady, in the end, was overshadowed by her performance as an editor. However, few knew that she had achieved so much.",
+      "parts": [
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "We can learn from the passage that Jacqueline ________.",
+          "score": 2,
+          "choices": [
+            "became fond of reading after working as an editor",
+            "was in charge of publishing 100 books",
+            "promoted her books through social relations",
+            "gained a lot from her career as an editor"
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "The underlined sentence “Her role as First Lady, in the end, was overshadowed by her performance as an editor.” in the last paragraph probably means that ________.",
+          "score": 2,
+          "choices": [
+            "Jacqueline ended up as an editor rather than as First Lady",
+            "Jacqueline’s life as First Lady was more colorful than as an editor",
+            "Jacqueline was more successful as an editor than as First Lady",
+            "Jacqueline’s role as First Lady was more brilliant than as an editor"
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "What can be inferred from the passage?",
+          "score": 2,
+          "choices": [
+            "Jacqueline’s two marriages lasted more than 20 years.",
+            "Jacqueline’s own publishing firm was set up eventually.",
+            "Jacqueline’s views and beliefs were reflected in the books she edited.",
+            "Jacqueline’s achievements were widely known."
+          ]
+        },
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "The passage is mainly ________.",
+          "score": 2,
+          "choices": [
+            "an introduction of Jacqueline’s life both as First Lady and as an editor",
+            "a brief description of Jacqueline’s lifelong experiences",
+            "a brief account of Jacqueline’s career as an editor in her last 20 years",
+            "an analysis of Jacqueline’s social relations in publishing"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "72–75",
+      "section": "阅读 E",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "The internet will open up new vistas (前景), create the global village—you can make new friends all around the world. That, at least, is what it promised us. The difficulty is that it did not take the human mind into account. The reality is that we cannot keep relationships with more than a limited number of people. No matter how hard the internet tries to put you in communication, its best efforts will be defeated by your mind.\nThe problem is twofold (双重的). First, there is a limit on the number of people we can hold in mind and have a meaningful relationship with. That number is about 150 and is set by the size of our brain. Second, the quality of your relationships depends on the amount of time you invest (投入) in them. We invest a lot in a small number of people and then distribute what’s left among as many others as we can. The problem is that if we invest little time in a person, our engagement with that person will decline (减弱) until eventually it dies into “someone I once knew”.\nThis is not, of course, to say that the internet doesn’t serve a socially valuable function. Of course it does. But the question is not that it allows you to increase the size of your social circle to include the rest of the world, but that you can keep your relationships with your existing friends going even though you have to move to the other side of the world.\nIn one sense, that’s a good thing. But it also has a disadvantage. If you continue to invest in your old friends even though you can no longer see them, then certainly you aren’t using your time to make new friends where you now live. And I suspect that probably isn’t the best use of your time. Meaningful relationships are about being able to communicate with each other, face to face. The internet will slow down the rate with which relationships end, but it won’t stop that happening eventually.",
+      "parts": [
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "What is stressed in the first paragraph?",
+          "score": 2,
+          "choices": [
+            "The present situation of the internet.",
+            "The difficulty in communication on the internet.",
+            "The socially valuable function of the internet.",
+            "The role of the human mind in the internet communication."
+          ]
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "The underlined word “engagement” in the second paragraph probably means “________”.",
+          "score": 2,
+          "choices": [
+            "appointment",
+            "connection",
+            "interview",
+            "agreement"
+          ]
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "According to the passage, the author holds the view that ________.",
+          "score": 2,
+          "choices": [
+            "the internet fails to play so valuable a role in communication as it promised",
+            "the internet determines the quality of social relationships",
+            "the internet greatly increases the size of social circles",
+            "the internet communication is no less effective than the face-to-face talk"
+          ]
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "What is the author’s attitude towards the use of the internet to strengthen relationships?",
+          "score": 2,
+          "choices": [
+            "He is uncertain about it.",
+            "He is hopeful of it.",
+            "He approves of it.",
+            "He doubts it."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "76–85",
+      "section": "短文填词",
+      "task": "语法填空",
+      "stem": "阅读下面短文，根据以下提示，在每个空格内填入一个适当的英语单词。按汉语提示、首字母提示或上下文语境作答。填写完整单词，要求所填单词意义准确，拼写正确。",
+      "score": 10,
+      "passage": "Sport is necessary for everyone. It helps you keep fit. Fitness is [[Q76]] if you want to be healthy throughout your life. The best way to keep fit is to get plenty [[Q77]] exercise by doing sport.\nAccording to [[Q78]], doing sport can benefit people a lot mentally as well as physically. The [[Q79]] sport they do, the happier they will [[Q80]]. Besides, sport can help people develop will and determination. These qualities help people achieve their goals [[Q81]] they will not give up so easily when [[Q82]] difficulties. What’s more, sport builds team spirit, which is good for the whole society. It helps people work [[Q83]] and smoothly and think about [[Q84]], not just themselves.\nIn [[Q85]], sport is good for your health and happiness, and for society.",
+      "parts": [
+        {
+          "key": "Q76",
+          "number": "76",
+          "stem": "首字母 i",
+          "score": 1
+        },
+        {
+          "key": "Q77",
+          "number": "77",
+          "stem": "无提示词",
+          "score": 1
+        },
+        {
+          "key": "Q78",
+          "number": "78",
+          "stem": "汉语提示 科学家",
+          "score": 1
+        },
+        {
+          "key": "Q79",
+          "number": "79",
+          "stem": "无提示词",
+          "score": 1
+        },
+        {
+          "key": "Q80",
+          "number": "80",
+          "stem": "首字母 f",
+          "score": 1
+        },
+        {
+          "key": "Q81",
+          "number": "81",
+          "stem": "首字母 b",
+          "score": 1
+        },
+        {
+          "key": "Q82",
+          "number": "82",
+          "stem": "汉语提示 面对",
+          "score": 1
+        },
+        {
+          "key": "Q83",
+          "number": "83",
+          "stem": "汉语提示 密切",
+          "score": 1
+        },
+        {
+          "key": "Q84",
+          "number": "84",
+          "stem": "无提示词",
+          "score": 1
+        },
+        {
+          "key": "Q85",
+          "number": "85",
+          "stem": "首字母 c",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "第四部分第二节",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "为纪念汶川大地震三周年，某英文报发起关于灾区新貌的征文活动。请根据以下图片提示，以“Great Changes”为题，用英语写一篇短文应征。内容要点如下：\n1. 某中学灾后三年来的变化，如教学与活动场所，以及师生精神面貌等；\n2. 发生变化的原因；\n3. 你的感想。\n{{media:006}}\n注意：\n1. 短文标题与开头已给出，不计入总词数；\n2. 可根据图片提示适当发挥；\n3. 词数 120 左右。\nGreat Changes\nI am deeply impressed by the great changes that have taken place in the school over the past three years. ________",
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "001": {
+      "web": "figures/001.jpg",
+      "print": "figures/001.jpg"
+    },
+    "002": {
+      "web": "figures/002.jpg",
+      "print": "figures/002.jpg"
+    },
+    "003": {
+      "web": "figures/003.jpg",
+      "print": "figures/003.jpg"
+    },
+    "004": {
+      "web": "figures/004.jpg",
+      "print": "figures/004.jpg"
+    },
+    "005": {
+      "web": "figures/005.jpg",
+      "print": "figures/005.jpg"
+    },
+    "006": {
+      "web": "figures/006.png",
+      "print": "figures/006.png"
+    }
+  },
+  "figureHashes": {
+    "figures/001.jpg": "255183231e57c28005c43230b5419094a33a961a61d42efbcb4ff39d6a30c638",
+    "figures/002.jpg": "2d20ecb914bfd22cb50fb2eb073af6ce3447e04e2ba7f2f42b6aa2722d8b5fe4",
+    "figures/003.jpg": "89c3499f0b6dd19686daed9de275d497afc5dbe1b55ad764438aa85c06f31d95",
+    "figures/004.jpg": "408ae9ca478cdc6d3493f208d13c63902087e37980a8e784b5f8a57a806b045a",
+    "figures/005.jpg": "090898df8f63b873f0a08579a8c8842b72b682c11c173dbaf1c7a115d79c8a5f",
+    "figures/006.png": "91fe83659a83c711055828d289bbd16e131130560d99cc6018af67a07650780e"
+  }
+}

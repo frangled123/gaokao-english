@@ -1,0 +1,1160 @@
+{
+  "year": 2013,
+  "paper": "陕西卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "新浪教育 2013 年 6 月 8 日同期刊登的陕西英语试题题页及答号",
+  "items": 77,
+  "listeningStatus": "不要求随卷听力",
+  "listeningGroups": 0,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "语音知识",
+      "task": "语音",
+      "stem": "从 A、B、C、D 四个选项中，找出画线部分与所给单词的画线部分读音相同的选项。方括号内为原题画线部分。",
+      "score": 1,
+      "passage": "lau[gh]",
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "请选择。",
+          "score": 1,
+          "choices": [
+            "dau[gh]ter",
+            "nei[gh]bour",
+            "enou[gh]",
+            "thou[gh]"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "语音知识",
+      "task": "语音",
+      "stem": "从 A、B、C、D 四个选项中，找出画线部分与所给单词的画线部分读音相同的选项。方括号内为原题画线部分。",
+      "score": 1,
+      "passage": "[c]itizen",
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "请选择。",
+          "score": 1,
+          "choices": [
+            "un[c]le",
+            "o[c]ean",
+            "res[c]ue",
+            "per[c]ent"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "语音知识",
+      "task": "语音",
+      "stem": "从 A、B、C、D 四个选项中，找出画线部分与所给单词的画线部分读音相同的选项。方括号内为原题画线部分。",
+      "score": 1,
+      "passage": "compl[e]te",
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "请选择。",
+          "score": 1,
+          "choices": [
+            "sc[e]ne",
+            "[e]lect",
+            "stud[e]nt",
+            "resp[e]ct"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "语音知识",
+      "task": "语音",
+      "stem": "从 A、B、C、D 四个选项中，找出画线部分与所给单词的画线部分读音相同的选项。方括号内为原题画线部分。",
+      "score": 1,
+      "passage": "al[ar]m",
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "请选择。",
+          "score": 1,
+          "choices": [
+            "rew[ar]d",
+            "doll[ar]",
+            "tow[ar]ds",
+            "f[ar]mer"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "语音知识",
+      "task": "语音",
+      "stem": "从 A、B、C、D 四个选项中，找出画线部分与所给单词的画线部分读音相同的选项。方括号内为原题画线部分。",
+      "score": 1,
+      "passage": "d[ai]ly",
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "请选择。",
+          "score": 1,
+          "choices": [
+            "barg[ai]n",
+            "s[ai]d",
+            "curt[ai]n",
+            "expl[ai]n"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–10",
+      "section": "补全对话",
+      "task": "七选五",
+      "stem": "根据对话内容，从对话后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。\nA. Not decided yet.\nB. What is it about?\nC. Wow, sounds cool.\nD. Could you pick me up?\nE. Do you want to join me?\nF. What about going to a concert?\nG. How about seeing the 3D film Life of Pi?",
+      "score": 5,
+      "passage": "Lucy: Hi, Kate. What are you doing tonight?\nKate: [[Q06]] Any suggestions?\nLucy: [[Q07]] I’m planning it for days.\nKate: A 3D film? Who stars?\nLucy: Suraj Sharma, a handsome young actor.\nKate: Oh! [[Q08]]\nLucy: An Indian boy’s unusual experience with a tiger at sea.\nKate: [[Q09]] What time is it on?\nLucy: Half past six. [[Q10]]\nKate: Sure. When and where shall we meet?\nLucy: Let’s meet around six at the gate of Oscar Cinema.\nKate: Great. See you then.",
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "空位",
+          "score": 1
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "空位",
+          "score": 1
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "空位",
+          "score": 1
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "空位",
+          "score": 1
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "空位",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "11",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "On Monday mornings it usually ________ me an hour to drive to work although the actual distance is only 20 miles.",
+      "score": 1,
+      "choices": [
+        "takes",
+        "is taking",
+        "took",
+        "will take"
+      ]
+    },
+    {
+      "order": 8,
+      "no": "12",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "My mom suggests that we ________ eat out for a change this weekend.",
+      "score": 1,
+      "choices": [
+        "should",
+        "might",
+        "could",
+        "would"
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Let those in need ________ that we will go all out to help them.",
+      "score": 1,
+      "choices": [
+        "to understand",
+        "understand",
+        "understanding",
+        "understood"
+      ]
+    },
+    {
+      "order": 10,
+      "no": "14",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The witnesses ________ by the police just now gave very different descriptions of the fight.",
+      "score": 1,
+      "choices": [
+        "questioned",
+        "being questioned",
+        "to be questioned",
+        "having questioned"
+      ]
+    },
+    {
+      "order": 11,
+      "no": "15",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— I’m tired. I’m taking next week off.\n— ________, honey. You need a break.",
+      "score": 1,
+      "choices": [
+        "Not so sure",
+        "Forget it",
+        "Great idea",
+        "No way"
+      ]
+    },
+    {
+      "order": 12,
+      "no": "16",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "________ is often the case with children, Amy was better by the time the doctor arrived.",
+      "score": 1,
+      "choices": [
+        "It",
+        "That",
+        "What",
+        "As"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "17",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Jim ________ a late night film at home when, right in the middle of a thrilling scene, the television went blank.",
+      "score": 1,
+      "choices": [
+        "watched",
+        "had watched",
+        "was watching",
+        "would be watching"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "18",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "I have heard a lot of good things about you ________ I came back from abroad.",
+      "score": 1,
+      "choices": [
+        "since",
+        "until",
+        "before",
+        "when"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "19",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Marco Polo is said to have sailed on ________ Pacific Ocean on his way to Java in ________ thirteenth century.",
+      "score": 1,
+      "choices": [
+        "the; a",
+        "a; 不填",
+        "不填; the",
+        "the; the"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "20",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "It remains to be seen ________ the newly formed committee’s policy can be put into practice.",
+      "score": 1,
+      "choices": [
+        "that",
+        "which",
+        "what",
+        "whether"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "21",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The children ________ lost in the woods; otherwise, they would have been at the lakeside camp as scheduled.",
+      "score": 1,
+      "choices": [
+        "must have got",
+        "must get",
+        "should have got",
+        "should get"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "22",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Although Rosemary had suffered from a serious illness for years, she lost ________ of her enthusiasm for life.",
+      "score": 1,
+      "choices": [
+        "some",
+        "neither",
+        "none",
+        "all"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "23",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Shall we go for a drink at one o’clock this afternoon?\n— ________. Will two o’clock be OK?",
+      "score": 1,
+      "choices": [
+        "Sure, it’s up to you",
+        "Sure, no problem",
+        "Sorry, I can’t make it",
+        "Sorry, I’m not available today"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "24",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The manager wants to see changes in the company, and I am sure he will ________.",
+      "score": 1,
+      "choices": [
+        "in particular",
+        "in turn",
+        "in charge",
+        "in time"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "25",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "My uncle hasn’t been able to quit smoking, but at least he has ________.",
+      "score": 1,
+      "choices": [
+        "cut out",
+        "cut down",
+        "cut up",
+        "cut off"
+      ]
+    },
+    {
+      "order": 22,
+      "no": "26–45",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 30.0,
+      "passage": "To celebrate the end of our exams, my friends and I went to a fast food restaurant. We [[Q26]] hamburgers and Coca Cola at the counter. When our [[Q27]] came, I started walking towards an empty table. By bad luck, my purse strap (带子) got [[Q28]] on a chair and the tray (托盘) that I was holding slipped [[Q29]] my hands and went flying in the air. The tray, and its contents, [[Q30]] on a man who was just about to [[Q31]] a bite of his sandwich. I stared, greatly [[Q32]], as the drinks soaked (浸湿) his white shirt.\nThen I [[Q33]] my eyes and prepared myself for his burst of [[Q34]]. Instead, he said “It’s OK” to [[Q35]] me before he disappeared into the washroom.\nStill shaky and unsure [[Q36]] to do next, my friends and I went to a table and sat there, trying our best to look [[Q37]]. A moment later, the man came out of the washroom and [[Q38]] our table. My heart almost stopped [[Q39]]. I thought he was going to ask for my father’s [[Q40]] and call him.\nTo my surprise, he merely smiled at us, handed us some cash and said, “[[Q41]] yourself new hamburgers.” He then walked [[Q42]] without even finishing his food.\nHe could have made what was already an uncomfortable situation worse, [[Q43]] he chose a different way and gave us a reason to believe that there is still [[Q44]] in this world. I’ll never [[Q45]] his actions.",
+      "parts": [
+        {
+          "key": "Q26",
+          "number": "26",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "ordered",
+            "made",
+            "arranged",
+            "demanded"
+          ]
+        },
+        {
+          "key": "Q27",
+          "number": "27",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "food",
+            "turn",
+            "bill",
+            "menu"
+          ]
+        },
+        {
+          "key": "Q28",
+          "number": "28",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "fixed",
+            "caught",
+            "cut",
+            "tied"
+          ]
+        },
+        {
+          "key": "Q29",
+          "number": "29",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "by",
+            "in",
+            "from",
+            "out"
+          ]
+        },
+        {
+          "key": "Q30",
+          "number": "30",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "knocked",
+            "fell",
+            "stood",
+            "hung"
+          ]
+        },
+        {
+          "key": "Q31",
+          "number": "31",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "take",
+            "taste",
+            "swallow",
+            "chew"
+          ]
+        },
+        {
+          "key": "Q32",
+          "number": "32",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "discouraged",
+            "disappointed",
+            "shocked",
+            "annoyed"
+          ]
+        },
+        {
+          "key": "Q33",
+          "number": "33",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "rolled",
+            "rubbed",
+            "narrowed",
+            "closed"
+          ]
+        },
+        {
+          "key": "Q34",
+          "number": "34",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "bitterness",
+            "anxiety",
+            "anger",
+            "sorrow"
+          ]
+        },
+        {
+          "key": "Q35",
+          "number": "35",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "satisfy",
+            "comfort",
+            "encourage",
+            "praise"
+          ]
+        },
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "how",
+            "who",
+            "what",
+            "which"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "mild",
+            "honest",
+            "calm",
+            "modest"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "pushed",
+            "approached",
+            "drew",
+            "laid"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "beating",
+            "breaking",
+            "sinking",
+            "trembling"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "help",
+            "position",
+            "number",
+            "job"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "Prepare",
+            "Buy",
+            "Find",
+            "Cook"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "on",
+            "around",
+            "up",
+            "away"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "so",
+            "since",
+            "although",
+            "but"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "kindness",
+            "happiness",
+            "politeness",
+            "brightness"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "forget",
+            "refuse",
+            "oppose",
+            "ignore"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 23,
+      "no": "46–49",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列五则图书简介，从每题所给的四个选项中，选出最佳选项。封面从左至右与下列书目依次对应。\n{{table}}",
+      "table": [
+        [
+          "{{media:001}}",
+          "{{media:003}}",
+          "{{media:005}}",
+          "{{media:002}}",
+          "{{media:004}}"
+        ]
+      ],
+      "score": 8,
+      "passage": "Joshua, Helmut, and Bethlehem\nMichelle O. Donovan\nISBN 9781462058679\nLife is not easy for nine-year-old Joshua during World War II. Because of his family’s Jewish background, they are sent to live in the concentration camps (集中营). Scared and alone, Joshua one day makes friends with a little mouse he calls Bethlehem who becomes his closest friend.\nEncourage Me!\nInspirational Poetry\nGloria Coykendall\nISBN 9781412027854\nIt is an easy-to-read collection of poems originally written to encourage in faith and to be a cure for chronic depression (长期抑郁) … cure to strengthen identity and purpose.\nSeeking the Edge\nDr. Joseph L. Rose\nISBN 9781462031795\nSeeking the Edge provides the tools and techniques to find that edge in one’s life—driving readers to achieve success whether in your current job, finding a new job, in education, family, or even hobbies.\nMore Things in Heaven\nBill Bosworth\nISBN 9780595433582\nIn his More Things in Heaven, Bill Bosworth presents the highlights of his 83 years of life, including his trips to India and the study of the writings of several great spiritual leaders.\nMore Things in Heaven will appeal to anyone who insists on finding the deepest meaning for their existence based on their own experiences.\nCreation or Evolution\nMichael Ebifegha\nISBN 9781450289023\nWere humans created, or did they evolve? How old is the Earth? The debate between science and religion continues to be heated. In Creation or Evolution, Michael Ebifegha examines these two opposed world views within the structure of empirical (实证的) science.",
+      "parts": [
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "Who wrote the story about a little boy and a little mouse?",
+          "score": 2,
+          "choices": [
+            "Bill Bosworth.",
+            "Michelle O. Donovan.",
+            "Dr. Joseph L. Rose.",
+            "Gloria Coykendall."
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "The ISBN for the book of poems is ________.",
+          "score": 2,
+          "choices": [
+            "9781462031795",
+            "9781412027854",
+            "9780595433582",
+            "9781462058679"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "What kind of readers will probably like reading More Things in Heaven?",
+          "score": 2,
+          "choices": [
+            "Those who are searching for the meaning of life.",
+            "Those who are trying to be spiritual leaders.",
+            "Those who study the art of writing.",
+            "Those who like traveling abroad."
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "Which of the following books explores the origin of humans?",
+          "score": 2,
+          "choices": [
+            "Seeking the Edge.",
+            "Creation or Evolution.",
+            "Joshua, Helmut, and Bethlehem.",
+            "More Things in Heaven."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "no": "50–53",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "In 1978, I was 18 and was working as a nurse in a small town about 270 km away from Sydney, Australia. I was looking forward to having five days off from duty. Unfortunately, the only one train a day back to my home in Sydney had already left. So I thought I’d hitch a ride (搭便车).\nI waited by the side of the highway for three hours but no one stopped for me. Finally, a man walked over and introduced himself as Gordon. He said that although he couldn’t give me a lift, I should come back to his house for lunch. He noticed me standing for hours in the November heat and thought I must be hungry. I was doubtful as a young girl but he assured (使……放心) me I was safe, and he also offered to help me find a lift home afterwards. When we arrived at his house, he made us sandwiches. After lunch, he helped me find a lift home.\nTwenty-five years later, in 2003, while I was driving to a nearby town one day, I saw an elderly man standing in the glaring heat, trying to hitch a ride. I thought it was another chance to repay someone for the favour I’d been given decades earlier. I pulled over and picked him up. I made him comfortable on the back seat and offered him some water.\nAfter a few moments of small talk, the man said to me, “You haven’t changed a bit, even your red hair is still the same.”\nI couldn’t remember where I’d met him. He told me he was the man who had given me lunch and helped me find a lift all those years ago. It was Gordon.",
+      "parts": [
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "The author had to hitch a ride one day in 1978 because ___________.",
+          "score": 2,
+          "choices": [
+            "her work delayed her trip to Sydney",
+            "she was going home for her holidays",
+            "the town was far away from Sydney",
+            "she missed the only train back home"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "Which of the following did Gordon do according to Paragraph 2?",
+          "score": 2,
+          "choices": [
+            "He helped the girl find a ride.",
+            "He gave the girl a ride back home.",
+            "He bought sandwiches for the girl.",
+            "He watched the girl for three hours."
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "The reason why the author offered a lift to the elderly man was that ___________.",
+          "score": 2,
+          "choices": [
+            "she realized he was Gordon",
+            "she had known him for decades",
+            "she was going to the nearby town",
+            "she wanted to repay the favour she once got"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "What does the author want to tell the readers through the story?",
+          "score": 2,
+          "choices": [
+            "Giving sometimes produces nice results.",
+            "Those who give rides will be repaid.",
+            "Good manners bring about happiness.",
+            "People should offer free rides to others."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 25,
+      "no": "54–56",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 6,
+      "passage": "According to sociologists (社会学家), every modern industrial society has some form of social stratification (阶层). Class, power and status are important in deciding people’s rank in society.\nClass means a person’s economic position in society. A commonly used classification is lower class, middle class and upper class. While sociologists disagree on how these terms should be exactly defined, they do describe societies like the United States quite well. One study shows that 53% of Americans belong to the lower class, 46% the middle class, and 1% the upper class. Interestingly, a surgeon earning $500,000 a year and a bus driver earning $50,000 a year both regard themselves as the middle class!\nPower refers to the amount of control a person has over other people. Obviously, people in positions of great power (such as governors) exercise (行使) big power, but people who take orders from others have less power. Power and class do not always go hand in hand, however. For example, the governor of a state has great power, but he or she may not belong to a corresponding (相应的) economic class. Generally, however, there is a relationship between power and class. To our knowledge, there aren’t too many people who aren’t millionaires in the U.S. Senate!\nStatus is the honor or respect attached to a person’s position in society. It can also be affected by power and class, but not necessarily so. For example, a university professor may have a high status but not belong to a high social class or have a lot of power over others.",
+      "parts": [
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "What can we learn about “the middle class” from Paragraph 2?",
+          "score": 2,
+          "choices": [
+            "People earning ＄50,000 a year belong to the middle class.",
+            "Nearly half Americans belong to the middle class.",
+            "People generally consider bus drivers as the middle class.",
+            "Sociologists have a clear definition of the middle class."
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "According to the text, we know that __________.",
+          "score": 2,
+          "choices": [
+            "power and class do not always correspond with each other",
+            "status refers to a person’s economic position in society",
+            "people with high status have a lot of control over others",
+            "class is less important in deciding a person’s social rank"
+          ]
+        },
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "Which of the following shows the structure of the whole text?\n(P: Paragraph)",
+          "score": 2,
+          "choices": [
+            "{{media:006}}",
+            "{{media:007}}",
+            "{{media:008}}",
+            "{{media:009}}"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "no": "57–60",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "About 30 years ago, I left Cuba for the United States with my son. After getting settled finally in Brunswick, New Jersey, I enrolled (注册) my son in kindergarten. Several weeks later, my son’s teacher asked me to meet him at his office.\nIn the teacher’s office, an exchange of greetings was followed by his questions: “Is your son mentally retarded (弱智的)? Does he suffer from any kind of mental disability?”\nWas he talking about my wonderful Scola? No, no, it can’t be. What a helpless, lonely moment! I told him that Scola was a quiet, sweet little boy, instead. I asked him why he was asking me all these questions.\nMy son could not follow the teacher’s directions, he told me, and thus, Scola was disrupting the class. Didn’t he know my son did not speak English yet?\nHe was angry: “Why hasn’t your son been taught to speak English? Don’t you speak English at home?”\nNo, I didn’t speak English at home, I replied. I was sure my son would learn English in a couple of months, and I didn’t want him to forget his native language. Well, wrong answer! What kind of person would not speak in English to her son at home and at all times? “Are you one of those people who come to this country to save dollars and send them back to their country, never wanting to be a part of this society?”\nNeedless to say, I tried to tell him I was not one of “those people”. Then he told me the meeting was over, and I left.\nAs I had expected, my son learned to speak English fluently before the school year was over. He went on to graduate from college and got a job, earning close to six figures. He travels widely and leads a well-adjusted, contented life. And he has benefited from being bilingual (双语的).\nSpeaking more than one language allows people to communicate with others; it teaches people about other cultures and other places—something very basic and obviously lacking in the “educator” I met in New Jersey.",
+      "parts": [
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "The teacher asked the author to his office ___________.",
+          "score": 2,
+          "choices": [
+            "to discuss Scola’s in-class performance",
+            "to get Scola enrolled in kindergarten",
+            "to find a language partner for Scola",
+            "to work out a study plan for Scola"
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "What does the underlined word “disrupting” in paragraph 4 probably mean?",
+          "score": 2,
+          "choices": [
+            "Breaking.",
+            "Following.",
+            "Attending.",
+            "Disturbing."
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "The author’s attitude towards being bilingual may best be described as ___________.",
+          "score": 2,
+          "choices": [
+            "critical",
+            "casual",
+            "positive",
+            "passive"
+          ]
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "This text is likely to be selected from a book of __________.",
+          "score": 2,
+          "choices": [
+            "medicine",
+            "education",
+            "geography",
+            "history"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "61–65",
+      "section": "段落主题匹配",
+      "task": "匹配",
+      "stem": "根据短文内容，从 A—F 选项中选出能概括每段主题的最佳选项。选项中有一项为多余项。\nA. Adults keep pets with their children.\nB. Pet-keeping has a very long history.\nC. Pet-keeping may do harm to animals.\nD. People keep pets for their aesthetic need.\nE. Caged pets become increasingly popular.\nF. Pet-keeping is helpful for children’s growth.",
+      "score": 10,
+      "passage": "(a) ________\nPet-keeping is a time-honoured tradition. One of the reasons for people to raise dogs or cows was usefulness. While people in the past hunted animals and kept them in their backyards, the civilised man today is less cruel towards them and is less exploitative (利用的).\n(b) ________\nWe keep animals as pets because they are attractive. We all have the urge to possess something that has aesthetic (美学的) value and that’s why we treasure paintings or fine furniture. Keeping pets is one form of this urge. A Siamese cat in the house can be a decorative object. Pets are playful animals and they amuse us. A little rabbit amuses us by its playful and lively runs.\n(c) ________\nMany parents find it helpful to have pets in the house for their children. Having pets is an excellent way of developing in children the love of animals and responsibility. Children get the opportunity to take on full responsibility for another creature’s life. It will be an educational experience for a child to watch the natural life style of an animal. There are psychological (心理的) benefits for children. Pets are welcome friends for children who are lonely. Pets are excellent companions. Keeping pets means giving love and being loved. We find comfort in giving care and receiving care in return. We get pleasure from their appearance and their behaviour.\n(d) ________\nAs more people move into apartments, there are limitations on keeping of animals like dogs and monkeys. Therefore, caged animals have increased in popularity. Birds fall into the group. We keep them for their beautiful songs and feathers. Fish-keeping is a widespread hobby and the keeper can observe their behaviour in the glass tank and study its entire life cycle. The cat is a fine house pet and it fits neatly into human habitation (居住地) without requiring its own cage. They are wonderful hunters if there are rats around.\n(e) ________\nPets satisfy man’s desire to care for a bit of nature. The pet owner has the responsibility for supplying those needs that nature provides. Pets are amusing and entertaining, but we are in a way doing animals harm by making them live in a human environment. Are we not enslaving (奴役) them?",
+      "parts": [
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "第 (a) 段的标题",
+          "score": 2
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "第 (b) 段的标题",
+          "score": 2
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "第 (c) 段的标题",
+          "score": 2
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "第 (d) 段的标题",
+          "score": 2
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "第 (e) 段的标题",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "66",
+      "section": "单词拼写",
+      "task": "词汇运用",
+      "stem": "根据下列句子及所给汉语注释，在空缺处写出各单词的正确形式。每空只写一词。",
+      "score": 1,
+      "passage": "The students are required to ________ （复述） the story after reading it.",
+      "parts": [
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "请按要求填写单词。",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "67",
+      "section": "单词拼写",
+      "task": "词汇运用",
+      "stem": "根据下列句子及所给汉语注释，在空缺处写出各单词的正确形式。每空只写一词。",
+      "score": 1,
+      "passage": "In ________ （三月）, the weather begins to get warmer in northern China.",
+      "parts": [
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "请按要求填写单词。",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "68",
+      "section": "单词拼写",
+      "task": "词汇运用",
+      "stem": "根据下列句子及所给汉语注释，在空缺处写出各单词的正确形式。每空只写一词。",
+      "score": 1,
+      "passage": "To ________ （证明） his point, Professor Brown mentioned several other experiments which had similar results.",
+      "parts": [
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "请按要求填写单词。",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "69",
+      "section": "单词拼写",
+      "task": "词汇运用",
+      "stem": "根据下列句子及所给汉语注释，在空缺处写出各单词的正确形式。每空只写一词。",
+      "score": 1,
+      "passage": "The little girl picked some grapes and put them into her ________ （篮子）.",
+      "parts": [
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "请按要求填写单词。",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "70",
+      "section": "单词拼写",
+      "task": "词汇运用",
+      "stem": "根据下列句子及所给汉语注释，在空缺处写出各单词的正确形式。每空只写一词。",
+      "score": 1,
+      "passage": "They want to ________ （邀请）us to go over to their place and stay for the weekend.",
+      "parts": [
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "请按要求填写单词。",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "71",
+      "section": "单词拼写",
+      "task": "词汇运用",
+      "stem": "根据下列句子及所给汉语注释，在空缺处写出各单词的正确形式。每空只写一词。",
+      "score": 1,
+      "passage": "Fewer than a thousand ________ （大熊猫）still live in the wild.",
+      "parts": [
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "请按要求填写单词。",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 34,
+      "no": "72",
+      "section": "单词拼写",
+      "task": "词汇运用",
+      "stem": "根据下列句子及所给汉语注释，在空缺处写出各单词的正确形式。每空只写一词。",
+      "score": 1,
+      "passage": "Such a blood pressure is ________ （正常的）for a person of his age.",
+      "parts": [
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "请按要求填写单词。",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 35,
+      "no": "73",
+      "section": "单词拼写",
+      "task": "词汇运用",
+      "stem": "根据下列句子及所给汉语注释，在空缺处写出各单词的正确形式。每空只写一词。",
+      "score": 1,
+      "passage": "I’ve got a good sense of ________ （平衡）and learnt to ski quite quickly.",
+      "parts": [
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "请按要求填写单词。",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 36,
+      "no": "74",
+      "section": "单词拼写",
+      "task": "词汇运用",
+      "stem": "根据下列句子及所给汉语注释，在空缺处写出各单词的正确形式。每空只写一词。",
+      "score": 1,
+      "passage": "The boy looked at his father ________ （满怀希望地）because he thought his father had brought him a present.",
+      "parts": [
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "请按要求填写单词。",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 37,
+      "no": "75",
+      "section": "单词拼写",
+      "task": "词汇运用",
+      "stem": "根据下列句子及所给汉语注释，在空缺处写出各单词的正确形式。每空只写一词。",
+      "score": 1,
+      "passage": "These measures are strongly ________ （支持）by environmental groups.",
+      "parts": [
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "请按要求填写单词。",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 38,
+      "no": "第三部分第二节",
+      "section": "短文改错",
+      "task": "综合运用",
+      "stem": "假定英语课上老师要求同桌之间交换修改作文，请你修改你同桌写的以下作文。文中共有 10 处语言错误，每句中最多有两处。每处错误仅涉及一个单词的增加、删除或修改。\n增加：在缺词处加一个漏字符号（^），并在其下面写出该加的词。\n删除：把多余的词用斜线（＼）划掉。\n修改：在错的词下画一横线，并在该词下面写出修改后的词。\n注意：\n1. 每处错误及其修改均仅限一词；\n2. 只允许修改 10 处，多者（从第 11 处起）不计分。",
+      "score": 15,
+      "passage": "My grandfather and I enjoy fishing.\nOne Sunday morning we go fishing at a lake. We took ours fishing poles and headed for the lake. As soon as we arrived, so we dropped the lines into the water. Before waiting for about half an hour, I was beginning to get impatiently. I wanted to give up, and my grandfather told me to wait a little longer. Finally, there were a sudden pull at the pole and fish was caught. Within the next few minute, my grandfather also caught a fish.\nFelt hungry, we built a fire by the lake and barbecued the fish. It was delicious.",
+      "parts": [
+        {
+          "key": "Edit",
+          "number": "1",
+          "stem": "按要求修改原文中的十处错误。",
+          "score": 15
+        }
+      ]
+    },
+    {
+      "order": 39,
+      "no": "第三部分第三节",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "假定你是李华。请根据写作要点用英语写一篇周记，记述你周末帮助家人做家务的一次经历。\n写作要点：\n1. 做家务的理由；\n2. 做家务的过程；\n3. 你的感受。\n注意：\n1. 短文词数不少于 100；\n2. 开头部分已写好，不计入总词数；\n3. 不能使用真实姓名和学校名称。\nI am an 18-year-old middle school student. ________",
+      "score": 30,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 30
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "001": {
+      "web": "figures/001.jpg",
+      "print": "figures/001.jpg"
+    },
+    "002": {
+      "web": "figures/002.jpg",
+      "print": "figures/002.jpg"
+    },
+    "003": {
+      "web": "figures/003.jpg",
+      "print": "figures/003.jpg"
+    },
+    "004": {
+      "web": "figures/004.jpg",
+      "print": "figures/004.jpg"
+    },
+    "005": {
+      "web": "figures/005.jpg",
+      "print": "figures/005.jpg"
+    },
+    "006": {
+      "web": "figures/006.svg",
+      "print": "figures/006.pdf"
+    },
+    "007": {
+      "web": "figures/007.svg",
+      "print": "figures/007.pdf"
+    },
+    "008": {
+      "web": "figures/008.svg",
+      "print": "figures/008.pdf"
+    },
+    "009": {
+      "web": "figures/009.svg",
+      "print": "figures/009.pdf"
+    }
+  },
+  "figureHashes": {
+    "figures/001.jpg": "d14f7f77bb5d98e758d7b9b89cdbef6d7a9482bec67a7675f675f0b8e7930f56",
+    "figures/002.jpg": "ab65954f03e0a57b600a2c0e94885ab7fa8db980028fc1976b28ade58058f043",
+    "figures/003.jpg": "374c99cb45eb4e0f4b53df5f12fd9a92c641d00c6d88249c6ea97793df6df86d",
+    "figures/004.jpg": "20ecf3791099b2f297e569efb9c03d7d1afd97dab927fbd383004b426d192305",
+    "figures/005.jpg": "dcf909f585ab82e7bed0d1249762ab33cec5d6a280e57ee3435fb7214ca25433",
+    "figures/006.svg": "16e02a22d5384ae57668c84998471d8c92cab41792e38f24ce853eb76f63f813",
+    "figures/006.pdf": "e63b19969c4b8962a4d10c1bb4f4667f5572102b5d35af0c6139a97248decd88",
+    "figures/007.svg": "ea0c90c4bf6c1f37715451de6a4b5aa77d7686be6ea16e7fbf87b026a5a13430",
+    "figures/007.pdf": "453e2de346506443e9466a669a4dc091d6739b8eec4c5c0d440e50201e321937",
+    "figures/008.svg": "ccd09ea725d8ee7ba9ab86064ffd33c7329d0509da98dd31b79474cbf0a67ec4",
+    "figures/008.pdf": "15f2d186272072a699e98dc81e1914c9a6fa13f0a53eeee785b97ba45db2b1ba",
+    "figures/009.svg": "0798b4367a614593e4723610283e14b23c87a6e09ca9b5e06f48b98dcd41be15",
+    "figures/009.pdf": "31b30d95be8f84124b480ef8711cc2aa4ea1741dba2c6f44748616511fe3eca1"
+  }
+}

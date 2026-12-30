@@ -1,0 +1,428 @@
+{
+  "year": 2019,
+  "paper": "天津 2019 A",
+  "category": "分场",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "按场次与适用地区对照，见分场及卷型另核表",
+  "items": 15,
+  "listeningStatus": "可读 8 组听力原文",
+  "listeningGroups": 8,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "How about going to the museum today? They are having an art exhibition."
+        },
+        {
+          "speaker": "A",
+          "text": "I'd love to, but I have to do the reading first."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What will the man do first?",
+          "choices": [
+            "Visit the artists.",
+            "Finish his reading.",
+            "Go to the museum."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "How long have you lived in China?"
+        },
+        {
+          "speaker": "A",
+          "text": "For 10 years. Two years ago, I came to work in Beijing."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "When did the man begin to work in Beijing?",
+          "choices": [
+            "Two years ago.",
+            "Eight years ago.",
+            "Ten years ago."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I tried calling you last night, but I wasn't able to get through."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, I was on the phone all night. Sorry about that."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What was the woman doing when the man called last night?",
+          "choices": [
+            "She was on her way home.",
+            "She was calling the man.",
+            "She was on the phone."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I had a hard time reading this novel."
+        },
+        {
+          "speaker": "B",
+          "text": "Me, too. Who can remember so many different names?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "How does the woman feel about the novel?",
+          "choices": [
+            "Enjoyable.",
+            "Thrilling.",
+            "Difficult."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Yes, madam."
+        },
+        {
+          "speaker": "B",
+          "text": "Do you stop anywhere near the general hospital?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes. It's the first stop on the high street."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "Where does the conversation most probably take place?",
+          "choices": [
+            "On a bus.",
+            "At a store.",
+            "In a hospital."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–8",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What lovely flowers! Who are they for?"
+        },
+        {
+          "speaker": "B",
+          "text": "For my sister. Today is her graduation day."
+        },
+        {
+          "speaker": "A",
+          "text": "They must have cost you a fortune."
+        },
+        {
+          "speaker": "B",
+          "text": "I paid $60."
+        },
+        {
+          "speaker": "A",
+          "text": "That is expensive."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, but it's worth it. Today is a very important day for her. And I want it to be special."
+        },
+        {
+          "speaker": "A",
+          "text": "That is very nice of you. Where are they going to hold the graduation ceremony?"
+        },
+        {
+          "speaker": "B",
+          "text": "It will be held in the gym near the library."
+        },
+        {
+          "speaker": "A",
+          "text": "You'd better show up early. Otherwise there will not be a seat left for you."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I need to get a seat close to the stage so I can get good pictures of my sister."
+        },
+        {
+          "speaker": "A",
+          "text": "But all the seats up front are reserved for the graduating students. You probably will have to stand close by."
+        },
+        {
+          "speaker": "B",
+          "text": "That will be good enough for me."
+        },
+        {
+          "speaker": "A",
+          "text": "Have fun. Tell your sister that I send my best wishes."
+        },
+        {
+          "speaker": "B",
+          "text": "Thanks."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "What does the man think of the flowers?",
+          "choices": [
+            "Special.",
+            "Important.",
+            "Expensive."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "Where will the ceremony be held?",
+          "choices": [
+            "In the gym.",
+            "In the library.",
+            "In the theater."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "For whom are the front seats reserved?",
+          "choices": [
+            "The professors.",
+            "The students' parents.",
+            "The graduating students."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "9–11",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "John, this is Janet. I'm glad you answered the phone. I need your help."
+        },
+        {
+          "speaker": "A",
+          "text": "Hi, Janet. What's going on?"
+        },
+        {
+          "speaker": "B",
+          "text": "I locked myself out of my apartment."
+        },
+        {
+          "speaker": "A",
+          "text": "No! No! Where are you now?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm over in Grandview Park, opposite my apartment building. I was going to the bookstore when I found I left my keys at home."
+        },
+        {
+          "speaker": "A",
+          "text": "Where's your roommate?"
+        },
+        {
+          "speaker": "B",
+          "text": "She's out of town, visiting her parents. She won't be back until tomorrow night."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, dear, can the building manager let you in?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, but I can't find him right now. I think he's out for lunch."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, let me come over and get you. We can go out for lunch and then look for the manager."
+        },
+        {
+          "speaker": "B",
+          "text": "Okay, thank you, John."
+        },
+        {
+          "speaker": "A",
+          "text": "No problem. Wait for me in front of your building. I'll be there in about 20 minutes."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What happened to the woman?",
+          "choices": [
+            "She left her keys at home.",
+            "She found her keys in the park.",
+            "She lost her keys in the company."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "Where is the woman's roommate now?",
+          "choices": [
+            "In the bookstore.",
+            "At her parents' home.",
+            "Opposite the building."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What will the man do?",
+          "choices": [
+            "Find the manager within twenty minutes.",
+            "Meet the woman at the restaurant for lunch.",
+            "Pick the woman up at her apartment building."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "12–15",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Well, I'm going to talk about a trip I made across Australia. The transport I used was a motorbike. I didn't want to use public transport because I wanted to be independent. I had a month's holiday, and I made the trip with a friend, a Chinese girl, because I was frightened of travelling alone. I met her at a language school where we studied English together. We traveled along the south coast and saw some of the desert. The bad things about the journey were the rain and the heat, because they made us tired. Yet I have great memories of the trip because I felt really free. We could go where we liked. Some of the interesting places we visited were very difficult to reach on public transport. The motorbike had quite a powerful engine. It was fast and exciting. Also the trip was quite cheap. Best of all, we met a lot of friendly people on the way."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "How did the speaker travel in Australia?",
+          "choices": [
+            "By plane.",
+            "By coach.",
+            "By motorbike."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "Where did the speaker meet the Chinese girl?",
+          "choices": [
+            "Near a gas station.",
+            "At a language school.",
+            "Along the south coast."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What made the speaker tired during the trip?",
+          "choices": [
+            "The desert.",
+            "The weather.",
+            "The transport."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What does the speaker like best about the trip?",
+          "choices": [
+            "Having met a lot of friendly people.",
+            "Having visited interesting places.",
+            "Having taken the trip for free."
+          ],
+          "score": 1.5
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

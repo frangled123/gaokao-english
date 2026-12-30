@@ -1,0 +1,408 @@
+{
+  "year": 2011,
+  "paper": "天津 2011 B",
+  "category": "分场",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "按场次与适用地区对照，见分场及卷型另核表",
+  "items": 15,
+  "listeningStatus": "可读 8 组听力原文",
+  "listeningGroups": 8,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "This is the last year of our college life. Mary, are your classes difficult?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, not really. I'm just taking two classes this term."
+        },
+        {
+          "speaker": "A",
+          "text": "You're lucky. My classes are difficult."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What is the probable relationship between the two speakers?",
+          "choices": [
+            "Schoolmates.",
+            "Colleagues.",
+            "Teacher and student."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why isn't Alice here yet? We've agreed to meet at 10:30. It's almost 11. Should we call her or go look for her?"
+        },
+        {
+          "speaker": "B",
+          "text": "Maybe there's a traffic jam. Let's give her a few more minutes."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What are these people going to do?",
+          "choices": [
+            "Phone Alice.",
+            "Wait a little longer.",
+            "Try to find Alice."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Where's Tony?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, he is home at his computer. He can't come with us because his research paper is due tomorrow."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What is Tony doing?",
+          "choices": [
+            "He is checking his emails.",
+            "He is fixing his computer.",
+            "He is working on his paper."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Good afternoon. I'm phoning about the position advertised in this morning's paper."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, yes. I'll put you through to the manager."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What does the man want to do?",
+          "choices": [
+            "Apply for a job.",
+            "Advertise a product.",
+            "Complain to the manager."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "What are you doing here? I thought you were on the trip?"
+        },
+        {
+          "speaker": "A",
+          "text": "I didn't go, because I had second thoughts about spending all that money."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "Why didn't the man go on the trip?",
+          "choices": [
+            "He had something important to do.",
+            "He wanted to stay at home.",
+            "It would cost too much."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–8",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I'm writing an article about college life. Would you mind if I ask you a few questions about your life in this university?"
+        },
+        {
+          "speaker": "A",
+          "text": "Not at all."
+        },
+        {
+          "speaker": "B",
+          "text": "Good. Are you a second-year student?"
+        },
+        {
+          "speaker": "A",
+          "text": "No, I've just started my third year."
+        },
+        {
+          "speaker": "B",
+          "text": "Do you live on campus?"
+        },
+        {
+          "speaker": "A",
+          "text": "No, not any more. But I lived on campus for the first two years. I lived in the student halls."
+        },
+        {
+          "speaker": "B",
+          "text": "Are you part of any clubs or societies this year?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, I've been in the basketball club since I came here. We practice every week and have matches on Wednesdays. And I am in the French Club too."
+        },
+        {
+          "speaker": "B",
+          "text": "What does the French Club do?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, we meet talking in French, watching French movies, and things like that."
+        },
+        {
+          "speaker": "B",
+          "text": "Sounds interesting. Thanks for your time."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Which year of college is the student in?",
+          "choices": [
+            "The first year.",
+            "The second year.",
+            "The third year."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What does the student do on Wednesdays?",
+          "choices": [
+            "He watches movies.",
+            "He plays basketball.",
+            "He goes to the French club."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What is probably the woman?",
+          "choices": [
+            "A newspaper reporter.",
+            "A basketball coach.",
+            "A French teacher."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "9–11",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hey, Joe! I've been looking for you. Are you free tonight?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yeah, I guess so. Why?"
+        },
+        {
+          "speaker": "B",
+          "text": "My mother and my little brother are in town. And my mom bought these theater tickets months ago. And..."
+        },
+        {
+          "speaker": "A",
+          "text": "What show?"
+        },
+        {
+          "speaker": "B",
+          "text": "It's a play by Shakespeare."
+        },
+        {
+          "speaker": "A",
+          "text": "Don't say another word. I'd love to go."
+        },
+        {
+          "speaker": "B",
+          "text": "Err, I don't know how to tell you this, but I'm actually going with my mother. And I was wondering if you could look after my little brother while we're away."
+        },
+        {
+          "speaker": "A",
+          "text": "Ah, how embarrassing! Oh, sure, no problem! What time should I show up?"
+        },
+        {
+          "speaker": "B",
+          "text": "Seven o'clock at my place. He won't be any trouble. You can just watch a video with him or something. Err, Joe, I'm very sorry about the misunderstanding."
+        },
+        {
+          "speaker": "A",
+          "text": "Don't worry. Actually I think it's kind of funny. See you at seven."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What does the woman want the man to do?",
+          "choices": [
+            "Come to the theatre with her.",
+            "Take care of her little brother.",
+            "Buy tickets for her mother."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What is the woman's plan for the evening?",
+          "choices": [
+            "To see a play.",
+            "To date Joe.",
+            "To watch a video."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "How does the man feel about the misunderstanding?",
+          "choices": [
+            "Sorry.",
+            "Amused.",
+            "Awkward."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "12–15",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Hi, I'm Sophie. Do you want to know what we are doing these days? Well, we're college students. And we're volunteering at a primary school. We are working hard collecting supplies for an emergency drill. We've decided that I should be the boss because I'm the oldest. That's fine with me because I kind of like telling everyone what to do. Anyway, you can see that this is a lot of work. But that's okay. Three of us are doing the work. So we'll probably be finished in a day or two. When we started, we had no idea about what supplies to get. But we looked on the internet and found a website with a lot of information about what to do before, during and after an emergency. Yesterday, two of us went shopping for canned food, bottled water, flashlights, batteries and blankets at a discount store. It was so crowded; it made me crazy, because I don't have a lot of free time. But we got almost everything we needed. And the teachers and parents are happy to have our help."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What are the students doing?",
+          "choices": [
+            "Volunteering at a discount store.",
+            "Helping prepare for an emergency.",
+            "Practising teaching at a primary school."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "Why is Sophie the group leader?",
+          "choices": [
+            "She is more mature.",
+            "She is better with children.",
+            "She is experienced in emergency aid."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "Where did they get the information they needed?",
+          "choices": [
+            "From the parents.",
+            "From the teachers.",
+            "From the Internet."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What did they buy yesterday?",
+          "choices": [
+            "Batteries, canned food and blankets.",
+            "Flashlights, blankets and medicine.",
+            "Canned food, bottled water and candles."
+          ],
+          "score": 1.5
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

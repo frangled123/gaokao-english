@@ -1,0 +1,1607 @@
+{
+  "year": 2006,
+  "paper": "北京卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "同期媒体分题原图，1–76 题",
+  "items": 77,
+  "listeningStatus": "可读 11 组听力原文",
+  "listeningGroups": 11,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hello, can I help you?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, please! I like this sweater very much. But it's too small for me. Do you have it in size 12?"
+        },
+        {
+          "speaker": "A",
+          "text": "I am afraid not. Size 10 is the largest we have."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What size does the woman want?",
+          "choices": [
+            "Size 8.",
+            "Size 10.",
+            "Size 12."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Can I help the next person in line?"
+        },
+        {
+          "speaker": "A",
+          "text": "I just need to send this letter the fastest way possible."
+        },
+        {
+          "speaker": "B",
+          "text": "Let's see. We have overnight business service. That takes just two days."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "Where does the conversation take place?",
+          "choices": [
+            "In a post office.",
+            "In a hotel.",
+            "In a bank."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I heard you're leaving."
+        },
+        {
+          "speaker": "A",
+          "text": "Yeah, I am moving to New York. I've got a new job."
+        },
+        {
+          "speaker": "B",
+          "text": "We'll miss you."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "Why is the man going to New York?",
+          "choices": [
+            "To live there.",
+            "To visit a friend.",
+            "To have a vacation."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "So what do you want to do today? Play tennis?"
+        },
+        {
+          "speaker": "B",
+          "text": "Em, no I don't think so."
+        },
+        {
+          "speaker": "A",
+          "text": "How about swimming? It's hot today."
+        },
+        {
+          "speaker": "B",
+          "text": "But look at our house, we have to clean the house."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What are they going to do?",
+          "choices": [
+            "Play tennis.",
+            "Go swimming.",
+            "Do some cleaning."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "We are going to the movies tomorrow afternoon at two. I wonder if you would like to come with us."
+        },
+        {
+          "speaker": "B",
+          "text": "I'd love to, but I can't. I've got a hospital appointment at 2:30."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What is the man doing?",
+          "choices": [
+            "Making an announcement.",
+            "Making an appointment.",
+            "Making an invitation."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "May I have your attention please, ladies and gentlemen? This is the restaurant car manager speaking. We would like to inform all passengers that the restaurant car is now open. The restaurant car is in the middle of the train. On sale are tea, coffee, and soft drinks. Our selection of fresh sandwiches includes egg and tomato, ham and tomato, and chicken and cheese. Any passengers who require lunch, would you please take your seat in the restaurant car. Would passengers kindly note that there will only be one sitting for lunch, thank you."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Who is this announcement for?",
+          "choices": [
+            "People on a train.",
+            "People on a plane.",
+            "People in a restaurant."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What time of the day is it?",
+          "choices": [
+            "Morning.",
+            "Noon.",
+            "Evening."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Good morning, Madam."
+        },
+        {
+          "speaker": "B",
+          "text": "Good morning, I wonder if you can help. I've lost my coat."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, where did you lose it, madam?"
+        },
+        {
+          "speaker": "B",
+          "text": "Ah, I left it on a bus yesterday morning."
+        },
+        {
+          "speaker": "A",
+          "text": "Can you describe it?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, it's a long white overcoat. It's got a belt and one of those thick, furry collars that keep your ears warm. It's a very nice coat actually."
+        },
+        {
+          "speaker": "A",
+          "text": "I am afraid we haven't got anything like that madam. Sorry."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "Where are the speakers?",
+          "choices": [
+            "At a Lost and Found.",
+            "At a bus stop.",
+            "In a shop."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "Which of the following is the woman's coat?",
+          "choices": [
+            "{{media:001}}",
+            "{{media:002}}",
+            "{{media:003}}"
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–11",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The soup is delicious. What's in it, Mary?"
+        },
+        {
+          "speaker": "B",
+          "text": "I am sorry, what?"
+        },
+        {
+          "speaker": "A",
+          "text": "You know sometimes I think you watch too much TV."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh I hardly ever watch TV."
+        },
+        {
+          "speaker": "A",
+          "text": "Are you serious?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh well, sometimes I watch the morning shows and I usually watch the late movie."
+        },
+        {
+          "speaker": "A",
+          "text": "And you always have dinner in front of the TV. I mean, you never talk to me."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I do. I talk to you during commercials."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What are the speakers doing?",
+          "choices": [
+            "Watching a movie.",
+            "Having dinner.",
+            "Making soup."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What makes the man unhappy?",
+          "choices": [
+            "The woman doesn't cook very well.",
+            "The woman seldom talks to him at dinner.",
+            "The woman watches too many commercials."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "12–14",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hi, George, what have you been doing lately? I haven't seen you around much. Where have you been?"
+        },
+        {
+          "speaker": "A",
+          "text": "Oh I was playing the piano for a group in Germany. I just got back."
+        },
+        {
+          "speaker": "B",
+          "text": "It must be exciting playing the piano and traveling all the time."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, playing the piano is great, but the traveling is no fun. Living out of a suitcase all the time. I have just been to my manager and he has offered me a job: playing on the coast for the summer."
+        },
+        {
+          "speaker": "B",
+          "text": "At a seaside town?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, but I don't think I am going to take it."
+        },
+        {
+          "speaker": "B",
+          "text": "Why not? Not enough money?"
+        },
+        {
+          "speaker": "A",
+          "text": "No, it's not that. The money is good. About two hundred dollars a week. It's just we will be working in the hotel playing for the tourists. And they just want the same old music over and over to dance to. And I get so bored. It's not like playing music. It's like being a machine."
+        },
+        {
+          "speaker": "B",
+          "text": "I wouldn't mind being a machine for that money."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What does the man dislike about his job?",
+          "choices": [
+            "Working in a hotel.",
+            "Working in summer.",
+            "Traveling all the time."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "Why doesn't he want to take the new job?",
+          "choices": [
+            "He doesn't get a good pay.",
+            "He dislikes working in a seaside town.",
+            "He hates playing the same piece again and again."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What does the woman think of the job the man was offered?",
+          "choices": [
+            "Boring.",
+            "Well-paid.",
+            "Tough."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "15–17",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "There are some restaurants near here. Let's get something to eat."
+        },
+        {
+          "speaker": "A",
+          "text": "Are they cheap? Oh, I don't have a lot of money with me so..."
+        },
+        {
+          "speaker": "B",
+          "text": "You know they're like fast-food places."
+        },
+        {
+          "speaker": "A",
+          "text": "Em, I don't really want fast-food today. What about my neighborhood? There're some cheap restaurants there."
+        },
+        {
+          "speaker": "B",
+          "text": "But your neighborhood is 30 minutes from here by bus. And I am really hungry. It's 2:30 you know."
+        },
+        {
+          "speaker": "A",
+          "text": "Right, so how about... Oh I know, there is a little French restaurant near here. It's good and it's not expensive."
+        },
+        {
+          "speaker": "B",
+          "text": "OK. So let's go there. Is it far?"
+        },
+        {
+          "speaker": "A",
+          "text": "It's about 15 minutes from here."
+        },
+        {
+          "speaker": "B",
+          "text": "15 minutes? Well, OK, but let me get a bar of chocolate first. Look, there is a supermarket right over there."
+        },
+        {
+          "speaker": "A",
+          "text": "OK. Boy, you are hungry."
+        },
+        {
+          "speaker": "B",
+          "text": "Well I usually have lunch at noon."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What are they discussing?",
+          "choices": [
+            "What to have for lunch.",
+            "Where to go for lunch.",
+            "When to have lunch."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What can we learn about the man?",
+          "choices": [
+            "He usually doesn't eat fast food.",
+            "He often eats in a restaurant near his home.",
+            "He can't afford an expensive lunch that day."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "Where are they probably going right after this conversation?",
+          "choices": [
+            "A supermarket.",
+            "A fast-food place.",
+            "A French restaurant."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "18–20",
+      "section": "听力 · 第11段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Wait, Ben, did you say you had a party Saturday?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yeah, you didn't know about it? It was my birthday."
+        },
+        {
+          "speaker": "B",
+          "text": "No, I didn't."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, I invited you. I sent you an e-mail last week."
+        },
+        {
+          "speaker": "B",
+          "text": "Are you sure? I didn't get it. Oh, you know what? I didn't tell you I have a new e-mail address. Oh, I am sorry."
+        },
+        {
+          "speaker": "A",
+          "text": "That's OK. But I was kind of upset that you weren't there."
+        },
+        {
+          "speaker": "B",
+          "text": "Really? I was upset too. And the bike trip was just awful. We got lost for four hours."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, that's terrible."
+        },
+        {
+          "speaker": "B",
+          "text": "Listen, let's go out for lunch together this week. I want to do something for your birthday."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, you don't have to."
+        },
+        {
+          "speaker": "B",
+          "text": "I know, but I want to."
+        },
+        {
+          "speaker": "A",
+          "text": "OK, that's really nice of you, really. So anyway, I have to go now. I have a meeting at 9:30."
+        },
+        {
+          "speaker": "B",
+          "text": "OK, see you later, and happy birthday."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "Why didn't the woman go to the man's birthday party?",
+          "choices": [
+            "She forgot all about it.",
+            "She didn't like the man.",
+            "She didn't know about it."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "Who is the woman?",
+          "choices": [
+            "The man's friend.",
+            "The man's mother.",
+            "The man's secretary."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "What does the woman want to do for the man's birthday?",
+          "choices": [
+            "Buy him a nice present.",
+            "Have lunch with him.",
+            "Send him an email."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "no": "21",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。\n例：It’s so nice to hear from her again. ______, we last met more than thirty years ago.\nA. What’s more　B. That’s to say　C. In other words　D. Believe it or not\n答案是 D。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q21",
+          "number": "21",
+          "stem": "This washing machine is environmentally friendly because it uses ______ water and electricity than ______ models.",
+          "score": 1,
+          "choices": [
+            "less; older",
+            "less; elder",
+            "fewer; older",
+            "fewer; elder"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "no": "22",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q22",
+          "number": "22",
+          "stem": "—When do we need to pay the balance?\n—______ September 30.",
+          "score": 1,
+          "choices": [
+            "In",
+            "By",
+            "During",
+            "Within"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "no": "23",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q23",
+          "number": "23",
+          "stem": "She went to the bookstore and bought ______.",
+          "score": 1,
+          "choices": [
+            "dozen books",
+            "dozens books",
+            "dozen of books",
+            "dozens of books"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "no": "24",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q24",
+          "number": "24",
+          "stem": "—Which driver was to blame?\n—Why, ______! It was the child’s fault, clear and simple. He suddenly came out between two parked cars.",
+          "score": 1,
+          "choices": [
+            "both",
+            "each",
+            "either",
+            "neither"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "no": "25",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q25",
+          "number": "25",
+          "stem": "—What’s the name?\n—Khulaifi. ______ I spell that for you?",
+          "score": 1,
+          "choices": [
+            "Shall",
+            "Would",
+            "Can",
+            "Might"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "no": "26",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q26",
+          "number": "26",
+          "stem": "—I knocked over my coffee cup. It went right over ______ keyboard.\n—You shouldn’t put drinks near ______ computer.",
+          "score": 1,
+          "choices": [
+            "the; 不填",
+            "the; a",
+            "a; 不填",
+            "a; a"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "no": "27",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q27",
+          "number": "27",
+          "stem": "—______ leave at the end of this month.\n—I don’t think you should do that until ______ another job.",
+          "score": 1,
+          "choices": [
+            "I’m going to; you’d found",
+            "I’m going to; you’ve found",
+            "I’ll; you’ll find",
+            "I’ll; you’d find"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "no": "28",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q28",
+          "number": "28",
+          "stem": "There have been several new events ______ to the program for the 2008 Beijing Olympic Games.",
+          "score": 1,
+          "choices": [
+            "add",
+            "to add",
+            "adding",
+            "added"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 20,
+      "no": "29",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q29",
+          "number": "29",
+          "stem": "—Could you do me a favor?\n—It depends on ______ it is.",
+          "score": 1,
+          "choices": [
+            "which",
+            "whichever",
+            "what",
+            "whatever"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 21,
+      "no": "30",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q30",
+          "number": "30",
+          "stem": "—Your job ______ open for your return.\n—Thanks.",
+          "score": 1,
+          "choices": [
+            "will be kept",
+            "will keep",
+            "had kept",
+            "had been kept"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 22,
+      "no": "31",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q31",
+          "number": "31",
+          "stem": "Women ______ drink more than two cups of coffee a day have a greater chance of having heart disease than those ______ don’t.",
+          "score": 1,
+          "choices": [
+            "who; 不填",
+            "不填; who",
+            "who; who",
+            "不填; 不填"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 23,
+      "no": "32",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q32",
+          "number": "32",
+          "stem": "—Where did you put the car keys?\n—Oh, I ______ I put them on the chair because the phone rang as I ______ in.",
+          "score": 1,
+          "choices": [
+            "remembered; come",
+            "remembered; was coming",
+            "remember; come",
+            "remember; was coming"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "no": "33",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q33",
+          "number": "33",
+          "stem": "______ you’ve tried it, you can’t imagine how pleasant it is.",
+          "score": 1,
+          "choices": [
+            "Unless",
+            "Because",
+            "Although",
+            "When"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 25,
+      "no": "34",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q34",
+          "number": "34",
+          "stem": "He found it increasingly difficult to read, ______ his eyesight was beginning to fail.",
+          "score": 1,
+          "choices": [
+            "and",
+            "for",
+            "but",
+            "or"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "no": "35",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q35",
+          "number": "35",
+          "stem": "I can’t stand ______ with Jane in the same office. She just refuses ______ talking while she works.",
+          "score": 1,
+          "choices": [
+            "working; stopping",
+            "to work; stopping",
+            "working; to stop",
+            "to work; to stop"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "36–55",
+      "section": "第二部分 英语知识运用 第二节 完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，掌握其大意，然后从各题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 30.0,
+      "passage": "Learning to Accept\nI learned how to accept life as it is from my father. [[Q36]], he did not teach me acceptance when he was strong and healthy, but rather when he was [[Q37]] and ill.\nMy father was [[Q38]] a strong man who loved being active, but a terrible illness [[Q39]] all that away. Now he can no longer walk, and he must sit quietly in a chair all day. Even talking is [[Q40]]. One night, I went to visit him with my sisters. We started [[Q41]] about life, and I told them about one of my [[Q42]]. I said that we must very often give things up [[Q43]] we grow—our youth, our beauty, our friends—but it always [[Q44]] that after we give something up, we gain something new in its place. Then suddenly my father [[Q45]] up. He said, “But, Peter, I gave up [[Q46]]! What did I gain?” I thought and thought, but I could not think of anything to say. [[Q47]], he answered his own question: “I [[Q48]] the love of my family.” I looked at my sisters and saw tears in their eyes, along with hope and thankfulness.\nI was also [[Q49]] by his words. After that, when I began to feel irritated（恼怒的） at someone, I [[Q50]] remember his words and become [[Q51]]. If he could replace his great pain with a feeling of love for others, then I should be [[Q52]] to give up my small irritations. In this [[Q53]], I learned the power of acceptance from my father.\nSometimes I [[Q54]] what other things I could have learned from him if I had listened more carefully when I was a boy. For now, though, I am grateful for this one [[Q55]].",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "Afterwards",
+            "Therefore",
+            "However",
+            "Meanwhile"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "tired",
+            "weak",
+            "poor",
+            "slow"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "already",
+            "still",
+            "only",
+            "once"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "took",
+            "threw",
+            "sent",
+            "put"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "impossible",
+            "difficult",
+            "stressful",
+            "hopeless"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "worrying",
+            "caring",
+            "talking",
+            "asking"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "decisions",
+            "experiences",
+            "ambitions",
+            "beliefs"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "as",
+            "since",
+            "before",
+            "till"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "suggests",
+            "promises",
+            "seems",
+            "requires"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "spoke",
+            "turned",
+            "summed",
+            "opened"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "something",
+            "anything",
+            "nothing",
+            "everything"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "Surprisingly",
+            "Immediately",
+            "Naturally",
+            "Certainly"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "had",
+            "accepted",
+            "gained",
+            "enjoyed"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "touched",
+            "astonished",
+            "attracted",
+            "warned"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "should",
+            "could",
+            "would",
+            "might"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "quiet",
+            "calm",
+            "relaxed",
+            "happy"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "ready",
+            "likely",
+            "free",
+            "able"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "case",
+            "form",
+            "method",
+            "way"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "doubt",
+            "wonder",
+            "know",
+            "guess"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "award",
+            "gift",
+            "lesson",
+            "word"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "56–59",
+      "section": "第三部分 阅读理解 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。\n{{table}}",
+      "table": [
+        [
+          "{{media:004}}"
+        ]
+      ],
+      "score": 8,
+      "passage": "How to Make a Budget（预算）\nMost likely, you aren’t the family breadwinner. But doing a small job or getting a weekly allowance（零花钱） would put some money in your pocket. For kids and grown-ups alike, money is easy to spend. If you aren’t careful, it can be gone in no time.\nBeing responsible with your money is an important skill to learn—and the sooner you start the better. Whether you are tracking your spending or saving for something special, creating a budget can help you deal with your expenses and plan for the future. All you need are paper and a pencil—and some self-control.\nFirst, take a look at our sample monthly budget. Then, use a separate sheet of paper to plan your own. In the first two columns（栏）, list your sources（来源） of income and how much you expect to earn from them. In the third and fourth columns, list what you expect to spend your money on and the amount.\nThe left-hand total should be more than or equal to the right-hand total. If it is, you have an effective budget.\nBudgets are not complex, but sticking to them can be tough. When planning your budget, be realistic about your expenses. If you know that you drop $18 at a movie, don’t write $12 in that space simply because you wish you were spending less.\nIf you are eyeing a big purchase, such as a $150 skateboard, spend less and save more until you have the total amount. No matter how attractive it may be, avoid spending your savings. One day, you will thank yourself!",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "Who is the passage written for?",
+          "score": 2,
+          "choices": [
+            "Children.",
+            "Parents.",
+            "Breadwinners.",
+            "Bank managers."
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "The purpose of making a budget is to help people ______.",
+          "score": 2,
+          "choices": [
+            "learn to be realistic",
+            "increase their savings",
+            "manage their money well",
+            "test their power of self-control"
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "What should people do when planning a budget?",
+          "score": 2,
+          "choices": [
+            "Fill in the expenses as they really are.",
+            "Avoid spending money on expensive things.",
+            "Set aside a fixed amount of money as savings.",
+            "List income and expenses on two pieces of paper."
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "Which of the following budgets is effective?",
+          "score": 2,
+          "choices": [
+            "{{media:005}}",
+            "{{media:006}}",
+            "{{media:007}}",
+            "{{media:008}}"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "60–63",
+      "section": "第三部分 阅读理解 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。〔〕表示划线范围。\n{{table}}",
+      "table": [
+        [
+          "{{media:009}}"
+        ]
+      ],
+      "score": 8,
+      "passage": "I was 9 years old when I found out my father was ill. It was 1994, but I can remember my mother’s words as if it were yesterday: “Kerrel, I don’t want you to take food from your father, because he has AIDS. Be very careful when you are around him.”\nAIDS wasn’t something we talked about in my country when I was growing up. From then on, I knew that this would be a family secret. My parents were not together anymore, and my dad lived alone. For a while, he could take care of himself. But when I was 12, his condition worsened. My father’s other children lived far away, so it fell to me to look after him.\nWe couldn’t afford all the necessary medication for him, and because Dad was unable to work, I had no money for school supplies and often couldn’t even buy food for dinner. 〔I would sit in class feeling completely lost, the teacher’s words muffled as I tried to figure out how I was going to manage.〕\nI did not share my burden（负担） with anyone. I had seen how people reacted to AIDS. Kids laughed at classmates who had parents with the disease. And even adults could be cruel. When my father was moved to the hospital, the nurses would leave his food on the bedside table even though he was too weak to feed himself.\nI had known that he was going to die, but after so many years of keeping his condition a secret, I was completely unprepared when he reached his final days. Sad and hopeless, I called a woman at the nonprofit National AIDS Support. That day, she kept me on the phone for hours. I was so lucky to find someone who cared. She saved my life.\nI was 15 when my father died. He took his secret away with him, having never spoken about AIDS to anyone, even me. He didn’t want to call attention to AIDS. I do.",
+      "parts": [
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "What does Kerrel tell us about her father?",
+          "score": 2,
+          "choices": [
+            "He had stayed in the hospital since he fell ill.",
+            "He depended on the nurses in his final days.",
+            "He worked hard to pay for his medication.",
+            "He told no one about his disease."
+          ]
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "What can we learn from the underlined sentence?",
+          "score": 2,
+          "choices": [
+            "Kerrel couldn’t understand her teacher.",
+            "Kerrel had special difficulty in hearing.",
+            "Kerrel was too troubled to focus on the lesson.",
+            "Kerrel was too tired to hear her teacher’s words."
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "Why did Kerrel keep her father’s disease a secret?",
+          "score": 2,
+          "choices": [
+            "She was afraid of being looked down upon.",
+            "She thought it was shameful to have AIDS.",
+            "She found no one willing to listen to her.",
+            "She wanted to obey her mother."
+          ]
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "Why did Kerrel write the passage?",
+          "score": 2,
+          "choices": [
+            "To tell people about the sufferings of her father.",
+            "To show how little people knew about AIDS.",
+            "To draw people’s attention to AIDS.",
+            "To remember her father."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "64–67",
+      "section": "第三部分 阅读理解 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 8,
+      "passage": "Why I Don’t Spare “Spare Change”\n“Poor but honest.” “The deserving（值得帮助的） poor.” These words always come to my mind when I think of “the poor.” But I also think of people who, perhaps through alcohol（酒） or drugs, have ruined not only their own lives but also the lives of others in order to give way to their own pleasure. Perhaps alcoholism and drug addiction（上瘾） really are “diseases,” as many people say, but my own feeling—based, of course, not on any serious study—is that most alcoholics and drug addicts belong to the “undeserving poor.” And that is largely why I don’t give spare change to beggars.\nBut surely among the street people there are also some who can rightly be called “deserving.” Deserving what? My spare change? Or simply the government’s assistance? It happens that I have been brought up to believe that it is proper to make contributions to charity（慈善机构）, but if I give some change to a beggar, am I making a contribution to charity and thereby helping someone, or, am I perhaps simply encouraging someone not to get help? Or, maybe even worse, am I supporting a cheat?\nIf one believes in the value of private charity, one can either give to needy people or to charitable organizations. In giving to a beggar one may indeed be helping a person who badly needs help, but one cannot be certain that one is giving to a needy person. In giving to an organization, on the other hand, one can feel that one’s money is likely to be used wisely. True, facing a beggar one may feel that this particular unfortunate person needs help at this moment—a cup of coffee or a sandwich—and the need will not be met unless I put my hand in my pocket right now. But I have come to think that the beggars whom I meet can get along without my spare change, and indeed perhaps they are actually better off for not having money to buy alcohol or drugs.\nI know nothing about these beggars, but it’s my impression that they simply prefer begging to working. I am not generalizing about street people. I am talking about the people whom I actually meet. That’s why I do not give “spare change,” and I don’t think I will in the future.",
+      "parts": [
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "What does the author think of beggars who take drugs?",
+          "score": 2,
+          "choices": [
+            "They should be given a check-up.",
+            "They really need money to live.",
+            "They have no pleasure in life.",
+            "They are not worth helping."
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "Why doesn’t the author give money to street people?",
+          "score": 2,
+          "choices": [
+            "He doesn’t think they need help.",
+            "He doesn’t have enough money to give.",
+            "He is not convinced they will use it rightly.",
+            "He believes they can get help from the government."
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "In the second paragraph, the author presents his idea by ______.",
+          "score": 2,
+          "choices": [
+            "asking questions for people to think about",
+            "giving examples to support his argument",
+            "raising questions and answering them",
+            "expressing his opinions directly"
+          ]
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "Which of the following opinions does the author accept?",
+          "score": 2,
+          "choices": [
+            "Drug addiction is a disease.",
+            "Some street people are poor and needy.",
+            "Most beggars have received enough help.",
+            "Charitable organizations handle money properly."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "68–71",
+      "section": "第三部分 阅读理解 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 8,
+      "passage": "While parents, particularly mothers, have always been attached to their infants（婴儿）, societal conditions frequently made this attachment difficult to maintain（保持）. First of all, the high infant death rate in the premodern times meant that such attachments often ended in hopelessness. Perhaps to prevent the sadness that infant death caused, a number of societal practices developed which worked against early attachment of mother and child.\nOne of these premodern attachment-discouraging practices was to leave infants unnamed until they had survived into the second year. Another practice that discouraged maternal（母亲的） attachment was tightly wrapping（包裹） infants. Wrapping effectively prevented the close physical interactions like stroking（抚摸） and kissing that are so much a part of modern mothers’ and fathers’ affection for their infants.\nA third practice which had the same distancing effect was wet-nursing. Breast-feeding（母乳哺育） was not popular among the well-to-do in the early modern times; infants were often fed by wet nurses hired for the purpose. In some places, such as nineteenth-century France, city infants were sent to wet nurses in the country. Often a wet nurse would feed her own child first, leaving little milk for the city infant—who, in many cases, died. In Rouen, the death rate for children sent to a wet nurse was 35 percent.",
+      "parts": [
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "Babies were unnamed until they were two so that ______.",
+          "score": 2,
+          "choices": [
+            "an old social custom could be kept up",
+            "maternal attachment could be maintained",
+            "they could have better chances to survive",
+            "their parents would not be too sad if they died"
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "Why were babies wrapped?",
+          "score": 2,
+          "choices": [
+            "To protect them from the cold.",
+            "To distance their mothers from them.",
+            "To make them feel more comfortable.",
+            "To make it easy for their mothers to hold them."
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "Wet nurses were women who ______.",
+          "score": 2,
+          "choices": [
+            "babysat city infants",
+            "fed babies of other families",
+            "sent their babies to the country",
+            "failed to look after their babies"
+          ]
+        },
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "Which is the best title for the passage?",
+          "score": 2,
+          "choices": [
+            "Societal Conditions in Premodern Times",
+            "Practices of Reducing Maternal Attachment",
+            "Poor Health Service and High Infant Death Rate",
+            "Differences between Modern and Premodern Parents"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "72–75",
+      "section": "第三部分 阅读理解 E",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 8,
+      "passage": "A study published in September suggests there is a surprising way to get people to avoid unhealthy foods: change their memories. Scientist Elizabeth Loftus of the University of California at Irvine asked volunteers to answer some questions on their personalities（个性） and food experiences. “One week later,” Loftus says, “we told those people we’d fed their answers into our smart computer and it came up with an account of their early childhood experiences.” Some accounts included one key additional detail（细节）: “You got sick after eating strawberry ice-cream.” The researchers then changed this detail into a manufactured（人为促成的） memory through leading questions—Who were you with? How did you feel? By the end of the study up to 41% of those given a false memory believed strawberry ice-cream once made them sick, and many said they’d avoid eating it.\nWhen Loftus published her findings, she started getting calls from people begging her to make them remember hating chocolate or French fries. Unfortunately, it’s not that easy. False memories appear to work only for foods you don’t eat on a regular basis. But most important, it is likely that false memories can be implanted（灌输） only in people who are unaware of the mental control. And lying to a patient is immoral, even if a doctor believes it’s for the patient’s benefit.\nLoftus says there’s nothing to stop parents from trying it with their overweight children. “I say, wake up—parents have been lying about Father Christmas for years, and nobody seems to mind. If they can prevent diseases caused by fatness and all the other problems that come with that, you might think that’s a more moral lie. Decide that for yourself.”",
+      "parts": [
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "Why did Loftus ask the volunteers to answer some questions?",
+          "score": 2,
+          "choices": [
+            "To improve her computer program.",
+            "To find out their attitudes towards food.",
+            "To find out details she can make use of.",
+            "To predict what food they’ll like in the future."
+          ]
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "What did Loftus find out from her research?",
+          "score": 2,
+          "choices": [
+            "People believe what the computer tells them.",
+            "People can be led to believe in something false.",
+            "People tend to forget their childhood experiences.",
+            "People are not always aware of their personalities."
+          ]
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "According to the study, people may stop having a certain food if they ______.",
+          "score": 2,
+          "choices": [
+            "learn it is harmful for health",
+            "lie to themselves that they don’t want it",
+            "are willing to let doctors control their minds",
+            "think they once had a bad experience of eating it"
+          ]
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "What is the biggest concern with the method?",
+          "score": 2,
+          "choices": [
+            "Whether it is moral.",
+            "Who it is best for.",
+            "When it is effective.",
+            "How it should be used."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "第四部分 第一节",
+      "section": "第四部分 书面表达 第一节 情景作文",
+      "task": "书面表达",
+      "stem": "国际文化交流中心将组织一次由各国学生参加的“和平·友谊”夏令营活动，要求报名者提交英文个人简介。假设你是王姗，请根据下列信息写一篇个人简介。\n姓名　王姗　　　性别　女\n年龄　16 岁　　 学校　北京阳光中学\n其它　爱好音乐、摄影，善于与人交流，乐于助人，热爱自然，热爱和平\n参加夏令营的目的　结交朋友，了解外国文化\n注意：\n1．词数不少于 60。\n2．可根据内容要点适当增加细节，以使行文连贯。\n（请将情景作文写在答题卡Ⅱ指定区域内）",
+      "score": 20,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "请按要求写作。",
+          "score": 20
+        }
+      ]
+    },
+    {
+      "order": 34,
+      "no": "第四部分 第二节",
+      "section": "第四部分 书面表达 第二节 开放作文",
+      "task": "书面表达",
+      "stem": "请根据下面提示，写一篇短文。词数不少于 50。\nYou and your Australian friend Jim are visiting a city in China where you see the street sculptures as shown below. You and Jim are discussing what the artist is trying to say. Now you are telling Jim how you understand this piece of art and what makes you think so.\n提示词　雕塑 sculpture　笔记本电脑 laptop\n{{table}}\n某城市街头雕塑\n（请将开放作文写在答题卡Ⅱ指定区域内）",
+      "table": [
+        [
+          "{{media:010}}"
+        ]
+      ],
+      "score": 15,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "请按要求写作。",
+          "score": 15
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "001": {
+      "web": "figures/001.svg",
+      "print": "figures/001.pdf"
+    },
+    "002": {
+      "web": "figures/002.svg",
+      "print": "figures/002.pdf"
+    },
+    "003": {
+      "web": "figures/003.svg",
+      "print": "figures/003.pdf"
+    },
+    "004": {
+      "web": "figures/004.svg",
+      "print": "figures/004.pdf"
+    },
+    "005": {
+      "web": "figures/005.svg",
+      "print": "figures/005.pdf"
+    },
+    "006": {
+      "web": "figures/006.svg",
+      "print": "figures/006.pdf"
+    },
+    "007": {
+      "web": "figures/007.svg",
+      "print": "figures/007.pdf"
+    },
+    "008": {
+      "web": "figures/008.svg",
+      "print": "figures/008.pdf"
+    },
+    "009": {
+      "web": "figures/009.svg",
+      "print": "figures/009.pdf"
+    },
+    "010": {
+      "web": "figures/010.png",
+      "print": "figures/010.png"
+    }
+  },
+  "figureHashes": {
+    "figures/001.svg": "0e753faedd839572a7b775ea2a98899729e105eeca1ee36b382a5713d89837a2",
+    "figures/001.pdf": "b691eb9a2f9191c3bc542fae5db7ed27b98f9b0629316930afe47651b75f7558",
+    "figures/002.svg": "6b8e0afc7729553bcbfe314a806a5fe6510edc6c7f4728f8ce2433a370336ad1",
+    "figures/002.pdf": "2e0b8ed02bd1a4903e0d7255460031c5e5baa385f55f79c3176fed70f8bff585",
+    "figures/003.svg": "d25775f32bc623f95044799b8688462d93887f101d1764995a6a5b1412cf8724",
+    "figures/003.pdf": "0eee4871726ce65257350b3ae02e1773ef2fb081bcc559b1fd518812e939871a",
+    "figures/004.svg": "9dbd9d085ef08aaf5f8fa71eb9756c90c895e63ac5e041541181e4f72be02e70",
+    "figures/004.pdf": "4d1f26d7f0bb73e2b3702e9f7bd19f75966e81aed47f0867a6be14fbe2c893f2",
+    "figures/005.svg": "45f701d79528531a50e16b3b1c2cc5ebd9c6754ce53d175574f82db906921286",
+    "figures/005.pdf": "3f3799b104b0cb81f834aa4bdaa773a95130b2442350395937adc0a35bfa8569",
+    "figures/006.svg": "88fa1ad1869a15feb52ac1b8fa6d5ec077a43af700b1257d1e0e1ca9d2f40ace",
+    "figures/006.pdf": "0ea7fa05c992272191b2981638c4462590ceabcb13c5a2fa4b8435ebe17cf89a",
+    "figures/007.svg": "c2c33c4629a0823f7f71e202d2680f7c21e516e58d5078faf59bc2ad8ec43db3",
+    "figures/007.pdf": "23fb24ef73fcffc3549e6c05ae53cb98bf9bb3190849c27fbd76e264820781b2",
+    "figures/008.svg": "1d4d2add7b96e82e46355d692ff00eeaeee676299149bd3c299f450a4645fb59",
+    "figures/008.pdf": "5e091d567aa34c23e282c4a0a3db84a60caf78a06a0553d06a5d4288a6d95e50",
+    "figures/009.svg": "e3b46d0a0bb63236374ace82d03498dd8b01ceeb87e80bd19b0500295611eea8",
+    "figures/009.pdf": "101efe2f78426534ef19890a3fffaccae22cc29ab491eb5da7978d1f7b422529",
+    "figures/010.png": "3d97a1cd3bcf504c663643ff37c01ecd4739ffd9264a71f883517aa229c94af2"
+  }
+}

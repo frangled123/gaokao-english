@@ -1,0 +1,420 @@
+{
+  "year": 2016,
+  "paper": "天津 2016 A",
+  "category": "分场",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "按场次与适用地区对照，见分场及卷型另核表",
+  "items": 15,
+  "listeningStatus": "可读 8 组听力原文",
+  "listeningGroups": 8,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Have you bought your Christmas presents yet?"
+        },
+        {
+          "speaker": "B",
+          "text": "Almost. I got a watch for my husband. And I'm going to find a camera or a mobile phone for my dad."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What did the woman buy for her husband?",
+          "choices": [
+            "A phone.",
+            "A watch",
+            "A camera"
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hi, I'm here for my four o'clock appointment."
+        },
+        {
+          "speaker": "B",
+          "text": "Why don't you have a seat for a moment? Doctor Smith will be here soon."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What does the woman tell the man to do?",
+          "choices": [
+            "Wait a short time.",
+            "Come back at four.",
+            "Change the appointment."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Have you finished your report?"
+        },
+        {
+          "speaker": "B",
+          "text": "Finally. I have done nothing else this whole week but type it."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What does the woman say about the report?",
+          "choices": [
+            "She hasn't finished it yet.",
+            "She will type it next week.",
+            "She spent a week typing it."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "What's the problem, officer?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, you can't park here, or you'll be fined."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh. I didn't see a sign."
+        },
+        {
+          "speaker": "A",
+          "text": "There's a sign right there, behind the tree."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What is the possible relationship between the speakers?",
+          "choices": [
+            "Policeman and driver.",
+            "Boss and employee.",
+            "Officer and soldier."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "It's fifty kilometers to the next town."
+        },
+        {
+          "speaker": "A",
+          "text": "We must stop at the gas station and get some gas."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "Where does the conversation most probably take place?",
+          "choices": [
+            "At a bus stop.",
+            "In a shop.",
+            "In a car."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–8",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Why don't you begin by telling me something about yourself?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I was born in New York and went to school there, right up through college. My father is a doctor and my mother is a lawyer."
+        },
+        {
+          "speaker": "B",
+          "text": "Sounds as if you come from a professional family."
+        },
+        {
+          "speaker": "A",
+          "text": "That's right. One of my sisters is a dentist and the other one teaches at a university."
+        },
+        {
+          "speaker": "B",
+          "text": "What made you decide to get into computers?"
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, nothing in particular, I guess. I always liked mathematics and playing with machines."
+        },
+        {
+          "speaker": "B",
+          "text": "Now, what about your experience? How long have you been working with computers?"
+        },
+        {
+          "speaker": "A",
+          "text": "More than five years now. After I got my engineering degree from the college, I began my career in computer technology and I even had my own company for a while."
+        },
+        {
+          "speaker": "B",
+          "text": "It certainly sounds impressive. We'll probably get back to you in a week."
+        },
+        {
+          "speaker": "A",
+          "text": "Thanks very much."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "What is the man's father?",
+          "choices": [
+            "A lawyer.",
+            "A doctor",
+            "A dentist"
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What did the man major in at college?",
+          "choices": [
+            "Engineering.",
+            "Mathematics.",
+            "Computer technology."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "Where does the conversation most probably take place?",
+          "choices": [
+            "At home.",
+            "In an office.",
+            "In a classroom."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "9–11",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hi, Gary, how was Paris?"
+        },
+        {
+          "speaker": "A",
+          "text": "Great! It's a very beautiful city! But my trip was quite an adventure! Especially the end!"
+        },
+        {
+          "speaker": "B",
+          "text": "Really? What happened?"
+        },
+        {
+          "speaker": "A",
+          "text": "On Thursday, I checked the times of the airport bus, but I didn't notice that they were different at weekends. And I was leaving on Sunday."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh no!"
+        },
+        {
+          "speaker": "A",
+          "text": "I wanted to get the midnight bus to the airport and my flight was at seven o'clock in the morning, so I arrived at the bus stop at 11:30 pm."
+        },
+        {
+          "speaker": "B",
+          "text": "But you were too late..."
+        },
+        {
+          "speaker": "A",
+          "text": "Exactly! The last bus was gone! I didn't have money for a taxi and the subway wasn't running either."
+        },
+        {
+          "speaker": "B",
+          "text": "What did you do?"
+        },
+        {
+          "speaker": "A",
+          "text": "I decided to spend the night in a café and I didn't get any sleep."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh dear! So, what time did you get to the airport?"
+        },
+        {
+          "speaker": "A",
+          "text": "I took the first bus the next morning and got there at five. But you'll never believe what happened! I was there for four hours! We finally took off at 9!"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, no! You must be exhausted."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "When was the man's flight scheduled to take off?",
+          "choices": [
+            "At 7:00 am.",
+            "At 9:00 am.",
+            "At 11:30 pm."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What did the man do after he missed the bus?",
+          "choices": [
+            "He got to the airport by taxi.",
+            "He stayed in a cafe for the night.",
+            "He went back to the city by subway."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What do we know about the man?",
+          "choices": [
+            "He missed his flight.",
+            "He changed his flight.",
+            "He was too early for his flight."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "12–15",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Hello, everyone. Thank you for coming. My name is Chris Brown, president of the International Student Union of our college. On behalf of all the members of the Union, I'd like to give you a brief introduction about our association. The International Student Union was founded in 1960. The aim of our Union is to provide the best service for the international students. We arrange short trips each weekend, such as city tours and museum visits. We also organize summer camps during summer vacations and different kinds of food parties at special times. That sounds amazing, doesn't it? If you'd like to join the Union, just send your name and student number via email. And if you are interested in our short trips on the weekend, you can sign up in our office each Wednesday. Remember that some events are quite popular and we have to limit the number of students. Some of the events also require a small amount of fee for transportation. If you want to know more..."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "When was the Union founded?",
+          "choices": [
+            "In 1906.",
+            "In 1916.",
+            "In 1960."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What does the Union organize at special times?",
+          "choices": [
+            "Short trips.",
+            "Food parties.",
+            "Summer camps."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "How can a student join the Union?",
+          "choices": [
+            "By sending an email.",
+            "By making a phone call.",
+            "By signing up in the office."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What do we know about the weekend events?",
+          "choices": [
+            "Some have a number limit.",
+            "Some require a high fee.",
+            "Some are long trips."
+          ],
+          "score": 1.5
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

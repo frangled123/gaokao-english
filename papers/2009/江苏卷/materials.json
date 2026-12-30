@@ -1,0 +1,1384 @@
+{
+  "year": 2009,
+  "paper": "江苏卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "考试院 RAR 内原图，英语试题及参考答案",
+  "items": 81,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "What do you think we need to buy for our new kitchen?"
+        },
+        {
+          "speaker": "A",
+          "text": "We've got a fridge and a dinner table already. We need some chairs."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What do the speakers need to buy?",
+          "choices": [
+            "A fridge.",
+            "A dinner table.",
+            "A few chairs."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I'd like to stay two nights, please."
+        },
+        {
+          "speaker": "B",
+          "text": "Do you want full board or half board?"
+        },
+        {
+          "speaker": "A",
+          "text": "What's the difference?"
+        },
+        {
+          "speaker": "B",
+          "text": "Full board includes all meals and half board includes just breakfast and dinner."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "Where are the speakers?",
+          "choices": [
+            "In a restaurant.",
+            "In a hotel.",
+            "In a school."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Shouldn't we invite Cathy to the party tonight?"
+        },
+        {
+          "speaker": "B",
+          "text": "Invite Cathy? She is the one who's planning the whole thing."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What does the woman mean?",
+          "choices": [
+            "Cathy will be at the party.",
+            "Cathy is too busy to come.",
+            "Cathy is going to be invited."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you say you were driving to town this morning?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I have to draw some money from the bank to pay my bookstore bills."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "Why does the woman plan to go to town?",
+          "choices": [
+            "To pay her bills in the bank.",
+            "To buy books in a bookstore.",
+            "To get some money from the bank."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What are you working on so hard?"
+        },
+        {
+          "speaker": "B",
+          "text": "An article for the newspaper. If I'm late, it won't get printed until next week."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What is the woman trying to do?",
+          "choices": [
+            "Finish some writing.",
+            "Print an article.",
+            "Find a newspaper."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 2,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Excuse me, I think you're in my seat."
+        },
+        {
+          "speaker": "B",
+          "text": "Sorry, but it says 7A on my boarding card."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, er... right... I asked for a window seat, you see..."
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, so did I. What's your seat number?"
+        },
+        {
+          "speaker": "A",
+          "text": "Let's see... Oh, it's 8A."
+        },
+        {
+          "speaker": "B",
+          "text": "So I guess you're in the seat behind me."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, yes. Sorry about that."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "What is the man doing?",
+          "choices": [
+            "Changing seats on the plane.",
+            "Asking for a window seat.",
+            "Trying to find his seat."
+          ],
+          "score": 1
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What is the woman's seat number?",
+          "choices": [
+            "6A.",
+            "7A.",
+            "8A."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 2,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can I help you?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, how much are these T-shirts?"
+        },
+        {
+          "speaker": "A",
+          "text": "They're $12.50 each."
+        },
+        {
+          "speaker": "B",
+          "text": "I like the green one, but it isn't big enough. Have you got a larger size?"
+        },
+        {
+          "speaker": "A",
+          "text": "Just a minute. No, I'm sorry, we haven't. What about the black one?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, it's too dark. I'd prefer something lighter, yellow or pink."
+        },
+        {
+          "speaker": "A",
+          "text": "How about the pink one?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, that's nice. I'll take it."
+        },
+        {
+          "speaker": "A",
+          "text": "That's $12.50 then, please."
+        },
+        {
+          "speaker": "B",
+          "text": "Here you are."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "Why doesn't the woman take the green T-shirt?",
+          "choices": [
+            "It's too small.",
+            "It's too dark.",
+            "It's too expensive."
+          ],
+          "score": 1
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What does the woman buy in the end?",
+          "choices": [
+            "A yellow T-shirt.",
+            "A blue T-shirt.",
+            "A pink T-shirt."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–12",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "So, how long have you been living in London?"
+        },
+        {
+          "speaker": "A",
+          "text": "Er, a couple of years. How long have you been working here?"
+        },
+        {
+          "speaker": "B",
+          "text": "Only a few months. I moved down here for the job. There was no work for me where I came from."
+        },
+        {
+          "speaker": "A",
+          "text": "Where did you come from then?"
+        },
+        {
+          "speaker": "B",
+          "text": "I came from a small village called Arnside near Lancaster a year ago. Um, there was nothing to do there, so I moved to London."
+        },
+        {
+          "speaker": "A",
+          "text": "Do you enjoy working here in this restaurant?"
+        },
+        {
+          "speaker": "B",
+          "text": "Very much so."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "How long has the man been in London?",
+          "choices": [
+            "One year.",
+            "A few years.",
+            "A couple of months."
+          ],
+          "score": 1
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "Why did the woman leave her hometown?",
+          "choices": [
+            "To lead a city life.",
+            "To open a restaurant.",
+            "To find a job."
+          ],
+          "score": 1
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "Where did the woman come from?",
+          "choices": [
+            "London.",
+            "Arnside.",
+            "Lancaster."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13–16",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I'm sure you've noticed a lot of things that are different about our school."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, yes. In the United States we don't have to carry a big school bag with us like you do."
+        },
+        {
+          "speaker": "A",
+          "text": "Why is that?"
+        },
+        {
+          "speaker": "B",
+          "text": "We have a locker of our own, which is a small box with a lock. We keep textbooks and our personal things in it. I just bring a daypack to school."
+        },
+        {
+          "speaker": "A",
+          "text": "A daypack?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. It's a small bag that you carry on your back."
+        },
+        {
+          "speaker": "A",
+          "text": "What do you carry in it?"
+        },
+        {
+          "speaker": "B",
+          "text": "My notebooks or a few books for homework."
+        },
+        {
+          "speaker": "A",
+          "text": "That's convenient. Is there anything else you've noticed about our school?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. I am surprised that everyone is so silent in class."
+        },
+        {
+          "speaker": "A",
+          "text": "What do you mean?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, we usually ask questions about exams, homework, or textbooks on the first day of the school year. The teacher likes such questions."
+        },
+        {
+          "speaker": "A",
+          "text": "So you felt it different."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. I expected to see a lot of discussions in class, because we learn that way in the United States."
+        },
+        {
+          "speaker": "A",
+          "text": "I see. That'll be a good topic for our school newspaper for the first month of the term. Nice talking with you. See you around. Bye."
+        },
+        {
+          "speaker": "B",
+          "text": "Bye."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What is a daypack?",
+          "choices": [
+            "A box.",
+            "A bag.",
+            "A lock."
+          ],
+          "score": 1
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What surprises the girl at school?",
+          "choices": [
+            "A lot of discussions in class.",
+            "Teachers giving little homework.",
+            "Few students asking questions in class."
+          ],
+          "score": 1
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "At what time of the school term does the conversation most probably take place?",
+          "choices": [
+            "At the end of it.",
+            "In the middle of it.",
+            "At the beginning of it."
+          ],
+          "score": 1
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What do we know about the girl?",
+          "choices": [
+            "She is new to the school.",
+            "She writes for the school newspaper.",
+            "She seldom asks questions in class."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "17–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Good morning, everybody. Today, for our writing class, we are glad to have Mr. Henry Stone with us, a well-known writer in this country. He's going to share with us his writing experiences. Now, Henry, please tell us how you find so many interesting things for your stories."
+        },
+        {
+          "speaker": "A",
+          "text": "OK. I watch people a lot. I do that when I travel. I've been to many countries such as Britain, Italy, and Sweden. So I spend a lot of time at airports. While waiting for my flights, I watch people passing by and start my imagination. For example, the other day, when I was waiting for my flight to Greece, I saw a couple. They were buying magazines at that moment. They were not wearing business clothes, but the man was carrying a suitcase. Every few seconds the woman looked around. I wondered if someone was following them. Perhaps they were running away and... You know, this reminded me of a story in the newspaper that day. A bank clerk stole one million pounds a week before and disappeared with his wife. There was a picture of them in the paper. The couple really looked like the thieves. Maybe I should stop them. Just then, I saw them say goodbye to each other and the woman walked away. Well, sometimes I make mistakes like that. But I find things like that very useful for my writing."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "What does Mr. Henry Stone do?",
+          "choices": [
+            "A bank clerk.",
+            "A teacher.",
+            "A writer."
+          ],
+          "score": 1
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "What does Henry like doing at airports?",
+          "choices": [
+            "Watching people.",
+            "Telling stories.",
+            "Reading magazines."
+          ],
+          "score": 1
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "What did Henry learn from the newspaper that day?",
+          "choices": [
+            "A valuable suitcase was missing.",
+            "A man stole money from a bank.",
+            "A woman ran away from home."
+          ],
+          "score": 1
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "Why was the woman at the airport?",
+          "choices": [
+            "She was traveling on business.",
+            "She was seeing the man off.",
+            "She was leaving for Greece."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The population of Jiangsu ________ to more than twice what it was in 1949. The figure is now approaching 74 million.",
+      "score": 1,
+      "choices": [
+        "has grown",
+        "have grown",
+        "grew",
+        "are growing"
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Ann is in hospital.\n— Oh, really? I ________ know. I ________ go and visit her.",
+      "score": 1,
+      "choices": [
+        "didn’t; am going to",
+        "don’t; would",
+        "don’t; will",
+        "didn’t; will"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Because of the financial crisis, days are gone ________ local 5-star hotels charged 6,000 yuan for one night.",
+      "score": 1,
+      "choices": [
+        "if",
+        "when",
+        "which",
+        "since"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— I’m surprised to hear that Sue and Paul have ________.\n— So am I. They seemed very happy together when I last saw them.",
+      "score": 1,
+      "choices": [
+        "broken up",
+        "finished up",
+        "divided up",
+        "closed up"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Hi, Terry, can I use your computer for a while this afternoon?\n— Sorry. ________.",
+      "score": 1,
+      "choices": [
+        "It’s repaired",
+        "It has been repaired",
+        "It’s being repaired",
+        "It had been repaired"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Schools across China are expected to hire 50,000 college graduates this year as short-term teachers, almost three times the number hired last year, ________ reduce unemployment pressures.",
+      "score": 1,
+      "choices": [
+        "help",
+        "to have helped",
+        "to help",
+        "having helped"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Compared with his sister, Jerry is even more ________ to, and more easily troubled by, emotional and relationship problems.",
+      "score": 1,
+      "choices": [
+        "sceptical",
+        "addicted",
+        "available",
+        "sensitive"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "He did not regret saying what he did but felt that he ________ it differently.",
+      "score": 1,
+      "choices": [
+        "could express",
+        "would express",
+        "could have expressed",
+        "must have expressed"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Bill, can I get you anything to drink?\n— ________.",
+      "score": 1,
+      "choices": [
+        "You are welcome",
+        "No problem",
+        "I wouldn’t mind a coffee",
+        "Doesn’t matter"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "This special school accepts all disabled students, ________ educational level and background.",
+      "score": 1,
+      "choices": [
+        "according to",
+        "regardless of",
+        "in addition to",
+        "in terms of"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "________ unemployment and crime are high, it can be assumed that the latter is due to the former.",
+      "score": 1,
+      "choices": [
+        "Before",
+        "Where",
+        "Unless",
+        "Until"
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Distinguished guests and friends, welcome to our school. ________ the ceremony of the 50th Anniversary this morning are our alumni (校友) from home and abroad.",
+      "score": 1,
+      "choices": [
+        "Attend",
+        "To attend",
+        "Attending",
+        "Having attended"
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— What’s the matter with Della?\n— Well, her parents wouldn’t allow her to go to the party, but she still ________.",
+      "score": 1,
+      "choices": [
+        "hopes to",
+        "hopes so",
+        "hopes not",
+        "hopes for"
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Many young people in the West are expected to leave ________ could be life’s most important decision — marriage — almost entirely up to luck.",
+      "score": 1,
+      "choices": [
+        "as",
+        "that",
+        "which",
+        "what"
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Nine in ten parents said there were significant differences in their approach to educating their children compared with ________ of their parents.",
+      "score": 1,
+      "choices": [
+        "those",
+        "one",
+        "both",
+        "that"
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 20,
+      "passage": "The requirements for high school graduation have just changed in my community. As a result, all students must [[Q36]] sixty hours of service learning, [[Q37]] they will not receive a diploma. Service learning is academic learning that also helps the community. [[Q38]] of service learning include cleaning up a polluted river, working in a soup kitchen, or tutoring a student. [[Q39]] a service experience, students must keep a journal (日志) and then write a [[Q40]] about what they have learned.\nSupporters claim that there are many [[Q41]] of service learning. Perhaps most importantly, students are forced to think [[Q42]] their own interests and become [[Q43]] of the needs of others. Students are also able to learn real-life skills that [[Q44]] responsibility, problem-solving, and working as part of a team. [[Q45]], students can explore possible careers [[Q46]] service learning. For example, if a student wonders what teaching is like, he or she can choose to work in an elementary school classroom a few afternoons each month.\n[[Q47]] there are many benefits, opponents (反对者) [[Q48]] problems with the new requirement. First, they [[Q49]] that the main reason students go to school is to learn core subjects and skills. Because service learning is time-consuming, students spend [[Q50]] time studying the core subjects. Second, they believe that forcing students to work without [[Q51]] goes against the law. By requiring service, the school takes away an individual’s freedom to choose.\nIn my view, service learning is a great way to [[Q52]] to the community, learn new skills, and explore different careers. [[Q53]], I don’t believe you should force people to help others—the [[Q54]] to help must come from the heart. I think the best [[Q55]] is one that gives students choices: a student should be able to choose sixty hours of independent study or sixty hours of service. Choice encourages both freedom and responsibility, and as young adults, we must learn to handle both wisely.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "spend",
+            "gain",
+            "complete",
+            "save"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "and",
+            "or",
+            "but",
+            "for"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "Subjects",
+            "Ideas",
+            "Procedures",
+            "Examples"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "With",
+            "Before",
+            "During",
+            "After"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "diary",
+            "report",
+            "note",
+            "notice"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "courses",
+            "benefits",
+            "challenges",
+            "features"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "beyond",
+            "about",
+            "over",
+            "in"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "careful",
+            "proud",
+            "tired",
+            "aware"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "possess",
+            "apply",
+            "include",
+            "develop"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "Gradually",
+            "Finally",
+            "Luckily",
+            "Hopefully"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "through",
+            "across",
+            "of",
+            "on"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "So",
+            "Thus",
+            "Since",
+            "While"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "deal with",
+            "look into",
+            "point out",
+            "take down"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "argue",
+            "doubt",
+            "overlook",
+            "admit"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "much",
+            "full",
+            "less",
+            "more"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "cost",
+            "pay",
+            "care",
+            "praise"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "contribute",
+            "appeal",
+            "attend",
+            "belong"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "Therefore",
+            "Otherwise",
+            "Besides",
+            "However"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "courage",
+            "desire",
+            "emotion",
+            "spirit"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1,
+          "choices": [
+            "decision",
+            "purpose",
+            "solution",
+            "result"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "56–59",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "When women sit together to watch a movie on TV, they usually talk simultaneously (同时的) about a variety of subjects, including children, men, careers and what’s happening in their lives. When groups of men and women watch a movie together, the men usually end up telling the women to shut up. Men can either talk or watch the screen—they can’t do both—and they don’t understand that women can. Besides, women consider that the point of all getting together is to have a good time and develop relationships—not just to sit there like couch potatoes staring at the screen.\nDuring the ad breaks, a man often asks a woman to explain the plot and tell him where the relationship between the characters is going. He is unable, unlike women, to read the subtle body language signals that reveal how the characters are feeling emotionally. Since women originally spent their days with the other women and children in the group, they developed the ability to communicate successfully in order to maintain relationships. For a woman, speech continues to have such a clear purpose: to build relationships and make friends. For men, to talk is to relate the facts.\nMen see the telephone as a communication tool for sending facts and information to other people, but a woman sees it as a means of bonding. A woman can spend two weeks on vacation with her girlfriend and, when she returns home, telephone the same girlfriend and talk for another two hours.\nThere is no convincing evidence that social conditioning, the fact that girls’ mothers talked to them more, is the reason why girls talk more than boys. Psychiatrist Dr Michael Lewis, author of Social Behaviour and Language Acquisition, conducted experiments that found mothers talked to, and looked at, baby girls more often than baby boys. Scientific evidence shows parents respond to the brain bias of their children. Since a girl’s brain is better organized to send and receive speech, we therefore talk to them more. Consequently, mothers who try to talk to their sons are usually disappointed to receive only short grunts in reply.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "While watching TV with others, women usually talk a lot because they ________.",
+          "score": 2,
+          "choices": [
+            "are afraid of awkward silence with their families and friends",
+            "can both talk and watch the screen at the same time",
+            "think they can have a good time and develop relationships",
+            "have to explain the plot and body language to their husbands"
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "After a vacation with her girlfriend, a woman would talk to her again on the phone for hours in order to ________.",
+          "score": 2,
+          "choices": [
+            "experience the happy time again",
+            "keep a close tie with her",
+            "recommend her a new scenic spot",
+            "remind her of something forgotten"
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "What does the author want to tell us most?",
+          "score": 2,
+          "choices": [
+            "Women’s brains are better organized for language and communication.",
+            "Women love to talk because they are more sociable than men.",
+            "Men do not like talking because they rely more on facts.",
+            "Social conditioning is not the reason why women love talking."
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "Which of the following would be the best title for the passage?",
+          "score": 2,
+          "choices": [
+            "Women Are Socially Trained to Talk",
+            "Talking Maintains Relationships",
+            "Women Love to Talk",
+            "Men Talk Differently from Women"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "60–63",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "It was the first snow of winter—an exciting day for every child but not for most teachers. Up until now, I had been able to dress myself for recess (课间休息), but today I would need some help. Miss Finlayson, my kindergarten teacher at Princess Elizabeth School near Hamilton, Ontario, had been through first snow days many times in her long career, but I think she may still remember this one.\nI managed to get into my wool snow pants. But I struggled with my jacket because it didn’t fit well. It was a hand-me-down from my brother, and it made me wonder why I had to wear his ugly clothes. At least my hat and matching scarf were mine, and they were quite pretty. Finally it was time to have Miss Finlayson help me with my boots. In her calm, motherly voice she said, “By the end of winter, you will be able to put on your own boots.” I didn’t realize at the time that this was more a statement of hope than of confidence.\nI handed her my boots and stuck out my foot. Like most children, I expected the adult to do all the work. After much wiggling and pushing, she managed to get the first one into place and then, with a sigh, worked the second one on too.\nI announced, “They’re on the wrong feet.” With the grace that only experience can bring, she struggled to get the boots off and went through the joyless task of putting them on again. Then I said, “These aren’t my boots, you know.” As she pulled the offending boots from my feet, she still managed to look both helpful and interested. Once they were off, I said, “They are my brother’s boots. My mother makes me wear them, and I hate them!” Somehow, from long years of practice, she managed to act as though I wasn’t an annoying little girl. She pushed and shoved, less gently this time, and the boots were returned to their proper place on my feet. With a great sigh of relief, seeing the end of her struggle with me, she asked, “Now, where are your gloves?”\nI looked into her eyes and said, “I didn’t want to lose them, so I put them into the toes of my boots.”",
+      "parts": [
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "According to the passage, the little girl got ________ from her brother.",
+          "score": 2,
+          "choices": [
+            "the wool snow pants and the jacket",
+            "the jacket and the boots",
+            "the jacket and the hat",
+            "the boots and the gloves"
+          ]
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "What made it so hard for the teacher to help the little girl put her boots on?",
+          "score": 2,
+          "choices": [
+            "The gloves in the toes of the boots.",
+            "The slowness of the teacher.",
+            "The wrong size of the boots.",
+            "The unwillingness of the girl."
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "It can be inferred that before the little girl finally went out to enjoy the first snow of winter, the teacher had to help her put on her boots ________.",
+          "score": 2,
+          "choices": [
+            "once",
+            "twice",
+            "three times",
+            "four times"
+          ]
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "Which of the following sentences from the text BEST indicates that the teacher is very considerate?",
+          "score": 2,
+          "choices": [
+            "In her calm, motherly voice she said, “By the end of winter, …” (Paragraph 2)",
+            "With the grace that only experience can bring, she struggled to… (Paragraph 4)",
+            "…, she still managed to look both helpful and interested. (Paragraph 4)",
+            "…, she managed to act as though I wasn’t an annoying little girl. (Paragraph 4)"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "64–66",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项中，选出最佳选项。\n{{media:001}}\n{{table}}",
+      "table": [
+        [
+          "{{media:002}}"
+        ]
+      ],
+      "score": 6,
+      "passage": "Transport Guide\nThe Brisbane City Council (BCC) is responsible for bus and ferry services within the city limits and suburbs. Most buses will either arrive at the city or an interchange where connecting buses can be caught. BCC buses operate from 5:30 am to 11:00 pm Monday to Thursday and 5:30 am to 12:00 am on Fridays. On weekends and public holidays buses operate less frequently. Pre-paid bus tickets can be purchased from the QUT (Queensland University of Technology) bookshop, the campus newsagency, most other newsagencies and general stores, and any BCC Customer Service Centre. Short-term students at QUT cannot use their ID cards to gain a discount fare on BCC public transport. You will need to buy an adult ticket to travel. Bus fares are dependent on the number of zones you have to travel. There are several types of tickets:\nSingle: one way ticket to reach your destination, including transfers within 2 hours.\nDaily: unlimited travel within the zones.\nOff-peak Daily: discounted unlimited travel between 9:00 am and 3:30 pm and after 7:00 pm Monday to Friday, and all day on weekends and public holidays.\nWeekly: unlimited travel within the zones for one week from the date of issue.\nMonthly: unlimited travel within the zones for one calendar month from the date of issue.\nTen-trip Saver: 10 trips at any time within the zones on buses and ferries only.\nTransport routes, timetables and fare information are available from:\nPublic Transport Information Centre\n69 Ann Street (corner of George St)\nBrisbane City\nPhone 13 12 30 (Transport Information Service)",
+      "parts": [
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "The transport guide above is most likely provided by ________.",
+          "score": 2,
+          "choices": [
+            "Public Transport Information Centre",
+            "the Brisbane City Council",
+            "Queensland University of Technology",
+            "BCC Customer Service Centres"
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "We can learn from the passage that ________.",
+          "score": 2,
+          "choices": [
+            "buses are scheduled as usual on weekends and public holidays",
+            "regular students at QUT need to buy adult tickets",
+            "pre-paid tickets can be bought from the Public Transport Information Centre",
+            "Ten-trip Savers can be used at off-peak time"
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "An exchange student staying at QUT for five days has to travel between zones every day. What type of ticket would he probably buy?",
+          "score": 2,
+          "choices": [
+            "Single.",
+            "Weekly.",
+            "Off-peak Daily.",
+            "Ten-trip Saver."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "67–70",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Have you ever noticed the colour of the water in a river or stream after a heavy rainfall? What do you think caused this change in colour? It is soil that has been washed into the river from the riverbank or from the nearby fields.\nComponents of Soil\nSoil is made up of a number of layers (层), each having its own distinctive colour and texture. The upper layer is known as the litter. It acts like a blanket, limiting temperature changes and reducing water loss. The topsoil layer is made up of small particles of rock mixed with rotten plant and animal matter called humus (腐殖质), which is black and gives the topsoil its dark colour. This layer is usually rich in nutrients, oxygen, and water. Below the topsoil is the subsoil, a layer that contains more stones mixed with only small amounts of organic matter. This layer is lighter in colour because of the lack of humus. Beneath the soil lies a layer of bedrock.\nSoil forms from the bottom up. Over time bedrock is attacked by rain, wind, frost, and snow. It is gradually broken down into smaller particles in a process called weathering. Plants begin to grow, and rotten materials enrich the topsoil. Most of the soil in Eastern Canada, for example, was formed from weathered rock that was exposed when the ice disappeared 12,000 years ago.\nWater Beneath the Soil\nSurface water collects and flows above the ground in lakes, ponds, and rivers. Once in the soil or rock, it is called groundwater. Gravity pulls groundwater through the soil in a process called percolation (渗透). Eventually the water reaches a layer called the water table. Under this is bedrock through which water cannot percolate.\nAs water percolates downward, it dissolves organic matter and minerals from the soil and carries them to deeper layers. This causes a serious problem because plants require these nutrients for growth.\nSoil pH\nSoil can be acidic, neutral, or basic. The pH of the soil is determined by the nature of the rock from which it was formed, and by the nature of the plants that grow and rot in it.\nThe acidity of rain and snow can lower the pH of the groundwater that enters the soil. By burning fossil fuels such as coal, oil and gasoline, humans have been contributing to higher levels of acidity in many soils. When fossil fuels are burned, gases are released into the air and then fall back to earth as acid rain. Acid soil increases the problem of carrying nutrients to lower soil levels. As nutrients are removed, soil is less fertile. Plants grow more slowly in acidic soil, and also become easily attacked by diseases.",
+      "parts": [
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "The layer of soil that provides necessary nutrients for plant growth is called ________.",
+          "score": 2,
+          "choices": [
+            "litter",
+            "topsoil",
+            "humus",
+            "subsoil"
+          ]
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "According to the text, which of the following is NOT true?",
+          "score": 2,
+          "choices": [
+            "Soil forms from weathered rock on the earth surface.",
+            "The deeper layer of soil is darker in colour than the surface soil.",
+            "Air pollution is partially responsible for acid soil.",
+            "Groundwater tends to carry away nutrients for plant growth."
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "We can infer from the passage that the water table lies ________.",
+          "score": 2,
+          "choices": [
+            "between the topsoil layer and the subsoil layer",
+            "in the subsoil layer above bedrock",
+            "between the subsoil layer and bedrock",
+            "in the bedrock layer beneath the subsoil"
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "The underlined word “dissolve” is used to express the idea that organic matter and minerals from soil are ________.",
+          "score": 2,
+          "choices": [
+            "rushed away into the river",
+            "cleaned and purified by water",
+            "destroyed and carried away by water",
+            "mixed with water and become part of it"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "71–80",
+      "section": "任务型阅读",
+      "task": "阅读理解",
+      "stem": "请认真阅读下面短文，并根据所读内容在表中每个空格里填入一个最恰当的单词。每个空格只填一个单词。\n表内标记 (a) 至 (j) 与各小问一一对应。\n{{table}}",
+      "table": [
+        [
+          "{{media:003}}"
+        ]
+      ],
+      "score": 10,
+      "passage": "Communication Principles\nHow you see yourself can make a great difference in how you communicate. “Every individual exists in a continually changing world of experience of which he (or she) is the center”. Many communication scholars and social scientists believe that people are products of how others treat them and of the messages others send them. But every day we experience the centrality of our selves in communication. A student, for instance, may describe a conflict with a teacher as unfair treatment: “I know my teacher doesn’t like the fact that I don’t agree with his opinions, and that’s why he gave me such a poor grade in that class.” The teacher might say the opposite. Each person may believe that he is correct and that the other person’s view is wrong.\nThe concept of self originates in communication. Through verbal and nonverbal symbols, a child learns to accept roles in response to the expectations of others. You establish self-image, the sort of person you believe you are, by how others think of you. Positive, negative, and neutral messages that you receive from others all play a role in determining who you are. Communication itself is probably best understood as a dialogue process. Our understanding of communication comes from our interactions with other people. In a more obvious way, communication involves others in the sense that a competent communicator considers what the other person needs and expects when selecting messages to share. So, the communication begins with the self, as defined largely by others, and involves others, as defined largely by the self.\nCommunication occurs almost every minute of your life. If you are not communicating with yourself (thinking, planning, reacting to the world around you), you are observing others and drawing inferences from their behavior. Even if the other person did not intend a message for you, you gather observations and draw specific conclusions. A person yawns and you believe that person is bored with your message. A second person looks away from you and you conclude that person is not listening to you. A third person smiles (perhaps because of a memory of a joke he heard recently) and you believe that he is attracted to you. We are continually picking up meanings from others’ behaviors and we are constantly providing behaviors that have communicative value for them.\nMore often than not, you may have hurt someone accidentally and you may have tried to explain that you did not mean that. You may have told the other person that you were sorry for your statement. You may have made a joke out of your rude statement. Nonetheless, your comment remains both in the mind of the other person and in your own mind. You cannot go back in time and erase your messages to others. Communication cannot be reversed (倒退), nor can it be repeated. When you tried to re-create the atmosphere, the conversation, and the setting, nothing seemed right. Your second experience with a similar setting and person made far different results.",
+      "parts": [
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "表中 (a)",
+          "score": 1
+        },
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "表中 (b)",
+          "score": 1
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "表中 (c)",
+          "score": 1
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "表中 (d)",
+          "score": 1
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "表中 (e)",
+          "score": 1
+        },
+        {
+          "key": "Q76",
+          "number": "76",
+          "stem": "表中 (f)",
+          "score": 1
+        },
+        {
+          "key": "Q77",
+          "number": "77",
+          "stem": "表中 (g)",
+          "score": 1
+        },
+        {
+          "key": "Q78",
+          "number": "78",
+          "stem": "表中 (h)",
+          "score": 1
+        },
+        {
+          "key": "Q79",
+          "number": "79",
+          "stem": "表中 (i)",
+          "score": 1
+        },
+        {
+          "key": "Q80",
+          "number": "80",
+          "stem": "表中 (j)",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "第五部分",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "鼠标是计算机时代最佳的人机交互工具之一。它极大地方便了人们的计算机操作。但是，过分依赖鼠标的习惯也会带来一些不利影响。请你以鼠标为切入点，根据下表所提示的信息，用英语写一篇短文。\n{{table}}\n注意：\n1. 对所给要点逐一陈述，适当发挥，不要简单翻译。\n2. 词数 150 左右。开头已经写好，不计入总词数。\n3. 作文中不得提及考生所在学校和本人姓名。\nThe mouse is a most effective device used by people to communicate with a computer.\n________",
+      "table": [
+        [
+          "{{media:004}}"
+        ]
+      ],
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "001": {
+      "web": "figures/001.svg",
+      "print": "figures/001.pdf"
+    },
+    "002": {
+      "web": "figures/002.svg",
+      "print": "figures/002.pdf"
+    },
+    "003": {
+      "web": "figures/003.svg",
+      "print": "figures/003.pdf"
+    },
+    "004": {
+      "web": "figures/004.svg",
+      "print": "figures/004.pdf"
+    }
+  },
+  "figureHashes": {
+    "figures/001.svg": "3a510dfc4fdb07b5eec3e3597cd57bab72fcdbedf90f878ce703f790e48fa938",
+    "figures/001.pdf": "f325a6bbf8d2b1a5b7cb08ff4fb034525d061260cadd46ebce4ae560db382ffc",
+    "figures/002.svg": "c90a5c4580e52f6d3f49a7dca94069ab7cf800f07395c26b488413b471ea3edc",
+    "figures/002.pdf": "e6e79cdb6627c101f5b301751b2f2f14adbc6ab7d331dd6e713dc734d2d2f59c",
+    "figures/003.svg": "8a37b7b5ba4dec22f1241e4c6b4b5bc7beb5946fcba836cbcdcee2d5da8c3c19",
+    "figures/003.pdf": "9238fe39d7490cd2c30ed9c26019f51a270ec0667d10c7d723ecd2a30c989330",
+    "figures/004.svg": "13e9a7df409d82a07bf21a4dfdb5f43cc9473ac0a0961ac1998e2aba8c5e5da6",
+    "figures/004.pdf": "acde2511c391de5bb69826ff1622010bc1932dec889d11a742fb905b8284eba5"
+  }
+}

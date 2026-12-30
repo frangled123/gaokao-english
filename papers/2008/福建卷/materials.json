@@ -1,0 +1,1412 @@
+{
+  "year": 2008,
+  "paper": "福建卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "同期媒体分题原图，1–86 题",
+  "items": 86,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I think it's going to rain."
+        },
+        {
+          "speaker": "B",
+          "text": "I guess so. The skies are dark and cloudy."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What is the weather like?",
+          "choices": [
+            "It's raining.",
+            "It's cloudy.",
+            "It's sunny."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Lucy is going back to China next month, Alice."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, really?"
+        },
+        {
+          "speaker": "A",
+          "text": "And she will not take Richard this time."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "Who will go to China next month?",
+          "choices": [
+            "Lucy.",
+            "Alice.",
+            "Richard."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I hate to say it. But Jacky isn't doing well in the film."
+        },
+        {
+          "speaker": "A",
+          "text": "Well. I think he's only playing a different type of role. My sister thinks he is still the best."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What are the speakers talking about?",
+          "choices": [
+            "The man's sister.",
+            "A film.",
+            "An actor."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Professor Miners, could I talk to you about my paper?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure. Come to my office between two to three. It's Room 340."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "Where will the speakers meet?",
+          "choices": [
+            "In Room 340.",
+            "In Room 314.",
+            "In Room 223."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "OK. Time to go home."
+        },
+        {
+          "speaker": "A",
+          "text": "I can't. I haven't finished the report about the newly opened restaurant."
+        },
+        {
+          "speaker": "B",
+          "text": "Well. If you carry on working like that, you'll make yourself ill."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "Where does the conversation most probably take place?",
+          "choices": [
+            "In a restaurant.",
+            "In an office.",
+            "At home."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–8",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I haven't seen you for a long time. Where have you been?"
+        },
+        {
+          "speaker": "B",
+          "text": "I went to New York to visit my sister and stayed there for two months. Actually, I really went to meet my new nephew."
+        },
+        {
+          "speaker": "A",
+          "text": "That's great! How old is he?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well. He was five months old when I got there. And he could possibly be the most beautiful baby I have ever seen."
+        },
+        {
+          "speaker": "A",
+          "text": "What did you do in your sister's home?"
+        },
+        {
+          "speaker": "B",
+          "text": "I held the baby and played with him a lot, which was nice. But what I enjoyed most was feeding him."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Why did the woman go to New York?",
+          "choices": [
+            "To spend some time with the baby.",
+            "To look after her sister.",
+            "To find a new job."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "How old was the baby when the woman left New York?",
+          "choices": [
+            "Two months.",
+            "Five months.",
+            "Seven months."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What did the woman like doing most with the baby?",
+          "choices": [
+            "Holding him.",
+            "Playing with him.",
+            "Feeding him."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "9–11",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Air pollution is so bad in this city. I think the government should stop people from driving cars on certain days."
+        },
+        {
+          "speaker": "B",
+          "text": "You have a point. Air pollution is a problem. But not letting people drive on certain days is a bad idea. People have to go to work by car."
+        },
+        {
+          "speaker": "A",
+          "text": "I'm afraid I don't agree with you there. Reducing air pollution is really important. People are so used to driving that they don't think of other ways to do things. If we stop them from driving on certain days, maybe they could think of new ways to get around."
+        },
+        {
+          "speaker": "B",
+          "text": "I see your point. But I still think it wouldn't be possible to stop people from driving."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What are the speakers talking about?",
+          "choices": [
+            "A way to improve air quality.",
+            "A problem with traffic rules.",
+            "A suggestion for city planning."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What does the man suggest?",
+          "choices": [
+            "Limiting the use of cars.",
+            "Encouraging people to walk.",
+            "Warning drivers of air pollution."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What does the woman think about the man's idea?",
+          "choices": [
+            "It's interesting.",
+            "It's worth trying.",
+            "It's impractical."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "12–14",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Let's go and have lunch together."
+        },
+        {
+          "speaker": "B",
+          "text": "OK!"
+        },
+        {
+          "speaker": "A",
+          "text": "By the way, I'm thinking of going to New Zealand around Christmas for three weeks. It's such a beautiful country. I've never been there before."
+        },
+        {
+          "speaker": "B",
+          "text": "Have you booked a flight?"
+        },
+        {
+          "speaker": "A",
+          "text": "Not yet. I'm planning to book my flight in two weeks' time."
+        },
+        {
+          "speaker": "B",
+          "text": "Book your flight right now."
+        },
+        {
+          "speaker": "A",
+          "text": "Why?"
+        },
+        {
+          "speaker": "B",
+          "text": "Because the longer you leave it, the more expensive it will be. As a matter of fact, the prices may double at Christmas time. New Zealanders usually go home for Christmas."
+        },
+        {
+          "speaker": "A",
+          "text": "Then I'm going to book my flight tomorrow morning."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "How long will the man probably stay in New Zealand?",
+          "choices": [
+            "One week.",
+            "Two weeks.",
+            "Three weeks."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What advice does the woman give to the man?",
+          "choices": [
+            "Go to New Zealand after Christmas.",
+            "Book his flight as soon as possible.",
+            "Save more money for his trip."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What can we learn about flights to New Zealand at Christmas time?",
+          "choices": [
+            "They require early booking.",
+            "They can be twice as expensive.",
+            "They are on special offer."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "15–17",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hello!"
+        },
+        {
+          "speaker": "B",
+          "text": "Hello, Mike! This is Jane."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh. Hello, Jane!"
+        },
+        {
+          "speaker": "B",
+          "text": "Listen, Mike! I've got a real problem."
+        },
+        {
+          "speaker": "A",
+          "text": "What is it?"
+        },
+        {
+          "speaker": "B",
+          "text": "The car's broken down."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, not again."
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah. I checked the oil and I checked almost everything. It's just not starting at all."
+        },
+        {
+          "speaker": "A",
+          "text": "You have to get rid of it, you know."
+        },
+        {
+          "speaker": "B",
+          "text": "I know, I know. But look, the thing is, I've got to pick Tom up at the airport. Can I...?"
+        },
+        {
+          "speaker": "A",
+          "text": "Use my car? Yes, of course."
+        },
+        {
+          "speaker": "B",
+          "text": "That'll be great! It's very kind of you."
+        },
+        {
+          "speaker": "A",
+          "text": "Come around when you like. I don't need it till tonight."
+        },
+        {
+          "speaker": "B",
+          "text": "OK! I'll be around in about an hour. Thanks a lot!"
+        },
+        {
+          "speaker": "A",
+          "text": "It's all right. See you then!"
+        },
+        {
+          "speaker": "B",
+          "text": "See you!"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "Why did Jane call Mike?",
+          "choices": [
+            "To ask him to meet her.",
+            "To tell him about Tom.",
+            "To borrow his car."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "Where will Jane be in about one hour?",
+          "choices": [
+            "At Mike's place.",
+            "At the airport.",
+            "At a garage."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "What can we infer from the conversation?",
+          "choices": [
+            "Jane has just learned to drive.",
+            "Jane's car is in bad condition.",
+            "Mike will go to the airport."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "18–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "OK! When we met last week, we talked about different kinds of short stories and some well-known short story writers. I remember that many of you said you liked the American writer Ernest Hemingway, right? I hope you all followed my advice and finished reading his story “A Day's Wait”, because as I said, we're going to study it together in today's lesson. Now since you're supposed to have read this story, let's have some discussion. Please look at the four questions on the blackboard. First, when and where does the story take place? Second, what does the boy wait for in the story and what kind of person does he show himself to be? Third, what kind of person is the boy's father? Fourth, what is the writer's main purpose of writing this story? I'd like you to work in groups of four or five and present your answers in ten minutes. Is everything clear?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "What did the speaker ask the students to do the week before?",
+          "choices": [
+            "Write a short story.",
+            "Prepare for the lesson.",
+            "Learn more about the writer."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "Why does the speaker ask the questions?",
+          "choices": [
+            "To check the students' understanding of the story.",
+            "To draw the students' attention to reading skills.",
+            "To let the students discuss father-son relationships."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "What will the students do in 10 minutes?",
+          "choices": [
+            "Ask more questions.",
+            "Discuss in groups.",
+            "Give their answers."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— How do you find your new classmates?\n— Most of them are kind, but ________ is so good to me as Bruce.",
+      "score": 1,
+      "choices": [
+        "none",
+        "no one",
+        "every one",
+        "some one"
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "________ in the queue for half an hour, the old man suddenly realized he had left the cheque in the car.",
+      "score": 1,
+      "choices": [
+        "Waiting",
+        "To wait",
+        "Having waited",
+        "To have waited"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "A great man shows his greatness ________ the way he treats little men.",
+      "score": 1,
+      "choices": [
+        "under",
+        "with",
+        "on",
+        "by"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "It is usually warm in my hometown in March, but it ________ be rather cold sometimes.",
+      "score": 1,
+      "choices": [
+        "must",
+        "can",
+        "should",
+        "would"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "So far this year we ________ a fall in house prices by between 5 and 10 percent.",
+      "score": 1,
+      "choices": [
+        "saw",
+        "see",
+        "had seen",
+        "have seen"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "In spite of repeated wrongs done to him, he looks ________ to people greeting him.",
+      "score": 1,
+      "choices": [
+        "friendly",
+        "lively",
+        "worried",
+        "cold"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "________ is known to us all is that the 2008 Olympic Games will take place in Beijing.",
+      "score": 1,
+      "choices": [
+        "It",
+        "What",
+        "As",
+        "Which"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Nancy enjoyed herself so much ________ she visited her friends in Sydney last year.",
+      "score": 1,
+      "choices": [
+        "that",
+        "which",
+        "when",
+        "where"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "________ a moment and I will go to your rescue.",
+      "score": 1,
+      "choices": [
+        "Go on",
+        "Hold on",
+        "Move to",
+        "Carry on"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Who should be responsible for the accident?\n— The boss, not the workers. They just carried out the order ________.",
+      "score": 1,
+      "choices": [
+        "as told",
+        "as are told",
+        "as telling",
+        "as they told"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "By nine o’clock, all the Olympic torch bearers had reached the top of Mount Qomolangma, ________ appeared a rare rainbow soon.",
+      "score": 1,
+      "choices": [
+        "of which",
+        "on which",
+        "from which",
+        "above which"
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "What’s the ________ of having a public open space where you can’t eat, drink or even simply hang out for a while?",
+      "score": 1,
+      "choices": [
+        "sense",
+        "matter",
+        "case",
+        "opinion"
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Can those ________ at the back of the classroom hear me?\n— No problem.",
+      "score": 1,
+      "choices": [
+        "seat",
+        "sit",
+        "seated",
+        "sat"
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "You have no idea how she finished the relay race ________ her foot wounded so much.",
+      "score": 1,
+      "choices": [
+        "for",
+        "when",
+        "with",
+        "while"
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Would you like to join us in the game?\n— ________, for I have something important to attend to.",
+      "score": 1,
+      "choices": [
+        "I will",
+        "I’d love to",
+        "I won’t",
+        "I’m afraid not"
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 30.0,
+      "passage": "The position of children in American family and society is no longer what it used to be. The [[Q36]] family in colonial (殖民时期的) North America was mainly concerned with survival and [[Q37]] that, its own economic prosperity. Thus, children were [[Q38]] in terms of their productivity (生产能力), and they played the role of producer quite early. [[Q39]] they fulfilled this role, their position in the family was one of subordination (附属).\nWith the [[Q40]] of the society, the position of children in the family and in the society became more important. In the complex and technological society [[Q41]] the United States has become, each [[Q42]] must fulfill a number of personal and occupational [[Q43]] and be in contact with many other members. [[Q44]], viewing children as necessary members of society means that they are [[Q45]] more as people in their own right than as those of subordination. This acceptance of children as [[Q46]] participants in the family is reflected in various laws [[Q47]] the rights of children and in the social and public welfare programs.\nThis new [[Q48]] of children and the frequent contact between the members of society has also [[Q49]] an increasing interest in child-raising techniques. People today spend much time [[Q50]] the proper way to [[Q51]] children.\nNowadays, the socialization of the child in the United States is a [[Q52]] transaction (事务) between parent and child [[Q53]] a one-way, parent-to-child training [[Q54]]. As a consequence, socializing children and [[Q55]] with them over a long period of time is for parents a mixture of pleasure, satisfaction, and problems.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "poor",
+            "ordinary",
+            "happy",
+            "wealthy"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "except",
+            "for",
+            "beyond",
+            "through"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "supported",
+            "received",
+            "encouraged",
+            "valued"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "Until",
+            "After",
+            "Although",
+            "When"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "movement",
+            "achievement",
+            "development",
+            "requirement"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "that",
+            "where",
+            "when",
+            "what"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "parent",
+            "member",
+            "family",
+            "relative"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "purposes",
+            "promises",
+            "roles",
+            "tasks"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "Besides",
+            "However",
+            "Instead",
+            "Therefore"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "admired",
+            "regarded",
+            "made",
+            "respected"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "willing",
+            "equal",
+            "similar",
+            "common"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "enjoying",
+            "preventing",
+            "considering",
+            "protecting"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "view",
+            "faith",
+            "world",
+            "study"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "led in",
+            "brought in",
+            "resulted in",
+            "taken in"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "seeking",
+            "making",
+            "fighting",
+            "working"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "nurse",
+            "praise",
+            "understand",
+            "raise"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "one-sided",
+            "many-sided",
+            "round-way",
+            "two-way"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "more than",
+            "rather than",
+            "better than",
+            "less than"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "manner",
+            "method",
+            "program",
+            "guide"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "talking",
+            "living",
+            "playing",
+            "discussing"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "56–60",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下面短文，从每题所给的四个选项中，选出最佳选项。\n{{table}}",
+      "table": [
+        [
+          "{{media:001}}"
+        ]
+      ],
+      "score": 10,
+      "passage": "After the Summer Olympics are over, when all the athletes and viewers have gone home and the television audience has switched off, another group of athletes and fans will arrive at the host city, and another competition will begin. These are the Paralympics, the games for athletes with a disability. But in Beijing in 2008, for the first time, one of the greatest paralympians will not be taking part.\nShe is a British athlete by the name of Tanni Grey-Thompson. Born with spine bifida (脊椎裂) which left her paralysed from the waist down, Tanni used a wheelchair from the age of 7. At first, she was not keen on sport, apart from horse-riding, which gave her a sense of freedom. But in her teens, she started taking sports more seriously. She tried swimming, basketball and tennis. Eventually she found athletics, and never looked back.\nIndeed, Tanni’s athletic career took off. In 1984, when she was 15, she pulled off a surprise victory in the 100 metres at the Junior National Wheelchair Games.\nIn 1988, Tanni went to her first Paralympic Games in Seoul. She won bronze in the 400 metres. Even greater success followed at the 1992 Barcelona Paralympics. Tanni won gold in the 100, 200, 400 and 800 metres relay, setting two world records in the process. In the same year she achieved the first of her six London Wheelchair Marathon victories.\nTanni’s enduring success has been part motivation (动机), part preparation. “The training I do that enables me to be a good sprinter (短跑运动员) enables me to be good at a marathon too. I train 50 weeks of the year and that keeps me prepared for whatever distance I want to race… I am still competing at a very high level, but as I get older things get harder and I want to retire before I fall apart.”\nIndeed Tanni retired finally after the Visa Paralympic World Cup in 2007. Her wish is to coach young athletes for Beijing 2008 Olympic Games.\nIn spite of ups and downs, she never takes her fate lying down. In her splendid life, she has won an amazing eleven gold medals, four silvers and one bronze in a series of Paralympics—a top level athletic career covering two decades. She has won the London Wheelchair Marathon six times, more than any other competitor, and she has set over thirty world records.\nWhat advice does she have for young athletes? “Work hard at your studies, and then train, train and train again.”",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "Which of the following sports did Tanni like before thirteen?",
+          "score": 2,
+          "choices": [
+            "Basketball.",
+            "Swimming.",
+            "Tennis.",
+            "Horse-riding."
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "When did Tanni win her first Olympic gold medal?",
+          "score": 2,
+          "choices": [
+            "In 1984.",
+            "In 1988.",
+            "In 1992.",
+            "In 2007."
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "The underlined word “that” in the 5th paragraph refers to _______.（画线处在 “and that keeps me prepared” 中。）",
+          "score": 2,
+          "choices": [
+            "fifty weeks’ training",
+            "being a good sprinter",
+            "training almost every day",
+            "part motivation and part preparation"
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "What’s the right order of the events related to Tanni?\na. She works as a coach.\nb. She took up athletics.\nc. She won four gold medals in Barcelona.\nd. She competed in her first Paralympic Games.\ne. She achieved a victory in her first London Wheelchair Marathon.",
+          "score": 2,
+          "choices": [
+            "b, d, c, e, a",
+            "a, d, b, c, e",
+            "a, d, c, e, b",
+            "b, d, a, e, c"
+          ]
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "What can we learn from Tanni’s success?",
+          "score": 2,
+          "choices": [
+            "Union is strength.",
+            "Never too late to learn.",
+            "Well begun is half done.",
+            "No pains, no gains."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "61–63",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 6,
+      "passage": "For years we have been told that encouraging a child’s self-respect is important to his or her success in life. But child experts are now learning that too much praise can lead to the opposite effect. Praise-aholic kids who expect it at every turn may become teens who seek the same kind of approval from friends when asked if they want to go in the backseat of the car.\nThe implication (含义) of saying “You are the prettiest girl in class,” or talking about the goals she scored but not her overall effort, is that you love her only when she looks the best, scores the highest, achieves the most. And this carries over to the classroom.\nSocial psychologist Carol Dweck, PhD, tested the effects of overpraise on 400 fifth graders while she was at Columbia University. She found that kids praised for “trying hard” did better on tests and were more likely to take on difficult assignments than those praised for being “smart”.\n“Praising attributes (品质) or abilities makes a false promise that success will come to you because you have that quality, and it devalues effort, so children are afraid to take on challenges,” says Dweck, now at Stanford University. “They figure they’d better quit while they’re ahead.”",
+      "parts": [
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "The underlined words “Praise-aholic kids” refer to kids who are ______.",
+          "score": 2,
+          "choices": [
+            "tired of being praised",
+            "worthy of being praised",
+            "very proud of being praised",
+            "extremely fond of being praised"
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "The author quoted (引用) Dr. Dweck’s words in the last paragraph in order to make the article _____.",
+          "score": 2,
+          "choices": [
+            "better-known",
+            "better-organized",
+            "more persuasive",
+            "more interesting"
+          ]
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "We can infer from the passage that _____.",
+          "score": 2,
+          "choices": [
+            "praise for efforts should be more encouraged",
+            "praise for results works better than praise for efforts",
+            "praising a child’s achievements benefits his or her success in life",
+            "praising a child’s abilities encourages him or her to take on challenges"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "64–67",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "We have designed all our bank cards to make your life easier.\nHow to use your NatWest Servicecard\nAs a Switch card, it lets you pay for all sorts of goods and services, whenever you see the Switch logo. The money comes straight out of your account, so you can spend as much as you like as long as you have enough money (or an agreed overdraft (透支)) to cover it. It is also a cheque guarantee (担保) card for up to the amount shown on the card. And it gives you free access to your money from over 31,000 cash machines across the UK.\nHow to use your NatWest Cashcard\nYou can use your Cashcard as a Solo card to pay for goods and services wherever you see the Solo logo. It can also give you access to your account and your cash from over 31,000 cash machines nationwide. You can spend or withdraw (提取) what you have in your account, or as much as your agreed overdraft limit.\nUsing your cards abroad\nYou can also use your Servicecard and Cashcard when you’re abroad. You can withdraw cash at cash machines and pay for goods and services wherever you see the Cirrus or Maestro logo displayed.\nWe take a commission charge (手续费) of 2.25% of each cash withdrawal you make (up to £4) and a commission charge of 75 pence every time you use Maestro to pay for goods or services. We also apply a foreign-exchange transaction fee of 2.65%.\nHow to use your NatWest Credit Card\nWith your credit card you can do the following:\n• Pay for goods and services and enjoy up to 56 days’ interest-free credit.\n• Pay in over 24 million shops worldwide that display the Mastercard or Visa logos.\n• Collect one AIR MILE for every £20 of spending that appears on your statement (结算单).\n(This does not include foreign currency or traveller’s cheques bought, interest and other charges.)",
+      "parts": [
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "If you carry the Servicecard or the Cashcard, _______.",
+          "score": 2,
+          "choices": [
+            "you can use it to guarantee things as you wish",
+            "you can draw your money from cash machines conveniently",
+            "you can spend as much money as you like without a limit",
+            "you have to pay some extra money when you pay for services in the UK"
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "If you withdraw £200 from a cash machine abroad, you will be charged ______.",
+          "score": 2,
+          "choices": [
+            "£4",
+            "£4.5",
+            "£5.25",
+            "£5.3"
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "Which of the following is TRUE about using your NatWest Credit Card?",
+          "score": 2,
+          "choices": [
+            "You have to pay back with interest within 56 days.",
+            "You will be charged some interest beyond two months.",
+            "You can use the card in any shop across the world.",
+            "You will gain one air mile if you spend £20 on traveller’s cheques."
+          ]
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "The purpose of the passage is to show you how to ______.",
+          "score": 2,
+          "choices": [
+            "play your cards right",
+            "use your cards abroad",
+            "draw cash with your cards",
+            "pay for goods with your cards"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "68–71",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "The global energy crisis is approaching. What can we do? Here are some steps you can take.\nCooling puts the greatest stress on your summer energy bill and the power grid (电网). Just as a tune-up for your car can improve your gas mileage, a yearly tune-up of your heating and cooling system can improve efficiency and comfort. Clean or replace filters monthly or as needed.\nFor central air conditioning systems and room air conditioners, look for the ENERGY STAR, the federal government’s symbol for energy efficiency. For central air, purchase the system with the highest possible Seasonal Energy Efficiency Ratio (SEER).\nUse energy-efficient ceiling fans either alone or with air conditioning. Ceiling fans do a great job of circulating air. When used with air conditioning, fans allow you to raise the thermostat (恒温器) and cut costs. Ceiling fans cool people, not rooms, so before you leave, turn off the ceiling fan.\nLet a programmable thermostat “remember for you” to automatically adjust the indoor climate with your daily and weekend patterns to reduce cooling bills by up to 10 percent. You can come home to a comfortable house without wasting energy and creating pollution all day while you are at work.\nTry to make your home airtight enough to increase your comfort, make your home quieter and cleaner and reduce your cooling costs up to 20 percent.\nCut your air conditioning load, and reduce pollution by planting leafy trees around your home and fixing reflective bricks on your roof.\nClose blinds or shades on south- and west-facing windows during the day, or fix shading equipment to avoid heat build-up.\nTurn off everything not in use: lights, TVs, computers. And use fluorescent bulbs (荧光灯), which provide bright, warm light while using at least two-thirds less energy, producing 70 percent less heat and lasting up to 10 times longer than incandescent bulbs (白炽灯).\nDrive the car that gets better gas mileage whenever possible if you own more than one vehicle. If you drive 12,500 miles a year, switching 10 percent of your trips from a car that gets 20 miles per gallon to one that gets 30 mpg will save you more than $65 per year.\nCarpool. The average U.S. commuter (乘车上班族) could save about $260 a year by sharing cars twice a week with two other people in a car that gets 20.1 mpg—assuming the three passengers share the cost of gas.",
+      "parts": [
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "According to the passage, the thermostat is used to ________.",
+          "score": 2,
+          "choices": [
+            "make rooms quieter",
+            "control room temperature",
+            "turn off the air conditioner",
+            "reduce room air pollution"
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "We can conclude from the passage that the author probably discourages ________.",
+          "score": 2,
+          "choices": [
+            "planting leafy trees around your home",
+            "turning off the ceiling fan before you leave your house",
+            "keeping your south-facing windows open during the day",
+            "using fluorescent bulbs instead of incandescent bulbs"
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "According to the passage, you can save fuel by ________.",
+          "score": 2,
+          "choices": [
+            "using energy-efficient ceiling fans",
+            "sharing cars with others on workdays",
+            "turning off everything not in use",
+            "reducing 10% of your car trips every year"
+          ]
+        },
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "This passage is mainly about ________.",
+          "score": 2,
+          "choices": [
+            "energy-saving tips",
+            "fuel-saving tips",
+            "do-it-yourself tips",
+            "environment-protecting tips"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "72–75",
+      "section": "阅读 E",
+      "task": "阅读理解",
+      "stem": "阅读下面短文，从每题所给的四个选项中，选出最佳选项。\n{{table}}",
+      "table": [
+        [
+          "{{media:002}}"
+        ]
+      ],
+      "score": 8,
+      "passage": "A new study has found no evidence that sunscreen, commonly used to reduce the risk of skin cancer, actually increases the risk.\nResearchers from the University of Iowa based their findings on a review of 18 earlier studies that looked at the association between sunscreen use and melanoma (黑素瘤). They said that they found flaws in studies that had reported associations between sunscreen use and higher risk of melanoma.\nMost health experts believe that by protecting the skin from the harmful effects of the sun, sunscreen helps prevent skin cancer, which is increasing in incidence (发生率) faster than any other cancer in the United States.\nBut questions have been raised about sunscreen and whether it may have the opposite effect, perhaps by allowing people to remain exposed to the sun longer without burning.\nThe researchers said that among the problems with some earlier studies is that they often failed to take into account that those people most at risk for skin cancer—people with fair skin and freckles (雀斑), for example— are more likely to use sunscreen. As a result, it may appear that sunscreen users get cancer more often.\nThe studies, which generally relied on volunteers to recall their sunscreen use, were also unable to prove how well the products had been applied, said the new study.",
+      "parts": [
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "The underlined word “flaws” in the 2nd paragraph most probably means ________.",
+          "score": 2,
+          "choices": [
+            "evidences",
+            "facts",
+            "faults",
+            "failures"
+          ]
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "People with fair skin and freckles ________.",
+          "score": 2,
+          "choices": [
+            "seldom use sunscreen",
+            "are more in danger of skin cancer",
+            "can be free from the harm of the sun",
+            "often expose themselves to the sun"
+          ]
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "We can learn from the passage that ________.",
+          "score": 2,
+          "choices": [
+            "sunscreen users get skin cancer more often",
+            "the volunteers have proved the effect of sunscreen",
+            "the new study was based on the experiences of volunteers",
+            "the number of skin cancer patients is increasing in America"
+          ]
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "Which of the following can be the title for this passage?",
+          "score": 2,
+          "choices": [
+            "Sunscreen to Prevent Skin Cancer",
+            "Sunscreen to Increase Skin Cancer",
+            "Skin Cancer Caused by Sunscreen",
+            "Skin Cancer Caused by Freckles"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "76–85",
+      "section": "短文改错",
+      "task": "综合运用",
+      "stem": "对短文中标有行号的每一行作出判断。如无错误，画一个勾（√）。如有错误，每行只有一个错误，请按下列情况改正。\n此行多一个词：把多余的词用斜线（＼）划掉，写出该词并也用斜线划掉。\n此行缺一个词：在缺词处加一个漏字符号（^），写出该加的词。\n此行错一个词：在错的词下划一横线，写出改正后的词。\n注意：原行没有错的不要改。",
+      "score": 10,
+      "passage": "Dear Ken,\nL1  I am very exciting to learn that you’re coming to\nL2  Beijing for the Olympics. Both my parent miss you a\nL3  lot. So do our friend, Cathy. August is the best time\nL4  of the year to visit Beijing, because of there is only\nL5  a few rain and the weather is neither too hot nor too\nL6  cold. There are so many places I want to take you to\nL7  after I finish my work like a volunteer. When you come,\nL8  you can stay with ourselves. My house is about three kilometers\nL9  far away from the National Stadium, also known as\nL10  the “Bird’s Nest”, where opening ceremony will be held.\nBest regards,\nJanet",
+      "parts": [
+        {
+          "key": "Q76",
+          "number": "76",
+          "stem": "第 1 行",
+          "score": 1
+        },
+        {
+          "key": "Q77",
+          "number": "77",
+          "stem": "第 2 行",
+          "score": 1
+        },
+        {
+          "key": "Q78",
+          "number": "78",
+          "stem": "第 3 行",
+          "score": 1
+        },
+        {
+          "key": "Q79",
+          "number": "79",
+          "stem": "第 4 行",
+          "score": 1
+        },
+        {
+          "key": "Q80",
+          "number": "80",
+          "stem": "第 5 行",
+          "score": 1
+        },
+        {
+          "key": "Q81",
+          "number": "81",
+          "stem": "第 6 行",
+          "score": 1
+        },
+        {
+          "key": "Q82",
+          "number": "82",
+          "stem": "第 7 行",
+          "score": 1
+        },
+        {
+          "key": "Q83",
+          "number": "83",
+          "stem": "第 8 行",
+          "score": 1
+        },
+        {
+          "key": "Q84",
+          "number": "84",
+          "stem": "第 9 行",
+          "score": 1
+        },
+        {
+          "key": "Q85",
+          "number": "85",
+          "stem": "第 10 行",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "第四部分第二节",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "阅读下面一则广告，按照要求完成写作任务。\nEIL International English Summer Camp\nVolunteer Wanted\nEIL was founded in Britain in 1936 with the fundamental aim of international understanding “Learn to live together by living together”.\nRequirements: Over 16; good knowledge of English; outgoing; working well with children between 7-12\nActivities: Language study, outdoor recreation and travel\nCampers: Students from different countries\nCamp site: Mount Wuyi, Fujian\nTime: July 26—August 9\nApplication deadline: July 15, 2008\nIf interested, please e-mail to info@eiluk.org\n[写作内容]\n假设你是李华，这则广告引起了你的兴趣，请用英文写一封自荐信。要点如下：\n1. 对夏令营主题的理解；\n2. 根据招聘要求自我介绍；\n3. 参加夏令营的目的。\n注意：\n1. 信的开头和结尾已为你写好，不计入总词数；\n2. 词数 100 左右。\nDear Sir,\nI’m Li Hua from Fujian. ________\nI am looking forward to your early reply.\nSincerely yours,\nLi Hua",
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "001": {
+      "web": "figures/001.png",
+      "print": "figures/001.png"
+    },
+    "002": {
+      "web": "figures/002.png",
+      "print": "figures/002.png"
+    }
+  },
+  "figureHashes": {
+    "figures/001.png": "a63f4134bd82dd80367b5ba0c404eccdf39807b92bdbc8a5a85e2ef710a58e1f",
+    "figures/002.png": "705d2f8b50abc7d27c27d5687220eb8b67015d2b04805d3af1a7535b2374aaa8"
+  }
+}

@@ -1,0 +1,412 @@
+{
+  "year": 2013,
+  "paper": "天津 2013 A",
+  "category": "分场",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "按场次与适用地区对照，见分场及卷型另核表",
+  "items": 15,
+  "listeningStatus": "可读 8 组听力原文",
+  "listeningGroups": 8,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Are you leaving tomorrow or Wednesday for the meeting?"
+        },
+        {
+          "speaker": "A",
+          "text": "Wednesday morning, the opening ceremony starts at ten. I will be back on Friday."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "When will the man leave?",
+          "choices": [
+            "On Tuesday.",
+            "On Wednesday.",
+            "On Friday."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The bus hasn't come yet, I don't know if we can get to the theatre in time for the evening show."
+        },
+        {
+          "speaker": "B",
+          "text": "It's not far from here anyway. Let's try to get there on foot."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What does the woman suggest they do?",
+          "choices": [
+            "Take the bus.",
+            "See another show.",
+            "Walk to the theater."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "We've been lying on the beach for two hours. How do you feel?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm starting to relax, not nervous any more. This is heaven. I want to stay here forever."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "How does the woman feel now?",
+          "choices": [
+            "Relaxed.",
+            "Nervous.",
+            "Bored."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Could you give me a ride to the museum?"
+        },
+        {
+          "speaker": "A",
+          "text": "I would, but I will be late for my speech on the other side of town."
+        },
+        {
+          "speaker": "B",
+          "text": "That's OK, thanks all the same."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What does the man mean?",
+          "choices": [
+            "He can't give her a ride.",
+            "He can't write a speech.",
+            "He can't find the museum."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "How was the new play last night? Did I miss anything good?"
+        },
+        {
+          "speaker": "A",
+          "text": "Hardly. I kept looking at my watch the whole time."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What does the man think of the play?",
+          "choices": [
+            "Too short.",
+            "Quite good.",
+            "Disappointing."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–8",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hi, Jack, would you like to go swimming with me?"
+        },
+        {
+          "speaker": "A",
+          "text": "I wish I could, but I have to spend the rest of the day in the library. I have a term paper due tomorrow."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, is that for Professor Anderson's class?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, I have to do an analysis of a poem we read in class."
+        },
+        {
+          "speaker": "B",
+          "text": "That's hard. How is it going so far?"
+        },
+        {
+          "speaker": "A",
+          "text": "Not very well, and I also have to study a lot for math and history. I don't know how I am going to do it at all."
+        },
+        {
+          "speaker": "B",
+          "text": "You know Jack, I have been doing well in math, so I would be happy to help you."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, that will be great, Jenny."
+        },
+        {
+          "speaker": "B",
+          "text": "If you like, we can start after I come back from swimming."
+        },
+        {
+          "speaker": "A",
+          "text": "OK, I will see you in front of the library."
+        },
+        {
+          "speaker": "B",
+          "text": "Good luck with the poem."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Where is the woman going?",
+          "choices": [
+            "To a history class.",
+            "To the swimming pool.",
+            "To the professor's office."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "Why can't the man go with the woman now?",
+          "choices": [
+            "He has to finish a paper.",
+            "He has to take a math test.",
+            "He has to speak with a professor."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What does the woman offer to do for the man?",
+          "choices": [
+            "Teach him how to write a poem.",
+            "Help him with his studies.",
+            "Lend him a textbook."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "9–11",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hi, Are you looking for a bike?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yeah, I thought I would get some exercise instead of taking the bus all the time."
+        },
+        {
+          "speaker": "B",
+          "text": "What would you like?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I don't want a racing or a touring bike. Mostly, I will just be using it to get me to and back from work."
+        },
+        {
+          "speaker": "B",
+          "text": "How far is that?"
+        },
+        {
+          "speaker": "A",
+          "text": "About four miles."
+        },
+        {
+          "speaker": "B",
+          "text": "Are there a lot of hills on the way?"
+        },
+        {
+          "speaker": "A",
+          "text": "Some I guess, but I only have fifty dollars. Can I get anything good for that?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, you're not going to get anything top class, but we do have a few used ones in the back that are in good condition."
+        },
+        {
+          "speaker": "A",
+          "text": "That sounds great."
+        },
+        {
+          "speaker": "B",
+          "text": "Right, for the kind of riding you are going to be doing, the most important thing is comfort. Follow me, and I will show you what we've got."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "Why does the man want to buy a bike?",
+          "choices": [
+            "To go on a tour.",
+            "To enter a race.",
+            "To get some exercise."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What does the woman suggest the man buy?",
+          "choices": [
+            "A motorbike.",
+            "A used bike.",
+            "A top-class bike."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What does the woman tell the man to consider first in choosing his bike?",
+          "choices": [
+            "Comfort.",
+            "Price.",
+            "Quality."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "12–15",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Hey, everyone! May I have your attention please? My name is David Johnson. I'd like to tell you about a couple of changes for the dance party this weekend. It will still be held at 9:30 p.m. on Saturday, May the 26th at the youth club. But now we're planning on not ending at midnight, but going all night. What is special about the party is that the door money is not going to me or some club owner. All door money will be donated to help children who are ill and need some kind of operation. That's cool, isn't it? And another important change, the party is not by invitation only. It is open to all. That means, the invitation some of you have got is really just an announcement to help you remember the party and get there. So invite all your friends to come and be ready to dance, drink beer and have some fun."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "When was the party originally planned to end?",
+          "choices": [
+            "At 6 a.m.",
+            "At 9:30 p.m.",
+            "At midnight."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "Who will benefit from the door money?",
+          "choices": [
+            "Some sick children.",
+            "The club owner.",
+            "The organizer."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What is the invitation used as?",
+          "choices": [
+            "A ticket for free drinks.",
+            "A reminder of the party.",
+            "A membership card."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What is the purpose of the talk?",
+          "choices": [
+            "To introduce a club.",
+            "To explain some rules.",
+            "To announce some changes."
+          ],
+          "score": 1.5
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

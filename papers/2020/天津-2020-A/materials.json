@@ -1,0 +1,392 @@
+{
+  "year": 2020,
+  "paper": "天津 2020 A",
+  "category": "分场",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "按场次与适用地区对照，见分场及卷型另核表",
+  "items": 15,
+  "listeningStatus": "可读 8 组听力原文",
+  "listeningGroups": 8,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I hate flying. I'd much rather go by bus or train."
+        },
+        {
+          "speaker": "A",
+          "text": "Let's go by train. It's fine with me."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "How will the speakers travel?",
+          "choices": [
+            "By bus.",
+            "By train.",
+            "By plane."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Dad! I found an interesting tree. I want to take a picture of it. Can I use your camera?"
+        },
+        {
+          "speaker": "A",
+          "text": "Sure. I'll get it for you after dinner."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What will the man do for his daughter?",
+          "choices": [
+            "Find a tree.",
+            "Take a picture.",
+            "Get a camera."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How come you're late for class, Mary?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sorry, sir. I got stuck in traffic."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What is the most probable relationship between the speakers?",
+          "choices": [
+            "Teacher and student.",
+            "Father and daughter.",
+            "Employer and employee."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Excuse me, is this seat taken?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sorry, my friend's sitting here. He's just gone to get some snacks before the show starts."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "Where does this conversation most probably take place?",
+          "choices": [
+            "At a theater.",
+            "In a hospital.",
+            "At a restaurant."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I'm still not sure which ice cream I should buy."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, not that one. It's cheap and popular, but these others taste much better."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What matters most to the man when buying an ice cream?",
+          "choices": [
+            "Price.",
+            "Taste.",
+            "Popularity."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–8",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Well, at last. I've been waiting on this phone for over ten minutes."
+        },
+        {
+          "speaker": "B",
+          "text": "I'm sorry, sir. This is a holiday season, and all of our lines were busy! What can I do for you?"
+        },
+        {
+          "speaker": "A",
+          "text": "I need to book a flight from New York to Boston leaving on the twenty fourth and returning on the twenty seventh."
+        },
+        {
+          "speaker": "B",
+          "text": "What time of day do you want to leave, sir?"
+        },
+        {
+          "speaker": "A",
+          "text": "I have to leave in the morning. I have an evening appointment in Boston."
+        },
+        {
+          "speaker": "B",
+          "text": "I'm sorry, sir, but the morning plane is full. This is the holiday season, you know. Would you like something in the early afternoon?"
+        },
+        {
+          "speaker": "A",
+          "text": "No, that's not convenient. In fact, it's impossible. My brother is getting married and I must be at the wedding practice at five o'clock."
+        },
+        {
+          "speaker": "B",
+          "text": "I'm sorry, sir, but..."
+        },
+        {
+          "speaker": "A",
+          "text": "I know, I know. It's the holiday season. Tell me what's available on the twenty third..."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "On which day does the man plan to return?",
+          "choices": [
+            "The 23rd.",
+            "The 24th.",
+            "The 27th."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What is the man going to do in Boston?",
+          "choices": [
+            "Get married.",
+            "Have a job interview.",
+            "Attend a wedding practice."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "Which word best describes the man?",
+          "choices": [
+            "Excited.",
+            "Anxious.",
+            "Optimistic."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "9–11",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "So, how are things going, Steve?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I was feeling great on Saturday, but I started to feel sick on Sunday afternoon. I'm really worried because I have to give a presentation on Friday."
+        },
+        {
+          "speaker": "B",
+          "text": "What seems to be the problem?"
+        },
+        {
+          "speaker": "A",
+          "text": "I thought I had the flu, but the doctor said it was just a bad cold. He gave me some pills for my blocked nose and fever, but they don't seem to help."
+        },
+        {
+          "speaker": "B",
+          "text": "Listen, forget about the pills! I have just the thing to get rid of bad colds. You see, my mom is really into Traditional Chinese Medicine."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, no thanks."
+        },
+        {
+          "speaker": "B",
+          "text": "Come on! Give it a try. Just take some of my mom's Chinese medicine, and you'll be up and dancing around in no time."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I guess. Nothing else seems to be doing the job."
+        },
+        {
+          "speaker": "B",
+          "text": "Great. I'll come by your place at 7:30. See you then."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "When did the man begin to feel sick?",
+          "choices": [
+            "On Friday.",
+            "On Saturday.",
+            "On Sunday."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What is the man's health problem?",
+          "choices": [
+            "He has a cold.",
+            "He has the flu.",
+            "He has a runny nose."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What will the man most probably do?",
+          "choices": [
+            "Rest without treatment.",
+            "Continue to take the pills.",
+            "Try Traditional Chinese Medicine."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "12–15",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Hi, I'm Chris, and I'm the president of the college environmental awareness club. Before we get started, I'd like to thank everyone for coming down to the lake today to help with the cleaning-up project. As you probably know, we're going to be cleaning up all of the garbage here at the lake area. We'll begin by dividing into two ten-person teams—one team will pick up litter in the picnic area and along the jogging path, and one will collect garbage found along the bank of the lake. We'll be putting the litter in these plastic trash bags. Throw any bottles and cans you find into these boxes, and we'll take them to the recycling center later. A local company has donated these “Do Not Litter” signs to the club. So we'll need a couple of people to place them around the lake when we are finished. OK, everyone who wants to clean up around picnic tables and along the jogging path, raise your hands."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "How will the club members work?",
+          "choices": [
+            "In pairs.",
+            "In five-person teams.",
+            "In ten-person teams."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "Where will the club members put the bottles and cans?",
+          "choices": [
+            "Into boxes.",
+            "Into trash bags.",
+            "Into garbage cans."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "Where will the “Do Not Litter” signs be put up?",
+          "choices": [
+            "In the club office.",
+            "Around the lake.",
+            "At a local company."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What is the speech mainly about?",
+          "choices": [
+            "A cleaning-up activity.",
+            "A recycling center tour.",
+            "A fund-raising campaign."
+          ],
+          "score": 1.5
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

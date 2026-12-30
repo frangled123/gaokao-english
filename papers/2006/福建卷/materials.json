@@ -1,0 +1,1522 @@
+{
+  "year": 2006,
+  "paper": "福建卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "沪江英语、夜雨聆风 336770",
+  "items": 86,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How much are the tickets?"
+        },
+        {
+          "speaker": "B",
+          "text": "They're 15 pounds each, but student tickets are half price."
+        },
+        {
+          "speaker": "A",
+          "text": "Could I have two student tickets please?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "How much will the man pay for the tickets?",
+          "choices": [
+            "£7.5.",
+            "£15.",
+            "£50."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Excuse me. I just want to check the boarding gate for BA16 to London. Is it Gate 22?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, it's just changed. Gate 25, down that way on the right."
+        },
+        {
+          "speaker": "A",
+          "text": "Thanks."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "Which is the right gate for the man's flight?",
+          "choices": [
+            "Gate 16.",
+            "Gate 22.",
+            "Gate 25."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Do you live very far from your school?"
+        },
+        {
+          "speaker": "A",
+          "text": "About 8 kilometers, but it doesn't seem that far. There isn't much traffic along this road. It's great to go by bike."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "How does the man feel about going to school by bike?",
+          "choices": [
+            "Happy.",
+            "Tired.",
+            "Worried."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Now, can we get the computers before Wednesday?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, it depends. If it's less than 10 kilometers, we can deliver them on Tuesday, but if it's farther away, it'll be on Thursday. Where is your office?"
+        },
+        {
+          "speaker": "B",
+          "text": "Just round the corner."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "When can the woman get the computers?",
+          "choices": [
+            "On Tuesday.",
+            "On Wednesday.",
+            "On Thursday."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "You can't wear that, John. It's black."
+        },
+        {
+          "speaker": "A",
+          "text": "What's wrong with a black shirt? Everybody has a black shirt."
+        },
+        {
+          "speaker": "B",
+          "text": "It doesn't look like you're going to a party."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What does the woman think of the shirt for the party?",
+          "choices": [
+            "The size is not large enough.",
+            "The material is not good.",
+            "The color is not suitable."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hello, may I speak to Mr. Brown?"
+        },
+        {
+          "speaker": "B",
+          "text": "I am sorry, he is out for lunch. Would you like to leave a message?"
+        },
+        {
+          "speaker": "A",
+          "text": "Err, what time do you expect him back?"
+        },
+        {
+          "speaker": "B",
+          "text": "Say, in half an hour."
+        },
+        {
+          "speaker": "A",
+          "text": "Thank you, I'll try back later."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "What can we learn about Mr. Brown?",
+          "choices": [
+            "He is in his office.",
+            "He is at a meeting.",
+            "He is out for a meal."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What will the man probably do next?",
+          "choices": [
+            "Call back.",
+            "Come again.",
+            "Leave a message."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Welcome to Youth Hotel, can I help you?"
+        },
+        {
+          "speaker": "A",
+          "text": "I'd like a room for the night."
+        },
+        {
+          "speaker": "B",
+          "text": "Would you like a single room, a double room or a room for three?"
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, a single room please. Can I pay by check?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure, fill in this form please."
+        },
+        {
+          "speaker": "A",
+          "text": "Need my student card number?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, just your address and telephone number."
+        },
+        {
+          "speaker": "A",
+          "text": "OK, here is the form."
+        },
+        {
+          "speaker": "B",
+          "text": "Very well. Here is your key to room 212."
+        },
+        {
+          "speaker": "A",
+          "text": "Thank you!"
+        },
+        {
+          "speaker": "B",
+          "text": "Have a good stay!"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What kind of room does the man want to take?",
+          "choices": [
+            "A single room.",
+            "A double room.",
+            "A room for three."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What does the man need to put in the form?",
+          "choices": [
+            "Telephone and student card numbers.",
+            "Student card number and address.",
+            "Address and telephone number."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–12",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hi, you must be that new secretary, welcome! I'm Tom Robinson from public relations."
+        },
+        {
+          "speaker": "B",
+          "text": "Hi, Mr. Robinson, Thanks. My name is Lisa Jones, working in sales now."
+        },
+        {
+          "speaker": "A",
+          "text": "Please call me Tom, Lisa."
+        },
+        {
+          "speaker": "B",
+          "text": "OK, Tom. Have you worked here long?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, over 20 years."
+        },
+        {
+          "speaker": "B",
+          "text": "Wow that is a long time. Do you enjoy working here?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, yes. I suppose I took the job because err well the money is good, and it's a good place to work in, but to be honest, what I really enjoy is the chance to go abroad, just visiting other countries. That's the best thing."
+        },
+        {
+          "speaker": "B",
+          "text": "That's nice, for me the best thing about working here is that I live close to the office, I can go home for lunch, and I don't have to worry about the traffic."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What is the relationship between the speakers?",
+          "choices": [
+            "Fellow clerks.",
+            "Boss and secretary.",
+            "Customer and salesperson."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What does the man like about his job?",
+          "choices": [
+            "Living close to the office.",
+            "Chances to go abroad.",
+            "Nice people to work with."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What do we know about the woman?",
+          "choices": [
+            "She likes traveling.",
+            "She is new to the company.",
+            "She works in public relations."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13–16",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Now Cathy, do you know when the visitors from India are coming?"
+        },
+        {
+          "speaker": "B",
+          "text": "We offered them three choices: the end of March, the middle of April and the beginning of May, and they chose the earliest one which is good actually with exams coming up in May."
+        },
+        {
+          "speaker": "A",
+          "text": "Right. And how many are coming? Did you say about 12?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, they said 12 at first, but changed to 10 this morning."
+        },
+        {
+          "speaker": "A",
+          "text": "Good, we have 8 weeks to prepare, here are my suggestions. On the first day, a welcome party, then they can visit the schools in the district on the second and third days."
+        },
+        {
+          "speaker": "B",
+          "text": "We've got to remember this group wants to look at how computers are being used in the classroom."
+        },
+        {
+          "speaker": "A",
+          "text": "Exactly, so I want to ask Mr. Goodman to give them a talk on this on the afternoon of the third day."
+        },
+        {
+          "speaker": "B",
+          "text": "That'll fit in very nicely."
+        },
+        {
+          "speaker": "A",
+          "text": "And on their last day, they want to do some sightseeing, we could take them on a tour of London but many of them may have been there already, and Scotland will be too far away."
+        },
+        {
+          "speaker": "B",
+          "text": "Why not take them for a walk along the coast, it should be interesting."
+        },
+        {
+          "speaker": "A",
+          "text": "Good idea! Cathy I'm sure they'll like it."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "When will the visitors come?",
+          "choices": [
+            "In March.",
+            "In April.",
+            "In May."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "How many visitors are coming?",
+          "choices": [
+            "8.",
+            "10.",
+            "12."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What will the visitors do on the second day?",
+          "choices": [
+            "Go to a party.",
+            "Visit schools.",
+            "Attend a lecture."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "Where will the visitors go on the final day?",
+          "choices": [
+            "To London.",
+            "To Scotland.",
+            "To the coast."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "17–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "There are many interesting stories about how a baby learns to say its first word. Now Mark, would you like to share your story with us?"
+        },
+        {
+          "speaker": "A",
+          "text": "OK, here's my story, I was about 18 months old I think and I had just started saying my first word. Every time a truck went by, I would shout a word that sounded like truck, but to everyone else, it sounded nothing like it. My parents tried to correct me, but failed. Then, about three months later, we traveled to New York, as we were waiting for our plane at the airport. I looked out of a huge window, at that very moment I saw the largest truck in the world, I had to tell someone about this. I turned to my father who was standing next to about a thousand people waiting for various flights and screamed “Truck! Truck!” My father tried hard to shut me up, but I was so excited, I kept screaming my special word. My poor mother decided she didn't know this baby and then ran into the ladies-room where she hid until I finally stopped. Well, I learned how to say truck correctly, and soon I was talking like a normal child. However, my parents will never forget the very first word I produced in my life."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "What is the first word the baby tried to say?",
+          "choices": [
+            "Truck.",
+            "OK.",
+            "Duck."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "How old was the baby when he learned to say that word correctly?",
+          "choices": [
+            "About 18 months.",
+            "About 21 months.",
+            "About 24 months."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "What did the father do when the baby screamed that word at the airport?",
+          "choices": [
+            "He corrected the baby.",
+            "He tried to stop the baby.",
+            "He hid himself somewhere."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "Why did the mother pretend not to know the baby?",
+          "choices": [
+            "She got angry with the father.",
+            "She was frightened by the noise.",
+            "She felt uneasy about the noisy baby."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。\n例：It is generally considered unwise to give a child ______ he or she wants.\nA. however　B. whatever　C. whichever　D. whenever\n答案是 B。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q21",
+          "number": "21",
+          "stem": "—Who called me this morning when I was out?\n—A man calling ______ Robert.",
+          "score": 1,
+          "choices": [
+            "him",
+            "himself",
+            "his",
+            "不填"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q22",
+          "number": "22",
+          "stem": "Look out! Don’t get too close to the house ______ roof is under repair.",
+          "score": 1,
+          "choices": [
+            "whose",
+            "which",
+            "of which",
+            "that"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q23",
+          "number": "23",
+          "stem": "Sorry, Madam. You’d better come tomorrow because it’s ______ the visiting hours.",
+          "score": 1,
+          "choices": [
+            "during",
+            "at",
+            "beyond",
+            "before"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q24",
+          "number": "24",
+          "stem": "Ladies and gentlemen, please fasten your seat belts. The plane ______.",
+          "score": 1,
+          "choices": [
+            "takes off",
+            "is taking off",
+            "has taken off",
+            "took off"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q25",
+          "number": "25",
+          "stem": "—How long do you think it will be ______ China sends a manned spaceship to the moon?\n—Perhaps two or three years.",
+          "score": 1,
+          "choices": [
+            "when",
+            "until",
+            "that",
+            "before"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q26",
+          "number": "26",
+          "stem": "Green products are becoming more and more popular because they are environmentally ______.",
+          "score": 1,
+          "choices": [
+            "friendly",
+            "various",
+            "common",
+            "changeable"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q27",
+          "number": "27",
+          "stem": "If it were not for the fact that she ______ sing, I would invite her to the party.",
+          "score": 1,
+          "choices": [
+            "couldn’t",
+            "shouldn’t",
+            "can’t",
+            "might not"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q28",
+          "number": "28",
+          "stem": "She ______ Japanese when she was in Japan. Now she can speak it freely.",
+          "score": 1,
+          "choices": [
+            "picked out",
+            "made out",
+            "made up",
+            "picked up"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q29",
+          "number": "29",
+          "stem": "I’m sure you’d rather she went to school by bus, ______?",
+          "score": 1,
+          "choices": [
+            "hadn’t you",
+            "wouldn’t you",
+            "aren’t I",
+            "didn’t she"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q30",
+          "number": "30",
+          "stem": "______ homework did we have to do that we had no time to take a rest.",
+          "score": 1,
+          "choices": [
+            "So much",
+            "Too much",
+            "Too little",
+            "So little"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q31",
+          "number": "31",
+          "stem": "The moment the 28th Olympic Games ______ open, the whole world cheered.",
+          "score": 1,
+          "choices": [
+            "declared",
+            "have been declared",
+            "have declared",
+            "were declared"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q32",
+          "number": "32",
+          "stem": "The workers will go on strike if the demands they ______ put forward are turned down.",
+          "score": 1,
+          "choices": [
+            "could",
+            "would",
+            "不填",
+            "had"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q33",
+          "number": "33",
+          "stem": "______ for the breakdown of the school computer network, Alice was in low spirits.",
+          "score": 1,
+          "choices": [
+            "Blaming",
+            "Blamed",
+            "To blame",
+            "To be blamed"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q34",
+          "number": "34",
+          "stem": "—It’s burning hot today, isn’t it?\n—Yes. ______ yesterday.",
+          "score": 1,
+          "choices": [
+            "So was it",
+            "So it was",
+            "So it is",
+            "So is it"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q35",
+          "number": "35",
+          "stem": "Always read the ______ on the bottle carefully and take the right amount of medicine.",
+          "score": 1,
+          "choices": [
+            "explanations",
+            "instructions",
+            "descriptions",
+            "introductions"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36–55",
+      "section": "第二部分 英语知识运用 第二节 完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，掌握其大意，然后从各题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 30.0,
+      "passage": "The battle was followed by a terrible storm. Therefore, it wasn’t until October 26 that Vice-Admiral（海军中将） Collingwood was [[Q36]] to send off his report to Britain [[Q37]] the victory and Nelson’s death.\nHe chose [[Q38]] the task one of the smallest ships in his fleet, Pickle, [[Q39]] by Captain Lapenotiere. In spite of [[Q40]] winds and rough seas, Pickle made the [[Q41]] of more than 1,000 miles in just over eight days, [[Q42]] Falmouth on the morning of November 4.\nFrom there, Captain Lapenotiere [[Q43]] a fast post chaise（轻便马车） to London, traveling [[Q44]] for 37 hours. He reached the Admiralty in Whitehall at 1 a. m. on Wednesday, November 6—less than 11 days after he had [[Q45]] Collingwood.\nMost of the officials had gone to bed [[Q46]], but the secretary was still [[Q47]] in the famous Board Room. Lapenotiere hurried in and [[Q48]] the report with the simple words: “Sir, we have gained a great victory. But we have [[Q49]] Lord Nelson.”\nCopies of the report were quickly made and [[Q50]] to the Prime Minister and King George Ⅲ. A special edition of a [[Q51]] was rushed out and delivered all over the country.\nThe atmosphere of public [[Q52]] for the victory was weakened by widespread sorrow for the [[Q53]] of Nelson. As one poet later wrote: “The victory of Trafalgar was [[Q54]], indeed, with the usual forms of rejoicing（欢庆）, [[Q55]] they were without joy.”",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "eager",
+            "anxious",
+            "able",
+            "sure"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "announcing",
+            "telling",
+            "mentioning",
+            "warning"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "with",
+            "from",
+            "for",
+            "among"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "seated",
+            "brought",
+            "owned",
+            "led"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "strong",
+            "weak",
+            "warm",
+            "light"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "distance",
+            "flight",
+            "voyage",
+            "march"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "leaving for",
+            "arriving at",
+            "staying in",
+            "sailing for"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "made",
+            "took",
+            "kept",
+            "sat"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "freely",
+            "aimlessly",
+            "slowly",
+            "continuously"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "seen",
+            "found",
+            "told",
+            "left"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "long before",
+            "long ago",
+            "before long",
+            "long after"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "on leave",
+            "on business",
+            "at work",
+            "at sea"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "took over",
+            "handed over",
+            "gave out",
+            "turned out"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "defeated",
+            "beaten",
+            "missed",
+            "lost"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "sent",
+            "carried",
+            "suggested",
+            "written"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "book",
+            "newspaper",
+            "weekly",
+            "magazine"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "hope",
+            "search",
+            "desire",
+            "happiness"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "return",
+            "failure",
+            "death",
+            "injury"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "congratulated",
+            "celebrated",
+            "gained",
+            "reported"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "and",
+            "so",
+            "for",
+            "but"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "56–59",
+      "section": "第三部分 阅读理解 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。〔〕表示划线范围。",
+      "score": 8,
+      "passage": "Getting paid to talk about the World Cup is a great job. I’m not a football commentator（评论员）, though—just an English teacher in Japan.\nI came to Japan two years ago, and didn’t think I would stay, but Japan has that effect on you. 〔People often end up living here longer than they planned.〕 I think it’s best to teach in a bigger city where there are other foreigners to mix with, rather than a small town where English teachers often complain of feeling like a goldfish in a bowl. Many people choose to live in Tokyo, of course, which is good for the nightlife factor. But I’d say that for general quality of living, cities of neither too large nor too small, like Sapporo where I live, are better choices.\nI teach English privately, which means I’m my own boss. If you want to devote yourself to private teaching, it’s well worth doing a TEFL course first, because your lessons will be much better for it. The problem with private teaching is finding students; it took me a year to build up a full schedule（日程表） of private lessons, so I started out teaching in schools part time.\nMost of my foreign friends here work full-time for big English conversation schools. The salary is fine to live on. But whether you can save money depends on how much going out and traveling you do here.\nThe schools are 〔reluctant〕 to take time off — even teachers with tickets for the England-Argentina game had trouble getting the day off.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "From the passage we know in Japan the writer likes to live in ______.",
+          "score": 2,
+          "choices": [
+            "Tokyo",
+            "a small town",
+            "a city of middle size",
+            "a big city"
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "According to the writer, one had better ______ first to do private teaching better.",
+          "score": 2,
+          "choices": [
+            "take a TEFL course",
+            "decide his or her own lessons",
+            "find students",
+            "build up a full schedule"
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "The underlined sentence in the second paragraph implies that ______.",
+          "score": 2,
+          "choices": [
+            "there are many foreigners in Japan",
+            "Japan is good for nightlife",
+            "they can teach English privately in Japan",
+            "Japan has something more attractive than expected"
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "The underlined word “reluctant” in the passage may probably mean ______.",
+          "score": 2,
+          "choices": [
+            "kind",
+            "unwilling",
+            "free",
+            "careless"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "60–63",
+      "section": "第三部分 阅读理解 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 8,
+      "passage": "As skies are filled with millions of migrating（迁徙） birds, European scientists say the seasonal wonder appears to be strange: The fatter the bird, the better it flies.\nThe results of their study led to a theory opposite to a central one of aerodynamics（空气动力学）, which says that the power needed to fly increases with weight.\nFor birds, obviously, the cost of flying with heavy fat is much smaller than we used to think. Researchers found that red knot wading birds double their normal body weight of 100 grams before making their twice-a-year nonstop flight between the British Isles and the Russian Arctic. Distance: 5,000 kilometers.\nAnother study in the magazine Nature measured the advantage of flying in an aerodynamic group which allows birds to save energy by flying smoothly and quietly in the lead bird’s air stream.\nFlying in groups, their heart rates were 14.5 percent lower than flying alone, according to Henri, a French scientist. The findings help explain how birds complete difficult migrations. Researchers had thought that thinner, stronger birds would have the best chance to survive.\nThe first study suggests that building up fat to be burnt as fuel during the migration is worth more than the energy it takes to carry the additional weight.\nIn the study, researchers said their team studied the birds flown at different body weights during 28 simulated（模拟的） flights. They forced a small amount of special water into the birds’ bodies so that they could measure the amount of energy burnt during the flight.",
+      "parts": [
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "A red knot wading bird of 100 grams will probably weigh ______ before making its nonstop migrating flight.",
+          "score": 2,
+          "choices": [
+            "50 grams",
+            "100 grams",
+            "150 grams",
+            "200 grams"
+          ]
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "During their migrating flight, red knot wading birds can save energy by flying ______.",
+          "score": 2,
+          "choices": [
+            "separately",
+            "alone",
+            "in groups",
+            "in pairs"
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "A ______ red knot wading bird has a better chance to survive during its migrating flight.",
+          "score": 2,
+          "choices": [
+            "stronger",
+            "weaker",
+            "thinner",
+            "fatter"
+          ]
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "The best title for this passage may probably be ______.",
+          "score": 2,
+          "choices": [
+            "Birds Thin Down For Journey",
+            "Birds Fatten Up For Journey",
+            "How Birds Build Up Fat For Journey",
+            "How Birds Burn Energy For Journey"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "64–67",
+      "section": "第三部分 阅读理解 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 8,
+      "passage": "Café Hub\nNext to the Castle lies The Hub, home of the Edinburgh International Festival and one of the most talked about spots in town. Our café is open every day for mouth-watering lunches, snacks and fine dining. Come in and enjoy the atmosphere of The Hub, or watch the world go by from our beautiful terrace.\nThe Hub, Castlehill, Royal Mile, Edinburgh. Open every day from 9:30 a. m. till late.\nTel: 0131 473 2067 www.thehub-edinburgh.com\nFarm World\nEnjoy being “A Farmer for a Day”. Join in delivering and feeding our spring babies—bottle feeding sessions twice daily. Fun for all family. Horse Rides, BMX Bikes Cross Country Course, Tractor Ride through 600 acres, New Adventure Playground, Nature Trails. Full details on website.\nOpen: May-Oct Wednesdays to Saturdays and daily during school holidays 11 a. m. -5 p. m.\nTel: 01797 260256/260321 www.farmworld-rye.co.uk\nEnter the Europe-wide student competition!\nAre you curious, creative and energetic? Are you interested in the new media? Are you between 12 and 19 years of age? Then Join Multimedia 2006 is for you!\nYour challenge will be to build a team and develop a multimedia presentation in English—based on one of three different topics. You can register（报名） between May 1 and June 15, 2006 and will have to turn in your entry before September 15, 2006.\nThe rewards are wonderful: £150,000 in prize for schools and teams and the chance to attend a European student camp - plus new experiences, an opportunity to make friends throughout Europe!\nFor further information and registration forms go to: www.siemens.com/join_multimedia.",
+      "parts": [
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "You’ll have to register first if you want ______.",
+          "score": 2,
+          "choices": [
+            "to enjoy delicious food",
+            "to try Tractor Ride through 600 acres",
+            "to enter the Europe-wide student competition",
+            "to watch the world go by from the beautiful terrace"
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "According to the passage, there will be ______ rewards for the Europe-wide student competition.",
+          "score": 2,
+          "choices": [
+            "only one",
+            "two",
+            "three",
+            "four"
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "You can visit Farm World ______.",
+          "score": 2,
+          "choices": [
+            "on Monday in May",
+            "any day in October",
+            "at 2 p. m. at Christmas",
+            "at 10:30 a. m. during school holidays"
+          ]
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "From the advertisements above, we can learn that ______.",
+          "score": 2,
+          "choices": [
+            "Café Hub is a popular place in the local area",
+            "families can enjoy Horse Rides on New Adventure Playground",
+            "Farm World provides lunches, snacks and fine dining.",
+            "the Europe-wide student competition will be held on June 15, 2006"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "68–71",
+      "section": "第三部分 阅读理解 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 8,
+      "passage": "There are two main forms of teaching in Nottingham University: seminar（研讨会） and lecture. They are very different from the sort of teaching most often used in schools and colleges.\nIn seminars you will be taught with discussion focusing on a text or topic set in advance in a friendly and informal atmosphere. The purpose is to provide an opportunity to try out new ideas and to think through difficulties with fellow-learners. Students develop friendships through groups, as well as learning more about other people’s ideas. You can also know your tutors as an individual rather than a face at the end of the room.\nLectures are the most formal. There may be over a hundred in the audience and the lecture will last about fifty minutes. The value of the lecture is that it can present to a large number of people information which is not readily available in books, that it can give you an opportunity to hear a specialist develop a coherent（有条理的） argument, and that it can show visual material to a wide audience.\nYour typical week’s work will feel strange after school or college since there are fewer timetabled teaching hours. Each week in the first year you may attend about six lectures and four to six seminars or tutorials（辅导）. For the rest of the time you are working on your own, doing the necessary reading in preparation for tutorials or writing seminar papers. When writing an essay or carrying out project work, you can often discuss with your tutor about the title and topic.",
+      "parts": [
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "The purpose of the passage is ______.",
+          "score": 2,
+          "choices": [
+            "to introduce two main forms of teaching",
+            "to persuade you to try out new ideas",
+            "to stress the importance of discussion",
+            "to make you believe that seminar is more helpful"
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "One of the values of the lecture is ______.",
+          "score": 2,
+          "choices": [
+            "to make friends through groups",
+            "to learn more about other people’s ideas",
+            "to offer a chance to discuss with a specialist",
+            "to present to students information not found in books"
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "Your typical week’s work in the university will feel strange because ______.",
+          "score": 2,
+          "choices": [
+            "you may have no project work after class",
+            "you may give lectures and seminars",
+            "you may have fewer timetabled teaching hours",
+            "you may write seminar papers with fellow-learners"
+          ]
+        },
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "We can learn from the passage that ______.",
+          "score": 2,
+          "choices": [
+            "seminar is better than lecture",
+            "lecture is better than seminar",
+            "seminar is more formal than lecture",
+            "lecture is more formal than seminar"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "72–75",
+      "section": "第三部分 阅读理解 E",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。〔〕表示划线范围。",
+      "score": 8,
+      "passage": "Despite the high technology and investment（投资） in flood defences by the Environment Agency（环保局），there is no way to stop all flooding—sooner or later nature will produce something that will beat even the strongest defences.\nWarning people of this danger is very important if we are to prevent the great loss of life seen fifty-three years ago. Indeed if the Flood Warning system that currently exists had been around on that cold, stormy night in January 1953, many lives would have been spared.\nThe Environment Agency took over the role of flood warning in 1995 from the police who had to go door to door or sound alarms to get the news out. The service is being constantly improved and a combination of better technology and increased investment following the Easter Floods of 1998 has led to the creation of Floodline and an automatic（自动） messaging system that can warn thousands of people in very little time.\nFloodline 0845 988 1188 offers information and advice 24 hours a day and if warnings are in place, callers can get information either from local updates or by using a quickdial code for their area.\nThe Flood Warning team in Kent has also sent letters to the people living close to the rivers or the sea and invited them to join the AVM (automated voice messaging) system. Anyone choosing to take up this free service will receive a recorded message directly to their home, business or 〔pager〕 telling them of the level of warning, giving them as much time as possible to carry out their flood plan and save items that cannot be replaced if lost or damaged, such as photographs or children’s favorite toys.",
+      "parts": [
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "Choose the correct statements from the following according to the passage.\na. Many people lost their lives in the flood in 1953.\nb. The Flood Warning system was already in use in 1953.\nc. Flood defences can stop all flooding.\nd. The Environment Agency began to warn people of flood in 1995.\ne. Floodline was created after the Easter Floods of 1998.",
+          "score": 2,
+          "choices": [
+            "a, b, c",
+            "b, c, d",
+            "a, c, e",
+            "a, d, e"
+          ]
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "What does the underlined word “pager” mean in the passage?",
+          "score": 2,
+          "choices": [
+            "A boy employed to carry luggage in hotels.",
+            "A piece of equipment designed to receive and show messages.",
+            "A page of papers written to offer messages.",
+            "A person invited to write pages of messages."
+          ]
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "People can easily get information and advice about flood any time of the day from ______.",
+          "score": 2,
+          "choices": [
+            "automatic messaging system",
+            "Floodline 0845 988 1188",
+            "the Flood Warning team in Kent",
+            "automated voice messaging system"
+          ]
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "The best title for this passage may probably be ______.",
+          "score": 2,
+          "choices": [
+            "Environment Agency",
+            "Technology In Flood Defences",
+            "Flood Warning System",
+            "Easter Floods"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "76–85",
+      "section": "第四部分 写作 第一节 短文改错",
+      "task": "综合运用",
+      "stem": "此题要求改正所给短文中的错误。对标有题号的每一行作出判断：如无错误，在该行右边横线上画一个勾（√）。如有错误（每行只有一个错误），则按下列情况改正：\n此行多一个词：把多余的词用斜线（＼）划掉，在该行右边横线上写出该词，并也用斜线划掉。\n此行缺一个词：在缺词处加一个漏字符号（^），在该行右边横线上写出该加的词。\n此行错一个词：在错的词下划一横线，在该行右边横线上写出改正后的词。\n注意：原行没有错的不要改。",
+      "score": 10,
+      "passage": "Dear John,\nL1  Last summer I take a part-time job in the International\nL2  Camp for children. I have been told one more worker\nL3  will be needed this year and I think you are fit it. How\nL4  about join us? The camp is at the foot of a small hill\nL5  close to a river. It is so a beautiful place! We can hear\nL6  birds singing happy all around. Everybody sleeps in\nL7  tents, that is very exciting. We usually work only five\nL8  hours a day, so we will have plenty of spare time visit the\nL9  area and have a fun. I am sure it will be an unforgettable\nL10  experience. If you have interests in it, reply to me soon.\nYours,\nLi Ping",
+      "parts": [
+        {
+          "key": "Q76",
+          "number": "76",
+          "stem": "第 1 行",
+          "score": 1
+        },
+        {
+          "key": "Q77",
+          "number": "77",
+          "stem": "第 2 行",
+          "score": 1
+        },
+        {
+          "key": "Q78",
+          "number": "78",
+          "stem": "第 3 行",
+          "score": 1
+        },
+        {
+          "key": "Q79",
+          "number": "79",
+          "stem": "第 4 行",
+          "score": 1
+        },
+        {
+          "key": "Q80",
+          "number": "80",
+          "stem": "第 5 行",
+          "score": 1
+        },
+        {
+          "key": "Q81",
+          "number": "81",
+          "stem": "第 6 行",
+          "score": 1
+        },
+        {
+          "key": "Q82",
+          "number": "82",
+          "stem": "第 7 行",
+          "score": 1
+        },
+        {
+          "key": "Q83",
+          "number": "83",
+          "stem": "第 8 行",
+          "score": 1
+        },
+        {
+          "key": "Q84",
+          "number": "84",
+          "stem": "第 9 行",
+          "score": 1
+        },
+        {
+          "key": "Q85",
+          "number": "85",
+          "stem": "第 10 行",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "第四部分 第二节",
+      "section": "第四部分 写作 第二节 书面表达",
+      "task": "书面表达",
+      "stem": "假如你们学校“英语爱好者俱乐部”将对“良好饮食习惯”这一话题进行讨论。请根据下列提示，用英语写一篇发言稿。内容要点应包括：\n部分同学的饮食习惯　不吃早餐、爱吃零食、偏食、饮食过量\n良好的饮食习惯　饮食多样化、饮食定时定量\n个人看法　重要性：有助于身体健康……\n注意：\n1．发言稿必须包括所有内容要点，可适当发挥。\n2．发言稿开头与结尾已为你写好，不计入总词数。\n3．词数为 100 左右。\n4．参考词汇：偏食 be particular about food　零食 snack\nDear friends,\nAs we all know, we are what we eat. Therefore, it’s very important for us to form healthy eating habits.\n______\nThat’s all. Thank you!",
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "请按要求写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

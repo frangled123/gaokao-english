@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="10mm" height="10.0mm" viewBox="0 0 120 120" fill="#111">
+<g id="grey-sky"><rect width="120" height="120" rx="6" fill="#cacaca"/></g>
+<g id="water"><path d="M0 88H120V113Q120 120 113 120H7Q0 120 0 113Z" fill="#787878"/></g>
+<g id="far-bank"><path d="M0 83H27V79H34V82H43V76H50V80H56V78H59V83H69V77H74V80H82V73H85V80H118V89H0Z" fill="#646464"/></g>
+<g id="walkway"><path fill="#343434" d="M25 38H96V46H25Z"/><path d="M32 45L37 39L42 45L47 39L52 45L57 39L62 45L67 39L72 45L77 39L82 45L87 39" stroke="#aaa" stroke-width="1.6" fill="none"/></g>
+<g id="road"><path d="M0 70H120V80H99Q86 82 77 78Q58 73 40 78Q28 82 8 80H0Z" fill="#343434"/></g>
+<g id="suspension"><path d="M17 35Q13 51 0 63M103 35Q107 51 120 63" stroke="#454545" stroke-width="4" fill="none"/></g>
+<g id="tower-0"><g transform=""><path d="M10 92V84H14V42H12V35H14L17 21L20 35H23V31L26 15L30 31V35H32L35 23L38 35V41H36V85H40V92Z" fill="#232323"/><path d="M16 46H20V68H16ZM29 46H33V68H29ZM21 40H30V44H21Z" fill="#666"/><path d="M10 94L42 94L37 98L43 102L24 105L35 109L12 107L18 104L9 99Z" fill="#4a4a4a"/></g></g>
+<g id="tower-1"><g transform="translate(120 0) scale(-1 1)"><path d="M10 92V84H14V42H12V35H14L17 21L20 35H23V31L26 15L30 31V35H32L35 23L38 35V41H36V85H40V92Z" fill="#232323"/><path d="M16 46H20V68H16ZM29 46H33V68H29ZM21 40H30V44H21Z" fill="#666"/><path d="M10 94L42 94L37 98L43 102L24 105L35 109L12 107L18 104L9 99Z" fill="#4a4a4a"/></g></g>
+<g id="ripples"><path d="M1 102H15M37 91H59M65 98H78M61 108H91M18 113H31M28 101H50M51 114H64M98 111H117" stroke="#b0b0b0" stroke-width="2"/></g>
+</svg>

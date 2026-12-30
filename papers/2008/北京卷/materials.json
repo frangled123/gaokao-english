@@ -1,0 +1,1401 @@
+{
+  "year": 2008,
+  "paper": "北京卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "2008 年 6 月 8 日新浪同期图版，署天利 100",
+  "items": 77,
+  "listeningStatus": "可读 11 组听力原文",
+  "listeningGroups": 11,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I had a very strange dream last night. I dreamt I won a competition."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, really? What did you win, money, a new car?"
+        },
+        {
+          "speaker": "A",
+          "text": "I won a holiday on a desert island. I hope it will come true."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What did the man win in his dream?",
+          "choices": [
+            "A holiday.",
+            "A new car.",
+            "Some money."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "We are having a little party at the weekend. Can you and Tom come?"
+        },
+        {
+          "speaker": "B",
+          "text": "That sounds nice. Thank you, but I'll have to check with Tom."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "Will the woman come to the party?",
+          "choices": [
+            "Maybe.",
+            "No.",
+            "Certainly."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "So, Jane, how long have you been an author?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, Tom, I didn't start writing until I was in my thirties. And I am over 70 now. So goodness, I must have been writing for about 40 years."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "How long has the woman been an author?",
+          "choices": [
+            "About 30 years.",
+            "About 40 years.",
+            "About 70 years."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Excuse me, do you have any batteries? I need some for my radio."
+        },
+        {
+          "speaker": "A",
+          "text": "Sure, they are over there, next to the pens."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What does the woman want?",
+          "choices": [
+            "A radio.",
+            "Some pens.",
+            "Some batteries."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Do you think you could give me a lift to the station?"
+        },
+        {
+          "speaker": "A",
+          "text": "I'm terribly sorry, I can't. I have to be at work by 8:30, I can call you a taxi, though."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What is the woman doing?",
+          "choices": [
+            "Asking for information.",
+            "Asking for an apology.",
+            "Asking for help."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How can I help you, Miss Johnson?"
+        },
+        {
+          "speaker": "B",
+          "text": "Hmm, first I'd like to order 30 coats, order No: P25G5."
+        },
+        {
+          "speaker": "A",
+          "text": "OK, order No: P25G5, coats: 30."
+        },
+        {
+          "speaker": "B",
+          "text": "Hmm, how much are they?"
+        },
+        {
+          "speaker": "A",
+          "text": "45 dollars each."
+        },
+        {
+          "speaker": "B",
+          "text": "OK, and gloves. Order No: P28D5. How much are they?"
+        },
+        {
+          "speaker": "A",
+          "text": "5 dollars a pair. How many do you need?"
+        },
+        {
+          "speaker": "B",
+          "text": "50."
+        },
+        {
+          "speaker": "A",
+          "text": "Gloves: 50 pairs. 5 dollars a pair, P28D5. OK."
+        },
+        {
+          "speaker": "B",
+          "text": "And shoes. Err, 25 pairs of order No: P26T5."
+        },
+        {
+          "speaker": "A",
+          "text": "Shoes: order No: P26T5, 25 pairs at 18 dollars a pair. Is that OK?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. That's fine."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "How many coats does the woman want?",
+          "choices": [
+            "25.",
+            "30.",
+            "50."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What is the order number for gloves?",
+          "choices": [
+            "P25G5.",
+            "P26T5.",
+            "P28D5."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hi, Mary, you're back. How was New York?"
+        },
+        {
+          "speaker": "B",
+          "text": "Great. Have you ever been there?"
+        },
+        {
+          "speaker": "A",
+          "text": "No."
+        },
+        {
+          "speaker": "B",
+          "text": "I think it's probably my favorite city."
+        },
+        {
+          "speaker": "A",
+          "text": "Really? What's so great about it? I heard it was quite dirty."
+        },
+        {
+          "speaker": "B",
+          "text": "In some parts, maybe. But there's just so much going on, the theaters, restaurants, shops and museums. They make London and Paris look like country towns. The only problem was the weather. It was freezing."
+        },
+        {
+          "speaker": "A",
+          "text": "What a shame!"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "Which city has the woman visited recently?",
+          "choices": [
+            "New York.",
+            "London.",
+            "Paris."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "What does the woman like about the city?",
+          "choices": [
+            "City life.",
+            "Weather.",
+            "Environment."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–11",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "And onto this morning's local traffic news: driving conditions have improved, now the early morning fog has gone. Rain is forecast for tonight, but it will be fine during the day. Traffic police have warned drivers to expect delays coming into town in the afternoon because of repairs to the Victoria Bridge. And lorries have been advised to go another way if possible."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "When will it rain?",
+          "choices": [
+            "In the morning.",
+            "In the afternoon.",
+            "At night."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "What will cause delays for traffic coming into town?",
+          "choices": [
+            "Rain.",
+            "A fog.",
+            "Bridge repairs."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "12–14",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "My husband and I had decided to buy a new house. And I'd made an appointment to see our bank manager. I'd never met him before and was a little nervous. I drove into town and was lucky enough to find a parking space outside the bank. I just started backing into the space when another car drove into it. I was very angry. I opened my window and shouted at the other driver. He ignored me and walked away. It took me 20 minutes to find another space. As soon as I had parked the car, I rushed into the bank. I was 10 minutes late for my appointment. I went to the manager's office, knocked and walked in. The manager was sitting behind his desk. He was the man who had taken my parking space."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "Why did the woman go to the bank?",
+          "choices": [
+            "To buy a new house.",
+            "To meet the manager.",
+            "To make an appointment."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What happened in the parking lot?",
+          "choices": [
+            "The woman quarreled with a stranger.",
+            "The woman failed to get her car parked in time.",
+            "The woman backed her car into the wrong place."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What did the woman think of the man when she first saw him?",
+          "choices": [
+            "Selfish.",
+            "Clever.",
+            "Respectful."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "15–17",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hello."
+        },
+        {
+          "speaker": "B",
+          "text": "Dad, it's me, Kirsty."
+        },
+        {
+          "speaker": "A",
+          "text": "Kirsty, how are you?"
+        },
+        {
+          "speaker": "B",
+          "text": "I am fine, but still a little tired."
+        },
+        {
+          "speaker": "A",
+          "text": "I can imagine. What's work like?"
+        },
+        {
+          "speaker": "B",
+          "text": "It's still too early to say. But I think it's going to be really good. It's a big company, but everybody's been so kind and helpful."
+        },
+        {
+          "speaker": "A",
+          "text": "And how about the city? Have you seen much of it yet?"
+        },
+        {
+          "speaker": "B",
+          "text": "I've seen a bit. It just seems such a big busy city. I don't see how I'll ever find my way around."
+        },
+        {
+          "speaker": "A",
+          "text": "I know. Big cities can seem really strange and frightening at first. Where are you living?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I found a tiny apartment, but it's in the downtown area and it's close to work."
+        },
+        {
+          "speaker": "A",
+          "text": "It all sounds really interesting. Hope you'll enjoy yourself there."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "How does the woman think about her work?",
+          "choices": [
+            "It is very good.",
+            "It is hard to say now.",
+            "It keeps her very busy."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "Where does the woman live now?",
+          "choices": [
+            "In her workplace.",
+            "In the city center.",
+            "In a big apartment."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "What are the two speakers talking about?",
+          "choices": [
+            "The woman's life in a new city.",
+            "The woman's travel experience.",
+            "The woman's co-workers."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "18–20",
+      "section": "听力 · 第11段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Doctor Stone, how did you become an expert on smell?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I didn't intend to in the first place, but when I was at university, there was a course on senses. The other senses seem to be more concrete somehow, but smell is so personal. I found it extremely interesting."
+        },
+        {
+          "speaker": "A",
+          "text": "Do you have any interesting information to give us about smells?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, let's see. Did you know that it's harder to forget smells than to forget facts? There have been experiments where people can pick out a particular smell 30 days after smelling it for the first time."
+        },
+        {
+          "speaker": "A",
+          "text": "Really? So smells can bring back more memories than...say music?"
+        },
+        {
+          "speaker": "B",
+          "text": "That seems to be the case."
+        },
+        {
+          "speaker": "A",
+          "text": "That's interesting. So what's your favorite smell?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, I have lots of different ones. The smell of the sea reminds me of happy family holidays and the smell of roses makes me think of my friend's house. Strangely enough, I like the smell of aircraft fuel at airports. Then I know I'm going to fly somewhere exciting. But it's the general smell of my garden in the rain that I really like the most. That means I am at home where I should be."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "What is the woman's view on smell?",
+          "choices": [
+            "It is personal.",
+            "It is concrete.",
+            "It is strange."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "What is special about smells?",
+          "choices": [
+            "They are as pleasant as music.",
+            "They can last about thirty days.",
+            "They make things more memorable."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "What is the woman's most favorite smell?",
+          "choices": [
+            "Smell of the sea.",
+            "Smell of her garden.",
+            "Smell of aircraft fuel."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "no": "21",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "John promised his doctor he ________ not smoke, and he has never smoked ever since.",
+      "score": 1,
+      "choices": [
+        "might",
+        "should",
+        "could",
+        "would"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "22",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Have you read a book called Waiting for Anya?\n— Who ________ it?",
+      "score": 1,
+      "choices": [
+        "writes",
+        "has written",
+        "wrote",
+        "had written"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "23",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Did you return Fred’s call?\n— I didn’t need to ________ I’ll see him tomorrow.",
+      "score": 1,
+      "choices": [
+        "though",
+        "unless",
+        "when",
+        "because"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "24",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "________ that she was going off to sleep, I asked if she’d like that little doll on her bed.",
+      "score": 1,
+      "choices": [
+        "Seeing",
+        "To see",
+        "See",
+        "Seen"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "25",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "It was hard for him to learn English in a family, in which ________ of the parents spoke the language.",
+      "score": 1,
+      "choices": [
+        "none",
+        "neither",
+        "both",
+        "each"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "26",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "After the long journey, the three of them went back home, ________.",
+      "score": 1,
+      "choices": [
+        "hungry and tiredly",
+        "hungry and tired",
+        "hungrily and tiredly",
+        "hungrily and tired"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "27",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The hotel wasn’t particularly good. But I ________ in many worse hotels.",
+      "score": 1,
+      "choices": [
+        "was staying",
+        "stayed",
+        "would stay",
+        "had stayed"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "28",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "I’ll give you my friend’s home address, ________ I can be reached most evenings.",
+      "score": 1,
+      "choices": [
+        "which",
+        "when",
+        "whom",
+        "where"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "29",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "No decision ________ about any future appointment until all the candidates have been interviewed.",
+      "score": 1,
+      "choices": [
+        "will be made",
+        "is made",
+        "is being made",
+        "has been made"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "30",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The companies are working together to create ________ they hope will be the best means of transport in the 21st century.",
+      "score": 1,
+      "choices": [
+        "which",
+        "that",
+        "what",
+        "who"
+      ]
+    },
+    {
+      "order": 22,
+      "no": "31",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Did the book give the information you needed?\n— Yes. But ________ it, I had to read the entire book.",
+      "score": 1,
+      "choices": [
+        "to find",
+        "find",
+        "to be finding",
+        "finding"
+      ]
+    },
+    {
+      "order": 23,
+      "no": "32",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "I feel greatly honored ________ into their society.",
+      "score": 1,
+      "choices": [
+        "to welcome",
+        "welcoming",
+        "to be welcomed",
+        "welcomed"
+      ]
+    },
+    {
+      "order": 24,
+      "no": "33",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "If you really have to leave during the meeting, you’d better leave ________ the back door.",
+      "score": 1,
+      "choices": [
+        "for",
+        "by",
+        "across",
+        "out"
+      ]
+    },
+    {
+      "order": 25,
+      "no": "34",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "I’m sorry you’ve been waiting so long, but it’ll still be some time ________ Brian gets back.",
+      "score": 1,
+      "choices": [
+        "before",
+        "since",
+        "till",
+        "after"
+      ]
+    },
+    {
+      "order": 26,
+      "no": "35",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "It is worth considering what makes “convenience” foods so popular, and ________ better ones of your own.",
+      "score": 1,
+      "choices": [
+        "introduces",
+        "to introduce",
+        "introducing",
+        "introduced"
+      ]
+    },
+    {
+      "order": 27,
+      "no": "36–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 30.0,
+      "passage": "When I entered Berkeley, I hoped to earn a scholarship. Having been a Straight-A student, I believed I could [[Q36]] tough subjects and really learn something. One such course was World Literature given by Professor Jayne. I was extremely interested in the ideas he [[Q37]] in class.\nWhen I took the first exam, I was [[Q38]] to find a 77, C-plus, on my test paper, [[Q39]] English was my best subject. I went to Professor Jayne, who listened to my arguments but remained [[Q40]].\nI decided to try harder, although I didn’t know what that [[Q41]] because school had always been easy for me. I read the books more carefully, but got another 77. Again, I [[Q42]] with Professor Jayne. Again, he listened patiently but wouldn’t change his [[Q43]].\nOne more test before the final exam. One more [[Q44]] to improve my grade. So I redoubled my efforts and, for the first time, [[Q45]] the meaning of the word “thorough”. But my [[Q46]] did no good and everything [[Q47]] as before.\nThe last hurdle(障碍) was the final. No matter what [[Q48]] I got, it wouldn’t cancel three C-pluses. I might as well kiss the [[Q49]] goodbye.\nI stopped working hard. I felt I knew the course material as well as I ever would. The night before the final, I even [[Q50]] myself to a movie. The next day I decided for once I’d have [[Q51]] with a test.\nA week later, I was surprised to find I got an A. I hurried into Professor Jayne’s office. He [[Q52]] to be expecting me. “If I gave you the As you [[Q53]], you wouldn’t continue to work as hard.”\nI stared at him, [[Q54]] that his analysis and strategy(策略) were correct. I had worked my head [[Q55]], as I had never done before.\nI was speechless when my course grade arrived: A-plus. It was the only A-plus given. The next year I received my scholarship. I’ve always remembered Professor Jayne’s lesson: you alone must set your own standard of excellence.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "take",
+            "discuss",
+            "cover",
+            "get"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "sought",
+            "presented",
+            "exchanged",
+            "obtained"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "shocked",
+            "worried",
+            "scared",
+            "anxious"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "but",
+            "so",
+            "for",
+            "or"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "unchanged",
+            "unpleasant",
+            "unfriendly",
+            "unmoved"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "reflected",
+            "meant",
+            "improved",
+            "affected"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "quarreled",
+            "reasoned",
+            "bargained",
+            "chatted"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "attitude",
+            "mind",
+            "plan",
+            "view"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "choice",
+            "step",
+            "chance",
+            "measure"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "memorized",
+            "considered",
+            "accepted",
+            "learned"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "ambition",
+            "confidence",
+            "effort",
+            "method"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "stayed",
+            "went",
+            "worked",
+            "changed"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "grade",
+            "answer",
+            "lesson",
+            "comment"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "scholarship",
+            "course",
+            "degree",
+            "subject"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "helped",
+            "favored",
+            "treated",
+            "relaxed"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "fun",
+            "luck",
+            "problems",
+            "tricks"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "happened",
+            "proved",
+            "pretended",
+            "seemed"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "valued",
+            "imagined",
+            "expected",
+            "welcomed"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "remembering",
+            "guessing",
+            "supposing",
+            "realizing"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "out",
+            "over",
+            "on",
+            "off"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "56–58",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 6,
+      "passage": "Twenty years ago, I drove a taxi for a living. One night I went to pick up a passenger at 2:30 AM. When I arrived to collect, I found the building was dark except for a single light in a ground floor window.\nI walked to the door and knocked, “Just a minute,” answered a weak, elderly voice.\nAfter a long pause, the door opened. A small woman in her eighties stood before me. By her side was a small suitcase.\nI took the suitcase to the car, and then returned to help the woman. She took my arm and we walked slowly toward the car.\nShe kept thanking me for my kindness. “It’s nothing,” I told her. “I just try to treat my passengers the way I would want my mother treated.”\n“Oh, you’re such a good man,” she said. When we got into the taxi, she gave me an address, and then asked, “Could you drive through downtown?”\n“It’s not the shortest way,” I answered quickly.\n“Oh, I’m in no hurry,” she said. “I’m on my way to a hospice(临终医院). I don’t have any family left. The doctor says I don’t have very long.”\nI quietly reached over and shut off the meter(计价器).\nFor the next two hours, we drove through the city. She showed me the building where she had once worked, the neighborhood where she had lived, and the furniture shop that had once been a ballroom where she had gone dancing as a girl.\nSometimes she’d ask me to slow down in front of a particular building and would sit staring into the darkness, saying nothing.\nAt dawn, she suddenly said, “I’m tired. Let’s go now.”\nWe drove in silence to the address she had given me.\n“How much do I owe you?” she asked.\n“Nothing.” I said.\n“You have to make a living,” she answered. “Oh, there are other passengers,” I answered.\nAlmost without thinking, I bent and gave her a hug. She held onto me tightly. Our hug ended with her remark, “You gave an old woman a little moment of joy.”",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "The old woman chose to ride through the city in order to ______.",
+          "score": 2,
+          "choices": [
+            "show she was familiar with the city",
+            "see some places for the last time",
+            "let the driver earn more money",
+            "reach the destination on time"
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "The taxi driver did not charge the old woman because he ______.",
+          "score": 2,
+          "choices": [
+            "wanted to do her a favor",
+            "shut off the meter by mistake",
+            "had received her payment in advance",
+            "was in a hurry to take other passengers"
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "What can we learn from the story?",
+          "score": 2,
+          "choices": [
+            "Giving is always a pleasure.",
+            "People should respect each other.",
+            "An act of kindness can bring people great joy.",
+            "People should learn to appreciate others’ concern."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "59–62",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Domestic (驯养的) horses now pull ploughs, race in the Kentucky Derby, and carry police. But early horses weren’t tame (驯服的) enough to perform these kinds of tasks. Scientists think the first interactions humans had with horses were far different from those today.\nThousands of years ago, people killed the wild horses that lived around them for food. Over time, people began to catch the animals and raise them. This was the first step in domestication.\nAs people began to tame and ride horses, they chose to keep those animals that had more desirable characteristics. For example, people may have chosen to keep horses that had a gentle personality so they could be ridden more easily. People who used horses to pull heavy loads would have chosen to keep stronger animals. Characteristics like strength are partly controlled by the animals’ genes. So as the domesticated horses reproduced, they passed the characteristics on to their young. Each new generation of horses would show more of these chosen characteristics.\nModern-day horse breeds come in a wide variety of shapes and sizes. This variety didn’t exist in the horse population before domestication. The Shetland horse is one of the smallest breeds—typically reaching only one meter tall. With short, strong legs, the animals were bred to pull coal out of mine shafts (矿井) with low ceilings. Huge horses like the Clydesdale came on the scene around 1700. People bred these heavy, tall horses to pull large vehicles used for carrying heavy loads.\nThe domestication of horses has had great effects on societies. For example, horses were important tools in the advancement of modern agriculture. Using them to pull ploughs and carry heavy loads allowed people to farm more efficiently. Before they were able to ride horses, humans had to cross land on foot. Riding horses allowed people to travel far greater distances in much less time. That encouraged populations living in different areas to interact with one another. The new form of rapid transportation helped cultures spread around the world.",
+      "parts": [
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "Before domestication horses were ______.",
+          "score": 2,
+          "choices": [
+            "caught for sports",
+            "hunted for food",
+            "made to pull ploughs",
+            "used to carry people"
+          ]
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "The author uses the Shetland horse as an example to show ______.",
+          "score": 2,
+          "choices": [
+            "it is smaller than the Clydesdale horse",
+            "horses used to have gentle personalities",
+            "some horses have better shapes than others",
+            "horses were of less variety before domestication"
+          ]
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "Horses contributed to the spread of culture by ______.",
+          "score": 2,
+          "choices": [
+            "carrying heavy loads",
+            "changing farming methods",
+            "serving as a means of transport",
+            "advancing agriculture in different areas"
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "The passage is mainly about _______.",
+          "score": 2,
+          "choices": [
+            "why humans domesticated horses",
+            "how humans and horses needed each other",
+            "why horses came in different shapes and sizes",
+            "how human societies and horses influenced each other"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "63–65",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 6,
+      "passage": "Dear Hamilton,\nWe are fortunate that in such a large, high-pressure office we all get along so well. You are one of the people who keep the social temperature at such a comfortable setting. I don’t know anyone in the office who is better liked than you.\nYou can perhaps help with this. The collection of contributions towards gifts for employees’ personal-life events is becoming a little troubling. Certainly, the group sending of a gift is reasonable now and then. In the past month, however, there have been collections for two baby shower gifts, one wedding shower gift, two wedding gifts, one funeral（葬礼）remembrance, four birthday gifts, and three graduation gifts.\nIt’s not only the collected-from who are growing uncomfortable (and poor), but the collected-for feel uneasy receiving gifts from people who don’t know them outside the office, who wouldn’t even recognize their graduating children, their marrying daughters and sons, or their dead relatives.\nThis is basically a kind gesture (and one that people think well of you for), but the practice seems to have become too wide-ranging and feels improper in today’s office setting.\nThank you for understanding.",
+      "parts": [
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "The underlined word “contributions” probably means ________.",
+          "score": 2,
+          "choices": [
+            "money",
+            "suggestions",
+            "reports",
+            "understanding"
+          ]
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "Hamilton is expected to _______.",
+          "score": 2,
+          "choices": [
+            "show more kindness.",
+            "discontinue the present practice",
+            "quit being the organizer for gift giving",
+            "know more about co-workers’ families"
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "This is basically a letter of ________.",
+          "score": 2,
+          "choices": [
+            "apology",
+            "sympathy",
+            "appreciation",
+            "dissatisfaction"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "66–70",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 10,
+      "passage": "When it comes to friends, I desire those who will share my happiness, who possess wings of their own and who will fly with me. I seek friends whose qualities illuminate（照亮）me and train me up for love. It is for these people that I reserve the glowing hours, too good not to share.\nWhen I was in the eighth grade, I had a friend. We were shy and “too serious” about our studies when it was becoming fashionable with our classmates to learn acceptable social behaviors. We said little at school, but she would come to my house and we would sit down with pencils and paper, and one of us would say: “Let’s start with a train whistle today.” We would sit quietly together and write separate poems or stories that grew out of a train whistle. Then we would read them aloud. At the end of that school year, we, too, were changing into social creatures and the stories and poems stopped.\nWhen I lived for a time in London, I had a friend. He was in despair(失望)and I was in despair. But our friendship was based on the idea in each of us that we would be sorry later if we did not explore this great city because we had felt bad at the time. We met every Sunday for five weeks and found many excellent things. We walked until our despairs disappeared and then we parted. We gave London to each other.\nFor almost four years I have had a remarkable friend whose imagination illuminates mine. We write long letters in which we often discover our strangest selves. Each of us appears, sometimes in a funny way, in the other’s dreams. She and I agree that, at certain times, we seem to be parts of the same mind. In my most interesting moments, I often think: “Yes, I must tell….” We have never met.\nIt is such comforting companions I wish to keep. One bright hour with their kind is worth more to me than the lifetime services of a psychologist（心理学家）,who will only fill up the healing（愈合的）silence necessary to those darkest moments in which I would rather be my own best friend.",
+      "parts": [
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "In the eighth grade, what the author did before developing proper social behavior was to ________.",
+          "score": 2,
+          "choices": [
+            "become serious about her study",
+            "go to her friend’s house regularly",
+            "learn from her classmates at school",
+            "share poems and stories with her friend"
+          ]
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "In Paragraph 3, “We gave London to each other” probably means ________.",
+          "score": 2,
+          "choices": [
+            "our exploration of London was a memorable gift to both of us",
+            "we were unwilling to tear ourselves away from London",
+            "our unpleasant feeling about London disappeared",
+            "we parted with each other in London"
+          ]
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "According to Paragraph 4, the author and her friend ________.",
+          "score": 2,
+          "choices": [
+            "call each other regularly",
+            "have similar personalities",
+            "enjoy writing to each other",
+            "dream of meeting each other"
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "In the darkest moments, the author would prefer to ________.",
+          "score": 2,
+          "choices": [
+            "seek professional help",
+            "be left alone",
+            "stay with her best friend",
+            "break the silence"
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "What is the best title for the passage?",
+          "score": 2,
+          "choices": [
+            "Unforgettable Experiences",
+            "Remarkable Imagination",
+            "Lifelong Friendship",
+            "Noble Companions"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "71–75",
+      "section": "阅读 E",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 10,
+      "passage": "The Diet Zone: A Dangerous Place\nDiet Coke, diet Pepsi, diet pills, no-fat diet, vegetable diet… We are surrounded by the word “diet” everywhere we look and listen. We have so easily been attracted by the promise and potential of diet products that we have stopped thinking about what diet products are doing to us. We are paying for products that harm us psychologically and physically（身体上）.\nDiet products significantly weaken us psychologically. On one level, we are not allowing our brain to admit that our weight problems lie not in actually losing the weight, but in controlling the consumption of fatty, high-calorie, unhealthy foods. Diet products allow us to jump over the thinking stage and go straight for the scale（秤）instead. All we have to do is to swallow or recognize the word “diet” in food labels.\nOn another level, diet products have greater psychological effects. Every time we have a zero-calorie drink, we are telling ourselves without our awareness that we don’t have to work to get results. Diet products make people believe that gain comes without pain, and that life can be without resistance and struggle.\nThe danger of diet products lies not only in the psychological effects they have on us, but also in the physical harm that they cause. Diet foods can indirectly harm our bodies because consuming them instead of healthy foods means we are preventing our bodies from having basic nutrients(营养成分). Diet foods and diet pills contain zero calorie only because the diet industry has created chemicals to produce these wonder products. Diet products may not be nutritional, and the chemicals that go into diet products are potentially dangerous.\nNow that we are aware of the effects that diet products have on us, it is time to seriously think about buying them. Losing weight lies in the power of minds, not in the power of chemicals. Once we realize this, we will be much better able to resist diet products, and therefore prevent the psychological and physical harm that comes from using them.",
+      "parts": [
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "From Paragraph 1, we learn that ________.",
+          "score": 2,
+          "choices": [
+            "diet products fail to bring out people’s potential",
+            "people have difficulty in choosing diet products",
+            "diet products are misleading people",
+            "people are fed up with diet products"
+          ]
+        },
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "One psychological effect of diet products is that people tend to _____.",
+          "score": 2,
+          "choices": [
+            "try out a variety of diet foods",
+            "hesitate before they enjoy diet foods",
+            "pay attention to their own eating habits",
+            "watch their weight rather than their diet"
+          ]
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "In Paragraph 3, “gain comes without pain” probably means ______.",
+          "score": 2,
+          "choices": [
+            "losing weight is effortless",
+            "it costs a lot to lose weight",
+            "diet products bring no pain",
+            "diet products are free from calories"
+          ]
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "Diet products indirectly harm people physically because such products ______.",
+          "score": 2,
+          "choices": [
+            "are over-consumed",
+            "lack basic nutrients",
+            "are short of chemicals",
+            "provide too much energy"
+          ]
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "Which of the following shows the structure of the passage? CP: Central Point P: Point Sp: Sub-point (次要点) C: Conclusion",
+          "score": 2,
+          "choices": [
+            "{{media:001}}",
+            "{{media:002}}",
+            "{{media:003}}",
+            "{{media:004}}"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "第四部分第一节",
+      "section": "情景作文",
+      "task": "书面表达",
+      "stem": "假设你是红星中学高三一班的学生李华，为校刊英语园地写一篇题为“Our Spring Outing” 的英文稿件。 请根据以下四幅图的先后顺序，叙述上周你们班从准备春游到春游结束的完整过程。\n注意： 词数不少于60.\n提示词： 游乐园   amusement park\n垃圾箱   bin\n{{table}}",
+      "table": [
+        [
+          "{{media:005}}"
+        ]
+      ],
+      "score": 20,
+      "parts": [
+        {
+          "key": "Write1",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 20
+        }
+      ]
+    },
+    {
+      "order": 34,
+      "no": "第四部分第二节",
+      "section": "开放作文",
+      "task": "书面表达",
+      "stem": "请根据下面提示，写一篇短文。词数不少于50。\nIn an English speech competition, you are asked to describe the following picture and explain to the judges how you understand it.\n{{media:006}}",
+      "score": 15,
+      "parts": [
+        {
+          "key": "Write2",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 15
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "001": {
+      "web": "figures/001.svg",
+      "print": "figures/001.pdf"
+    },
+    "002": {
+      "web": "figures/002.svg",
+      "print": "figures/002.pdf"
+    },
+    "003": {
+      "web": "figures/003.svg",
+      "print": "figures/003.pdf"
+    },
+    "004": {
+      "web": "figures/004.svg",
+      "print": "figures/004.pdf"
+    },
+    "005": {
+      "web": "figures/005.png",
+      "print": "figures/005.png"
+    },
+    "006": {
+      "web": "figures/006.svg",
+      "print": "figures/006.pdf"
+    }
+  },
+  "figureHashes": {
+    "figures/001.svg": "c286da5211cf17552fba9be343dae822a6ebf4b9bc201ea24222350a0851c80b",
+    "figures/001.pdf": "bbd5949b1fa3f315954914af70ed3c8eb01d666614f9171758301cdd06916c57",
+    "figures/002.svg": "27eda719fd38184e9021e976cde8f38458069e18417000b14efdcaa7fe0b985e",
+    "figures/002.pdf": "d6884be44b741cf20cfd318495ea11c5f9e53c919dad13afa1a53567b308590c",
+    "figures/003.svg": "72c7d987e1c87d73f531483324141be3854b6f7e9880d5a7c85d71e017f5c7d3",
+    "figures/003.pdf": "5e828a3aa7a91ea151731b0f43eebeb13a4a01fd6f6d9eba5a73c1561ba0ebd1",
+    "figures/004.svg": "f85cc0732a23d552034c76c34faaab3db6c069ad84c89d2b40df9fd0997bef5e",
+    "figures/004.pdf": "ed9144850f062b93ca4ff208c01a65fc39f8069e59cca4026eee077ae2642b26",
+    "figures/005.png": "1a67431abc3c30510649451f825b4cb511d43e1aacfc7076351697563730d237",
+    "figures/006.svg": "6648718426195cca13175549840e3c4631f80535ae719ef6b6d0052c3a2e0fae",
+    "figures/006.pdf": "c7577b9d09193a622ee4b824016c8d17e73f25dde56ef52a8134ff0204382f5a"
+  }
+}

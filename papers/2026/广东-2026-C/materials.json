@@ -1,0 +1,178 @@
+{
+  "year": 2026,
+  "paper": "广东 2026 C",
+  "category": "分场",
+  "status": "部分题组",
+  "missing": "Part C 原场提示卡未核得，现有五个关键词取自考后教学整理版",
+  "evidence": "按场次与适用地区对照，见分场及卷型另核表。Part C 为第四梯队，取自 OpenCELST 的同场教学整理版。",
+  "items": 10,
+  "listeningStatus": "可读 2 组听力原文，朗读材料见题面，以本页已列材料为准",
+  "listeningGroups": 2,
+  "groups": [
+    {
+      "order": 1,
+      "no": "Part A",
+      "section": "英语听说 · 模仿朗读",
+      "task": "口语",
+      "stem": "Watch the video clip and read after the speaker in the video.",
+      "score": 20,
+      "passage": "On the day of the traditional Dragon Boat Festival, contenders across the world race against time. Here, people are taking it slow. Speed isn't the top priority on this dragon boat tour. What's important is for the boats to paddle through every waterway and deliver blessings to villagers along the banks. In a fishing village by the sea, instead of a clock, the ebbing tide is the ocean's signal for stopping work, and the beginning of leisure time for locals. What makes life worth living if not enjoying every meal, feeling the sea breeze in your face and tending to your garden?",
+      "parts": [
+        {
+          "key": "A1",
+          "number": "A1",
+          "stem": "模仿朗读所给短文。",
+          "score": 20
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "Part B",
+      "section": "英语听说 · 角色扮演",
+      "task": "听力",
+      "stem": "Listen to the conversation. Ask the speaker three questions in English, then answer five questions in English.\n角色：你是 Tom。\n任务：（1） 与朋友 Mary 谈论玻璃工艺品的话题；（2） 根据谈话内容回答另一朋友的提问。\n参考词汇：glasswork 玻璃工艺品",
+      "score": 16,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hi Mary! I saw the video you posted online last night. I really love it."
+        },
+        {
+          "speaker": "B",
+          "text": "Thank you."
+        },
+        {
+          "speaker": "A",
+          "text": "You looked so skillful making glasswork in the video. How did you manage to do that?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, through years of practice, my uncle taught me how to make glasswork several years ago."
+        },
+        {
+          "speaker": "A",
+          "text": "I see. Is it difficult to make glasswork?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure, it's also time-consuming. For example, it usually takes three weeks to make one glass flower. It's delicate work."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, you make glass flowers?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I've made quite a few. They are my fans' favorites."
+        },
+        {
+          "speaker": "B",
+          "text": "Two years ago. Before that, I posted videos of myself making glass animals just for fun. Gradually, I had some fans. They encouraged me to try something different. Then I made my first glass flower, which was a pink glass rose. Unexpectedly, it attracted over 80,000 more fans. Many of them wanted to make their own glasswork but didn't know where to go. So I opened a workshop."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, it mainly provides facilities for making glasswork. We also offer a two-hour course so that people can learn to make glasswork with professional instructions. We take photos of their learning process. At the end of the course, people can take home their finished glasswork and the photos. Recently, some people shared their experiences in the course on the social media. This has drawn more people to my workshop."
+        },
+        {
+          "speaker": "B",
+          "text": "Pretty good. Besides the course, the workshop also sells some of my glasswork. Right now, the workshop is already making a profit. Thanks to the social media, there is a growing number of buyers from home and abroad. I will find a larger place for the workshop to handle the increasing demand from customers. It's challenging, but I'm full of hope."
+        },
+        {
+          "speaker": "N",
+          "text": "Who taught Mary how to make glasswork many years ago?"
+        },
+        {
+          "speaker": "N",
+          "text": "How long does she usually take to make one glass flower?"
+        },
+        {
+          "speaker": "N",
+          "text": "What was the first glass flower Mary made?"
+        },
+        {
+          "speaker": "N",
+          "text": "What can people take home after the two-hour course?"
+        },
+        {
+          "speaker": "N",
+          "text": "What will Mary do to handle the increasing demand from customers?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "BQ1",
+          "number": "BQ1",
+          "stem": "提问　你是什么时候开始制作玻璃花的？",
+          "score": 2
+        },
+        {
+          "key": "BQ2",
+          "number": "BQ2",
+          "stem": "提问　你的工作室主要提供什么？",
+          "score": 2
+        },
+        {
+          "key": "BQ3",
+          "number": "BQ3",
+          "stem": "提问　工作室的生意如何？",
+          "score": 2
+        },
+        {
+          "key": "BA1",
+          "number": "BA1",
+          "stem": "听第一个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA2",
+          "number": "BA2",
+          "stem": "听第二个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA3",
+          "number": "BA3",
+          "stem": "听第三个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA4",
+          "number": "BA4",
+          "stem": "听第四个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA5",
+          "number": "BA5",
+          "stem": "听第五个口播问题，用英语作答。",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "Part C",
+      "section": "英语听说 · 故事复述（教学整理版）",
+      "task": "听力",
+      "stem": "Listen to the monologue twice, then retell the story in your own words.\n梗概：Tom 仓促推出雪糕新品，未获成功；Mary 调研后设计新配方，大受欢迎。\n关键词：worried（担忧的） research（调研） stuck to（坚持） take care of（打理） surprised（惊讶的）",
+      "score": 24,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Tom owned an ice cream shop. His business was not doing well recently. He became very worried and started to try some new recipes. To Tom's disappointment, his new ice creams didn't sell well. Seeing this, his granddaughter Mary decided to help out. She conducted market research and found out that customers preferred ice creams with less sugar. She asked Tom to try a recipe based on the research result, but Tom didn't listen. In his mind, an ice cream not sweet enough was not an ice cream at all. Tom stuck to his own way of making ice creams. He worked so hard that he fell ill. He had to stay in bed for days. He asked Mary to take care of the ice cream shop, but deep in his heart, Tom doubted whether Mary could handle the business alone. When he returned to work a week later, he was surprised to find a big crowd in front of his shop. He hurried in and found Mary busy selling ice creams. On the wall, there was a new poster, \"Less Sugar, Much Healthier\". When Mary saw Tom coming in, she shouted excitedly, \"Grandpa, my recipe works.\""
+        }
+      ],
+      "parts": [
+        {
+          "key": "C1",
+          "number": "C1",
+          "stem": "用自己的话以英语口头复述故事。",
+          "score": 24
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

@@ -1,0 +1,1155 @@
+{
+  "year": 2014,
+  "paper": "新课标Ⅱ卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "高考英语真题数据库、斐然英语全国合编稿",
+  "items": 72,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Excuse me. This is the address. How do I find it?"
+        },
+        {
+          "speaker": "A",
+          "text": "Right. You'll need a street map. Here's one and I'll show you where it is."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What does the woman want to do?",
+          "choices": [
+            "Find a place.",
+            "Buy a map.",
+            "Get an address."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Oh my! My car broke down and I have to meet my aunt at the railway station before noon."
+        },
+        {
+          "speaker": "A",
+          "text": "You're lucky. I can drop you off on my way."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What will the man do for the woman?",
+          "choices": [
+            "Repair her car.",
+            "Give her a ride.",
+            "Pick up her aunt."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Did you hear that Mr. Peterson is coming next week, Gordon?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes. So I called all the department heads to my office this morning. We need to give him reports on our program."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "Who might Mr. Peterson be?",
+          "choices": [
+            "A new professor.",
+            "A department head.",
+            "A company director."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I hope you like the book I lent you. I wasn't sure if you'd be interested."
+        },
+        {
+          "speaker": "A",
+          "text": "I had the same doubt at first. But once I started, I simply couldn't put it down."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What does the man think of the book?",
+          "choices": [
+            "Quite difficult.",
+            "Very interesting.",
+            "Too simple."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "What is going on? It's May and we still have to wear warm clothes!"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, there's some good news on the radio. You probably can wear shorts tomorrow!"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What are the speakers talking about?",
+          "choices": [
+            "Weather.",
+            "Clothes.",
+            "News."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Harry, let's play some Ping-Pong today."
+        },
+        {
+          "speaker": "A",
+          "text": "I'd love to play a set or two, but my right arm hurts. I've decided to stop playing Ping-Pong until it feels better."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, how about going skating?"
+        },
+        {
+          "speaker": "A",
+          "text": "I'd like to, but my knee hurts, too."
+        },
+        {
+          "speaker": "B",
+          "text": "Harry, stop making excuses! You're just lazy."
+        },
+        {
+          "speaker": "A",
+          "text": "No, I'm not. You know, there's a basketball match on TV today. Let's just stay home and watch it."
+        },
+        {
+          "speaker": "B",
+          "text": "OK, you stay and I'll play with Helen."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Why is Harry unwilling to join the woman?",
+          "choices": [
+            "He has a pain in his knee.",
+            "He wants to watch TV.",
+            "He is too lazy."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What will the woman probably do next?",
+          "choices": [
+            "Stay at home.",
+            "Take Harry to hospital.",
+            "Do some exercise."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "What do you want to do tonight?"
+        },
+        {
+          "speaker": "A",
+          "text": "How about going to the cinema? I should be home from work at 5:45. Then we can go out and eat before we see a film."
+        },
+        {
+          "speaker": "B",
+          "text": "What do you want to see?"
+        },
+        {
+          "speaker": "A",
+          "text": "There's a good art film at the Green House Cinema."
+        },
+        {
+          "speaker": "B",
+          "text": "Let's see... It starts at 6:15. I don't think we can get there in time to see the beginning. How about the action film at the New State Cinema? It starts at 6:50. Perhaps, the 7:00 one at the UME Cinema is even better. It stars Jackie Chan."
+        },
+        {
+          "speaker": "A",
+          "text": "OK, that's fine. I like him, too."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "When will the man be home from work?",
+          "choices": [
+            "At 5:45.",
+            "At 6:15.",
+            "At 6:50."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "Where will the speakers go?",
+          "choices": [
+            "The Green House Cinema.",
+            "The New State Cinema.",
+            "The UME Cinema."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–12",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hey, Lucy. Do you have some time to talk about next week's trip with me?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure, Dave."
+        },
+        {
+          "speaker": "A",
+          "text": "OK. So, we're leaving on Monday from Hartsfield International Airport and returning on Friday. Do we take ourselves to the airport? Maybe we need to book a taxi or just go by bus."
+        },
+        {
+          "speaker": "B",
+          "text": "No, we don't have to. The company car will pick us up and take us there."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, that's good. When?"
+        },
+        {
+          "speaker": "B",
+          "text": "Our flight leaves at 11:00 am, so they should pick us up between 8 and 9 am. Besides, the company pays for our trip, including hotel and food."
+        },
+        {
+          "speaker": "A",
+          "text": "How much will that be?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, New York is a pretty expensive city, so each of us will get $200 a day."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, OK. Thanks for telling me that."
+        },
+        {
+          "speaker": "B",
+          "text": "You're welcome."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "How will the speakers go to New York?",
+          "choices": [
+            "By air.",
+            "By taxi.",
+            "By bus."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "Why are the speakers making the trip?",
+          "choices": [
+            "For business.",
+            "For shopping.",
+            "For holiday."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What is the probable relationship between the speakers?",
+          "choices": [
+            "Driver and passenger.",
+            "Husband and wife.",
+            "Fellow workers."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13–16",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Please sit down. Let's see, you're Mr. Smith. Is that correct?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, John Smith."
+        },
+        {
+          "speaker": "B",
+          "text": "And you're interested in this job?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, I am. I'll graduate from college the coming June. My major is Chinese."
+        },
+        {
+          "speaker": "B",
+          "text": "I see. Have you ever done any work in this field?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, I used to be a tour guide for Chinese travelers."
+        },
+        {
+          "speaker": "B",
+          "text": "Good. Now how much money do you expect to have for a year?"
+        },
+        {
+          "speaker": "A",
+          "text": "From what I've read, it seems that a starting pay would be around $12,000 a year."
+        },
+        {
+          "speaker": "B",
+          "text": "Here you would start at $10,500 for the first year—a kind of training period. Then you would go to $15,000."
+        },
+        {
+          "speaker": "A",
+          "text": "That sounds fair enough. What do you think are the chances for me to get a job here?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, I'm talking to three people today and four tomorrow. We'll be hiring two people. You'll hear from us sometime next month. Good luck and thanks for coming in today."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "Where does this conversation probably take place?",
+          "choices": [
+            "In a restaurant.",
+            "In an office.",
+            "In a classroom."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "What does John do now?",
+          "choices": [
+            "He's a trainer.",
+            "He's a tour guide.",
+            "He's a college student."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "How much can a new person earn for the first year?",
+          "choices": [
+            "＄10,500.",
+            "＄12,000.",
+            "＄15,000."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "How many people will the woman hire?",
+          "choices": [
+            "Four.",
+            "Three.",
+            "Two."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "17–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Well, I'd love to share with you my personal opinions on city life and life in small towns. I grew up in a small town until I was 18 and then moved to a big city, so I have experienced the good and bad sides of both. I never thought that I would like living in a big city, but I was wrong. After ten years of living in one, I can't imagine ever living in a small town again. Surely, small towns and big cities both have some problems in terms of transport. In a small town, you have to own a car to make life comfortable. You can't get around without one because there isn't any kind of public transport. Big cities generally have heavy traffic and expensive parking, but there you have a choice of taking public transport, which is cheaper than driving. So, if you don't have a car, you'd better live in the city. I also love the exciting life in big cities. I can always enjoy a lot of films, concerts, and other wonderful shows. However, these things are not common in small towns. The final thing I like about large cities is that you can meet different kinds of people. However, you seldom find such a variety of people in a smaller town. I think that living in an area where everyone was just like me would quickly become dull. Of course, safety should be considered, and that's one area where small towns are better than big cities. Still, I would rather be a bit more careful and live in a large city than to feel safe but dull."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "How long has the speaker lived in a big city?",
+          "choices": [
+            "One year.",
+            "Ten years.",
+            "Eighteen years."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "What is the speaker's opinion on public transport?",
+          "choices": [
+            "It's comfortable.",
+            "It's time-saving.",
+            "It's cheap."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "What is good about living in a small town?",
+          "choices": [
+            "It's safer.",
+            "It's healthier.",
+            "It's more convenient."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "What kind of life does the speaker seem to like most?",
+          "choices": [
+            "Busy.",
+            "Colorful.",
+            "Quiet."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21–24",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Arriving in Sydney on his own from India, my husband, Rashid, stayed in a hotel for a short time while looking for a house for me and our children.\nDuring the first week of his stay, he went out one day to do some shopping. He came back in the late afternoon to discover that his suitcase was gone. He was extremely worried as the suitcase had all his important papers, including his passport.\nHe reported the case to the police and then sat there, lost and lonely in a strange city, thinking of the terrible troubles of getting all the paperwork organized again from a distant country while trying to settle down in a new one.\nLate in the evening, the phone rang. It was a stranger. He was trying to pronounce my husband’s name and was asking him a lot of questions. Then he said they had found a pile of papers in their trash can（垃圾桶）that had been left out on the footpath.\nMy husband rushed to their home to find a kind family holding all his papers and documents. Their young daughter had gone to the trash can and found a pile of unfamiliar papers. Her parents had carefully sorted them out, although they had found mainly foreign addresses on most of the documents. At last they had seen a half-written letter in the pile in which my husband had given his new telephone number to a friend.\nThat family not only restored the important documents to us that day but also restored our faith and trust in people. We still remember their kindness and often send a warm wish their way.",
+      "parts": [
+        {
+          "key": "Q21",
+          "number": "21",
+          "stem": "What did Rashid plan to do after his arrival in Sydney?",
+          "score": 2,
+          "choices": [
+            "Go shopping",
+            "Find a house",
+            "Join his family",
+            "Take his family"
+          ]
+        },
+        {
+          "key": "Q22",
+          "number": "22",
+          "stem": "The girl’s parents got Rashid’s phone number from ________.",
+          "score": 2,
+          "choices": [
+            "a friend of his family",
+            "a Sydney policeman",
+            "a letter in his papers",
+            "a stranger in Sydney"
+          ]
+        },
+        {
+          "key": "Q23",
+          "number": "23",
+          "stem": "What does the underlined word “restored” in the last paragraph mean?",
+          "score": 2,
+          "choices": [
+            "Showed",
+            "Sent out",
+            "Delivered",
+            "Gave back"
+          ]
+        },
+        {
+          "key": "Q24",
+          "number": "24",
+          "stem": "Which of the following can be the best title for the text?",
+          "score": 2,
+          "choices": [
+            "From India to Australia.",
+            "Living in a New Country.",
+            "Turning Trash to Treasure.",
+            "In Search of New Friends."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "no": "25–28",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Since the first Earth Day in 1970, Americans have gotten a lot “greener” toward the environment. “We didn’t know at that time that there even was an environment, let alone that there was a problem with it,” says Bruce Anderson, president of Earth Day USA.\nBut what began as nothing important in public affairs has grown into a social movement. Business people, political leaders, university professors, and especially millions of grass-roots Americans are taking part in the movement. “The understanding has increased many, many times,” says Gaylord Nelson, the former  governor from Wisconsin, who thought up the first Earth Day.\nAccording to US government reports, emissions (排放) from cars and trucks have dropped from 10.3 million tons a year to 5.5 million tons. The number of cities producing CO beyond the standard has been reduced from 40 to 9. Although serious problems still remain and need to be dealt with, the world is a safer and healthier place. A kind of “Green thinking” has become part of practices.\nGreat improvement has been achieved. In 1988 there were only 600 recycling programs; today in 1995 there are about 6,600. Advanced lights, motors, and building designs have helped save a lot of energy and therefore prevented pollution.\nTwenty-five years ago, there were hardly any education programs for environment. Today, it’s hard to find a public school, university, or law school that does not have such a kind of program. “Until we do that, nothing else will change!” says Bruce Anderson.",
+      "parts": [
+        {
+          "key": "Q25",
+          "number": "25",
+          "stem": "According to Anderson, before 1970, Americans had little idea about ________.",
+          "score": 2,
+          "choices": [
+            "the social movement",
+            "recycling techniques",
+            "environmental problems",
+            "the importance of Earth Day"
+          ]
+        },
+        {
+          "key": "Q26",
+          "number": "26",
+          "stem": "Where does the support for environmental protection mainly come from?",
+          "score": 2,
+          "choices": [
+            "The grass-roots level",
+            "The business circle",
+            "Government officials",
+            "University professors"
+          ]
+        },
+        {
+          "key": "Q27",
+          "number": "27",
+          "stem": "What have Americans achieved in environmental protection?",
+          "score": 2,
+          "choices": [
+            "They have cut car emissions to the lowest.",
+            "They have settled their environmental problems.",
+            "They have lowered their CO levels in forty cities.",
+            "They have reduced pollution through effective measures."
+          ]
+        },
+        {
+          "key": "Q28",
+          "number": "28",
+          "stem": "What is especially important for environmental protection according to the last paragraph?",
+          "score": 2,
+          "choices": [
+            "Education",
+            "Planning",
+            "Green living",
+            "CO reduction"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "no": "29–31",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 6,
+      "passage": "One of the latest trends（趋势）in American childcare is Chinese au pairs. Au Pair in Stamford, Conn., for example, has got increasing numbers of requests for Chinese au pairs from zero to around 4,000 since 2004. And that’s true all across the country.\n“I thought it would be very useful for him to learn Chinese at an early age,” Joseph Stocke, the managing director of a company, says of his 2-year-old son. “I would at least like to give him the chance to use the language in the future.” After only six months of being cared for by a 25-year-old woman from China, the boy can already understand basic Chinese daily expressions, his dad says.\nLi Drake, a Chinese native raising two children in Minnesota with an American husband, had another reason for looking for an au pair from China. She didn’t want her children to miss out on their roots. “Because I am Chinese, my husband and I wanted the children to keep exposed to (接触) the language and culture,” she says.\n“Staying with a native speaker is better for children than simply sitting in a classroom,” says Suzanne Flynn, a professor in language education of children. “But parents must understand that just one year with an au pair is unlikely to produce wonders.  Complete mastery demands continued learning until the age of 10 or 12.”\nThe popularity of au pairs from China has been strengthened by the increasing numbers of American parents who want their children to learn Chinese. It is expected that American demand for au pairs will continue to rise in the next few years.",
+      "parts": [
+        {
+          "key": "Q29",
+          "number": "29",
+          "stem": "What does the term “au pair” in the text mean?",
+          "score": 2,
+          "choices": [
+            "A mother raising her children on her own.",
+            "A child learning a foreign language at home.",
+            "A professor in language education of children.",
+            "A young foreign woman taking care of children."
+          ]
+        },
+        {
+          "key": "Q30",
+          "number": "30",
+          "stem": "Li Drake has her children study Chinese because she wants them ________.",
+          "score": 2,
+          "choices": [
+            "to live in China some day",
+            "to speak the language at home",
+            "to catch up with other children",
+            "to learn about the Chinese culture"
+          ]
+        },
+        {
+          "key": "Q31",
+          "number": "31",
+          "stem": "What can we infer from the text?",
+          "score": 2,
+          "choices": [
+            "Learning Chinese is becoming popular in America.",
+            "Educated women do better in looking after children.",
+            "Chinese au pairs need to improve their English skills.",
+            "Children can learn a foreign language well in six months."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "no": "32–35",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Metro Pocket Guide\nMetrorail (地铁)\nEach passenger needs a farecard to enter and go out. Up to two children under age five may travel free with a paying customer.\nFarecard machines are in every station. Bring small bills because there are no change machines in the stations and farecard machines only provide up to $5 in change.\nGet one day of unlimited Metrorail rides with a One Day Pass. Buy it from a farecard machine in Metro stations. Use it after 9:30 a.m. until closing on weekdays, and all day on weekends and holidays.\nHours of service\nOpen: 5 a.m. Mon.-Fri.             7 a.m. Sat.-Sun.\nClose: midnight Sun.-Thur.         3 a.m. Fri.-Sat. nights\nLast train times vary. To avoid missing the last train, please check the last train time posted in the station.\nMetrobus\nWhen paying with exact change, the fare is $1.35. When paying with a SmarTrip® card, the fare is $1.25.\nFares for senior/disabled customers\nSenior citizens 65 and older and disabled customers may ride for half the regular fare. On Metrorail and Metrobus, use a senior/disabled farecard or SmarTrip® card. For more information about buying senior/disabled farecards, SmarTrip® cards and passes, please visit MetroOpensDoors.com or call 202-637-7000 and 202-637-8000.\nSenior citizens and disabled customers can get free guide on how to use proper Metrobus and Metrorail services by calling 202-962-1100.\nTravel tips (提示)\n• Avoid riding during weekday rush periods—before 9:30 a.m. and between 4 and 6 p.m.\n• If you lose something on a bus or train or in a station, please call Lost & Found at 202-962-1195.",
+      "parts": [
+        {
+          "key": "Q32",
+          "number": "32",
+          "stem": "What should you know about farecard machines?",
+          "score": 2,
+          "choices": [
+            "They start selling tickets at 9:30 a.m.",
+            "They are connected to change machines.",
+            "They offer special service to the elderly.",
+            "They make change for no more than ＄5."
+          ]
+        },
+        {
+          "key": "Q33",
+          "number": "33",
+          "stem": "At what time does Metrorail stop service on Saturday?",
+          "score": 2,
+          "choices": [
+            "At midnight",
+            "at 3 a.m.",
+            "at 5 a.m.",
+            "At 7 p.m."
+          ]
+        },
+        {
+          "key": "Q34",
+          "number": "34",
+          "stem": "What is good about a SmarTrip® card?",
+          "score": 2,
+          "choices": [
+            "It is convenient for old people.",
+            "It saves money for its users.",
+            "it can be bought at any time.",
+            "it is sold on the Internet."
+          ]
+        },
+        {
+          "key": "Q35",
+          "number": "35",
+          "stem": "Which number should you call if you lose something on the Metro?",
+          "score": 2,
+          "choices": [
+            "202-962-1195",
+            "202-962-1100",
+            "202-637-7000",
+            "202-637-8000"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "no": "36–40",
+      "section": "七选五",
+      "task": "七选五",
+      "stem": "根据短文内容，从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。\nA. Try new things.\nB. Ability is easily improved.\nC. Make three or four instead.\nD. Understand your food better.\nE. Cooking is a burden for many people.\nF. Let cooking and living simply be a joy rather than a burden.\nG. A little time planning ahead can save a lot of work later on.",
+      "score": 10,
+      "passage": "Tips for cooking on a Tight Schedule\nFrom my experience, there are three main reasons why people don’t cook more often: ability, money and time. [[Q36]] Money is a topic I’ll save for another day. So today I want to give you some wisdom about how to make the most of the time you spend in the kitchen. Here are three tips for great cooking on a tight schedule:\n1. Think ahead. The moments when I think cooking is a pain are when I’m already hungry and there is nothing ready to eat. So think ahead of the coming week. When will you have time to cook? Do you have the right materials ready? [[Q37]]\n2. Make your time worth it. When you do find time to cook a meal, make the most of it and save yourself time later on. Are you making one loaf of bread? [[Q38]] It takes around the same amount of time to make more of something. So save yourself the effort for a future meal.\n3. [[Q39]] This may surprise you, but one of the best tools for making cooking worth your time is experimentation. It gives you the chance to hit upon new ideas and recipes that can work well with your appetite and schedule. The more you learn and the more you try, the more ability you have to take control of your food and your schedule.\nHopefully that gives you a good start. [[Q40]] And don’t let a busy schedule discourage you from making some great changes in the way you eat and live!",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 2
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "no": "41–60",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 30.0,
+      "passage": "Joe Simpson and Simon Yates were the first people to climb the West Face of the Siula Grande in the Andes mountains. They reached the top [[Q41]], but on their way back conditions were very [[Q42]]. Joe fell and broke his leg. They both knew that if Simon [[Q43]] alone, he would probably get back [[Q44]]. But Simon decided to risk his [[Q45]] and try to lower Joe down the mountain on a rope（绳）.\nAs they [[Q46]] down, the weather got worse. Then another [[Q47]] occurred. They couldn’t see or hear each other and, [[Q48]], Simon lowered his friend over the edge of a precipice（峭壁）. It was [[Q49]] for Joe to climb back or for Simon to pull him up. Joe’s [[Q50]] was pulling Simon slowly towards the precipice. [[Q51]], after more than an hour in the dark and the icy cold, Simon had to [[Q52]]. In tears, he cut the rope. Joe [[Q53]] into a large crevasse（裂缝）in the ice below. He had no food or water and he was in terrible pain. He couldn’t walk, but he [[Q54]] to get out of the crevasse and started to [[Q55]] towards their camp, nearly ten kilometers [[Q56]].\nSimon had [[Q57]] the camp at the foot of the mountain. He thought that Joe must be [[Q58]], but he didn’t want to leave [[Q59]]. Three days later, in the middle of the night, he heard Joe’s voice. He couldn’t [[Q60]] it. Joe was there, a few meters from their tent, still alive.",
+      "parts": [
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "hurriedly",
+            "carefully",
+            "successfully",
+            "early"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "difficult",
+            "similar",
+            "special",
+            "normal"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "climbed",
+            "worked",
+            "rested",
+            "continued"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "unwillingly",
+            "safely",
+            "slowly",
+            "regretfully"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "fortune",
+            "time",
+            "health",
+            "life"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "lay",
+            "settled",
+            "went",
+            "looked"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "damage",
+            "storm",
+            "change",
+            "trouble"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "by mistake",
+            "by chance",
+            "by choice",
+            "by luck"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "unnecessary",
+            "practical",
+            "important",
+            "impossible"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "height",
+            "weight",
+            "strength",
+            "equipment"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "Finally",
+            "Patiently",
+            "Surely",
+            "Quickly"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "stand back",
+            "take a rest",
+            "make a decision",
+            "hold on"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "jumped",
+            "fell",
+            "escaped",
+            "backed"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "managed",
+            "planned",
+            "waited",
+            "hoped"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "run",
+            "skate",
+            "move",
+            "march"
+          ]
+        },
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "around",
+            "away",
+            "above",
+            "along"
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "headed for",
+            "travelled",
+            "left for",
+            "returned to"
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "dead",
+            "hurt",
+            "weak",
+            "late"
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "secretly",
+            "tiredly",
+            "immediately",
+            "anxiously"
+          ]
+        },
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "find",
+            "believe",
+            "make",
+            "accept"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "no": "61–70",
+      "section": "语法填空",
+      "task": "语法填空",
+      "stem": "阅读下面材料，在空白处填入适当的内容（不多于3个单词）或括号内单词的正确形式。",
+      "score": 15.0,
+      "passage": "One morning, I was waiting at the bus stop, worried about [[Q61]] late for school. There were many people waiting at the bus stop, [[Q62]] some of them looked very anxious and [[Q63]]. When the bus finally came, we all hurried on board. I got a place next [[Q64]] the window, so I had a good view of the sidewalk. A boy on a bike [[Q65]] my attention. He was riding beside the bus and waving his arms. I heard a passenger behind me shouting to the driver, but he refused [[Q66]] until we reached the next stop. Still, the boy kept [[Q67]]. He was carrying something over his shoulder and shouting. Finally, when we came to the next stop, the boy ran up to the door of the bus. I heard an excited conversation. Then the driver stood up and asked, “[[Q68]] anyone lose a suitcase at the last stop?” A woman on the bus shouted, “Oh, dear! It’s [[Q69]].” She pushed her way to the driver and took the suitcase thankfully. Everyone on the bus began talking about what the boy had done, and the crowd of strangers [[Q70]] became friendly to one another.",
+      "parts": [
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "be",
+          "score": 1.5
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "disappoint",
+          "score": 1.5
+        },
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "catch",
+          "score": 1.5
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "stop",
+          "score": 1.5
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "ride",
+          "score": 1.5
+        },
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "无提示词",
+          "score": 1.5
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "I",
+          "score": 1.5
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "sudden",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "no": "第四部分第一节",
+      "section": "短文改错",
+      "task": "综合运用",
+      "stem": "假定英语课上老师要求同桌之间交换修改作文，请你修改你同桌写的以下作文。文中共有 10 处语言错误，每句中最多有两处。每处错误仅涉及一个单词的增加、删除或修改。\n增加：在缺词处加一个漏字符号（^），并在其下面写出该加的词。\n删除：把多余的词用斜线（＼）划掉。\n修改：在错的词下画一横线，并在该词下面写出修改后的词。\n注意：\n1. 每处错误及其修改均仅限一词；\n2. 只允许修改 10 处，多者（从第 11 处起）不计分。",
+      "score": 10,
+      "passage": "My dream school starts at 8:30 a.m. and ends at 3:30 p.m. They are three lessons in the morning and two in the afternoon. We didn’t need to do so many homework. Therefore, we have more time with after-school activities. For example, we can do reading for one and a half hour and play sports for one hour every day.\nMy dream school look like a big garden. There are all kinds of the flowers and trees around the classroom buildings. We can lie on the grass for a rest, or sat by the lake listening music. The teachers here are kind and helpfully. They are not only our teachers but also our friends.",
+      "parts": [
+        {
+          "key": "Edit",
+          "number": "1",
+          "stem": "按要求修改原文中的十处错误。",
+          "score": 10
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "no": "第四部分第二节",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "一家英语报社向中学生征文，主题是“十年后的我”，请根据下列要点和你的畅想完成短文。\n1. 家庭；\n2. 工作；\n3. 业余生活。\n注意：1. 词数100左右；\n2. 可以适当增加细节，以使行文连贯；\n3. 开头语已为你写好。\nI often imagine what my life will be like in the future.",
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

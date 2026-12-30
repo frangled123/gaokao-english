@@ -1,0 +1,178 @@
+{
+  "year": 2017,
+  "paper": "广东 2017 C",
+  "category": "分场",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "按场次与适用地区对照，见分场及卷型另核表",
+  "items": 10,
+  "listeningStatus": "可读 2 组听力原文，朗读材料见题面",
+  "listeningGroups": 2,
+  "groups": [
+    {
+      "order": 1,
+      "no": "Part A",
+      "section": "英语听说 · 模仿朗读",
+      "task": "口语",
+      "stem": "Watch the video clip and read after the speaker in the video.",
+      "score": 20,
+      "passage": "At the time Hawking was working on black holes, he'd achieved amazing insights into the workings of these objects. Black holes are the most terrifying places in the universe. Created when a giant star dies, at their dark hearts is a point of infinite gravity. So powerful, nothing can escape it, not even light. Black holes, instead of lasting forever, as everyone thought, eventually disappear, leaving no trace of anything, including information. Every black hole has a boundary. It's the point of no return. If anything passes the boundary, it takes its information with it.",
+      "parts": [
+        {
+          "key": "A1",
+          "number": "A1",
+          "stem": "模仿朗读所给短文。",
+          "score": 20
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "Part B",
+      "section": "英语听说 · 角色扮演",
+      "task": "听力",
+      "stem": "Listen to the conversation. Ask the speaker three questions in English, then answer five questions in English.\n角色：你是校电台记者。\n任务：（1）就儿童挑食的话题采访 Dr. Brown；（2）根据谈话内容回答另一同学的提问。\n生词：picky eater 挑食者；preschool 学龄前",
+      "score": 16,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Dr. Brown. Welcome to our campus's radio program."
+        },
+        {
+          "speaker": "A",
+          "text": "Thank you."
+        },
+        {
+          "speaker": "B",
+          "text": "I know you are going to publish a new book in December. What is it about?"
+        },
+        {
+          "speaker": "A",
+          "text": "It's about how parents can help their children who are picky eaters."
+        },
+        {
+          "speaker": "B",
+          "text": "Picky eaters? What are they like?"
+        },
+        {
+          "speaker": "A",
+          "text": "Picky eaters are those who may choose one or two foods they like and refuse to eat anything else, or those who are unwilling to try new foods."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh! My little brother often refuses to eat certain foods only because of the taste or the color. My mom is worried."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I understand how she feels."
+        },
+        {
+          "speaker": "A",
+          "text": "Parents don't understand that taste varies from person to person. Some children are picky about their food choices because they are more sensitive to what they see, feel, hear and taste."
+        },
+        {
+          "speaker": "A",
+          "text": "Yes. Research shows picky eating mostly happens to children under the age of seven. Picky eating is normal at preschool age. About 20% of the children eat only a very small number of foods. However, when they get older, such behaviors will go away with time."
+        },
+        {
+          "speaker": "A",
+          "text": "First, parents don't have to worry if their children refuse to eat certain foods. They should stop forcing children to eat foods at meals because children will connect the table with unpleasant experiences. Second, parents can try introducing children to new foods at different times and help them become willing to try new things."
+        },
+        {
+          "speaker": "N",
+          "text": "When will Dr. Brown's book be published?"
+        },
+        {
+          "speaker": "N",
+          "text": "Why does your little brother refuse to eat certain foods?"
+        },
+        {
+          "speaker": "N",
+          "text": "What are picky eaters more sensitive to?"
+        },
+        {
+          "speaker": "N",
+          "text": "When will picky eating behaviors go away?"
+        },
+        {
+          "speaker": "N",
+          "text": "Why should parents stop forcing children to eat foods at meals?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "BQ1",
+          "number": "BQ1",
+          "stem": "提问　为什么家长认为这是个问题？",
+          "score": 2
+        },
+        {
+          "key": "BQ2",
+          "number": "BQ2",
+          "stem": "提问　这仅仅发生在童年吗？",
+          "score": 2
+        },
+        {
+          "key": "BQ3",
+          "number": "BQ3",
+          "stem": "提问　你有什么建议给家长呢？",
+          "score": 2
+        },
+        {
+          "key": "BA1",
+          "number": "BA1",
+          "stem": "听第一个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA2",
+          "number": "BA2",
+          "stem": "听第二个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA3",
+          "number": "BA3",
+          "stem": "听第三个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA4",
+          "number": "BA4",
+          "stem": "听第四个口播问题，用英语作答。",
+          "score": 2
+        },
+        {
+          "key": "BA5",
+          "number": "BA5",
+          "stem": "听第五个口播问题，用英语作答。",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "Part C",
+      "section": "英语听说 · 故事复述",
+      "task": "听力",
+      "stem": "Listen to the monologue twice, then retell the story in your own words.\n梗概：Tom 想为家人赢得一个免费假期，历经曲折终于如愿以偿。\n关键词：competition（比赛） free holiday（免费假期） disappointed（失望） website（网站） happy（高兴）",
+      "score": 24,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Tom's Holiday. Tom's mother was very sick. He had to spend all his free time taking care of his mother. Tom had never taken a holiday with his family because they had neither time nor money. One day, Tom learned about a writing competition from a newspaper. The prize was a holiday in France. He learned that the weather in France was good for his mother's health. Tom wanted to win this holiday for his family, so he took part in the competition. To his joy, he won. He thought he could give his family a free holiday. When he went to receive the prize, Tom learned that only the flights were free, but he had to pay for the hotel accommodation. It was not possible for his family to afford the hotel. Tom was disappointed. He told the story to his best friends who encouraged him to put his story on a website. Very soon, his story was widely read. He received many encouraging emails from all over the world and he was even offered a free holiday for his family by a social organization. Tom was very happy that he finally won a free holiday."
+        }
+      ],
+      "parts": [
+        {
+          "key": "C1",
+          "number": "C1",
+          "stem": "用自己的话以英语口头复述故事。",
+          "score": 24
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

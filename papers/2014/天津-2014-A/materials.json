@@ -1,0 +1,400 @@
+{
+  "year": 2014,
+  "paper": "天津 2014 A",
+  "category": "分场",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "按场次与适用地区对照，见分场及卷型另核表",
+  "items": 15,
+  "listeningStatus": "可读 8 组听力原文",
+  "listeningGroups": 8,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "I've never seen a machine like this before. I have no idea how to buy a drink on it. Could you help me?"
+        },
+        {
+          "speaker": "A",
+          "text": "Sure, it is quite easy."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What does the woman want to do?",
+          "choices": [
+            "See a machine.",
+            "Help the man.",
+            "Buy a drink."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you have any plans to write books for teenagers?"
+        },
+        {
+          "speaker": "B",
+          "text": "Actually, my first two novels were for teenagers. I'm thinking of writing another one next year."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What is most probably the woman?",
+          "choices": [
+            "A teacher.",
+            "A writer.",
+            "An actress."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Sir, how long will I wait before the result comes out?"
+        },
+        {
+          "speaker": "A",
+          "text": "About two weeks. We'll give you a call, if you get the job."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What is the possible relationship between the speakers?",
+          "choices": [
+            "Interviewer and applicant.",
+            "Teacher and student.",
+            "Doctor and patient."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Feel like having some cake? My mom made it."
+        },
+        {
+          "speaker": "B",
+          "text": "Chocolate cake, huh? Well, that I can never refuse."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What does the woman mean?",
+          "choices": [
+            "She wants to have some cake.",
+            "She doesn't like chocolate.",
+            "She likes to make cake."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Aren't you cold? Why aren't you wearing a jacket?"
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, I got up late this morning, so I ran out of the house without listening to the weather forecast."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What do we learn about the man?",
+          "choices": [
+            "He lost his jacket.",
+            "He didn't know it would be cold.",
+            "He misunderstood the weather report."
+          ],
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–8",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Where shall we sit? Look, there are some seats in the corner."
+        },
+        {
+          "speaker": "A",
+          "text": "But I think the seats by the window are better. It'll be cooler."
+        },
+        {
+          "speaker": "B",
+          "text": "OK, there are still some by the window. Let's go and sit there."
+        },
+        {
+          "speaker": "A",
+          "text": "Fine."
+        },
+        {
+          "speaker": "B",
+          "text": "So, what would you like to eat?"
+        },
+        {
+          "speaker": "A",
+          "text": "I'm really hungry. I think I'll have beef and salad. Beef in this restaurant tastes very good. Why don't you try it?"
+        },
+        {
+          "speaker": "B",
+          "text": "I don't eat meat, I will have a cheese sandwich instead."
+        },
+        {
+          "speaker": "A",
+          "text": "What about drinks? I will have some black tea, my favorite drink."
+        },
+        {
+          "speaker": "B",
+          "text": "How much is that?"
+        },
+        {
+          "speaker": "A",
+          "text": "It's two dollars fifty cents."
+        },
+        {
+          "speaker": "B",
+          "text": "That's really expensive. I'd like something cheaper. I only have five dollars left. I will have a cup of coffee. It is only one dollar fifty cents."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Where do the speakers sit?",
+          "choices": [
+            "By the window.",
+            "Near the door.",
+            "In the corner."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What does the woman want to order?",
+          "choices": [
+            "Beef and salad.",
+            "Cheese and black tea.",
+            "Sandwich and coffee."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "How much is the black tea?",
+          "choices": [
+            "＄1.5.",
+            "＄2.5.",
+            "＄5."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "9–11",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hi, mom, how are you?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm fine, Jack. How is the math course going?"
+        },
+        {
+          "speaker": "A",
+          "text": "It's going well actually. I really enjoy unit three. Mainly, because it is not that difficult compared with other units."
+        },
+        {
+          "speaker": "B",
+          "text": "Good, and what about the teachers? What are they like?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, I've got four, and they're all highly knowledgeable, but Professor Jones is my favorite. I really respond well to the way he teaches."
+        },
+        {
+          "speaker": "B",
+          "text": "And are your fellow students nice too?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, I've made lots of new friends and everyone seems to be very hard working. The course has lots of group work, but to be honest, that isn't really the way I like to study. I prefer to study alone."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, well, I suppose not everything can be perfect. You will get used to it."
+        },
+        {
+          "speaker": "A",
+          "text": "I will try mom. Thanks."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "Why does the boy enjoy Unit 3?",
+          "choices": [
+            "It's easier.",
+            "It's less boring.",
+            "It's more important."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What makes the boy like Professor Jones most?",
+          "choices": [
+            "His honesty.",
+            "His way of teaching.",
+            "His wide knowledge."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "Which way of study does the boy prefer?",
+          "choices": [
+            "Pair work.",
+            "Group work.",
+            "Individual work."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "12–15",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Good afternoon, everyone! Thanks to your hard work, our company has done really well over the past twelve months, so we have decided to give you all a day off next Friday to go on a day trip paid for by the company. There are two types of tours. One is the nature tour, which is a trip to the lakes. You all know how lovely the lakes are at this time of year and don't forget to bring along your walking shoes. The bus will be leaving at 8:30 in the morning and gets back at 6:30 in the evening. The second choice is the historical tour which is a trip to a castle. One thing, though, they've told us that anyone who comes to the castle has to wear soft shoes. The reason for this is that some of the wood floors in the castle are very old and can be easily damaged by other kinds of shoes. The bus will also be leaving at 8:30 in the morning but will bring you back here at 4:30 in the afternoon. That's all from me for the moment. Any questions?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What tours are available?",
+          "choices": [
+            "Nature and historical tours.",
+            "Nature and adventure tours.",
+            "Historical and adventure tours."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "When will the bus to the lakes get back?",
+          "choices": [
+            "At 4:30 p.m.",
+            "At 6:30 p.m.",
+            "At 8:30 p.m."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "Why do visitors to the castle have to wear soft shoes?",
+          "choices": [
+            "To protect the floors.",
+            "To make less noise.",
+            "To avoid hurting their feet."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "Who is probably the speaker?",
+          "choices": [
+            "A headmaster.",
+            "A tour guide.",
+            "A manager."
+          ],
+          "score": 1.5
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

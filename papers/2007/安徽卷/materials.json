@@ -1,0 +1,1522 @@
+{
+  "year": 2007,
+  "paper": "安徽卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "同期媒体分题原图，1–86 题",
+  "items": 86,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "John, is Mark coming for tea tomorrow?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, I told you yesterday, Tracy."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, did you? Sorry, I must have forgotten."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "Who is coming for tea?",
+          "choices": [
+            "John.",
+            "Mark.",
+            "Tracy."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "What's the hurry? We'd like you to stay for dinner."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, thank you, but Helen and I have to meet my parents at the railway station."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "What will the man do next?",
+          "choices": [
+            "Leave right away.",
+            "Stay for dinner.",
+            "Catch a train."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hi, Tom. We had to start the meeting without you."
+        },
+        {
+          "speaker": "A",
+          "text": "I know. My flight was delayed because of the heavy rain."
+        },
+        {
+          "speaker": "B",
+          "text": "But you are just in time for the discussion."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "What does the man come for?",
+          "choices": [
+            "A lecture.",
+            "A meeting.",
+            "A party."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How much are these shoes?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, they are 35 dollars a pair."
+        },
+        {
+          "speaker": "A",
+          "text": "Do you have Size 9?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm afraid they are sold out."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What size does the man want?",
+          "choices": [
+            "9.",
+            "35.",
+            "39."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hi, I'm thinking of taking a trip during the Christmas holidays."
+        },
+        {
+          "speaker": "B",
+          "text": "Where would you like to go?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, maybe somewhere warm and sunny."
+        },
+        {
+          "speaker": "B",
+          "text": "How about a tour to Southeast Asia?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What are the speakers talking about?",
+          "choices": [
+            "Life in Southeast Asia.",
+            "Weather conditions.",
+            "A holiday tour."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Ladies and Gentlemen, let's welcome Jane Carter. Jane, you are so young. How can you sing so well?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, Mr. Green. I like singing very much. And I've been doing this for a while, above all I have Mr. James as my teacher."
+        },
+        {
+          "speaker": "A",
+          "text": "No wonder. I believe you'll do a wonderful job tonight. Now ladies and gentlemen, Jane Carter."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "What is the man doing?",
+          "choices": [
+            "Giving a speech.",
+            "Chairing a meeting.",
+            "Introducing a person."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "Why does the woman sing so well?",
+          "choices": [
+            "She has a great teacher.",
+            "She teaches singing.",
+            "She is young."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Happy birthday, Jimmy. Are you ready for the next present?"
+        },
+        {
+          "speaker": "A",
+          "text": "You mean there's more besides the watch?"
+        },
+        {
+          "speaker": "B",
+          "text": "Come with us. It's in the car. Now, here we are. You've been talking about this for months."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, it's a new computer. It's just what I want. I'm so happy about it. Thank you so much, Mum and Dad."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What is the second gift for Jimmy?",
+          "choices": [
+            "A car.",
+            "A watch.",
+            "A computer."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "Why does Jimmy feel happy?",
+          "choices": [
+            "He lives with his parents.",
+            "He's got what he dreamt of.",
+            "He's received lots of presents."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–12",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Excuse me, sir?"
+        },
+        {
+          "speaker": "A",
+          "text": "Can I help you?"
+        },
+        {
+          "speaker": "B",
+          "text": "My name is Jane Smith. I'm a designer, looking for a job."
+        },
+        {
+          "speaker": "A",
+          "text": "See my secretary. She'll set you up with a test."
+        },
+        {
+          "speaker": "B",
+          "text": "When?"
+        },
+        {
+          "speaker": "A",
+          "text": "Next month."
+        },
+        {
+          "speaker": "B",
+          "text": "I can't wait that long."
+        },
+        {
+          "speaker": "A",
+          "text": "Excuse me?"
+        },
+        {
+          "speaker": "B",
+          "text": "I can't wait a month. I need something sooner."
+        },
+        {
+          "speaker": "A",
+          "text": "I'm sorry."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "What is the relationship between the speakers?",
+          "choices": [
+            "They are friends.",
+            "They are strangers to each other.",
+            "They are husband and wife."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "Why does the woman come to talk with the man?",
+          "choices": [
+            "To get a job.",
+            "To take a test.",
+            "To see the secretary."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What does the man mean by saying sorry?",
+          "choices": [
+            "He can't hear the woman clearly.",
+            "He doesn't need a designer.",
+            "He can't help the woman."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13–16",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hi, Lily, how's your new flat?"
+        },
+        {
+          "speaker": "B",
+          "text": "It's great. I really like it."
+        },
+        {
+          "speaker": "A",
+          "text": "How big is it?"
+        },
+        {
+          "speaker": "B",
+          "text": "It's one big room, but it has a bathroom and a small kitchen, too."
+        },
+        {
+          "speaker": "A",
+          "text": "How far is it from the office?"
+        },
+        {
+          "speaker": "B",
+          "text": "It's only about 10 minutes."
+        },
+        {
+          "speaker": "A",
+          "text": "10 minutes by bus or by car?"
+        },
+        {
+          "speaker": "B",
+          "text": "On foot. I walked to work this morning. I was 10 minutes early."
+        },
+        {
+          "speaker": "A",
+          "text": "You are lucky. I was 10 minutes late."
+        },
+        {
+          "speaker": "B",
+          "text": "What happened?"
+        },
+        {
+          "speaker": "A",
+          "text": "All the buses came late."
+        },
+        {
+          "speaker": "B",
+          "text": "What did Susan say?"
+        },
+        {
+          "speaker": "A",
+          "text": "She was late too."
+        },
+        {
+          "speaker": "B",
+          "text": "What happened to her?"
+        },
+        {
+          "speaker": "A",
+          "text": "She took the train, and it was late too."
+        },
+        {
+          "speaker": "B",
+          "text": "Well then you're really lucky after all. But what are you going to do tomorrow?"
+        },
+        {
+          "speaker": "A",
+          "text": "I'll start 15 minutes earlier."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "What do we know about the woman?",
+          "choices": [
+            "She lives close to the office.",
+            "She is new to the company.",
+            "She likes the big kitchen."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "How does the man go to work?",
+          "choices": [
+            "On foot.",
+            "By bus.",
+            "By car."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "Why was Susan late for work?",
+          "choices": [
+            "She missed the bus.",
+            "Her train was late.",
+            "Her car broke down."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What will the man do the next day?",
+          "choices": [
+            "Go to work by train.",
+            "Visit Lily in her flat.",
+            "Leave home earlier."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "17–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Good afternoon, everybody and welcome to this class on English words. I hope that all of you can hear me. If not, please let me know. I am Prof. John Morris. I'll be your teacher for the next 13 weeks. As you can probably tell, this is one of the most popular and crowded classes. Indeed, every time this course is offered, this room is very full. Why is that? Well, in order to use the English language, it's very important to have at least a basic understanding of how words are formed. Just to mention one figure, and there are many. There are about one million words in English. If you are an English learner, you might wonder how you can possibly remember all of these words. Well, for one thing you don't have to. No native speaker exists who knows all of the words in the English language. Besides there are shortcuts. Shortcuts? Yes, for example, if you know how words are formed by using parts of words from other languages, such as Greek and French, you'll understand a good number of English words when you first come across them. Let me put it this way. Knowing the rules will help you to master a large number of words. This is probably the No. 1 reason why this class is so popular."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "Where can you most probably hear this talk?",
+          "choices": [
+            "In a class of the English language.",
+            "In a class of the Greek language.",
+            "In a class of the French language."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "How long does the class last?",
+          "choices": [
+            "11 weeks.",
+            "13 weeks.",
+            "15 weeks."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "What is “the short-cut” to learning words according to the speaker?",
+          "choices": [
+            "Taking more courses.",
+            "Reading basic words aloud.",
+            "Learning how words are formed."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "Why is the class popular?",
+          "choices": [
+            "It is not offered each term.",
+            "It's taught by Professor Morris.",
+            "It helps to master some useful rules."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。\n例：It is generally considered unwise to give a child ______ he or she wants.\nA. however　B. whatever　C. whichever　D. whenever\n答案是 B。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q21",
+          "number": "21",
+          "stem": "The field research will take Joan and Paul about five months; it will be a long time ______ we meet them again.",
+          "score": 1,
+          "choices": [
+            "after",
+            "before",
+            "since",
+            "when"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q22",
+          "number": "22",
+          "stem": "Little ______ that we were watching his every move, so he seemed to be going his own way in this business.",
+          "score": 1,
+          "choices": [
+            "he realized",
+            "he didn’t realize",
+            "didn’t he realize",
+            "did he realize"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q23",
+          "number": "23",
+          "stem": "The teacher ______ have thought Johnson was worth it or she wouldn’t have wasted time on him, I suppose.",
+          "score": 1,
+          "choices": [
+            "should",
+            "can",
+            "would",
+            "must"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q24",
+          "number": "24",
+          "stem": "—Was Martin sorry for what he’d done?\n—______. It was just like him!",
+          "score": 1,
+          "choices": [
+            "Never mind",
+            "All right",
+            "Not really",
+            "Not surprisingly"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q25",
+          "number": "25",
+          "stem": "In my opinion, life in the twenty-first century is much easier than ______.",
+          "score": 1,
+          "choices": [
+            "that used to be",
+            "it is used to",
+            "it was used to",
+            "it used to be"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q26",
+          "number": "26",
+          "stem": "They became friends again that day. Until then, they ______ to each other for nearly two years.",
+          "score": 1,
+          "choices": [
+            "didn’t speak",
+            "hadn’t spoken",
+            "haven’t spoken",
+            "haven’t been speaking"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q27",
+          "number": "27",
+          "stem": "—Didn’t you have a good time at the party?\n—Of course I did. As a matter of fact, I had such fun that time seemed to ______ so quickly.",
+          "score": 1,
+          "choices": [
+            "go by",
+            "go away",
+            "go out",
+            "go over"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q28",
+          "number": "28",
+          "stem": "The school’s music group will be giving a big show tomorrow night and two ______ on the weekend.",
+          "score": 1,
+          "choices": [
+            "more",
+            "other",
+            "else",
+            "another"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q29",
+          "number": "29",
+          "stem": "John received an invitation to dinner, and with his work ______, he gladly accepted it.",
+          "score": 1,
+          "choices": [
+            "finished",
+            "finishing",
+            "having finished",
+            "was finished"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q30",
+          "number": "30",
+          "stem": "—Robert is indeed a wise man.\n—Oh, yes. How often I have regretted ______ his advice!",
+          "score": 1,
+          "choices": [
+            "to take",
+            "taking",
+            "not to take",
+            "not taking"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q31",
+          "number": "31",
+          "stem": "—Bill, if it doesn’t rain, we can go straight on and spend more time in Vienna.\n—______ I just want to hear Mozart.",
+          "score": 1,
+          "choices": [
+            "Well done!",
+            "No problem.",
+            "That’s great!",
+            "That’s it."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q32",
+          "number": "32",
+          "stem": "The practice of hanging clothes across the street is a common ______ in many parts of the city.",
+          "score": 1,
+          "choices": [
+            "look",
+            "sign",
+            "sight",
+            "appearance"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q33",
+          "number": "33",
+          "stem": "You can only be sure of ______ you have at present; you cannot be sure of something ______ you might get in the future.",
+          "score": 1,
+          "choices": [
+            "that; what",
+            "what; /",
+            "which; that",
+            "/; that"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q34",
+          "number": "34",
+          "stem": "Last week, only two people came to look at the house, ______ wanted to buy it.",
+          "score": 1,
+          "choices": [
+            "none of them",
+            "both of them",
+            "none of whom",
+            "neither of whom"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "第二部分 英语知识运用 第一节 单项填空",
+      "task": "综合运用",
+      "stem": "从 A、B、C、D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 1,
+      "parts": [
+        {
+          "key": "Q35",
+          "number": "35",
+          "stem": "—Did Peter fix the computer himself?\n—He ______, because he doesn’t know much about computers.",
+          "score": 1,
+          "choices": [
+            "has it fixed",
+            "had fixed it",
+            "had it fixed",
+            "fixed it"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36–55",
+      "section": "第二部分 英语知识运用 第二节 完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，掌握其大意，然后从各题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 30.0,
+      "passage": "It was the night of the full moon, a time which always drives Java’s young people mad with excitement.\nFireworks were lit long before the moon [[Q36]]. The big noise brought people out [[Q37]] the warm night to enjoy the interesting scene. Everywhere, there were the paper remains of [[Q38]] fireworks lying on the ground. Little boys [[Q39]] more and covered their ears as they waited [[Q40]] for the explosions.\nThe moon appeared above the horizon（地平线）: huge, [[Q41]] ball high above the city, and the [[Q42]] filled with people, as Java began to enjoy one of the year’s greatest [[Q43]]: ‘the Night of the Full Moon’, a festival（节日） that is especially popular [[Q44]] young people.\nMore and more young Javanese [[Q45]] together and walked slowly through the [[Q46]]. Joking and chatting, they moved towards the mountain [[Q47]] the city. They continued to climb [[Q48]] they reached the old temple（寺庙） at the [[Q49]] of the mountain.\nAfter they were [[Q50]] the temple, they drank their water and ate their moon-cakes — delicious home-made ones, [[Q51]] of dried fruit and nuts. Outside, on the mountain, young people [[Q52]] cross-legged in circles, chatting and telling each other jokes. And [[Q53]], in their hundreds, more young people continued to make their way up the mountain to [[Q54]] the brightly shining moon.\nBy midnight, the fireworks had stopped shooting up from the [[Q55]] city in the valley below them. But during the night, the sound continued to be heard from the distance.",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "let out",
+            "gave out",
+            "came out",
+            "set out"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "into",
+            "at",
+            "of",
+            "from"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "burning",
+            "used",
+            "exploding",
+            "broken"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "lit",
+            "bought",
+            "piled",
+            "removed"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "patiently",
+            "calmly",
+            "worriedly",
+            "excitedly"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "silver",
+            "new",
+            "colorful",
+            "gold"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "mountains",
+            "valleys",
+            "streets",
+            "shops"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "games",
+            "meetings",
+            "sports",
+            "events"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "for",
+            "to",
+            "with",
+            "in"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "danced",
+            "gathered",
+            "drank",
+            "shouted"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "village",
+            "scene",
+            "night",
+            "ground"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "on the edge of",
+            "on the way to",
+            "in the center of",
+            "in the direction of"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "while",
+            "until",
+            "unless",
+            "though"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "tip",
+            "back",
+            "top",
+            "bottom"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "inside",
+            "near",
+            "off",
+            "across"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "fond",
+            "little",
+            "full",
+            "free"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "jumped",
+            "sat",
+            "stood",
+            "bent"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "so",
+            "even",
+            "yet",
+            "still"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "follow",
+            "show",
+            "notice",
+            "admire"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "clean",
+            "gray",
+            "peaceful",
+            "empty"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "56–59",
+      "section": "第三部分 阅读理解 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。〔〕表示划线范围。",
+      "score": 8,
+      "passage": "Many facts suggest that children are overweight and the situation is getting worse, according to the doctors. I feel there are a number of reasons for this.\nSome people blame the fact that we are surrounded（包围） by shops selling unhealthy, fatty foods, such as fried chicken and ice cream, at low prices. This has turned out a whole generation of grown-ups who seldom cook a meal for themselves. If there were fewer of these restaurants, then probably children would buy less take-away food.\nThere is another argument that blames parents for allowing their children to become overweight. I agree with this, because good eating habits begin early in life, long before children start to visit fast food shops. If children are given fried chicken and chocolate rather than healthy food, or are always allowed to choose what they eat, they will go for sweet and salty foods every time, and this will carry on throughout their lives.\nThere is a third reason for this situation. Children these days take very little exercise. They do not walk to school. When they get home, they sit in front of the television or their computers and play computer games. Not only is this an unhealthy pastime（消遣）, it also gives them time to eat more unhealthy food. What they need is to go outside and play active games or sports.\nThe above are the main reasons for this problem, and therefore we have to encourage young people to be more active, as well as 〔steering〕 them away from fast food shops and bad eating habits.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "According to the text, what kind of children may eat more unhealthy food?",
+          "score": 2,
+          "choices": [
+            "Those who often take exercise.",
+            "Those who often watch television.",
+            "Those who often have meals at home.",
+            "Those who often walk to school."
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "The author thinks that children are becoming overweight because ______.",
+          "score": 2,
+          "choices": [
+            "their parents often cook meals for them",
+            "they are too busy to go out and play",
+            "they can’t choose what to eat",
+            "there are too many fast food shops around"
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "The word “steering” underlined in the last sentence most probably means ______.",
+          "score": 2,
+          "choices": [
+            "forcing",
+            "guiding",
+            "driving",
+            "moving"
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "The main purpose of the text is to ______.",
+          "score": 2,
+          "choices": [
+            "tell a story",
+            "provide facts",
+            "give advice",
+            "compare opinions"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "60–63",
+      "section": "第三部分 阅读理解 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 8,
+      "passage": "King’s College Summer School\nKing’s College Summer School is an annual（每年的） training program for high school students at all levels who want to improve their English. Courses are given by the teachers of King’s College and other colleges in New York. Trips to museums and culture centers are also organized. This year’s summer school will be from July 25 to August 15.\nMore information is as follows:\nApplication（申请） date\nStudents in New York should send their applications before July 18, 2007.\nStudents of other cities should send their applications before July 16, 2007.\nForeign students should send their applications before July 10, 2007.\nCourses\nEnglish Language\nSpoken English: 22 hours\nReading and Writing: 10 hours\nAmerican History: 16 hours\nAmerican Culture: 16 hours\nSteps\nA letter of self-introduction\nA letter of recommendation（推荐）\n* The letters should be written in English with all the necessary information.\nCost\nDaily lessons: $200\nSports and activities: $100\nTravels: $200\nHotel service: $400\n* You may choose to live with your friends or relatives in the same city.\nPlease write to:\nThompson, Sanders\n1026 King’s Street\nNew York, NY 10016, USA\nE-mail: KC-Summer-School@yahoo.com",
+      "parts": [
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "You can most probably read the text in ______.",
+          "score": 2,
+          "choices": [
+            "a newspaper",
+            "a travel guide",
+            "a textbook",
+            "a telephone book"
+          ]
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "Which of the following is true about King’s College Summer School?",
+          "score": 2,
+          "choices": [
+            "Only top students can take part in the program.",
+            "King’s College Summer School is run every other year.",
+            "Visits to museums and culture centers are part of the program.",
+            "Only the teachers of King’s College give courses."
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "If you are to live with your relatives in New York, you will have to pay the school ______.",
+          "score": 2,
+          "choices": [
+            "＄200",
+            "＄400",
+            "＄500",
+            "＄900"
+          ]
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "What information can you get from the text?",
+          "score": 2,
+          "choices": [
+            "The program will last two months.",
+            "You can write to Thompson only in English.",
+            "As a Chinese student, you can send your application on July 14, 2007.",
+            "You can get in touch with the school by e-mail or by telephone."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "64–67",
+      "section": "第三部分 阅读理解 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。〔〕表示划线范围。",
+      "score": 8,
+      "passage": "As societies develop, their members start to see things not so much according to what they need, but according to what they want. When people have enough money, these wants become demands.\nNow, it’s important for the managers in a company to understand what their customers want if they are going to develop effective marketing strategies（策略）. There are various ways of doing this. One way at supermarkets（超市）, for example, is to interview（采访） customers while they’re doing their shopping. They can be asked what they prefer to buy and then the results of the research can be studied. This provides information on which to base future marketing strategies. It’s also quite normal for top managers from department stores to spend a day or two each month visiting stores and mixing freely with the public, as if they were ordinary customers, to get an idea of how customers act.\nAnother way to get information from customers is to give them something. For example, some fast food restaurants give away tickets in magazines or on the street that permit customers to get part of their meal for nothing. As well as being a good way of attracting customers into the restaurants to spend their money, it also allows the managers to get a feel for where to attract customers and which age-groups to attract.\nAnother strategy used at some well-known parks such as Disneyland is for top managers to spend at least one day in their work, touring the park dressed as Mickey Mouse or something like that. 〔This〕 provides them with a perfect chance to examine the scene and watch the customers without being noticed.",
+      "parts": [
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "The text is designed for ______.",
+          "score": 2,
+          "choices": [
+            "managers",
+            "salesmen",
+            "researchers",
+            "customers"
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "Which of the following can help managers get useful information?",
+          "score": 2,
+          "choices": [
+            "Visiting customers themselves.",
+            "Giving customers free food on the street.",
+            "Visiting parks as ordinary customers.",
+            "Asking customers questions at supermarkets."
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "What does the word “this” underlined in the last sentence refer to?",
+          "score": 2,
+          "choices": [
+            "Visiting Disneyland.",
+            "Wearing attractive clothes.",
+            "Acting Mickey Mouse.",
+            "Dressing up and walking around."
+          ]
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "The main idea of the text is ______.",
+          "score": 2,
+          "choices": [
+            "how to do market research",
+            "how to develop marketing strategies",
+            "how to find out customers’ social needs",
+            "how to encourage customers to spend more money"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "68–71",
+      "section": "第三部分 阅读理解 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 8,
+      "passage": "The summer I was ten, my mother decided to bring us to the world of art. My brother and I were not very excited when we realized what my mother meant. What she meant was not that we could take drawing classes or painting classes but that we would have to spend one afternoon a week with her at the Fine Arts Museum. Before each visit to the museum, she made us read about artists and painting styles（风格）. It was almost as bad as being in school. Who wants to spend the summer thinking about artists when you could be with your friends at the swimming pool?\nFirst we had to read about ancient Egyptians（古埃及人） and their strange way of painting faces and then go to look at them at the museum. My 12-year-old brother thought this was so funny, but I was not interested. Later we had to learn about artists in the Middle Ages who painted people wearing strange long clothing. We had to look at pictures of fat babies with wings and curly（鬈曲的） hair and with no clothes on flying around the edges of paintings. I certainly couldn’t see what was so great about art.\nOn our last visit to the museum, something happened when I saw a painting by a woman called Mary. In it, a woman was reading to a child. The colors were soft and gentle, and you could tell by the mother’s expression how happy she was just to be with the child. I couldn’t stop looking at this painting! I wanted to see every painting Mary had ever made! It was really worth looking at so many paintings to find a painter who could interest me so much.",
+      "parts": [
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "The aim of the mother’s plan was to ______.",
+          "score": 2,
+          "choices": [
+            "take them to visit the museum",
+            "introduce them to the world of art",
+            "ask them to read about artists",
+            "show them different painting styles"
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "What was the writer’s experience in the museum before the last visit?",
+          "score": 2,
+          "choices": [
+            "She came to feel her mother’s love.",
+            "She liked many paintings.",
+            "She hardly enjoyed herself.",
+            "She could understand the pictures of fat babies."
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "What made the writer go through a change that summer?",
+          "score": 2,
+          "choices": [
+            "One of Mary’s paintings.",
+            "A strange way of painting.",
+            "Artists in the Middle Ages.",
+            "Her mother’s instruction."
+          ]
+        },
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "From the text, we can see ______.",
+          "score": 2,
+          "choices": [
+            "the importance of curiosity",
+            "the effect of art",
+            "the value of learning",
+            "the power of family education"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "72–75",
+      "section": "第三部分 阅读理解 E",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的四个选项（A、B、C 和 D）中，选出最佳选项。",
+      "score": 8,
+      "passage": "Meeting people from another culture can be difficult. From the beginning, people may send the wrong signal（信号）. Or they may pay no attention to signals from another person who is trying to develop a relationship.\nDifferent cultures emphasize（强调） the importance of relationship building to a greater or lesser degree. For example, business in some countries is not possible until there is a relationship of trust. Even with people at work, it is necessary to spend a lot of time in “small talk”, usually over a glass of tea, before they do any job. In many European countries —like the UK or France —people find it easier to build up a lasting working relationship at restaurants or cafés rather than at the office.\nTalk and silence may also be different in some cultures. I once made a speech in Thailand. I had expected my speech to be a success and start a lively discussion; instead there was an uncomfortable silence. The people present just stared at me and smiled. After getting to know their ways better, I realized that they thought I was talking too much. In my own culture, we express meaning mainly through words, but people there sometimes feel too many words are unnecessary.\nEven within Northern Europe, cultural differences can cause serious problems. Certainly, English and German cultures share similar values; however, Germans prefer to get down to business more quickly. We think that they are rude. In fact, this is just because one culture starts discussions and makes decisions more quickly.\nPeople from different parts of the world have different values, and sometimes these values are quite against each other. However, if we can understand them better, a multicultural environment（多元文化环境） will offer a wonderful chance for us to learn from each other.",
+      "parts": [
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "In some countries, eating together at restaurants may make it easier for people to ______.",
+          "score": 2,
+          "choices": [
+            "develop closer relations",
+            "share the same culture",
+            "get to know each other",
+            "keep each other company"
+          ]
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "The author mentions his experience in Thailand to show that ______.",
+          "score": 2,
+          "choices": [
+            "the English prefer to make long speeches",
+            "too many words are of no use",
+            "people from Thailand are quiet and shy by nature",
+            "even talk and silence can be culturally different"
+          ]
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "According to the text, how can people from different cultures understand each other better?",
+          "score": 2,
+          "choices": [
+            "By sharing different ways of life.",
+            "By accepting different habits.",
+            "By recognizing different values.",
+            "By speaking each other’s languages."
+          ]
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "What would be the best title for the text?",
+          "score": 2,
+          "choices": [
+            "Multicultural Environment.",
+            "Cross-Cultural Differences.",
+            "How to Understand Each Other.",
+            "How to Build Up a Relationship."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "76–85",
+      "section": "第四部分 写作 第一节 短文改错",
+      "task": "综合运用",
+      "stem": "此题要求改正所给短文中的错误。对标有题号的每一行作出判断：如无错误，在该行右边横线上画一个勾（√）。如有错误（每行只有一个错误），则按下列情况改正：\n此行多一个词：把多余的词用斜线（＼）划掉，在该行右边横线上写出该词，并也用斜线划掉。\n此行缺一个词：在缺词处加一个漏字符号（^），在该行右边横线上写出该加的词。\n此行错一个词：在错的词下划一横线，在该行右边横线上写出改正后的词。\n注意：原行没有错的不要改。",
+      "score": 10,
+      "passage": "L1  I’m eighteen years old and I live in small village in\nL2  the Peak District, not far from Nottingham. I grow up\nL3  in this village, so I know everyone here. That’s the\nL4  problem —the problem is that there’s nothing to do,\nL5  and nobody of my age to do it with! At the moments I\nL6  travel into Nottingham every day to the shop as I work.\nL7  There’s a bus at 7:30 in the morning or the last bus back\nL8  in the evening is at 5:30. From September, therefore,\nL9  I’m going to stay in Nottingham by my aunt and uncle\nL10  when my cousin joins in the Navy. I can use his room.\nI’m really looking forward to living in Nottingham.",
+      "parts": [
+        {
+          "key": "Q76",
+          "number": "76",
+          "stem": "第 1 行",
+          "score": 1
+        },
+        {
+          "key": "Q77",
+          "number": "77",
+          "stem": "第 2 行",
+          "score": 1
+        },
+        {
+          "key": "Q78",
+          "number": "78",
+          "stem": "第 3 行",
+          "score": 1
+        },
+        {
+          "key": "Q79",
+          "number": "79",
+          "stem": "第 4 行",
+          "score": 1
+        },
+        {
+          "key": "Q80",
+          "number": "80",
+          "stem": "第 5 行",
+          "score": 1
+        },
+        {
+          "key": "Q81",
+          "number": "81",
+          "stem": "第 6 行",
+          "score": 1
+        },
+        {
+          "key": "Q82",
+          "number": "82",
+          "stem": "第 7 行",
+          "score": 1
+        },
+        {
+          "key": "Q83",
+          "number": "83",
+          "stem": "第 8 行",
+          "score": 1
+        },
+        {
+          "key": "Q84",
+          "number": "84",
+          "stem": "第 9 行",
+          "score": 1
+        },
+        {
+          "key": "Q85",
+          "number": "85",
+          "stem": "第 10 行",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "第四部分 第二节",
+      "section": "第四部分 写作 第二节 书面表达",
+      "task": "书面表达",
+      "stem": "假设你是李华。美国一所友好学校准备与你们学校共同创办一份中学生英文刊物，该校格林先生来信询问有关情况。请你给他写封回信，主要内容如下：\n• 表示赞成。\n• 提出你喜欢的栏目。\n• 简要说明理由。\n注意：\n1．词数 100 左右。\n2．信的开头和结尾已为你写好。\n3．适当增加细节，以使行文连贯。\n4．参考词汇：栏目 — column\nJune 8\nDear Mr. Green,\nI am very excited to learn that we are going to start a magazine together.\n______\nYours faithfully,\nLi Hua",
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "请按要求写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}

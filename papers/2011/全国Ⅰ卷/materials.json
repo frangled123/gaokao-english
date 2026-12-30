@@ -1,0 +1,1350 @@
+{
+  "year": 2011,
+  "paper": "全国Ⅰ卷",
+  "category": "主目录",
+  "status": "整卷",
+  "missing": "",
+  "evidence": "高考英语真题数据库、夜雨聆风·斐然英语",
+  "items": 86,
+  "listeningStatus": "可读 10 组听力原文",
+  "listeningGroups": 10,
+  "groups": [
+    {
+      "order": 1,
+      "no": "1",
+      "section": "听力 · 第1段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Jack, how do you like the play?"
+        },
+        {
+          "speaker": "A",
+          "text": "It's a simple story with a happy ending, but luckily they had a very strong actor and he managed to carry the whole play."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q01",
+          "number": "1",
+          "stem": "What does the man like about the play?",
+          "choices": [
+            "The story.",
+            "The ending.",
+            "The actor."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "no": "2",
+      "section": "听力 · 第2段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Have we missed it? The man said it's only 5 blocks away, opposite the bank."
+        },
+        {
+          "speaker": "B",
+          "text": "Wait a minute. The Chinese restaurant, the national bank... There it is, the Radisson Hotel."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q02",
+          "number": "2",
+          "stem": "Which place are the speakers trying to find?",
+          "choices": [
+            "A hotel.",
+            "A bank.",
+            "A restaurant."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "no": "3",
+      "section": "听力 · 第3段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Let's meet at twenty to five."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, could we make it twenty past five?"
+        },
+        {
+          "speaker": "A",
+          "text": "That's a bit late for me. I could manage ten past."
+        },
+        {
+          "speaker": "B",
+          "text": "OK. See you then."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q03",
+          "number": "3",
+          "stem": "At what time will the two speakers meet?",
+          "choices": [
+            "5:20.",
+            "5:10.",
+            "4:40."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "no": "4",
+      "section": "听力 · 第4段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What time are we leaving for the outing?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'll phone you tomorrow—I should have everything sorted out by then."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q04",
+          "number": "4",
+          "stem": "What will the man do?",
+          "choices": [
+            "Change the plan.",
+            "Wait for a phone call.",
+            "Sort things out."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "no": "5",
+      "section": "听力 · 第5段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 1.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Thanks for all you've done for me. Hey, listen, would you like to go to see a film sometime?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yeah, that'd be great. I'd love it."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q05",
+          "number": "5",
+          "stem": "What does the woman want to do?",
+          "choices": [
+            "See a film with the man.",
+            "Offer the man some help.",
+            "Listen to some great music."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "no": "6–7",
+      "section": "听力 · 第6段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Hey, where is everybody?"
+        },
+        {
+          "speaker": "A",
+          "text": "They took Ben to the park. Where have you been?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sorry I'm late. I picked up the cake and it took me longer than I expected. When will the party start?"
+        },
+        {
+          "speaker": "A",
+          "text": "Ben invited 8 children from school and they'll arrive at about two in the afternoon."
+        },
+        {
+          "speaker": "B",
+          "text": "Okay then, I'll put the candles on the cake and leave it in the kitchen, and then I'll come and help set the table."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q06",
+          "number": "6",
+          "stem": "Where is Ben?",
+          "choices": [
+            "In the kitchen.",
+            "At school.",
+            "In the park."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q07",
+          "number": "7",
+          "stem": "What will the children do in the afternoon?",
+          "choices": [
+            "Help set the table.",
+            "Have a party.",
+            "Do their homework."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "no": "8–9",
+      "section": "听力 · 第7段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 3.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "So Macy, how was your holiday?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, we loved it. Tom liked Germany best, but France was my favorite."
+        },
+        {
+          "speaker": "A",
+          "text": "So did Rachel finally go with you?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, she wasn't able to. She was called away for a business trip to China."
+        },
+        {
+          "speaker": "A",
+          "text": "That's a pity. So where exactly did you go and visit?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, we traveled all over, Italy, Spain and Holland. We even bathed in a Swiss lake."
+        },
+        {
+          "speaker": "A",
+          "text": "You did? Really?"
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q08",
+          "number": "8",
+          "stem": "What are the two speakers talking about?",
+          "choices": [
+            "A family holiday.",
+            "A business trip.",
+            "A travel plan."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q09",
+          "number": "9",
+          "stem": "Where did Rachel go?",
+          "choices": [
+            "Spain.",
+            "Italy.",
+            "China."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "no": "10–12",
+      "section": "听力 · 第8段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 4.5,
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Bob, I'm sure you know about second-hand smoke."
+        },
+        {
+          "speaker": "A",
+          "text": "Of course, I do."
+        },
+        {
+          "speaker": "B",
+          "text": "But have you heard about third-hand smoke?"
+        },
+        {
+          "speaker": "A",
+          "text": "Third-hand smoke? I'm afraid not. What is it then?"
+        },
+        {
+          "speaker": "B",
+          "text": "Well, it's here in today's paper. “Parents may think they are protecting children from second-hand smoke when they smoke outside their home or only when the children are not there. But now researchers are warning about what they call'third-hand smoke.' When you smoke, dangerous matter from cigarettes gets into your hair and clothing. As babies are the weakest, when you come to a baby, you pass it to the baby and increase the chances of disease in the baby.”"
+        },
+        {
+          "speaker": "A",
+          "text": "Is that so? In that case I have to say that I should never get close to a baby."
+        },
+        {
+          "speaker": "B",
+          "text": "That's right. Actually all smoking parents should do the same. Or, better give it up completely."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q10",
+          "number": "10",
+          "stem": "How did the woman get to know about third-hand smoke?",
+          "choices": [
+            "From young smokers.",
+            "From a newspaper article.",
+            "From some smoking parents."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q11",
+          "number": "11",
+          "stem": "Why does the man say that he should keep away from babies?",
+          "choices": [
+            "He has just become a father.",
+            "He wears dirty clothes.",
+            "He is a smoker."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q12",
+          "number": "12",
+          "stem": "What does the woman suggest smoking parents should do?",
+          "choices": [
+            "Stop smoking altogether.",
+            "Smoke only outside their houses.",
+            "Reduce dangerous matter in cigarettes."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "no": "13–16",
+      "section": "听力 · 第9段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hello, welcome to our program Today's City. I'm Larry. We're going to Louisville, Kentucky, where our guest Michelle Ray comes from. She is proud of her “middle-sized city with a small-town feel and big-city dreams.” Now Michelle, tell us about your city."
+        },
+        {
+          "speaker": "B",
+          "text": "Thank you Larry. Here's my city. Louisville is my city. The first place I take a visitor from out of town is to the Highlands for shopping and nightlife. When I have delicious Asian food, I always go to the Zen Garden, which provides wonderful, all vegetable dishes."
+        },
+        {
+          "speaker": "A",
+          "text": "Wow, that's interesting. Many people go for healthy food now."
+        },
+        {
+          "speaker": "B",
+          "text": "You can say that again! If I want to go camping and fishing, I go to the Red River area. For complete quiet, I can hide away in my house with a good book from one of our public libraries."
+        },
+        {
+          "speaker": "A",
+          "text": "That all sounds very exciting! I'm sure some of our listeners will include Louisville in their travel plan for their next holiday. Thank you, Michelle."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q13",
+          "number": "13",
+          "stem": "Where does Michelle Ray come from?",
+          "choices": [
+            "A middle-sized city.",
+            "A small town.",
+            "A big city."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q14",
+          "number": "14",
+          "stem": "Which place would Michelle Ray take her visitors to for shopping?",
+          "choices": [
+            "The Zen Garden.",
+            "The Highlands.",
+            "The Red River area."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q15",
+          "number": "15",
+          "stem": "What does Michelle Ray do for complete quiet?",
+          "choices": [
+            "Go camping.",
+            "Study in a library.",
+            "Read at home."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q16",
+          "number": "16",
+          "stem": "What are the speakers talking about in general?",
+          "choices": [
+            "Late-night shopping.",
+            "Asian food.",
+            "Louisville."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "no": "17–20",
+      "section": "听力 · 第10段",
+      "task": "听力",
+      "stem": "请听下面一段材料，按题意选择最佳选项。",
+      "score": 6.0,
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "We are glad to have Dr. Garfield to talk to us today about dreams. Let me start by asking the first question: Does everyone dream?"
+        },
+        {
+          "speaker": "B",
+          "text": "It appears that everyone does. Mostly when people say that they never dream, what they really mean is that they don't remember their dreams or they don't think their dreams are important. The reason behind is that they might have been made fun of as a child when they first reported their dreams or it was so frightening that they just turned off dreaming completely. The other day, someone named Davis came to me and said that he used to be a great dreamer but suddenly he stopped having dreams. I asked him what had happened. It turned out that his brother died of a heart attack and he never expected that such a terrible thing would happen to a young person. Generally, when there was some frightening event, and to dream about it was too terrible, people prefer not to dream about it. Actually, the worst thing you can do is stop dreaming, because it means that the bad experience was too painful to even appear in dreams. As long as you're dreaming about it and even if the dreams are frightening, your mind is working on it. My personal opinion about what dreams do is that they help us deal with our problems. We see certain patterns take place in dreams when a person is hurt deep inside, when a person is seriously ill, or when a person has been really sad. If people turn off their dreams totally, it means they don't allow themselves to even think about it."
+        }
+      ],
+      "parts": [
+        {
+          "key": "Q17",
+          "number": "17",
+          "stem": "Why do some people say they never have dreams according to Dr. Garfield?",
+          "choices": [
+            "They forget about their dreams.",
+            "They don't want to tell the truth.",
+            "They have no bad experiences."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q18",
+          "number": "18",
+          "stem": "Why did Davis stop having dreams?",
+          "choices": [
+            "He got a serious heart attack.",
+            "He was too sad about his brother's death.",
+            "He was frightened by a terrible dream."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q19",
+          "number": "19",
+          "stem": "What is Dr. Garfield's opinion about dreaming?",
+          "choices": [
+            "It is very useful.",
+            "It makes things worse.",
+            "It prevents the mind from working."
+          ],
+          "score": 1.5
+        },
+        {
+          "key": "Q20",
+          "number": "20",
+          "stem": "Why do some people turn off their dreams completely?",
+          "choices": [
+            "To sleep better.",
+            "To recover from illnesses.",
+            "To stay away from their problems."
+          ],
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "no": "21",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— We could invite John and Barbara to the Friday night party.\n— Yes, ________? I’ll give them a call right now.",
+      "score": 1,
+      "choices": [
+        "why not",
+        "what for",
+        "why",
+        "what"
+      ]
+    },
+    {
+      "order": 12,
+      "no": "22",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Try ________ she might, Sue couldn’t get the door open.",
+      "score": 1,
+      "choices": [
+        "if",
+        "when",
+        "since",
+        "as"
+      ]
+    },
+    {
+      "order": 13,
+      "no": "23",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Planning so far ahead ________ no sense — so many things will have changed by next year.",
+      "score": 1,
+      "choices": [
+        "made",
+        "is making",
+        "makes",
+        "has made"
+      ]
+    },
+    {
+      "order": 14,
+      "no": "24",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "I wasn’t sure if he was really interested or if he ________ polite.",
+      "score": 1,
+      "choices": [
+        "was just being",
+        "will just be",
+        "had just been",
+        "would just be"
+      ]
+    },
+    {
+      "order": 15,
+      "no": "25",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Someone wants you on the phone.\n— ________ nobody knows I am here.",
+      "score": 1,
+      "choices": [
+        "Although",
+        "And",
+        "But",
+        "So"
+      ]
+    },
+    {
+      "order": 16,
+      "no": "26",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "I can ________ the house being untidy, but I hate it if it’s not clean.",
+      "score": 1,
+      "choices": [
+        "come up with",
+        "put up with",
+        "turn to",
+        "stick to"
+      ]
+    },
+    {
+      "order": 17,
+      "no": "27",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The next thing he saw was smoke ________ from behind the house.",
+      "score": 1,
+      "choices": [
+        "rose",
+        "rising",
+        "to rise",
+        "risen"
+      ]
+    },
+    {
+      "order": 18,
+      "no": "28",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "Only when he reached the tea-house ________ it was the same place he’d been in last year.",
+      "score": 1,
+      "choices": [
+        "he realized",
+        "he did realize",
+        "realized he",
+        "did he realize"
+      ]
+    },
+    {
+      "order": 19,
+      "no": "29",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "When Alice came to, she did not know how long she ________ there.",
+      "score": 1,
+      "choices": [
+        "had been lying",
+        "has been lying",
+        "was lying",
+        "has lain"
+      ]
+    },
+    {
+      "order": 20,
+      "no": "30",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The form cannot be signed by anyone ________ yourself.",
+      "score": 1,
+      "choices": [
+        "rather than",
+        "other than",
+        "more than",
+        "better than"
+      ]
+    },
+    {
+      "order": 21,
+      "no": "31",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "The prize will go to the writer ________ story shows the most imagination.",
+      "score": 1,
+      "choices": [
+        "that",
+        "which",
+        "whose",
+        "what"
+      ]
+    },
+    {
+      "order": 22,
+      "no": "32",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "They ________ have arrived at lunchtime but their flight was delayed.",
+      "score": 1,
+      "choices": [
+        "will",
+        "can",
+        "must",
+        "should"
+      ]
+    },
+    {
+      "order": 23,
+      "no": "33",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "It is generally accepted that ________ boy must learn to stand up and fight like ________ man.",
+      "score": 1,
+      "choices": [
+        "a; a",
+        "a; the",
+        "the; the",
+        "a; 不填"
+      ]
+    },
+    {
+      "order": 24,
+      "no": "34",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "William found it increasingly difficult to read, for his eyesight was beginning to ________.",
+      "score": 1,
+      "choices": [
+        "disappear",
+        "fall",
+        "fail",
+        "damage"
+      ]
+    },
+    {
+      "order": 25,
+      "no": "35",
+      "section": "单项填空",
+      "task": "综合运用",
+      "stem": "— Artistic people can be very difficult sometimes.\n— Well, you married one. ________.",
+      "score": 1,
+      "choices": [
+        "You name it",
+        "I’ve got it",
+        "I can’t agree more",
+        "You should know"
+      ]
+    },
+    {
+      "order": 26,
+      "no": "36–55",
+      "section": "完形填空",
+      "task": "完形填空",
+      "stem": "阅读下面短文，从短文后各题所给的 A、B、C 和 D 四个选项中，选出可以填入空白处的最佳选项。",
+      "score": 30.0,
+      "passage": "In our discussion with people on how education can help them succeed in life, a woman remembered the first meeting of an introductory [[Q36]] course about 20 years ago.\nThe professor [[Q37]] the lecture hall, placed upon his desk a large jar filled with dried beans（豆）, and invited the students to [[Q38]] how many beans the jar contained. After [[Q39]] shouts of wildly wrong guesses the professor smiled a thin, dry smile, announced the [[Q40]] answer, and went on saying, “You have just [[Q41]] an important lesson about science. That is: Never [[Q42]] your own senses.”\nTwenty years later, the [[Q43]] could guess what the professor had in mind. He [[Q44]] himself, perhaps, as inviting his students to start an exciting [[Q45]] into an unknown world invisible（无形的）to the [[Q46]], which can be discovered only through scientific [[Q47]]. But the seventeen-year-old girl could not accept or even [[Q48]] the invitation. She was just [[Q49]] to understand the world. And she [[Q50]] that her firsthand experience could be the [[Q51]]. The professor, however, said that it was [[Q52]]. He was taking away her only [[Q53]] for knowing and was providing her with no substitute. “I remember feeling small and [[Q54]],” the woman says, “and I did the only thing I could do. I [[Q55]] the course that afternoon, and I haven’t gone near science since.”",
+      "parts": [
+        {
+          "key": "Q36",
+          "number": "36",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "art",
+            "history",
+            "science",
+            "math"
+          ]
+        },
+        {
+          "key": "Q37",
+          "number": "37",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "searched for",
+            "looked at",
+            "got through",
+            "marched into"
+          ]
+        },
+        {
+          "key": "Q38",
+          "number": "38",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "count",
+            "guess",
+            "report",
+            "watch"
+          ]
+        },
+        {
+          "key": "Q39",
+          "number": "39",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "warning",
+            "giving",
+            "turning away",
+            "listening to"
+          ]
+        },
+        {
+          "key": "Q40",
+          "number": "40",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "ready",
+            "possible",
+            "correct",
+            "difficult"
+          ]
+        },
+        {
+          "key": "Q41",
+          "number": "41",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "learned",
+            "prepared",
+            "taught",
+            "taken"
+          ]
+        },
+        {
+          "key": "Q42",
+          "number": "42",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "lose",
+            "trust",
+            "sharpen",
+            "show"
+          ]
+        },
+        {
+          "key": "Q43",
+          "number": "43",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "lecturer",
+            "scientist",
+            "speaker",
+            "woman"
+          ]
+        },
+        {
+          "key": "Q44",
+          "number": "44",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "described",
+            "respected",
+            "saw",
+            "served"
+          ]
+        },
+        {
+          "key": "Q45",
+          "number": "45",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "voyage",
+            "movement",
+            "change",
+            "rush"
+          ]
+        },
+        {
+          "key": "Q46",
+          "number": "46",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "professor",
+            "eye",
+            "knowledge",
+            "light"
+          ]
+        },
+        {
+          "key": "Q47",
+          "number": "47",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "model",
+            "senses",
+            "spirit",
+            "methods"
+          ]
+        },
+        {
+          "key": "Q48",
+          "number": "48",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "hear",
+            "make",
+            "present",
+            "refuse"
+          ]
+        },
+        {
+          "key": "Q49",
+          "number": "49",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "suggesting",
+            "beginning",
+            "pretending",
+            "waiting"
+          ]
+        },
+        {
+          "key": "Q50",
+          "number": "50",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "believed",
+            "doubted",
+            "proved",
+            "explained"
+          ]
+        },
+        {
+          "key": "Q51",
+          "number": "51",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "growth",
+            "strength",
+            "faith",
+            "truth"
+          ]
+        },
+        {
+          "key": "Q52",
+          "number": "52",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "firm",
+            "interesting",
+            "wrong",
+            "acceptable"
+          ]
+        },
+        {
+          "key": "Q53",
+          "number": "53",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "task",
+            "tool",
+            "success",
+            "connection"
+          ]
+        },
+        {
+          "key": "Q54",
+          "number": "54",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "cruel",
+            "proud",
+            "frightened",
+            "brave"
+          ]
+        },
+        {
+          "key": "Q55",
+          "number": "55",
+          "stem": "空位",
+          "score": 1.5,
+          "choices": [
+            "dropped",
+            "started",
+            "passed",
+            "missed"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "no": "56–59",
+      "section": "阅读 A",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "When milk arrived on the doorstep\nWhen I was a boy growing up in New Jersey in the 1960s, we had a milkman delivering milk to our doorstep. His name was Mr. Basille. He wore a white cap and drove a white truck. As a 5-year-old boy, I couldn’t take my eyes off the coin changer fixed to his belt. He noticed this one day during a delivery and gave me a quarter out of his coin changer.\nOf course, he delivered more than milk. There was cheese, eggs and so on. If we needed to change our order, my mother would pen a note — “Please add a bottle of buttermilk next delivery” — and place it in the box along with the empty bottles. And then, the buttermilk would magically appear.\nAll of this was about more than convenience. There existed a close relationship between families and their milkmen. Mr. Basille even had a key to our house, for those times when it was so cold outside that we put the box indoors, so that the milk wouldn’t freeze. And I remember Mr. Basille from time to time taking a break at our kitchen table, having a cup of tea and telling stories about his delivery.\nThere is sadly no home milk delivery today. Big companies allowed the production of cheaper milk, thus making it difficult for milkmen to compete. Besides, milk is for sale everywhere, and it may just not have been practical to have a delivery service.\nRecently, an old milk box in the countryside I saw brought back my childhood memories. I took it home and planted it on the back porch(门廊). Every so often my son’s friends will ask what it is. So I start telling stories of my boyhood, and of the milkman who brought us friendship along with his milk.",
+      "parts": [
+        {
+          "key": "Q56",
+          "number": "56",
+          "stem": "Mr. Basille gave the boy a quarter out of his coin changer _______.",
+          "score": 2,
+          "choices": [
+            "to show his magical power",
+            "to pay for the delivery",
+            "to satisfy his curiosity",
+            "to please his mother"
+          ]
+        },
+        {
+          "key": "Q57",
+          "number": "57",
+          "stem": "What can be inferred from the fact that the milkman had the key to the boy’s house?",
+          "score": 2,
+          "choices": [
+            "He wanted to have tea there.",
+            "He was a respectable person.",
+            "He was treated as a family member.",
+            "He was fully trusted by the family."
+          ]
+        },
+        {
+          "key": "Q58",
+          "number": "58",
+          "stem": "Why does home milk delivery no longer exist?",
+          "score": 2,
+          "choices": [
+            "Nobody wants to be a milkman now.",
+            "It has been driven out of the market.",
+            "Its service is getting poor.",
+            "It is forbidden by law."
+          ]
+        },
+        {
+          "key": "Q59",
+          "number": "59",
+          "stem": "Why did the author bring back home an old milk box?",
+          "score": 2,
+          "choices": [
+            "He missed the good old days.",
+            "He wanted to tell interesting stories.",
+            "He needed it for his milk bottles.",
+            "He planted flowers in it."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "no": "60–63",
+      "section": "阅读 B",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "The word advertising refers to any kind of public announcement that brings products and services to the attention of people. Throughout history, advertising has been an effective way to promote（促进）the trading and selling of goods. In the Middle Ages, merchants employed “town criers” to read public messages aloud to promote their goods. When printing was invented in the fifteenth century, pages of advertisements （ads）could be printed easily and were either hung in public places or put in books.\nBy the end of the seventeenth century, when newspapers were beginning to be read by more people, printed materials became an important way to promote products and services. The London Gazette was the first newspaper to set aside a place just for advertising. This was so successful that by the end of the century several companies started businesses for the purpose of making newspaper ads for merchants.\nAdvertising spread quickly throughout the eighteenth century. Ad writers were starting to pay more attention to the design of the ad text. Everything, from clothes to drinks, was promoted with clever methods such as repetition of the firm’s name or product, words organized in eye-catching patterns, the use of pretty pictures and expressions easy to remember.\nNear the end of the nineteenth century, companies that were devoted to the production of ads came to be known as “advertising agencies（广告商）.” The agencies developed new ways to get people to think of themselves as members of a group. Throughout the twentieth century, advertising agencies promoted consumerism（消费主义）as a way of life, spreading the belief that people could be happy only if they bought the “right” products.",
+      "parts": [
+        {
+          "key": "Q60",
+          "number": "60",
+          "stem": "What was advertising like in the Middle Ages?",
+          "score": 2,
+          "choices": [
+            "Merchants were employed to promote products.",
+            "Ad messages were shouted out in public places.",
+            "Product information was included in books.",
+            "Ad signs were put up in towns."
+          ]
+        },
+        {
+          "key": "Q61",
+          "number": "61",
+          "stem": "What does the word “This” in Paragraph 2 refer to?",
+          "score": 2,
+          "choices": [
+            "Advertising in newspapers.",
+            "Including pictures in ads.",
+            "Selling goods in markets.",
+            "Working with ad agencies."
+          ]
+        },
+        {
+          "key": "Q62",
+          "number": "62",
+          "stem": "The 18th century advertising was special in its ________.",
+          "score": 2,
+          "choices": [
+            "growing spending",
+            "printing materials",
+            "advertising companies",
+            "attractive designs"
+          ]
+        },
+        {
+          "key": "Q63",
+          "number": "63",
+          "stem": "Which of the following might be the best title for the text?",
+          "score": 2,
+          "choices": [
+            "The Story of Advertising",
+            "The Value of Advertising Designs",
+            "The Role of Newspaper Advertising",
+            "The Development of Printing for Advertising"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "no": "64–67",
+      "section": "阅读 C",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "While small may be beautiful, tall is just plain uncomfortable it seems, particularly when it comes to staying in hotels and eating in restaurants.\nThe Tall Persons Club Great Britain (TPCGB), which was formed six months ago to campaign for the needs of the tall, has turned its attention to hotels and restaurants. Beds that are too small, shower heads that are too low, and restaurant tables with hardly any leg-room all make life difficult for those of above average height, it says.\nBut it is not just the extra-tall whose needs are not being met. The average height of the population has been increasing yet the standard size of beds, doorways, and chairs has remained unchanged.\n“The bedding industry says a bed should be six inches larger than the person using it, so even a king-size bed at 6'6\"(6 feet and 6 inches) is falling short for 25% of men, while the standard 6'3\" bed caters for less than half of the male population.” said TPCGB president Phil Heinricy, “Seven-foot beds would work fine.”\nSimilarly, restaurant tables can cause no end of problems. Small tables, which mean the long-legged have to sit a foot or so away from them, are enough to make tall customers go elsewhere.\nSome have already taken note, however. At Queens Moat Houses' Caledonian Hotel in Edinburgh, 6'6\" beds are now put in as standard after requests for longer beds from taller visitors, particularly Americans.",
+      "parts": [
+        {
+          "key": "Q64",
+          "number": "64",
+          "stem": "What is the purpose of the TPCGB campaign?",
+          "score": 2,
+          "choices": [
+            "To provide better services.",
+            "To rebuild hotels and restaurants.",
+            "To draw public attention to the needs of the tall.",
+            "To attract more people to become its members."
+          ]
+        },
+        {
+          "key": "Q65",
+          "number": "65",
+          "stem": "Which of the following might be a bed of proper length according to Phil Heinricy?",
+          "score": 2,
+          "choices": [
+            "7'2\"",
+            "7'",
+            "6'6\"",
+            "6'3\""
+          ]
+        },
+        {
+          "key": "Q66",
+          "number": "66",
+          "stem": "What may happen to restaurants with small tables?",
+          "score": 2,
+          "choices": [
+            "They may lose some customers.",
+            "They may start businesses elsewhere.",
+            "They have to find easy chairs to match the tables.",
+            "They have to provide enough space for the long-legged."
+          ]
+        },
+        {
+          "key": "Q67",
+          "number": "67",
+          "stem": "What change has already been made in a hotel in Edinburgh?",
+          "score": 2,
+          "choices": [
+            "Tall people pay more for larger beds.",
+            "6'6\" beds have taken the place of 6'3\" beds.",
+            "Special rooms are kept for Americans.",
+            "Guest rooms are standardized."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "no": "68–71",
+      "section": "阅读 D",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Cassandra Feeley finds it hard to manage on her husband’s income. So this year she did something more than a hobby (业余爱好): She planted vegetables in her yard. For her first garden, Ms. Feeley has put in 15 tomato plants, and five rows of a variety of vegetables. The family’s old farm house has become a chicken house, its residents arriving next month. Last year, Ms. Rita Gartin kept a small garden. This year she has made it much larger because, she said, \"The cost of everything is going up and I was looking to lose a few pounds, too; so it’s a win-win situation all around.\"\nThey are among the growing number of Americans who, driven by higher living costs and a falling economy (经济), have taken up vegetable gardening for the first time. Others have increased the size of their existing gardens. Seed companies and garden shops say that not since the 1970s has there been such an increase in interest in growing food at home. Now many gardens across the country have been sold out for several months. In Austin, Tex, some of the gardens have a three-year waiting list.\nGeorge C. Ball Jr., owner of a company, said sales of vegetable seeds and plants are up by 40% over last year, double the average growth of the last five years. Mr. Ball argues that some of the reasons have been building for the last few years. The big one is the striking rise in the cost of food like bread and milk, together with the increases in the price of fruits and vegetables. Food prices have increased because of higher oil prices. People are now driving less, taking fewer vacations, so there is more time to garden.",
+      "parts": [
+        {
+          "key": "Q68",
+          "number": "68",
+          "stem": "What does the word “residents” in Paragraph 1 probably refer to?",
+          "score": 2,
+          "choices": [
+            "chickens",
+            "tomatoes",
+            "gardens",
+            "people"
+          ]
+        },
+        {
+          "key": "Q69",
+          "number": "69",
+          "stem": "By saying “a win-win situation all around”, Ms. Gartin means that ________.",
+          "score": 2,
+          "choices": [
+            "she is happier and her garden bigger",
+            "she may spend less and lose weight",
+            "she is selling more and buying less",
+            "she has grown more varieties of vegetables"
+          ]
+        },
+        {
+          "key": "Q70",
+          "number": "70",
+          "stem": "Why is vegetable gardening becoming increasingly popular?",
+          "score": 2,
+          "choices": [
+            "More Americans are doing it for fun.",
+            "The price of oil is lower than before.",
+            "There’s a growing need for fruits.",
+            "The cost of living is on the rise."
+          ]
+        },
+        {
+          "key": "Q71",
+          "number": "71",
+          "stem": "Which of the following might be the best title for the text?",
+          "score": 2,
+          "choices": [
+            "Family Food Planning",
+            "Banking on Gardening",
+            "A Belt-tightening Move",
+            "Gardening as a Hobby"
+          ]
+        }
+      ]
+    },
+    {
+      "order": 31,
+      "no": "72–75",
+      "section": "阅读 E",
+      "task": "阅读理解",
+      "stem": "阅读下列短文，从每题所给的 A、B、C 和 D 四个选项中，选出最佳选项。",
+      "score": 8,
+      "passage": "Wanted, Someone for a Kiss\nWe’re looking for producers to join us on the sound of London Kiss 100 FM. You’ll work on the station’s music programmes. Music production experience in radio is necessary, along with rich knowledge of modern dance music. Please apply (申请) in writing to Producer Vacancies, Kiss 100.\nFather Christmas\nWe’re looking for a very special person, preferably over 40, to fill our Father Christmas suit.\nWorking days: Every Saturday from November 24 to December 15 and every day from December 17 to December 24 except Sundays, 10:30-16:00.\nExcellent pay.\nPlease contact (联系) the Enterprise Shopping Centre, Station Parade, Eastbourne.\nAccountants Assistant\nWhen you join the team in our Revenue Administration Unit, you will be providing assistance within all parts of the Revenue Division, dealing with post and other general duties. If you are educated to GCSE grade C level we would like to talk to you. This position is equally suitable for a school leaver or for somebody who has office experience.\nWealden District Council\nSoftware Trainer\nIf you are aged 24-45 and have experience in teaching and training, you could be the person we are looking for. You should be good at the computer and have some experience in programme writing. You will be allowed to make your own decisions, and to design courses as well as present them. Pay upwards of ￡15,000 for the right person. Please apply by sending your CV (简历) to Mrs R. Oglivie, Palmlace Limited.",
+      "parts": [
+        {
+          "key": "Q72",
+          "number": "72",
+          "stem": "Who should you get in touch with if you hope to work in a radio station?",
+          "score": 2,
+          "choices": [
+            "Producer Vacancies, Kiss 100.",
+            "Mrs Oglivie, Palmlace Limited.",
+            "The Enterprise Shopping Centre.",
+            "Wealden District Council."
+          ]
+        },
+        {
+          "key": "Q73",
+          "number": "73",
+          "stem": "We learn from the ads that the Enterprise Shopping Centre needs a person who _____.",
+          "score": 2,
+          "choices": [
+            "is aged between 24 and 40",
+            "may do some training work",
+            "should deal with general duties",
+            "can work for about a month"
+          ]
+        },
+        {
+          "key": "Q74",
+          "number": "74",
+          "stem": "Which position is open to recent school graduates?",
+          "score": 2,
+          "choices": [
+            "Producer, London Kiss.",
+            "Father Christmas.",
+            "Accountants Assistant.",
+            "Software Trainer."
+          ]
+        },
+        {
+          "key": "Q75",
+          "number": "75",
+          "stem": "What kind of person would probably apply to Palmlace Limited?",
+          "score": 2,
+          "choices": [
+            "One with GCSE grade C level.",
+            "One with some office experience.",
+            "One having good computer knowledge.",
+            "One trained in producing music programmes."
+          ]
+        }
+      ]
+    },
+    {
+      "order": 32,
+      "no": "76–85",
+      "section": "短文改错",
+      "task": "综合运用",
+      "stem": "对短文中标有行号的每一行作出判断。如无错误，画一个勾（√）。如有错误，每行只有一个错误，请按下列情况改正。\n此行多一个词：把多余的词用斜线（＼）划掉，写出该词并也用斜线划掉。\n此行缺一个词：在缺词处加一个漏字符号（^），写出该加的词。\n此行错一个词：在错的词下划一横线，写出改正后的词。\n注意：原行没有错的不要改。",
+      "score": 10,
+      "passage": "L1  One of my unforgettable memory of my school in\nL2  Xinjiang is that of lunches we brought from our homes.\nL3  I hold my lunch-box in my hand when I was going to\nL4  school. The smell from it was very good. Since the lunch\nL5  bell finally rang, my friends and I met under a tall tree\nL6  and had our lunches. My best friend Aigulie was used\nL7  to share her Nang with me. Nang is a specially kind of\nL8  cake in Xinjiang. I like them very much. Now Aigulie and\nL9  I study at different colleges or we can only see each other\nL10  during the summer vacation. I think over her a lot and I miss\nthe food and the good time we had together.",
+      "parts": [
+        {
+          "key": "Q76",
+          "number": "76",
+          "stem": "第 1 行",
+          "score": 1
+        },
+        {
+          "key": "Q77",
+          "number": "77",
+          "stem": "第 2 行",
+          "score": 1
+        },
+        {
+          "key": "Q78",
+          "number": "78",
+          "stem": "第 3 行",
+          "score": 1
+        },
+        {
+          "key": "Q79",
+          "number": "79",
+          "stem": "第 4 行",
+          "score": 1
+        },
+        {
+          "key": "Q80",
+          "number": "80",
+          "stem": "第 5 行",
+          "score": 1
+        },
+        {
+          "key": "Q81",
+          "number": "81",
+          "stem": "第 6 行",
+          "score": 1
+        },
+        {
+          "key": "Q82",
+          "number": "82",
+          "stem": "第 7 行",
+          "score": 1
+        },
+        {
+          "key": "Q83",
+          "number": "83",
+          "stem": "第 8 行",
+          "score": 1
+        },
+        {
+          "key": "Q84",
+          "number": "84",
+          "stem": "第 9 行",
+          "score": 1
+        },
+        {
+          "key": "Q85",
+          "number": "85",
+          "stem": "第 10 行",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "order": 33,
+      "no": "第四部分第二节",
+      "section": "书面表达",
+      "task": "书面表达",
+      "stem": "假定你是李华，正在一所英国学校学习暑期课程，遇到一些困难，希望得到学校辅导中心（Learning Center）的帮助。根据学校规定，你需书面预约，请按下列要点写一封信：\n1. 本人简介；\n2. 求助内容；\n3. 约定时间；\n4. 你的联系方式（Email: lihua@1236.com; Phone: 12345678）.\n注意：\n1. 词数100左右；\n2. 可以适当增加细节，以使行文连贯；\n3. 结束语已为你写好.\nDear Sir/Madam,\n________\nLook forward to your reply.\nYours,\nLi Hua",
+      "score": 25,
+      "parts": [
+        {
+          "key": "Write",
+          "number": "1",
+          "stem": "按要求完成写作。",
+          "score": 25
+        }
+      ]
+    }
+  ],
+  "figures": {},
+  "figureHashes": {}
+}
