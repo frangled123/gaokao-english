@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 gaokao-english contributors
+# SPDX-License-Identifier: MIT
+
 """更新公开整卷的阅读页和文本文件，随后执行离线检查。"""
 from check import check
 from materials import write_materials

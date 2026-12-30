@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 gaokao-english contributors
+# SPDX-License-Identifier: MIT
+
 """用同一套题目数据生成学生题面、听力稿和带解析的阅读页。"""
 import html
 import re

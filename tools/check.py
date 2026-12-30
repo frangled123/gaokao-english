@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 gaokao-english contributors
+# SPDX-License-Identifier: MIT
+
 """离线检查本地校订本，仅读取文件。Python 3.10+，无额外依赖。"""
 from views import ROOT, read, outputs
 from materials import validate_materials
@@ -54,6 +57,7 @@ def check_outputs(root, meta, qs, used):
 def check():
     tot = Counter()
     keys = set()
+    license_texts = {ROOT/"LICENSES"/name for name in ("MIT.txt", "CC-BY-NC-SA-4.0.txt")}
     for f in ROOT.rglob("*"):
         require(not f.is_symlink(), "链接不应指向目录外")
         if not f.is_file() or {".git","__pycache__",".venv"}.intersection(f.parts) or f.name in {".DS_Store",".gitignore",".gitattributes"}:
@@ -64,7 +68,7 @@ def check():
             require(f.parent.name=="figures" and f.is_relative_to(ROOT/"papers")
                     and f.read_bytes().startswith(magic), "非题图文件")
             continue
-        require(text_export or f.suffix.lower() in {".json",".md",".csv",".html",".py",".pdf",".svg",".css"}, f"未登记文件类型 {f.name}")
+        require(text_export or f in license_texts or f.suffix.lower() in {".json",".md",".csv",".html",".py",".pdf",".svg",".css"}, f"未登记文件类型 {f.name}")
         if f.suffix.lower() == ".pdf":
             require(f.parent.name == "figures" and f.read_bytes().startswith(b"%PDF-"),"仅允许印刷图")
         elif f.suffix.lower() != ".py":

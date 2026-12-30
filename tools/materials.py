@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 gaokao-english contributors
+# SPDX-License-Identifier: MIT
+
 """从不含答案的题面数据生成可在线阅读的页面和独立 UTF-8 文本。"""
 from collections import Counter
 import csv
